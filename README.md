@@ -10,5 +10,6 @@ https://raw.githubusercontent.com/achum5/bbgmhistoric/main/team-info.json
 - `looks/<team>/courts/<season>.jpg`: whole floors
 - `bugs/`: score bug fonts and pictures (today's team bugs and the national networks by era, under `national`)
 - `trophy` (first in team-info.json): the finals trophy at center court, written in as a picture
+- `balls/<season>-<maker>.png`: the printed side of the real game ball from that season on (`ball` in team-info.json), seen square on
 
 A season is the year it ends (1986 = 1985-86). See CREDITS.md for the sources.

@@ -14,6 +14,12 @@ pack, copied unchanged.
 Seasons with no floor drawing anywhere (early years of some franchises) have no floor in
 the pack, so the game's own floor shows for them.
 
+# Game balls
+
+`balls/2022-wilson.png`: the print of the NBA game ball since 2021-22, traced from a
+square-on product photo of it (the ink and its edging cleaned into flat colors; the
+leather and channels left out - the game draws its own).
+
 # Boston Celtics (BOS)
 
 ## Jerseys: Abram Baclagon, Basketball Jersey Database (bballjerseys.com)
