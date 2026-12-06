@@ -41,6 +41,13 @@ for v in rivs:
     if v['neutral'] == 'yes': e['neutral'] = True
     out['rivalries'].append(e)
 json.dump(out, open('college/school-info.json', 'w'), indent=1, ensure_ascii=False)
+# The same, as "college" in team-info.json: one Team Info link for the pro
+# teams and the schools (Global Settings > Team Info).
+info = json.load(open('team-info.json'))
+info.pop('college', None)
+info['college'] = out
+with open('team-info.json', 'w') as fh:
+    json.dump(info, fh, separators=(',', ':'), ensure_ascii=False)
 # logo sources for the download job
 src = [{'path': 'college/logos/' + slug(r['school']) + '.png', 'url': f"https://a.espncdn.com/i/teamlogos/ncaa/500/{r['espn_id']}.png"} for r in rows]
 src += [{'path': 'college/conferences/' + slug(c['abbrev']) + '.png', 'url': 'https://en.wikipedia.org/w/index.php?title=Special:Redirect/file/' + c['logo_file'].replace(' ', '_') + '&width=500'} for c in confs]
