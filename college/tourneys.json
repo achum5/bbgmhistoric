@@ -117,5 +117,27 @@
    ],
    "name": "ASUN–SoCon Challenge"
   }
+ ],
+ "showcases": [
+  {
+   "name": "Champions Classic",
+   "schools": [
+    "DUR",
+    "LAW",
+    "LEX",
+    "ELA"
+   ],
+   "when": "nov"
+  },
+  {
+   "name": "CBS Sports Classic",
+   "schools": [
+    "LEX",
+    "QNS",
+    "CHH",
+    "COL"
+   ],
+   "when": "dec"
+  }
  ]
 }

@@ -27,6 +27,12 @@ for c in confs:
 keys = {r['key'] for r in rows}
 for ch in names['challenges']:
     assert all(k in out['conferences'] for k in ch['confs']), ch
+# Showcases (tourneys.json): the same four schools every season, by key,
+# two games on a neutral floor, "nov" (the second Tuesday) or "dec" (the
+# last Saturday before Christmas).
+for sc in names.get('showcases', []):
+    assert len(sc['schools']) == 4 and all(k in keys for k in sc['schools']), sc
+    assert sc['when'] in ('nov', 'dec'), sc
 for r in rows:
     f = slug(r['school'])
     out['schools'][r['key']] = {
