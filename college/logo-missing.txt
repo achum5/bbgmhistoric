@@ -1,0 +1,16 @@
+college/conferences/acc.png https://a.espncdn.com/i/teamlogos/ncaa_conf/500/2.png HTTP Error 404: Not Found
+college/conferences/big-ten.png https://a.espncdn.com/i/teamlogos/ncaa_conf/500/7.png HTTP Error 404: Not Found
+college/conferences/sec.png https://a.espncdn.com/i/teamlogos/ncaa_conf/500/23.png HTTP Error 404: Not Found
+college/conferences/american.png https://a.espncdn.com/i/teamlogos/ncaa_conf/500/62.png HTTP Error 404: Not Found
+college/conferences/a-10.png https://a.espncdn.com/i/teamlogos/ncaa_conf/500/3.png HTTP Error 404: Not Found
+college/conferences/mw.png https://a.espncdn.com/i/teamlogos/ncaa_conf/500/44.png HTTP Error 404: Not Found
+college/conferences/cusa.png https://a.espncdn.com/i/teamlogos/ncaa_conf/500/11.png HTTP Error 404: Not Found
+college/conferences/mac.png https://a.espncdn.com/i/teamlogos/ncaa_conf/500/14.png HTTP Error 404: Not Found
+college/conferences/summit.png https://a.espncdn.com/i/teamlogos/ncaa_conf/500/49.png HTTP Error 404: Not Found
+college/conferences/horizon.png https://a.espncdn.com/i/teamlogos/ncaa_conf/500/45.png HTTP Error 404: Not Found
+college/conferences/asun.png https://a.espncdn.com/i/teamlogos/ncaa_conf/500/46.png HTTP Error 404: Not Found
+college/conferences/meac.png https://a.espncdn.com/i/teamlogos/ncaa_conf/500/16.png HTTP Error 404: Not Found
+college/conferences/caa.png https://a.espncdn.com/i/teamlogos/ncaa_conf/500/10.png HTTP Error 404: Not Found
+college/conferences/maac.png https://a.espncdn.com/i/teamlogos/ncaa_conf/500/13.png HTTP Error 404: Not Found
+college/conferences/nec.png https://a.espncdn.com/i/teamlogos/ncaa_conf/500/19.png HTTP Error 404: Not Found
+college/conferences/big-south.png https://a.espncdn.com/i/teamlogos/ncaa_conf/500/6.png HTTP Error 404: Not Found
