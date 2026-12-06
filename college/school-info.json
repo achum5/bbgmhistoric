@@ -2235,7 +2235,14 @@
    "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/new-mexico-state.png",
    "state": "NM",
    "stadiumCapacity": 12482,
-   "conf": "CUSA"
+   "conf": "CUSA",
+   "arena": {
+    "building": "college4",
+    "bin": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/arenas/bowl-school-LCR.bin",
+    "light": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/arenas/bowl-school-LCR-light.webp",
+    "seat": "#6f2030",
+    "trim": "#7a2433"
+   }
   },
   "HVL": {
    "region": "Sam Houston",
