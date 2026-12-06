@@ -89,6 +89,10 @@
    "court": {
     "floorImageURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/DUR.jpg",
     "floorLines": "picture"
+   },
+   "jerseySkins": {
+    "home": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/DUR-home.png",
+    "away": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/DUR-away.png"
    }
   },
   "TAL": {
@@ -2437,7 +2441,11 @@
     "longitude": -117.429
    },
    "stadiumCapacity": 6000,
-   "conf": "PAC12"
+   "conf": "PAC12",
+   "jerseySkins": {
+    "home": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/SPO-home.png",
+    "away": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/SPO-away.png"
+   }
   },
   "MRG": {
    "region": "Saint Mary's",
@@ -6250,7 +6258,11 @@
     "longitude": -71.135
    },
    "stadiumCapacity": 1200,
-   "conf": "MAAC"
+   "conf": "MAAC",
+   "jerseySkins": {
+    "home": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/NAN-home.png",
+    "away": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/NAN-away.png"
+   }
   },
   "EMM": {
    "region": "Mount St. Mary's",
