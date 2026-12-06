@@ -19,7 +19,9 @@ for r in rows:
         'region': r['school'], 'name': r['nickname'], 'abbrev': r['abbrev'],
         'colors': [r['color1'], r['color2'], r['color3']],
         'imgURL': BASE + 'logos/' + f + '.png', 'imgURLSmall': BASE + 'logos/small/' + f + '.png',
-        'state': r['state'], 'stadiumCapacity': int(r['capacity']), 'conf': r['conf'],
+        'state': r['state'],
+        'location': {'city': r['city'], 'latitude': float(r['latitude']), 'longitude': float(r['longitude'])},
+        'stadiumCapacity': int(r['capacity']), 'conf': r['conf'],
     }
 # Each school's own building (the game's SchoolArena): one of the game's
 # college buildings by key, and its branded copy's bake (arenas/), its seat

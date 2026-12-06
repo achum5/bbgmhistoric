@@ -12,6 +12,11 @@
    "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/boston-college.png",
    "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/boston-college.png",
    "state": "MA",
+   "location": {
+    "city": "Chestnut Hill",
+    "latitude": 42.331,
+    "longitude": -71.166
+   },
    "stadiumCapacity": 8606,
    "conf": "ACC"
   },
@@ -27,6 +32,11 @@
    "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/california.png",
    "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/california.png",
    "state": "CA",
+   "location": {
+    "city": "Berkeley",
+    "latitude": 37.872,
+    "longitude": -122.273
+   },
    "stadiumCapacity": 11858,
    "conf": "ACC"
   },
@@ -42,6 +52,11 @@
    "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/clemson.png",
    "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/clemson.png",
    "state": "SC",
+   "location": {
+    "city": "Clemson",
+    "latitude": 34.683,
+    "longitude": -82.837
+   },
    "stadiumCapacity": 9000,
    "conf": "ACC"
   },
@@ -57,6 +72,11 @@
    "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/duke.png",
    "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/duke.png",
    "state": "NC",
+   "location": {
+    "city": "Durham",
+    "latitude": 35.994,
+    "longitude": -78.899
+   },
    "stadiumCapacity": 9314,
    "conf": "ACC",
    "arena": {
@@ -79,6 +99,11 @@
    "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/florida-state.png",
    "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/florida-state.png",
    "state": "FL",
+   "location": {
+    "city": "Tallahassee",
+    "latitude": 30.438,
+    "longitude": -84.281
+   },
    "stadiumCapacity": 12100,
    "conf": "ACC"
   },
@@ -94,6 +119,11 @@
    "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/georgia-tech.png",
    "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/georgia-tech.png",
    "state": "GA",
+   "location": {
+    "city": "Atlanta",
+    "latitude": 33.749,
+    "longitude": -84.388
+   },
    "stadiumCapacity": 8600,
    "conf": "ACC"
   },
@@ -109,6 +139,11 @@
    "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/louisville.png",
    "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/louisville.png",
    "state": "KY",
+   "location": {
+    "city": "Louisville",
+    "latitude": 38.254,
+    "longitude": -85.759
+   },
    "stadiumCapacity": 22090,
    "conf": "ACC"
   },
@@ -124,6 +159,11 @@
    "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/miami.png",
    "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/miami.png",
    "state": "FL",
+   "location": {
+    "city": "Coral Gables",
+    "latitude": 25.721,
+    "longitude": -80.268
+   },
    "stadiumCapacity": 7972,
    "conf": "ACC"
   },
@@ -139,6 +179,11 @@
    "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/nc-state.png",
    "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/nc-state.png",
    "state": "NC",
+   "location": {
+    "city": "Raleigh",
+    "latitude": 35.772,
+    "longitude": -78.639
+   },
    "stadiumCapacity": 19500,
    "conf": "ACC"
   },
@@ -154,6 +199,11 @@
    "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/north-carolina.png",
    "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/north-carolina.png",
    "state": "NC",
+   "location": {
+    "city": "Chapel Hill",
+    "latitude": 35.913,
+    "longitude": -79.056
+   },
    "stadiumCapacity": 21750,
    "conf": "ACC"
   },
@@ -169,6 +219,11 @@
    "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/notre-dame.png",
    "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/notre-dame.png",
    "state": "IN",
+   "location": {
+    "city": "Notre Dame",
+    "latitude": 41.7,
+    "longitude": -86.238
+   },
    "stadiumCapacity": 9149,
    "conf": "ACC"
   },
@@ -184,6 +239,11 @@
    "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/pittsburgh.png",
    "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/pittsburgh.png",
    "state": "PA",
+   "location": {
+    "city": "Pittsburgh",
+    "latitude": 40.441,
+    "longitude": -79.996
+   },
    "stadiumCapacity": 12508,
    "conf": "ACC"
   },
@@ -199,6 +259,11 @@
    "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/smu.png",
    "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/smu.png",
    "state": "TX",
+   "location": {
+    "city": "University Park",
+    "latitude": 32.85,
+    "longitude": -96.8
+   },
    "stadiumCapacity": 7000,
    "conf": "ACC"
   },
@@ -214,6 +279,11 @@
    "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/stanford.png",
    "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/stanford.png",
    "state": "CA",
+   "location": {
+    "city": "Stanford",
+    "latitude": 37.424,
+    "longitude": -122.166
+   },
    "stadiumCapacity": 7233,
    "conf": "ACC"
   },
@@ -229,6 +299,11 @@
    "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/syracuse.png",
    "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/syracuse.png",
    "state": "NY",
+   "location": {
+    "city": "Syracuse",
+    "latitude": 43.048,
+    "longitude": -76.147
+   },
    "stadiumCapacity": 35446,
    "conf": "ACC"
   },
@@ -244,6 +319,11 @@
    "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/virginia.png",
    "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/virginia.png",
    "state": "VA",
+   "location": {
+    "city": "Charlottesville",
+    "latitude": 38.029,
+    "longitude": -78.477
+   },
    "stadiumCapacity": 14593,
    "conf": "ACC"
   },
@@ -259,6 +339,11 @@
    "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/virginia-tech.png",
    "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/virginia-tech.png",
    "state": "VA",
+   "location": {
+    "city": "Blacksburg",
+    "latitude": 37.23,
+    "longitude": -80.414
+   },
    "stadiumCapacity": 10052,
    "conf": "ACC"
   },
@@ -274,6 +359,11 @@
    "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/wake-forest.png",
    "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/wake-forest.png",
    "state": "NC",
+   "location": {
+    "city": "Winston-Salem",
+    "latitude": 36.1,
+    "longitude": -80.244
+   },
    "stadiumCapacity": 14407,
    "conf": "ACC"
   },
@@ -289,6 +379,11 @@
    "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/illinois.png",
    "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/illinois.png",
    "state": "IL",
+   "location": {
+    "city": "Champaign",
+    "latitude": 40.116,
+    "longitude": -88.243
+   },
    "stadiumCapacity": 15544,
    "conf": "B1G"
   },
@@ -304,6 +399,11 @@
    "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/indiana.png",
    "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/indiana.png",
    "state": "IN",
+   "location": {
+    "city": "Bloomington",
+    "latitude": 39.165,
+    "longitude": -86.526
+   },
    "stadiumCapacity": 17472,
    "conf": "B1G"
   },
@@ -319,6 +419,11 @@
    "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/iowa.png",
    "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/iowa.png",
    "state": "IA",
+   "location": {
+    "city": "Iowa City",
+    "latitude": 41.661,
+    "longitude": -91.53
+   },
    "stadiumCapacity": 15500,
    "conf": "B1G"
   },
@@ -334,6 +439,11 @@
    "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/maryland.png",
    "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/maryland.png",
    "state": "MD",
+   "location": {
+    "city": "College Park",
+    "latitude": 38.981,
+    "longitude": -76.937
+   },
    "stadiumCapacity": 17300,
    "conf": "B1G"
   },
@@ -349,6 +459,11 @@
    "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/michigan.png",
    "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/michigan.png",
    "state": "MI",
+   "location": {
+    "city": "Ann Arbor",
+    "latitude": 42.278,
+    "longitude": -83.741
+   },
    "stadiumCapacity": 12707,
    "conf": "B1G"
   },
@@ -364,6 +479,11 @@
    "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/michigan-state.png",
    "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/michigan-state.png",
    "state": "MI",
+   "location": {
+    "city": "East Lansing",
+    "latitude": 42.737,
+    "longitude": -84.484
+   },
    "stadiumCapacity": 14797,
    "conf": "B1G"
   },
@@ -379,6 +499,11 @@
    "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/minnesota.png",
    "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/minnesota.png",
    "state": "MN",
+   "location": {
+    "city": "Minneapolis",
+    "latitude": 44.98,
+    "longitude": -93.264
+   },
    "stadiumCapacity": 14625,
    "conf": "B1G"
   },
@@ -394,6 +519,11 @@
    "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/nebraska.png",
    "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/nebraska.png",
    "state": "NE",
+   "location": {
+    "city": "Lincoln",
+    "latitude": 40.8,
+    "longitude": -96.667
+   },
    "stadiumCapacity": 15147,
    "conf": "B1G"
   },
@@ -409,6 +539,11 @@
    "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/northwestern.png",
    "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/northwestern.png",
    "state": "IL",
+   "location": {
+    "city": "Evanston",
+    "latitude": 42.041,
+    "longitude": -87.69
+   },
    "stadiumCapacity": 7039,
    "conf": "B1G"
   },
@@ -424,6 +559,11 @@
    "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/ohio-state.png",
    "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/ohio-state.png",
    "state": "OH",
+   "location": {
+    "city": "Columbus",
+    "latitude": 39.961,
+    "longitude": -82.999
+   },
    "stadiumCapacity": 18809,
    "conf": "B1G"
   },
@@ -439,6 +579,11 @@
    "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/oregon.png",
    "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/oregon.png",
    "state": "OR",
+   "location": {
+    "city": "Eugene",
+    "latitude": 44.052,
+    "longitude": -123.087
+   },
    "stadiumCapacity": 12369,
    "conf": "B1G"
   },
@@ -454,6 +599,11 @@
    "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/penn-state.png",
    "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/penn-state.png",
    "state": "PA",
+   "location": {
+    "city": "University Park",
+    "latitude": 40.802,
+    "longitude": -77.856
+   },
    "stadiumCapacity": 15261,
    "conf": "B1G"
   },
@@ -469,6 +619,11 @@
    "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/purdue.png",
    "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/purdue.png",
    "state": "IN",
+   "location": {
+    "city": "West Lafayette",
+    "latitude": 40.426,
+    "longitude": -86.908
+   },
    "stadiumCapacity": 14848,
    "conf": "B1G",
    "arena": {
@@ -493,6 +648,11 @@
    "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/rutgers.png",
    "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/rutgers.png",
    "state": "NJ",
+   "location": {
+    "city": "Piscataway",
+    "latitude": 40.499,
+    "longitude": -74.399
+   },
    "stadiumCapacity": 8000,
    "conf": "B1G"
   },
@@ -508,6 +668,11 @@
    "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/ucla.png",
    "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/ucla.png",
    "state": "CA",
+   "location": {
+    "city": "Los Angeles",
+    "latitude": 34.052,
+    "longitude": -118.244
+   },
    "stadiumCapacity": 13800,
    "conf": "B1G"
   },
@@ -523,6 +688,11 @@
    "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/usc.png",
    "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/usc.png",
    "state": "CA",
+   "location": {
+    "city": "Los Angeles",
+    "latitude": 34.052,
+    "longitude": -118.244
+   },
    "stadiumCapacity": 10258,
    "conf": "B1G"
   },
@@ -538,6 +708,11 @@
    "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/washington.png",
    "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/washington.png",
    "state": "WA",
+   "location": {
+    "city": "Seattle",
+    "latitude": 47.606,
+    "longitude": -122.332
+   },
    "stadiumCapacity": 10000,
    "conf": "B1G"
   },
@@ -553,6 +728,11 @@
    "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/wisconsin.png",
    "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/wisconsin.png",
    "state": "WI",
+   "location": {
+    "city": "Madison",
+    "latitude": 43.073,
+    "longitude": -89.401
+   },
    "stadiumCapacity": 17249,
    "conf": "B1G",
    "arena": {
@@ -574,6 +754,11 @@
    "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/arizona.png",
    "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/arizona.png",
    "state": "AZ",
+   "location": {
+    "city": "Tucson",
+    "latitude": 32.222,
+    "longitude": -110.927
+   },
    "stadiumCapacity": 14688,
    "conf": "B12"
   },
@@ -589,6 +774,11 @@
    "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/arizona-state.png",
    "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/arizona-state.png",
    "state": "AZ",
+   "location": {
+    "city": "Tempe",
+    "latitude": 33.415,
+    "longitude": -111.909
+   },
    "stadiumCapacity": 14198,
    "conf": "B12"
   },
@@ -604,6 +794,11 @@
    "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/baylor.png",
    "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/baylor.png",
    "state": "TX",
+   "location": {
+    "city": "Waco",
+    "latitude": 31.549,
+    "longitude": -97.147
+   },
    "stadiumCapacity": 7500,
    "conf": "B12"
   },
@@ -619,6 +814,11 @@
    "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/byu.png",
    "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/byu.png",
    "state": "UT",
+   "location": {
+    "city": "Provo",
+    "latitude": 40.234,
+    "longitude": -111.659
+   },
    "stadiumCapacity": 19000,
    "conf": "B12"
   },
@@ -634,6 +834,11 @@
    "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/cincinnati.png",
    "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/cincinnati.png",
    "state": "OH",
+   "location": {
+    "city": "Cincinnati",
+    "latitude": 39.127,
+    "longitude": -84.514
+   },
    "stadiumCapacity": 12012,
    "conf": "B12"
   },
@@ -649,6 +854,11 @@
    "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/colorado.png",
    "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/colorado.png",
    "state": "CO",
+   "location": {
+    "city": "Boulder",
+    "latitude": 40.015,
+    "longitude": -105.271
+   },
    "stadiumCapacity": 11064,
    "conf": "B12"
   },
@@ -664,6 +874,11 @@
    "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/houston.png",
    "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/houston.png",
    "state": "TX",
+   "location": {
+    "city": "Houston",
+    "latitude": 29.763,
+    "longitude": -95.363
+   },
    "stadiumCapacity": 7100,
    "conf": "B12"
   },
@@ -679,6 +894,11 @@
    "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/iowa-state.png",
    "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/iowa-state.png",
    "state": "IA",
+   "location": {
+    "city": "Ames",
+    "latitude": 42.035,
+    "longitude": -93.62
+   },
    "stadiumCapacity": 14267,
    "conf": "B12"
   },
@@ -694,6 +914,11 @@
    "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/kansas.png",
    "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/kansas.png",
    "state": "KS",
+   "location": {
+    "city": "Lawrence",
+    "latitude": 38.972,
+    "longitude": -95.235
+   },
    "stadiumCapacity": 15300,
    "conf": "B12"
   },
@@ -709,6 +934,11 @@
    "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/kansas-state.png",
    "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/kansas-state.png",
    "state": "KS",
+   "location": {
+    "city": "Manhattan",
+    "latitude": 39.184,
+    "longitude": -96.572
+   },
    "stadiumCapacity": 11000,
    "conf": "B12"
   },
@@ -724,6 +954,11 @@
    "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/oklahoma-state.png",
    "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/oklahoma-state.png",
    "state": "OK",
+   "location": {
+    "city": "Stillwater",
+    "latitude": 36.116,
+    "longitude": -97.058
+   },
    "stadiumCapacity": 13611,
    "conf": "B12"
   },
@@ -739,6 +974,11 @@
    "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/tcu.png",
    "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/tcu.png",
    "state": "TX",
+   "location": {
+    "city": "Fort Worth",
+    "latitude": 32.725,
+    "longitude": -97.321
+   },
    "stadiumCapacity": 8500,
    "conf": "B12"
   },
@@ -754,6 +994,11 @@
    "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/texas-tech.png",
    "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/texas-tech.png",
    "state": "TX",
+   "location": {
+    "city": "Lubbock",
+    "latitude": 33.578,
+    "longitude": -101.855
+   },
    "stadiumCapacity": 15300,
    "conf": "B12"
   },
@@ -769,6 +1014,11 @@
    "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/ucf.png",
    "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/ucf.png",
    "state": "FL",
+   "location": {
+    "city": "Orlando",
+    "latitude": 28.538,
+    "longitude": -81.379
+   },
    "stadiumCapacity": 9432,
    "conf": "B12"
   },
@@ -784,6 +1034,11 @@
    "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/utah.png",
    "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/utah.png",
    "state": "UT",
+   "location": {
+    "city": "Salt Lake City",
+    "latitude": 40.761,
+    "longitude": -111.891
+   },
    "stadiumCapacity": 15000,
    "conf": "B12"
   },
@@ -799,6 +1054,11 @@
    "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/west-virginia.png",
    "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/west-virginia.png",
    "state": "WV",
+   "location": {
+    "city": "Morgantown",
+    "latitude": 39.63,
+    "longitude": -79.956
+   },
    "stadiumCapacity": 14000,
    "conf": "B12"
   },
@@ -814,6 +1074,11 @@
    "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/alabama.png",
    "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/alabama.png",
    "state": "AL",
+   "location": {
+    "city": "Tuscaloosa",
+    "latitude": 33.21,
+    "longitude": -87.569
+   },
    "stadiumCapacity": 15383,
    "conf": "SEC"
   },
@@ -829,6 +1094,11 @@
    "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/arkansas.png",
    "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/arkansas.png",
    "state": "AR",
+   "location": {
+    "city": "Fayetteville",
+    "latitude": 36.063,
+    "longitude": -94.157
+   },
    "stadiumCapacity": 19368,
    "conf": "SEC"
   },
@@ -844,6 +1114,11 @@
    "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/auburn.png",
    "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/auburn.png",
    "state": "AL",
+   "location": {
+    "city": "Auburn",
+    "latitude": 32.61,
+    "longitude": -85.481
+   },
    "stadiumCapacity": 9121,
    "conf": "SEC"
   },
@@ -859,6 +1134,11 @@
    "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/florida.png",
    "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/florida.png",
    "state": "FL",
+   "location": {
+    "city": "Gainesville",
+    "latitude": 29.652,
+    "longitude": -82.325
+   },
    "stadiumCapacity": 10500,
    "conf": "SEC"
   },
@@ -874,6 +1154,11 @@
    "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/georgia.png",
    "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/georgia.png",
    "state": "GA",
+   "location": {
+    "city": "Athens",
+    "latitude": 33.961,
+    "longitude": -83.378
+   },
    "stadiumCapacity": 10523,
    "conf": "SEC"
   },
@@ -889,6 +1174,11 @@
    "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/kentucky.png",
    "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/kentucky.png",
    "state": "KY",
+   "location": {
+    "city": "Lexington",
+    "latitude": 37.989,
+    "longitude": -84.478
+   },
    "stadiumCapacity": 20545,
    "conf": "SEC",
    "arena": {
@@ -908,6 +1198,11 @@
    "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/lsu.png",
    "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/lsu.png",
    "state": "LA",
+   "location": {
+    "city": "Baton Rouge",
+    "latitude": 30.443,
+    "longitude": -91.188
+   },
    "stadiumCapacity": 13215,
    "conf": "SEC",
    "arena": {
@@ -929,6 +1224,11 @@
    "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/mississippi-state.png",
    "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/mississippi-state.png",
    "state": "MS",
+   "location": {
+    "city": "Starkville",
+    "latitude": 33.45,
+    "longitude": -88.82
+   },
    "stadiumCapacity": 10575,
    "conf": "SEC"
   },
@@ -944,6 +1244,11 @@
    "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/missouri.png",
    "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/missouri.png",
    "state": "MO",
+   "location": {
+    "city": "Columbia",
+    "latitude": 38.952,
+    "longitude": -92.334
+   },
    "stadiumCapacity": 15061,
    "conf": "SEC"
   },
@@ -959,6 +1264,11 @@
    "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/oklahoma.png",
    "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/oklahoma.png",
    "state": "OK",
+   "location": {
+    "city": "Norman",
+    "latitude": 35.223,
+    "longitude": -97.439
+   },
    "stadiumCapacity": 11528,
    "conf": "SEC"
   },
@@ -974,6 +1284,11 @@
    "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/ole-miss.png",
    "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/ole-miss.png",
    "state": "MS",
+   "location": {
+    "city": "University",
+    "latitude": 34.366,
+    "longitude": -89.525
+   },
    "stadiumCapacity": 9500,
    "conf": "SEC"
   },
@@ -989,6 +1304,11 @@
    "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/south-carolina.png",
    "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/south-carolina.png",
    "state": "SC",
+   "location": {
+    "city": "Columbia",
+    "latitude": 34.001,
+    "longitude": -81.035
+   },
    "stadiumCapacity": 18000,
    "conf": "SEC"
   },
@@ -1004,6 +1324,11 @@
    "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/tennessee.png",
    "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/tennessee.png",
    "state": "TN",
+   "location": {
+    "city": "Knoxville",
+    "latitude": 35.961,
+    "longitude": -83.921
+   },
    "stadiumCapacity": 21678,
    "conf": "SEC"
   },
@@ -1019,6 +1344,11 @@
    "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/texas.png",
    "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/texas.png",
    "state": "TX",
+   "location": {
+    "city": "Austin",
+    "latitude": 30.267,
+    "longitude": -97.743
+   },
    "stadiumCapacity": 10763,
    "conf": "SEC"
   },
@@ -1034,6 +1364,11 @@
    "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/texas-am.png",
    "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/texas-am.png",
    "state": "TX",
+   "location": {
+    "city": "College Station",
+    "latitude": 30.628,
+    "longitude": -96.334
+   },
    "stadiumCapacity": 12989,
    "conf": "SEC"
   },
@@ -1049,6 +1384,11 @@
    "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/vanderbilt.png",
    "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/vanderbilt.png",
    "state": "TN",
+   "location": {
+    "city": "Nashville",
+    "latitude": 36.166,
+    "longitude": -86.784
+   },
    "stadiumCapacity": 14316,
    "conf": "SEC"
   },
@@ -1064,6 +1404,11 @@
    "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/butler.png",
    "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/butler.png",
    "state": "IN",
+   "location": {
+    "city": "Indianapolis",
+    "latitude": 39.768,
+    "longitude": -86.158
+   },
    "stadiumCapacity": 9100,
    "conf": "BE"
   },
@@ -1079,6 +1424,11 @@
    "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/uconn.png",
    "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/uconn.png",
    "state": "CT",
+   "location": {
+    "city": "Storrs",
+    "latitude": 41.808,
+    "longitude": -72.249
+   },
    "stadiumCapacity": 10167,
    "conf": "BE"
   },
@@ -1094,6 +1444,11 @@
    "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/creighton.png",
    "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/creighton.png",
    "state": "NE",
+   "location": {
+    "city": "Omaha",
+    "latitude": 41.256,
+    "longitude": -95.94
+   },
    "stadiumCapacity": 18320,
    "conf": "BE"
   },
@@ -1109,6 +1464,11 @@
    "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/depaul.png",
    "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/depaul.png",
    "state": "IL",
+   "location": {
+    "city": "Chicago",
+    "latitude": 41.85,
+    "longitude": -87.65
+   },
    "stadiumCapacity": 10387,
    "conf": "BE"
   },
@@ -1124,6 +1484,11 @@
    "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/georgetown.png",
    "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/georgetown.png",
    "state": "DC",
+   "location": {
+    "city": "Washington",
+    "latitude": 38.895,
+    "longitude": -77.036
+   },
    "stadiumCapacity": 20308,
    "conf": "BE"
   },
@@ -1139,6 +1504,11 @@
    "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/marquette.png",
    "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/marquette.png",
    "state": "WI",
+   "location": {
+    "city": "Milwaukee",
+    "latitude": 43.039,
+    "longitude": -87.906
+   },
    "stadiumCapacity": 17385,
    "conf": "BE"
   },
@@ -1154,6 +1524,11 @@
    "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/providence.png",
    "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/providence.png",
    "state": "RI",
+   "location": {
+    "city": "Providence",
+    "latitude": 41.824,
+    "longitude": -71.413
+   },
    "stadiumCapacity": 12400,
    "conf": "BE"
   },
@@ -1169,6 +1544,11 @@
    "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/st-john-s.png",
    "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/st-john-s.png",
    "state": "NY",
+   "location": {
+    "city": "Queens",
+    "latitude": 40.681,
+    "longitude": -73.837
+   },
    "stadiumCapacity": 19812,
    "conf": "BE"
   },
@@ -1184,6 +1564,11 @@
    "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/seton-hall.png",
    "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/seton-hall.png",
    "state": "NJ",
+   "location": {
+    "city": "Newark",
+    "latitude": 40.736,
+    "longitude": -74.172
+   },
    "stadiumCapacity": 18711,
    "conf": "BE"
   },
@@ -1199,6 +1584,11 @@
    "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/villanova.png",
    "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/villanova.png",
    "state": "PA",
+   "location": {
+    "city": "Villanova",
+    "latitude": 40.037,
+    "longitude": -75.349
+   },
    "stadiumCapacity": 6500,
    "conf": "BE"
   },
@@ -1214,6 +1604,11 @@
    "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/xavier.png",
    "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/xavier.png",
    "state": "OH",
+   "location": {
+    "city": "Cincinnati",
+    "latitude": 39.127,
+    "longitude": -84.514
+   },
    "stadiumCapacity": 10250,
    "conf": "BE"
   },
@@ -1229,6 +1624,11 @@
    "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/charlotte.png",
    "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/charlotte.png",
    "state": "NC",
+   "location": {
+    "city": "Charlotte",
+    "latitude": 35.227,
+    "longitude": -80.843
+   },
    "stadiumCapacity": 9105,
    "conf": "AAC"
   },
@@ -1244,6 +1644,11 @@
    "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/east-carolina.png",
    "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/east-carolina.png",
    "state": "NC",
+   "location": {
+    "city": "Greenville",
+    "latitude": 35.613,
+    "longitude": -77.366
+   },
    "stadiumCapacity": 8000,
    "conf": "AAC"
   },
@@ -1259,6 +1664,11 @@
    "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/florida-atlantic.png",
    "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/florida-atlantic.png",
    "state": "FL",
+   "location": {
+    "city": "Boca Raton",
+    "latitude": 26.359,
+    "longitude": -80.083
+   },
    "stadiumCapacity": 3161,
    "conf": "AAC"
   },
@@ -1274,6 +1684,11 @@
    "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/memphis.png",
    "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/memphis.png",
    "state": "TN",
+   "location": {
+    "city": "Memphis",
+    "latitude": 35.15,
+    "longitude": -90.049
+   },
    "stadiumCapacity": 18119,
    "conf": "AAC"
   },
@@ -1289,6 +1704,11 @@
    "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/north-texas.png",
    "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/north-texas.png",
    "state": "TX",
+   "location": {
+    "city": "Denton",
+    "latitude": 33.215,
+    "longitude": -97.133
+   },
    "stadiumCapacity": 9797,
    "conf": "AAC"
   },
@@ -1304,6 +1724,11 @@
    "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/rice.png",
    "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/rice.png",
    "state": "TX",
+   "location": {
+    "city": "Houston",
+    "latitude": 29.763,
+    "longitude": -95.363
+   },
    "stadiumCapacity": 5208,
    "conf": "AAC"
   },
@@ -1319,6 +1744,11 @@
    "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/south-florida.png",
    "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/south-florida.png",
    "state": "FL",
+   "location": {
+    "city": "Tampa",
+    "latitude": 27.948,
+    "longitude": -82.458
+   },
    "stadiumCapacity": 10411,
    "conf": "AAC"
   },
@@ -1334,6 +1764,11 @@
    "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/temple.png",
    "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/temple.png",
    "state": "PA",
+   "location": {
+    "city": "Philadelphia",
+    "latitude": 39.952,
+    "longitude": -75.164
+   },
    "stadiumCapacity": 10206,
    "conf": "AAC"
   },
@@ -1349,6 +1784,11 @@
    "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/tulane.png",
    "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/tulane.png",
    "state": "LA",
+   "location": {
+    "city": "New Orleans",
+    "latitude": 29.955,
+    "longitude": -90.075
+   },
    "stadiumCapacity": 4100,
    "conf": "AAC"
   },
@@ -1364,6 +1804,11 @@
    "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/tulsa.png",
    "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/tulsa.png",
    "state": "OK",
+   "location": {
+    "city": "Tulsa",
+    "latitude": 36.154,
+    "longitude": -95.993
+   },
    "stadiumCapacity": 8355,
    "conf": "AAC"
   },
@@ -1379,6 +1824,11 @@
    "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/uab.png",
    "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/uab.png",
    "state": "AL",
+   "location": {
+    "city": "Birmingham",
+    "latitude": 33.521,
+    "longitude": -86.802
+   },
    "stadiumCapacity": 8508,
    "conf": "AAC"
   },
@@ -1394,6 +1844,11 @@
    "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/utsa.png",
    "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/utsa.png",
    "state": "TX",
+   "location": {
+    "city": "San Antonio",
+    "latitude": 29.424,
+    "longitude": -98.494
+   },
    "stadiumCapacity": 4080,
    "conf": "AAC"
   },
@@ -1409,6 +1864,11 @@
    "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/wichita-state.png",
    "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/wichita-state.png",
    "state": "KS",
+   "location": {
+    "city": "Wichita",
+    "latitude": 37.692,
+    "longitude": -97.338
+   },
    "stadiumCapacity": 10506,
    "conf": "AAC"
   },
@@ -1424,6 +1884,11 @@
    "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/davidson.png",
    "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/davidson.png",
    "state": "NC",
+   "location": {
+    "city": "Davidson",
+    "latitude": 35.502,
+    "longitude": -80.839
+   },
    "stadiumCapacity": 5223,
    "conf": "A10"
   },
@@ -1439,6 +1904,11 @@
    "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/dayton.png",
    "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/dayton.png",
    "state": "OH",
+   "location": {
+    "city": "Dayton",
+    "latitude": 39.759,
+    "longitude": -84.192
+   },
    "stadiumCapacity": 13409,
    "conf": "A10"
   },
@@ -1454,6 +1924,11 @@
    "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/duquesne.png",
    "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/duquesne.png",
    "state": "PA",
+   "location": {
+    "city": "Pittsburgh",
+    "latitude": 40.441,
+    "longitude": -79.996
+   },
    "stadiumCapacity": 3500,
    "conf": "A10"
   },
@@ -1469,6 +1944,11 @@
    "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/fordham.png",
    "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/fordham.png",
    "state": "NY",
+   "location": {
+    "city": "Bronx",
+    "latitude": 40.85,
+    "longitude": -73.866
+   },
    "stadiumCapacity": 3200,
    "conf": "A10"
   },
@@ -1484,6 +1964,11 @@
    "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/george-mason.png",
    "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/george-mason.png",
    "state": "VA",
+   "location": {
+    "city": "Fairfax",
+    "latitude": 38.846,
+    "longitude": -77.306
+   },
    "stadiumCapacity": 10000,
    "conf": "A10"
   },
@@ -1499,6 +1984,11 @@
    "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/george-washington.png",
    "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/george-washington.png",
    "state": "DC",
+   "location": {
+    "city": "Washington",
+    "latitude": 38.895,
+    "longitude": -77.036
+   },
    "stadiumCapacity": 5000,
    "conf": "A10"
   },
@@ -1514,6 +2004,11 @@
    "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/la-salle.png",
    "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/la-salle.png",
    "state": "PA",
+   "location": {
+    "city": "Philadelphia",
+    "latitude": 39.952,
+    "longitude": -75.164
+   },
    "stadiumCapacity": 3000,
    "conf": "A10"
   },
@@ -1529,6 +2024,11 @@
    "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/loyola-chicago.png",
    "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/loyola-chicago.png",
    "state": "IL",
+   "location": {
+    "city": "Chicago",
+    "latitude": 41.85,
+    "longitude": -87.65
+   },
    "stadiumCapacity": 4486,
    "conf": "A10"
   },
@@ -1544,6 +2044,11 @@
    "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/rhode-island.png",
    "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/rhode-island.png",
    "state": "RI",
+   "location": {
+    "city": "Kingston",
+    "latitude": 41.48,
+    "longitude": -71.523
+   },
    "stadiumCapacity": 7657,
    "conf": "A10"
   },
@@ -1559,6 +2064,11 @@
    "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/richmond.png",
    "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/richmond.png",
    "state": "VA",
+   "location": {
+    "city": "Richmond",
+    "latitude": 37.554,
+    "longitude": -77.46
+   },
    "stadiumCapacity": 7201,
    "conf": "A10"
   },
@@ -1574,6 +2084,11 @@
    "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/st-bonaventure.png",
    "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/st-bonaventure.png",
    "state": "NY",
+   "location": {
+    "city": "St. Bonaventure",
+    "latitude": 42.08,
+    "longitude": -78.475
+   },
    "stadiumCapacity": 5480,
    "conf": "A10"
   },
@@ -1589,6 +2104,11 @@
    "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/saint-joseph-s.png",
    "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/saint-joseph-s.png",
    "state": "PA",
+   "location": {
+    "city": "Philadelphia",
+    "latitude": 39.952,
+    "longitude": -75.164
+   },
    "stadiumCapacity": 3800,
    "conf": "A10"
   },
@@ -1604,6 +2124,11 @@
    "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/saint-louis.png",
    "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/saint-louis.png",
    "state": "MO",
+   "location": {
+    "city": "St. Louis",
+    "latitude": 38.627,
+    "longitude": -90.198
+   },
    "stadiumCapacity": 10600,
    "conf": "A10",
    "arena": {
@@ -1626,6 +2151,11 @@
    "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/vcu.png",
    "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/vcu.png",
    "state": "VA",
+   "location": {
+    "city": "Richmond",
+    "latitude": 37.554,
+    "longitude": -77.46
+   },
    "stadiumCapacity": 7637,
    "conf": "A10"
   },
@@ -1641,6 +2171,11 @@
    "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/air-force.png",
    "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/air-force.png",
    "state": "CO",
+   "location": {
+    "city": "Air Force Academy",
+    "latitude": 38.994,
+    "longitude": -104.864
+   },
    "stadiumCapacity": 5508,
    "conf": "MWC"
   },
@@ -1656,6 +2191,11 @@
    "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/boise-state.png",
    "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/boise-state.png",
    "state": "ID",
+   "location": {
+    "city": "Boise",
+    "latitude": 43.614,
+    "longitude": -116.204
+   },
    "stadiumCapacity": 12644,
    "conf": "PAC12"
   },
@@ -1671,6 +2211,11 @@
    "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/colorado-state.png",
    "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/colorado-state.png",
    "state": "CO",
+   "location": {
+    "city": "Fort Collins",
+    "latitude": 40.585,
+    "longitude": -105.084
+   },
    "stadiumCapacity": 8083,
    "conf": "PAC12"
   },
@@ -1686,6 +2231,11 @@
    "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/fresno-state.png",
    "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/fresno-state.png",
    "state": "CA",
+   "location": {
+    "city": "Fresno",
+    "latitude": 36.748,
+    "longitude": -119.772
+   },
    "stadiumCapacity": 15596,
    "conf": "PAC12"
   },
@@ -1701,6 +2251,11 @@
    "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/grand-canyon.png",
    "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/grand-canyon.png",
    "state": "AZ",
+   "location": {
+    "city": "Phoenix",
+    "latitude": 33.448,
+    "longitude": -112.074
+   },
    "stadiumCapacity": 7000,
    "conf": "MWC"
   },
@@ -1716,6 +2271,11 @@
    "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/nevada.png",
    "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/nevada.png",
    "state": "NV",
+   "location": {
+    "city": "Reno",
+    "latitude": 39.53,
+    "longitude": -119.814
+   },
    "stadiumCapacity": 11536,
    "conf": "MWC"
   },
@@ -1731,6 +2291,11 @@
    "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/new-mexico.png",
    "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/new-mexico.png",
    "state": "NM",
+   "location": {
+    "city": "Albuquerque",
+    "latitude": 35.084,
+    "longitude": -106.651
+   },
    "stadiumCapacity": 15411,
    "conf": "MWC"
   },
@@ -1746,6 +2311,11 @@
    "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/san-diego-state.png",
    "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/san-diego-state.png",
    "state": "CA",
+   "location": {
+    "city": "San Diego",
+    "latitude": 32.716,
+    "longitude": -117.165
+   },
    "stadiumCapacity": 12414,
    "conf": "PAC12"
   },
@@ -1761,6 +2331,11 @@
    "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/san-jose-state.png",
    "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/san-jose-state.png",
    "state": "CA",
+   "location": {
+    "city": "San Jose",
+    "latitude": 37.339,
+    "longitude": -121.895
+   },
    "stadiumCapacity": 5000,
    "conf": "MWC"
   },
@@ -1776,6 +2351,11 @@
    "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/unlv.png",
    "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/unlv.png",
    "state": "NV",
+   "location": {
+    "city": "Paradise",
+    "latitude": 36.097,
+    "longitude": -115.147
+   },
    "stadiumCapacity": 18776,
    "conf": "MWC"
   },
@@ -1791,6 +2371,11 @@
    "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/utah-state.png",
    "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/utah-state.png",
    "state": "UT",
+   "location": {
+    "city": "Logan",
+    "latitude": 41.736,
+    "longitude": -111.834
+   },
    "stadiumCapacity": 10270,
    "conf": "PAC12"
   },
@@ -1806,6 +2391,11 @@
    "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/wyoming.png",
    "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/wyoming.png",
    "state": "WY",
+   "location": {
+    "city": "Laramie",
+    "latitude": 41.311,
+    "longitude": -105.591
+   },
    "stadiumCapacity": 11612,
    "conf": "MWC"
   },
@@ -1821,6 +2411,11 @@
    "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/gonzaga.png",
    "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/gonzaga.png",
    "state": "WA",
+   "location": {
+    "city": "Spokane",
+    "latitude": 47.66,
+    "longitude": -117.429
+   },
    "stadiumCapacity": 6000,
    "conf": "PAC12"
   },
@@ -1836,6 +2431,11 @@
    "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/saint-mary-s.png",
    "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/saint-mary-s.png",
    "state": "CA",
+   "location": {
+    "city": "Moraga",
+    "latitude": 37.835,
+    "longitude": -122.13
+   },
    "stadiumCapacity": 3500,
    "conf": "WCC"
   },
@@ -1851,6 +2451,11 @@
    "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/san-francisco.png",
    "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/san-francisco.png",
    "state": "CA",
+   "location": {
+    "city": "San Francisco",
+    "latitude": 37.775,
+    "longitude": -122.419
+   },
    "stadiumCapacity": 3005,
    "conf": "WCC"
   },
@@ -1866,6 +2471,11 @@
    "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/santa-clara.png",
    "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/santa-clara.png",
    "state": "CA",
+   "location": {
+    "city": "Santa Clara",
+    "latitude": 37.354,
+    "longitude": -121.955
+   },
    "stadiumCapacity": 4500,
    "conf": "WCC"
   },
@@ -1881,6 +2491,11 @@
    "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/loyola-marymount.png",
    "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/loyola-marymount.png",
    "state": "CA",
+   "location": {
+    "city": "Los Angeles",
+    "latitude": 34.052,
+    "longitude": -118.244
+   },
    "stadiumCapacity": 3900,
    "conf": "WCC"
   },
@@ -1896,6 +2511,11 @@
    "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/pepperdine.png",
    "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/pepperdine.png",
    "state": "CA",
+   "location": {
+    "city": "Malibu",
+    "latitude": 34.026,
+    "longitude": -118.78
+   },
    "stadiumCapacity": 3104,
    "conf": "WCC"
   },
@@ -1911,6 +2531,11 @@
    "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/portland.png",
    "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/portland.png",
    "state": "OR",
+   "location": {
+    "city": "Portland",
+    "latitude": 45.523,
+    "longitude": -122.676
+   },
    "stadiumCapacity": 4852,
    "conf": "WCC"
   },
@@ -1926,6 +2551,11 @@
    "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/pacific.png",
    "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/pacific.png",
    "state": "CA",
+   "location": {
+    "city": "Stockton",
+    "latitude": 37.958,
+    "longitude": -121.291
+   },
    "stadiumCapacity": 6150,
    "conf": "WCC"
   },
@@ -1941,6 +2571,11 @@
    "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/san-diego.png",
    "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/san-diego.png",
    "state": "CA",
+   "location": {
+    "city": "San Diego",
+    "latitude": 32.716,
+    "longitude": -117.165
+   },
    "stadiumCapacity": 5100,
    "conf": "WCC"
   },
@@ -1956,6 +2591,11 @@
    "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/washington-state.png",
    "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/washington-state.png",
    "state": "WA",
+   "location": {
+    "city": "Pullman",
+    "latitude": 46.731,
+    "longitude": -117.18
+   },
    "stadiumCapacity": 12058,
    "conf": "PAC12"
   },
@@ -1971,6 +2611,11 @@
    "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/oregon-state.png",
    "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/oregon-state.png",
    "state": "OR",
+   "location": {
+    "city": "Corvallis",
+    "latitude": 44.565,
+    "longitude": -123.262
+   },
    "stadiumCapacity": 9301,
    "conf": "PAC12"
   },
@@ -1986,6 +2631,11 @@
    "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/seattle.png",
    "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/seattle.png",
    "state": "WA",
+   "location": {
+    "city": "Seattle",
+    "latitude": 47.606,
+    "longitude": -122.332
+   },
    "stadiumCapacity": 999,
    "conf": "WCC"
   },
@@ -2001,6 +2651,11 @@
    "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/belmont.png",
    "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/belmont.png",
    "state": "TN",
+   "location": {
+    "city": "Nashville",
+    "latitude": 36.166,
+    "longitude": -86.784
+   },
    "stadiumCapacity": 5085,
    "conf": "MVC"
   },
@@ -2016,6 +2671,11 @@
    "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/bradley.png",
    "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/bradley.png",
    "state": "IL",
+   "location": {
+    "city": "Peoria",
+    "latitude": 40.694,
+    "longitude": -89.589
+   },
    "stadiumCapacity": 11433,
    "conf": "MVC"
   },
@@ -2031,6 +2691,11 @@
    "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/drake.png",
    "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/drake.png",
    "state": "IA",
+   "location": {
+    "city": "Des Moines",
+    "latitude": 41.6,
+    "longitude": -93.609
+   },
    "stadiumCapacity": 6424,
    "conf": "MVC"
   },
@@ -2046,6 +2711,11 @@
    "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/evansville.png",
    "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/evansville.png",
    "state": "IN",
+   "location": {
+    "city": "Evansville",
+    "latitude": 37.975,
+    "longitude": -87.556
+   },
    "stadiumCapacity": 10000,
    "conf": "MVC"
   },
@@ -2061,6 +2731,11 @@
    "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/illinois-state.png",
    "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/illinois-state.png",
    "state": "IL",
+   "location": {
+    "city": "Normal",
+    "latitude": 40.514,
+    "longitude": -88.991
+   },
    "stadiumCapacity": 10200,
    "conf": "MVC",
    "arena": {
@@ -2082,6 +2757,11 @@
    "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/indiana-state.png",
    "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/indiana-state.png",
    "state": "IN",
+   "location": {
+    "city": "Terre Haute",
+    "latitude": 39.467,
+    "longitude": -87.414
+   },
    "stadiumCapacity": 10200,
    "conf": "MVC"
   },
@@ -2097,6 +2777,11 @@
    "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/murray-state.png",
    "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/murray-state.png",
    "state": "KY",
+   "location": {
+    "city": "Murray",
+    "latitude": 36.61,
+    "longitude": -88.315
+   },
    "stadiumCapacity": 8602,
    "conf": "MVC"
   },
@@ -2112,6 +2797,11 @@
    "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/northern-iowa.png",
    "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/northern-iowa.png",
    "state": "IA",
+   "location": {
+    "city": "Cedar Falls",
+    "latitude": 42.528,
+    "longitude": -92.445
+   },
    "stadiumCapacity": 7018,
    "conf": "MVC"
   },
@@ -2127,6 +2817,11 @@
    "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/southern-illinois.png",
    "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/southern-illinois.png",
    "state": "IL",
+   "location": {
+    "city": "Carbondale",
+    "latitude": 37.727,
+    "longitude": -89.217
+   },
    "stadiumCapacity": 8284,
    "conf": "MVC"
   },
@@ -2142,6 +2837,11 @@
    "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/uic.png",
    "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/uic.png",
    "state": "IL",
+   "location": {
+    "city": "Chicago",
+    "latitude": 41.85,
+    "longitude": -87.65
+   },
    "stadiumCapacity": 6958,
    "conf": "MVC"
   },
@@ -2157,6 +2857,11 @@
    "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/valparaiso.png",
    "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/valparaiso.png",
    "state": "IN",
+   "location": {
+    "city": "Valparaiso",
+    "latitude": 41.473,
+    "longitude": -87.061
+   },
    "stadiumCapacity": 5000,
    "conf": "MVC"
   },
@@ -2172,6 +2877,11 @@
    "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/fiu.png",
    "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/fiu.png",
    "state": "FL",
+   "location": {
+    "city": "Miami",
+    "latitude": 25.774,
+    "longitude": -80.194
+   },
    "stadiumCapacity": 5000,
    "conf": "CUSA"
   },
@@ -2187,6 +2897,11 @@
    "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/jacksonville-state.png",
    "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/jacksonville-state.png",
    "state": "AL",
+   "location": {
+    "city": "Jacksonville",
+    "latitude": 33.814,
+    "longitude": -85.761
+   },
    "stadiumCapacity": 3500,
    "conf": "CUSA"
   },
@@ -2202,6 +2917,11 @@
    "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/kennesaw-state.png",
    "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/kennesaw-state.png",
    "state": "GA",
+   "location": {
+    "city": "Kennesaw",
+    "latitude": 34.023,
+    "longitude": -84.615
+   },
    "stadiumCapacity": 4600,
    "conf": "CUSA"
   },
@@ -2217,6 +2937,11 @@
    "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/liberty.png",
    "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/liberty.png",
    "state": "VA",
+   "location": {
+    "city": "Lynchburg",
+    "latitude": 37.414,
+    "longitude": -79.142
+   },
    "stadiumCapacity": 4000,
    "conf": "CUSA"
   },
@@ -2232,6 +2957,11 @@
    "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/louisiana-tech.png",
    "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/louisiana-tech.png",
    "state": "LA",
+   "location": {
+    "city": "Ruston",
+    "latitude": 32.523,
+    "longitude": -92.638
+   },
    "stadiumCapacity": 8000,
    "conf": "SBC"
   },
@@ -2247,6 +2977,11 @@
    "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/middle-tennessee.png",
    "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/middle-tennessee.png",
    "state": "TN",
+   "location": {
+    "city": "Murfreesboro",
+    "latitude": 35.846,
+    "longitude": -86.39
+   },
    "stadiumCapacity": 11520,
    "conf": "CUSA"
   },
@@ -2262,6 +2997,11 @@
    "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/new-mexico-state.png",
    "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/new-mexico-state.png",
    "state": "NM",
+   "location": {
+    "city": "Las Cruces",
+    "latitude": 32.312,
+    "longitude": -106.778
+   },
    "stadiumCapacity": 12482,
    "conf": "CUSA",
    "arena": {
@@ -2284,6 +3024,11 @@
    "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/sam-houston.png",
    "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/sam-houston.png",
    "state": "TX",
+   "location": {
+    "city": "Huntsville",
+    "latitude": 30.724,
+    "longitude": -95.551
+   },
    "stadiumCapacity": 6100,
    "conf": "CUSA"
   },
@@ -2299,6 +3044,11 @@
    "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/utep.png",
    "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/utep.png",
    "state": "TX",
+   "location": {
+    "city": "El Paso",
+    "latitude": 31.759,
+    "longitude": -106.487
+   },
    "stadiumCapacity": 12222,
    "conf": "MWC"
   },
@@ -2314,6 +3064,11 @@
    "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/western-kentucky.png",
    "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/western-kentucky.png",
    "state": "KY",
+   "location": {
+    "city": "Bowling Green",
+    "latitude": 36.99,
+    "longitude": -86.444
+   },
    "stadiumCapacity": 7326,
    "conf": "CUSA"
   },
@@ -2329,6 +3084,11 @@
    "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/delaware.png",
    "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/delaware.png",
    "state": "DE",
+   "location": {
+    "city": "Newark",
+    "latitude": 39.684,
+    "longitude": -75.75
+   },
    "stadiumCapacity": 5000,
    "conf": "CUSA"
   },
@@ -2344,6 +3104,11 @@
    "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/missouri-state.png",
    "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/missouri-state.png",
    "state": "MO",
+   "location": {
+    "city": "Springfield",
+    "latitude": 37.215,
+    "longitude": -93.298
+   },
    "stadiumCapacity": 11000,
    "conf": "CUSA"
   },
@@ -2359,6 +3124,11 @@
    "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/appalachian-state.png",
    "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/appalachian-state.png",
    "state": "NC",
+   "location": {
+    "city": "Boone",
+    "latitude": 36.217,
+    "longitude": -81.674
+   },
    "stadiumCapacity": 8325,
    "conf": "SBC"
   },
@@ -2374,6 +3144,11 @@
    "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/arkansas-state.png",
    "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/arkansas-state.png",
    "state": "AR",
+   "location": {
+    "city": "Jonesboro",
+    "latitude": 35.842,
+    "longitude": -90.704
+   },
    "stadiumCapacity": 10038,
    "conf": "SBC"
   },
@@ -2389,6 +3164,11 @@
    "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/coastal-carolina.png",
    "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/coastal-carolina.png",
    "state": "SC",
+   "location": {
+    "city": "Conway",
+    "latitude": 33.836,
+    "longitude": -79.048
+   },
    "stadiumCapacity": 3212,
    "conf": "SBC"
   },
@@ -2404,6 +3184,11 @@
    "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/georgia-southern.png",
    "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/georgia-southern.png",
    "state": "GA",
+   "location": {
+    "city": "Statesboro",
+    "latitude": 32.449,
+    "longitude": -81.783
+   },
    "stadiumCapacity": 5500,
    "conf": "SBC"
   },
@@ -2419,6 +3204,11 @@
    "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/georgia-state.png",
    "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/georgia-state.png",
    "state": "GA",
+   "location": {
+    "city": "Atlanta",
+    "latitude": 33.749,
+    "longitude": -84.388
+   },
    "stadiumCapacity": 7500,
    "conf": "SBC"
   },
@@ -2434,6 +3224,11 @@
    "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/james-madison.png",
    "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/james-madison.png",
    "state": "VA",
+   "location": {
+    "city": "Harrisonburg",
+    "latitude": 38.45,
+    "longitude": -78.869
+   },
    "stadiumCapacity": 8500,
    "conf": "SBC"
   },
@@ -2449,6 +3244,11 @@
    "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/louisiana.png",
    "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/louisiana.png",
    "state": "LA",
+   "location": {
+    "city": "Lafayette",
+    "latitude": 30.224,
+    "longitude": -92.02
+   },
    "stadiumCapacity": 13500,
    "conf": "SBC"
   },
@@ -2464,6 +3264,11 @@
    "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/louisiana-monroe.png",
    "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/louisiana-monroe.png",
    "state": "LA",
+   "location": {
+    "city": "Monroe",
+    "latitude": 32.509,
+    "longitude": -92.119
+   },
    "stadiumCapacity": 7085,
    "conf": "SBC"
   },
@@ -2479,6 +3284,11 @@
    "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/marshall.png",
    "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/marshall.png",
    "state": "WV",
+   "location": {
+    "city": "Huntington",
+    "latitude": 38.419,
+    "longitude": -82.445
+   },
    "stadiumCapacity": 9048,
    "conf": "SBC"
   },
@@ -2494,6 +3304,11 @@
    "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/old-dominion.png",
    "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/old-dominion.png",
    "state": "VA",
+   "location": {
+    "city": "Norfolk",
+    "latitude": 36.847,
+    "longitude": -76.285
+   },
    "stadiumCapacity": 8472,
    "conf": "SBC"
   },
@@ -2509,6 +3324,11 @@
    "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/south-alabama.png",
    "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/south-alabama.png",
    "state": "AL",
+   "location": {
+    "city": "Mobile",
+    "latitude": 30.694,
+    "longitude": -88.043
+   },
    "stadiumCapacity": 10041,
    "conf": "SBC"
   },
@@ -2524,6 +3344,11 @@
    "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/southern-miss.png",
    "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/southern-miss.png",
    "state": "MS",
+   "location": {
+    "city": "Hattiesburg",
+    "latitude": 31.327,
+    "longitude": -89.29
+   },
    "stadiumCapacity": 8095,
    "conf": "SBC"
   },
@@ -2539,6 +3364,11 @@
    "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/texas-state.png",
    "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/texas-state.png",
    "state": "TX",
+   "location": {
+    "city": "San Marcos",
+    "latitude": 29.883,
+    "longitude": -97.941
+   },
    "stadiumCapacity": 10000,
    "conf": "PAC12"
   },
@@ -2554,6 +3384,11 @@
    "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/troy.png",
    "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/troy.png",
    "state": "AL",
+   "location": {
+    "city": "Troy",
+    "latitude": 31.809,
+    "longitude": -85.97
+   },
    "stadiumCapacity": 5200,
    "conf": "SBC"
   },
@@ -2569,6 +3404,11 @@
    "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/akron.png",
    "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/akron.png",
    "state": "OH",
+   "location": {
+    "city": "Akron",
+    "latitude": 41.081,
+    "longitude": -81.519
+   },
    "stadiumCapacity": 5500,
    "conf": "MAC"
   },
@@ -2584,6 +3424,11 @@
    "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/ball-state.png",
    "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/ball-state.png",
    "state": "IN",
+   "location": {
+    "city": "Muncie",
+    "latitude": 40.193,
+    "longitude": -85.386
+   },
    "stadiumCapacity": 11500,
    "conf": "MAC"
   },
@@ -2599,6 +3444,11 @@
    "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/bowling-green.png",
    "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/bowling-green.png",
    "state": "OH",
+   "location": {
+    "city": "Bowling Green",
+    "latitude": 41.375,
+    "longitude": -83.651
+   },
    "stadiumCapacity": 4700,
    "conf": "MAC"
   },
@@ -2614,6 +3464,11 @@
    "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/buffalo.png",
    "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/buffalo.png",
    "state": "NY",
+   "location": {
+    "city": "Amherst",
+    "latitude": 42.978,
+    "longitude": -78.8
+   },
    "stadiumCapacity": 6783,
    "conf": "MAC"
   },
@@ -2629,6 +3484,11 @@
    "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/central-michigan.png",
    "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/central-michigan.png",
    "state": "MI",
+   "location": {
+    "city": "Mount Pleasant",
+    "latitude": 43.598,
+    "longitude": -84.767
+   },
    "stadiumCapacity": 5300,
    "conf": "MAC"
   },
@@ -2644,6 +3504,11 @@
    "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/eastern-michigan.png",
    "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/eastern-michigan.png",
    "state": "MI",
+   "location": {
+    "city": "Ypsilanti",
+    "latitude": 42.241,
+    "longitude": -83.613
+   },
    "stadiumCapacity": 8824,
    "conf": "MAC"
   },
@@ -2659,6 +3524,11 @@
    "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/kent-state.png",
    "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/kent-state.png",
    "state": "OH",
+   "location": {
+    "city": "Kent",
+    "latitude": 41.154,
+    "longitude": -81.358
+   },
    "stadiumCapacity": 6327,
    "conf": "MAC"
   },
@@ -2674,6 +3544,11 @@
    "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/miami-oh.png",
    "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/miami-oh.png",
    "state": "OH",
+   "location": {
+    "city": "Oxford",
+    "latitude": 39.507,
+    "longitude": -84.745
+   },
    "stadiumCapacity": 10640,
    "conf": "MAC"
   },
@@ -2689,6 +3564,11 @@
    "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/northern-illinois.png",
    "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/northern-illinois.png",
    "state": "IL",
+   "location": {
+    "city": "DeKalb",
+    "latitude": 41.929,
+    "longitude": -88.75
+   },
    "stadiumCapacity": 10000,
    "conf": "HOR"
   },
@@ -2704,6 +3584,11 @@
    "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/ohio.png",
    "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/ohio.png",
    "state": "OH",
+   "location": {
+    "city": "Athens",
+    "latitude": 39.329,
+    "longitude": -82.101
+   },
    "stadiumCapacity": 13080,
    "conf": "MAC"
   },
@@ -2719,6 +3604,11 @@
    "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/toledo.png",
    "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/toledo.png",
    "state": "OH",
+   "location": {
+    "city": "Toledo",
+    "latitude": 41.664,
+    "longitude": -83.555
+   },
    "stadiumCapacity": 7300,
    "conf": "MAC"
   },
@@ -2734,6 +3624,11 @@
    "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/western-michigan.png",
    "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/western-michigan.png",
    "state": "MI",
+   "location": {
+    "city": "Kalamazoo",
+    "latitude": 42.292,
+    "longitude": -85.587
+   },
    "stadiumCapacity": 5421,
    "conf": "MAC"
   },
@@ -2749,6 +3644,11 @@
    "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/umass.png",
    "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/umass.png",
    "state": "MA",
+   "location": {
+    "city": "Amherst",
+    "latitude": 42.367,
+    "longitude": -72.519
+   },
    "stadiumCapacity": 9493,
    "conf": "MAC"
   },
@@ -2764,6 +3664,11 @@
    "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/cal-poly.png",
    "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/cal-poly.png",
    "state": "CA",
+   "location": {
+    "city": "San Luis Obispo",
+    "latitude": 35.283,
+    "longitude": -120.66
+   },
    "stadiumCapacity": 3032,
    "conf": "BW"
   },
@@ -2779,6 +3684,11 @@
    "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/cal-state-bakersfield.png",
    "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/cal-state-bakersfield.png",
    "state": "CA",
+   "location": {
+    "city": "Bakersfield",
+    "latitude": 35.373,
+    "longitude": -119.019
+   },
    "stadiumCapacity": 3497,
    "conf": "BW"
   },
@@ -2794,6 +3704,11 @@
    "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/cal-state-northridge.png",
    "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/cal-state-northridge.png",
    "state": "CA",
+   "location": {
+    "city": "Northridge",
+    "latitude": 34.228,
+    "longitude": -118.537
+   },
    "stadiumCapacity": 2500,
    "conf": "BW"
   },
@@ -2809,6 +3724,11 @@
    "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/cal-state-fullerton.png",
    "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/cal-state-fullerton.png",
    "state": "CA",
+   "location": {
+    "city": "Fullerton",
+    "latitude": 33.87,
+    "longitude": -117.925
+   },
    "stadiumCapacity": 4000,
    "conf": "BW"
   },
@@ -2824,6 +3744,11 @@
    "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/hawaii.png",
    "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/hawaii.png",
    "state": "HI",
+   "location": {
+    "city": "Honolulu",
+    "latitude": 21.307,
+    "longitude": -157.858
+   },
    "stadiumCapacity": 10300,
    "conf": "MWC"
   },
@@ -2839,6 +3764,11 @@
    "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/long-beach-state.png",
    "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/long-beach-state.png",
    "state": "CA",
+   "location": {
+    "city": "Long Beach",
+    "latitude": 33.767,
+    "longitude": -118.189
+   },
    "stadiumCapacity": 4000,
    "conf": "BW"
   },
@@ -2854,6 +3784,11 @@
    "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/uc-davis.png",
    "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/uc-davis.png",
    "state": "CA",
+   "location": {
+    "city": "Davis",
+    "latitude": 38.545,
+    "longitude": -121.74
+   },
    "stadiumCapacity": 7600,
    "conf": "MWC"
   },
@@ -2869,6 +3804,11 @@
    "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/uc-irvine.png",
    "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/uc-irvine.png",
    "state": "CA",
+   "location": {
+    "city": "Irvine",
+    "latitude": 33.669,
+    "longitude": -117.823
+   },
    "stadiumCapacity": 4984,
    "conf": "BW"
   },
@@ -2884,6 +3824,11 @@
    "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/uc-riverside.png",
    "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/uc-riverside.png",
    "state": "CA",
+   "location": {
+    "city": "Riverside",
+    "latitude": 33.953,
+    "longitude": -117.396
+   },
    "stadiumCapacity": 3168,
    "conf": "BW"
   },
@@ -2899,6 +3844,11 @@
    "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/uc-san-diego.png",
    "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/uc-san-diego.png",
    "state": "CA",
+   "location": {
+    "city": "La Jolla",
+    "latitude": 32.847,
+    "longitude": -117.274
+   },
    "stadiumCapacity": 4200,
    "conf": "BW"
   },
@@ -2914,6 +3864,11 @@
    "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/uc-santa-barbara.png",
    "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/uc-santa-barbara.png",
    "state": "CA",
+   "location": {
+    "city": "Santa Barbara",
+    "latitude": 34.421,
+    "longitude": -119.698
+   },
    "stadiumCapacity": 5600,
    "conf": "BW"
   },
@@ -2929,6 +3884,11 @@
    "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/abilene-christian.png",
    "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/abilene-christian.png",
    "state": "TX",
+   "location": {
+    "city": "Abilene",
+    "latitude": 32.449,
+    "longitude": -99.733
+   },
    "stadiumCapacity": 3600,
    "conf": "WAC"
   },
@@ -2944,6 +3904,11 @@
    "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/california-baptist.png",
    "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/california-baptist.png",
    "state": "CA",
+   "location": {
+    "city": "Riverside",
+    "latitude": 33.953,
+    "longitude": -117.396
+   },
    "stadiumCapacity": 5050,
    "conf": "BW"
   },
@@ -2959,6 +3924,11 @@
    "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/southern-utah.png",
    "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/southern-utah.png",
    "state": "UT",
+   "location": {
+    "city": "Cedar City",
+    "latitude": 37.678,
+    "longitude": -113.062
+   },
    "stadiumCapacity": 5300,
    "conf": "BSKY"
   },
@@ -2974,6 +3944,11 @@
    "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/tarleton-state.png",
    "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/tarleton-state.png",
    "state": "TX",
+   "location": {
+    "city": "Stephenville",
+    "latitude": 32.221,
+    "longitude": -98.202
+   },
    "stadiumCapacity": 8000,
    "conf": "WAC"
   },
@@ -2989,6 +3964,11 @@
    "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/ut-arlington.png",
    "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/ut-arlington.png",
    "state": "TX",
+   "location": {
+    "city": "Arlington",
+    "latitude": 32.736,
+    "longitude": -97.108
+   },
    "stadiumCapacity": 7000,
    "conf": "WAC"
   },
@@ -3004,6 +3984,11 @@
    "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/utah-tech.png",
    "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/utah-tech.png",
    "state": "UT",
+   "location": {
+    "city": "St. George",
+    "latitude": 37.104,
+    "longitude": -113.584
+   },
    "stadiumCapacity": 4779,
    "conf": "BSKY"
   },
@@ -3019,6 +4004,11 @@
    "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/utah-valley.png",
    "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/utah-valley.png",
    "state": "UT",
+   "location": {
+    "city": "Orem",
+    "latitude": 40.297,
+    "longitude": -111.695
+   },
    "stadiumCapacity": 7500,
    "conf": "BW"
   },
@@ -3034,6 +4024,11 @@
    "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/eastern-washington.png",
    "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/eastern-washington.png",
    "state": "WA",
+   "location": {
+    "city": "Cheney",
+    "latitude": 47.487,
+    "longitude": -117.576
+   },
    "stadiumCapacity": 6000,
    "conf": "BSKY"
   },
@@ -3049,6 +4044,11 @@
    "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/idaho.png",
    "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/idaho.png",
    "state": "ID",
+   "location": {
+    "city": "Moscow",
+    "latitude": 46.732,
+    "longitude": -117.0
+   },
    "stadiumCapacity": 4200,
    "conf": "BSKY"
   },
@@ -3064,6 +4064,11 @@
    "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/idaho-state.png",
    "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/idaho-state.png",
    "state": "ID",
+   "location": {
+    "city": "Pocatello",
+    "latitude": 42.871,
+    "longitude": -112.445
+   },
    "stadiumCapacity": 3214,
    "conf": "BSKY"
   },
@@ -3079,6 +4084,11 @@
    "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/montana.png",
    "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/montana.png",
    "state": "MT",
+   "location": {
+    "city": "Missoula",
+    "latitude": 46.872,
+    "longitude": -113.994
+   },
    "stadiumCapacity": 7321,
    "conf": "BSKY"
   },
@@ -3094,6 +4104,11 @@
    "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/montana-state.png",
    "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/montana-state.png",
    "state": "MT",
+   "location": {
+    "city": "Bozeman",
+    "latitude": 45.68,
+    "longitude": -111.039
+   },
    "stadiumCapacity": 7250,
    "conf": "BSKY"
   },
@@ -3109,6 +4124,11 @@
    "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/northern-arizona.png",
    "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/northern-arizona.png",
    "state": "AZ",
+   "location": {
+    "city": "Flagstaff",
+    "latitude": 35.198,
+    "longitude": -111.651
+   },
    "stadiumCapacity": 11230,
    "conf": "BSKY"
   },
@@ -3124,6 +4144,11 @@
    "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/northern-colorado.png",
    "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/northern-colorado.png",
    "state": "CO",
+   "location": {
+    "city": "Greeley",
+    "latitude": 40.423,
+    "longitude": -104.709
+   },
    "stadiumCapacity": 2992,
    "conf": "BSKY"
   },
@@ -3139,6 +4164,11 @@
    "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/portland-state.png",
    "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/portland-state.png",
    "state": "OR",
+   "location": {
+    "city": "Portland",
+    "latitude": 45.523,
+    "longitude": -122.676
+   },
    "stadiumCapacity": 3094,
    "conf": "BSKY"
   },
@@ -3154,6 +4184,11 @@
    "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/sacramento-state.png",
    "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/sacramento-state.png",
    "state": "CA",
+   "location": {
+    "city": "Sacramento",
+    "latitude": 38.582,
+    "longitude": -121.494
+   },
    "stadiumCapacity": 3000,
    "conf": "BW"
   },
@@ -3169,6 +4204,11 @@
    "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/weber-state.png",
    "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/weber-state.png",
    "state": "UT",
+   "location": {
+    "city": "Ogden",
+    "latitude": 41.223,
+    "longitude": -111.974
+   },
    "stadiumCapacity": 11592,
    "conf": "BSKY"
   },
@@ -3184,6 +4224,11 @@
    "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/denver.png",
    "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/denver.png",
    "state": "CO",
+   "location": {
+    "city": "Denver",
+    "latitude": 39.739,
+    "longitude": -104.985
+   },
    "stadiumCapacity": 2500,
    "conf": "WCC"
   },
@@ -3199,6 +4244,11 @@
    "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/kansas-city.png",
    "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/kansas-city.png",
    "state": "MO",
+   "location": {
+    "city": "Kansas City",
+    "latitude": 39.1,
+    "longitude": -94.579
+   },
    "stadiumCapacity": 1500,
    "conf": "SUM"
   },
@@ -3214,6 +4264,11 @@
    "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/north-dakota.png",
    "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/north-dakota.png",
    "state": "ND",
+   "location": {
+    "city": "Grand Forks",
+    "latitude": 47.925,
+    "longitude": -97.033
+   },
    "stadiumCapacity": 3300,
    "conf": "SUM"
   },
@@ -3229,6 +4284,11 @@
    "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/north-dakota-state.png",
    "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/north-dakota-state.png",
    "state": "ND",
+   "location": {
+    "city": "Fargo",
+    "latitude": 46.877,
+    "longitude": -96.79
+   },
    "stadiumCapacity": 5460,
    "conf": "SUM"
   },
@@ -3244,6 +4304,11 @@
    "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/omaha.png",
    "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/omaha.png",
    "state": "NE",
+   "location": {
+    "city": "Omaha",
+    "latitude": 41.256,
+    "longitude": -95.94
+   },
    "stadiumCapacity": 7898,
    "conf": "SUM"
   },
@@ -3259,6 +4324,11 @@
    "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/oral-roberts.png",
    "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/oral-roberts.png",
    "state": "OK",
+   "location": {
+    "city": "Tulsa",
+    "latitude": 36.154,
+    "longitude": -95.993
+   },
    "stadiumCapacity": 10154,
    "conf": "SUM"
   },
@@ -3274,6 +4344,11 @@
    "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/south-dakota.png",
    "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/south-dakota.png",
    "state": "SD",
+   "location": {
+    "city": "Vermillion",
+    "latitude": 42.779,
+    "longitude": -96.929
+   },
    "stadiumCapacity": 6000,
    "conf": "SUM"
   },
@@ -3289,6 +4364,11 @@
    "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/south-dakota-state.png",
    "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/south-dakota-state.png",
    "state": "SD",
+   "location": {
+    "city": "Brookings",
+    "latitude": 44.311,
+    "longitude": -96.798
+   },
    "stadiumCapacity": 6500,
    "conf": "SUM"
   },
@@ -3304,6 +4384,11 @@
    "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/st-thomas.png",
    "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/st-thomas.png",
    "state": "MN",
+   "location": {
+    "city": "St. Paul",
+    "latitude": 44.944,
+    "longitude": -93.093
+   },
    "stadiumCapacity": 5000,
    "conf": "SUM"
   },
@@ -3319,6 +4404,11 @@
    "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/cleveland-state.png",
    "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/cleveland-state.png",
    "state": "OH",
+   "location": {
+    "city": "Cleveland",
+    "latitude": 41.499,
+    "longitude": -81.695
+   },
    "stadiumCapacity": 13610,
    "conf": "HOR"
   },
@@ -3334,6 +4424,11 @@
    "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/detroit-mercy.png",
    "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/detroit-mercy.png",
    "state": "MI",
+   "location": {
+    "city": "Detroit",
+    "latitude": 42.331,
+    "longitude": -83.046
+   },
    "stadiumCapacity": 7917,
    "conf": "HOR"
   },
@@ -3349,6 +4444,11 @@
    "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/green-bay.png",
    "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/green-bay.png",
    "state": "WI",
+   "location": {
+    "city": "Ashwaubenon",
+    "latitude": 44.482,
+    "longitude": -88.07
+   },
    "stadiumCapacity": 9729,
    "conf": "HOR"
   },
@@ -3364,6 +4464,11 @@
    "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/iu-indy.png",
    "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/iu-indy.png",
    "state": "IN",
+   "location": {
+    "city": "Indianapolis",
+    "latitude": 39.768,
+    "longitude": -86.158
+   },
    "stadiumCapacity": 4500,
    "conf": "HOR"
   },
@@ -3379,6 +4484,11 @@
    "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/milwaukee.png",
    "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/milwaukee.png",
    "state": "WI",
+   "location": {
+    "city": "Milwaukee",
+    "latitude": 43.039,
+    "longitude": -87.906
+   },
    "stadiumCapacity": 10783,
    "conf": "HOR"
   },
@@ -3394,6 +4504,11 @@
    "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/northern-kentucky.png",
    "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/northern-kentucky.png",
    "state": "KY",
+   "location": {
+    "city": "Highland Heights",
+    "latitude": 39.033,
+    "longitude": -84.452
+   },
    "stadiumCapacity": 9400,
    "conf": "HOR"
   },
@@ -3409,6 +4524,11 @@
    "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/oakland.png",
    "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/oakland.png",
    "state": "MI",
+   "location": {
+    "city": "Rochester",
+    "latitude": 42.681,
+    "longitude": -83.134
+   },
    "stadiumCapacity": 4000,
    "conf": "HOR"
   },
@@ -3424,6 +4544,11 @@
    "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/purdue-fort-wayne.png",
    "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/purdue-fort-wayne.png",
    "state": "IN",
+   "location": {
+    "city": "Fort Wayne",
+    "latitude": 41.131,
+    "longitude": -85.129
+   },
    "stadiumCapacity": 2300,
    "conf": "HOR"
   },
@@ -3439,6 +4564,11 @@
    "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/robert-morris.png",
    "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/robert-morris.png",
    "state": "PA",
+   "location": {
+    "city": "Moon Township",
+    "latitude": 40.509,
+    "longitude": -80.239
+   },
    "stadiumCapacity": 4000,
    "conf": "HOR"
   },
@@ -3454,6 +4584,11 @@
    "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/wright-state.png",
    "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/wright-state.png",
    "state": "OH",
+   "location": {
+    "city": "Fairborn",
+    "latitude": 39.821,
+    "longitude": -84.019
+   },
    "stadiumCapacity": 9500,
    "conf": "HOR"
   },
@@ -3469,6 +4604,11 @@
    "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/youngstown-state.png",
    "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/youngstown-state.png",
    "state": "OH",
+   "location": {
+    "city": "Youngstown",
+    "latitude": 41.1,
+    "longitude": -80.65
+   },
    "stadiumCapacity": 6300,
    "conf": "HOR"
   },
@@ -3484,6 +4624,11 @@
    "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/austin-peay.png",
    "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/austin-peay.png",
    "state": "TN",
+   "location": {
+    "city": "Clarksville",
+    "latitude": 36.53,
+    "longitude": -87.359
+   },
    "stadiumCapacity": 5500,
    "conf": "WAC"
   },
@@ -3499,6 +4644,11 @@
    "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/bellarmine.png",
    "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/bellarmine.png",
    "state": "KY",
+   "location": {
+    "city": "Louisville",
+    "latitude": 38.254,
+    "longitude": -85.759
+   },
    "stadiumCapacity": 2196,
    "conf": "ASUN"
   },
@@ -3514,6 +4664,11 @@
    "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/central-arkansas.png",
    "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/central-arkansas.png",
    "state": "AR",
+   "location": {
+    "city": "Conway",
+    "latitude": 35.089,
+    "longitude": -92.442
+   },
    "stadiumCapacity": 6000,
    "conf": "WAC"
   },
@@ -3529,6 +4684,11 @@
    "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/eastern-kentucky.png",
    "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/eastern-kentucky.png",
    "state": "KY",
+   "location": {
+    "city": "Richmond",
+    "latitude": 37.748,
+    "longitude": -84.295
+   },
    "stadiumCapacity": 6500,
    "conf": "WAC"
   },
@@ -3544,6 +4704,11 @@
    "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/florida-gulf-coast.png",
    "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/florida-gulf-coast.png",
    "state": "FL",
+   "location": {
+    "city": "Fort Myers",
+    "latitude": 26.622,
+    "longitude": -81.841
+   },
    "stadiumCapacity": 4633,
    "conf": "ASUN"
   },
@@ -3559,6 +4724,11 @@
    "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/jacksonville.png",
    "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/jacksonville.png",
    "state": "FL",
+   "location": {
+    "city": "Jacksonville",
+    "latitude": 30.332,
+    "longitude": -81.656
+   },
    "stadiumCapacity": 1360,
    "conf": "ASUN"
   },
@@ -3574,6 +4744,11 @@
    "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/lipscomb.png",
    "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/lipscomb.png",
    "state": "TN",
+   "location": {
+    "city": "Nashville",
+    "latitude": 36.166,
+    "longitude": -86.784
+   },
    "stadiumCapacity": 5028,
    "conf": "ASUN"
   },
@@ -3589,6 +4764,11 @@
    "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/north-alabama.png",
    "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/north-alabama.png",
    "state": "AL",
+   "location": {
+    "city": "Florence",
+    "latitude": 34.8,
+    "longitude": -87.677
+   },
    "stadiumCapacity": 4000,
    "conf": "WAC"
   },
@@ -3604,6 +4784,11 @@
    "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/north-florida.png",
    "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/north-florida.png",
    "state": "FL",
+   "location": {
+    "city": "Jacksonville",
+    "latitude": 30.332,
+    "longitude": -81.656
+   },
    "stadiumCapacity": 5800,
    "conf": "ASUN"
   },
@@ -3619,6 +4804,11 @@
    "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/queens.png",
    "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/queens.png",
    "state": "NC",
+   "location": {
+    "city": "Charlotte",
+    "latitude": 35.227,
+    "longitude": -80.843
+   },
    "stadiumCapacity": 2500,
    "conf": "ASUN"
   },
@@ -3634,6 +4824,11 @@
    "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/stetson.png",
    "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/stetson.png",
    "state": "FL",
+   "location": {
+    "city": "DeLand",
+    "latitude": 29.028,
+    "longitude": -81.303
+   },
    "stadiumCapacity": 5000,
    "conf": "ASUN"
   },
@@ -3649,6 +4844,11 @@
    "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/west-georgia.png",
    "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/west-georgia.png",
    "state": "GA",
+   "location": {
+    "city": "Carrollton",
+    "latitude": 33.58,
+    "longitude": -85.077
+   },
    "stadiumCapacity": 5953,
    "conf": "WAC"
   },
@@ -3664,6 +4864,11 @@
    "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/houston-christian.png",
    "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/houston-christian.png",
    "state": "TX",
+   "location": {
+    "city": "Houston",
+    "latitude": 29.763,
+    "longitude": -95.363
+   },
    "stadiumCapacity": 1000,
    "conf": "SLC"
   },
@@ -3679,6 +4884,11 @@
    "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/incarnate-word.png",
    "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/incarnate-word.png",
    "state": "TX",
+   "location": {
+    "city": "San Antonio",
+    "latitude": 29.424,
+    "longitude": -98.494
+   },
    "stadiumCapacity": 2000,
    "conf": "SLC"
   },
@@ -3694,6 +4904,11 @@
    "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/lamar.png",
    "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/lamar.png",
    "state": "TX",
+   "location": {
+    "city": "Beaumont",
+    "latitude": 30.086,
+    "longitude": -94.102
+   },
    "stadiumCapacity": 10080,
    "conf": "SLC"
   },
@@ -3709,6 +4924,11 @@
    "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/mcneese.png",
    "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/mcneese.png",
    "state": "LA",
+   "location": {
+    "city": "Lake Charles",
+    "latitude": 30.213,
+    "longitude": -93.204
+   },
    "stadiumCapacity": 4242,
    "conf": "SLC"
   },
@@ -3724,6 +4944,11 @@
    "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/new-orleans.png",
    "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/new-orleans.png",
    "state": "LA",
+   "location": {
+    "city": "New Orleans",
+    "latitude": 29.955,
+    "longitude": -90.075
+   },
    "stadiumCapacity": 8933,
    "conf": "SLC"
   },
@@ -3739,6 +4964,11 @@
    "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/nicholls.png",
    "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/nicholls.png",
    "state": "LA",
+   "location": {
+    "city": "Thibodaux",
+    "latitude": 29.796,
+    "longitude": -90.823
+   },
    "stadiumCapacity": 3800,
    "conf": "SLC"
   },
@@ -3754,6 +4984,11 @@
    "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/northwestern-state.png",
    "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/northwestern-state.png",
    "state": "LA",
+   "location": {
+    "city": "Natchitoches",
+    "latitude": 31.761,
+    "longitude": -93.086
+   },
    "stadiumCapacity": 3900,
    "conf": "SLC"
   },
@@ -3769,6 +5004,11 @@
    "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/southeastern-louisiana.png",
    "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/southeastern-louisiana.png",
    "state": "LA",
+   "location": {
+    "city": "Hammond",
+    "latitude": 30.505,
+    "longitude": -90.463
+   },
    "stadiumCapacity": 7500,
    "conf": "SLC"
   },
@@ -3784,6 +5024,11 @@
    "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/stephen-f-austin.png",
    "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/stephen-f-austin.png",
    "state": "TX",
+   "location": {
+    "city": "Nacogdoches",
+    "latitude": 31.604,
+    "longitude": -94.656
+   },
    "stadiumCapacity": 7203,
    "conf": "SLC"
   },
@@ -3799,6 +5044,11 @@
    "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/texas-am-corpus-christi.png",
    "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/texas-am-corpus-christi.png",
    "state": "TX",
+   "location": {
+    "city": "Corpus Christi",
+    "latitude": 27.801,
+    "longitude": -97.396
+   },
    "stadiumCapacity": 8000,
    "conf": "SLC"
   },
@@ -3814,6 +5064,11 @@
    "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/ut-rio-grande-valley.png",
    "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/ut-rio-grande-valley.png",
    "state": "TX",
+   "location": {
+    "city": "Edinburg",
+    "latitude": 26.302,
+    "longitude": -98.163
+   },
    "stadiumCapacity": 2500,
    "conf": "SLC"
   },
@@ -3829,6 +5084,11 @@
    "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/east-texas-am.png",
    "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/east-texas-am.png",
    "state": "TX",
+   "location": {
+    "city": "Commerce",
+    "latitude": 33.247,
+    "longitude": -95.9
+   },
    "stadiumCapacity": 3055,
    "conf": "SLC"
   },
@@ -3844,6 +5104,11 @@
    "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/alabama-am.png",
    "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/alabama-am.png",
    "state": "AL",
+   "location": {
+    "city": "Normal",
+    "latitude": 34.789,
+    "longitude": -86.572
+   },
    "stadiumCapacity": 6000,
    "conf": "SWAC"
   },
@@ -3859,6 +5124,11 @@
    "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/alabama-state.png",
    "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/alabama-state.png",
    "state": "AL",
+   "location": {
+    "city": "Montgomery",
+    "latitude": 32.367,
+    "longitude": -86.3
+   },
    "stadiumCapacity": 7400,
    "conf": "SWAC"
   },
@@ -3874,6 +5144,11 @@
    "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/alcorn-state.png",
    "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/alcorn-state.png",
    "state": "MS",
+   "location": {
+    "city": "Lorman",
+    "latitude": 31.82,
+    "longitude": -91.05
+   },
    "stadiumCapacity": 7000,
    "conf": "SWAC"
   },
@@ -3889,6 +5164,11 @@
    "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/arkansas-pine-bluff.png",
    "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/arkansas-pine-bluff.png",
    "state": "AR",
+   "location": {
+    "city": "Pine Bluff",
+    "latitude": 34.228,
+    "longitude": -92.003
+   },
    "stadiumCapacity": 4500,
    "conf": "SWAC"
   },
@@ -3904,6 +5184,11 @@
    "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/bethune-cookman.png",
    "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/bethune-cookman.png",
    "state": "FL",
+   "location": {
+    "city": "Daytona Beach",
+    "latitude": 29.211,
+    "longitude": -81.023
+   },
    "stadiumCapacity": 3000,
    "conf": "SWAC"
   },
@@ -3919,6 +5204,11 @@
    "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/florida-am.png",
    "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/florida-am.png",
    "state": "FL",
+   "location": {
+    "city": "Tallahassee",
+    "latitude": 30.438,
+    "longitude": -84.281
+   },
    "stadiumCapacity": 9639,
    "conf": "SWAC"
   },
@@ -3934,6 +5224,11 @@
    "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/grambling-state.png",
    "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/grambling-state.png",
    "state": "LA",
+   "location": {
+    "city": "Grambling",
+    "latitude": 32.528,
+    "longitude": -92.714
+   },
    "stadiumCapacity": 7500,
    "conf": "SWAC"
   },
@@ -3949,6 +5244,11 @@
    "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/jackson-state.png",
    "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/jackson-state.png",
    "state": "MS",
+   "location": {
+    "city": "Jackson",
+    "latitude": 32.299,
+    "longitude": -90.185
+   },
    "stadiumCapacity": 8000,
    "conf": "SWAC"
   },
@@ -3964,6 +5264,11 @@
    "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/mississippi-valley-state.png",
    "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/mississippi-valley-state.png",
    "state": "MS",
+   "location": {
+    "city": "Itta Bena",
+    "latitude": 33.495,
+    "longitude": -90.32
+   },
    "stadiumCapacity": 5000,
    "conf": "SWAC"
   },
@@ -3979,6 +5284,11 @@
    "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/prairie-view-am.png",
    "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/prairie-view-am.png",
    "state": "TX",
+   "location": {
+    "city": "Prairie View",
+    "latitude": 30.093,
+    "longitude": -95.988
+   },
    "stadiumCapacity": 4000,
    "conf": "SWAC"
   },
@@ -3994,6 +5304,11 @@
    "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/southern.png",
    "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/southern.png",
    "state": "LA",
+   "location": {
+    "city": "Baton Rouge",
+    "latitude": 30.443,
+    "longitude": -91.188
+   },
    "stadiumCapacity": 7500,
    "conf": "SWAC"
   },
@@ -4009,6 +5324,11 @@
    "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/texas-southern.png",
    "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/texas-southern.png",
    "state": "TX",
+   "location": {
+    "city": "Houston",
+    "latitude": 29.763,
+    "longitude": -95.363
+   },
    "stadiumCapacity": 8100,
    "conf": "SWAC"
   },
@@ -4024,6 +5344,11 @@
    "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/coppin-state.png",
    "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/coppin-state.png",
    "state": "MD",
+   "location": {
+    "city": "Baltimore",
+    "latitude": 39.29,
+    "longitude": -76.612
+   },
    "stadiumCapacity": 4100,
    "conf": "MEAC"
   },
@@ -4039,6 +5364,11 @@
    "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/delaware-state.png",
    "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/delaware-state.png",
    "state": "DE",
+   "location": {
+    "city": "Dover",
+    "latitude": 39.158,
+    "longitude": -75.524
+   },
    "stadiumCapacity": 1800,
    "conf": "MEAC"
   },
@@ -4054,6 +5384,11 @@
    "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/howard.png",
    "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/howard.png",
    "state": "DC",
+   "location": {
+    "city": "Washington",
+    "latitude": 38.895,
+    "longitude": -77.036
+   },
    "stadiumCapacity": 2700,
    "conf": "MEAC"
   },
@@ -4069,6 +5404,11 @@
    "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/maryland-eastern-shore.png",
    "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/maryland-eastern-shore.png",
    "state": "MD",
+   "location": {
+    "city": "Princess Anne",
+    "latitude": 38.203,
+    "longitude": -75.692
+   },
    "stadiumCapacity": 5500,
    "conf": "MEAC"
   },
@@ -4084,6 +5424,11 @@
    "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/morgan-state.png",
    "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/morgan-state.png",
    "state": "MD",
+   "location": {
+    "city": "Baltimore",
+    "latitude": 39.29,
+    "longitude": -76.612
+   },
    "stadiumCapacity": 4250,
    "conf": "MEAC"
   },
@@ -4099,6 +5444,11 @@
    "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/norfolk-state.png",
    "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/norfolk-state.png",
    "state": "VA",
+   "location": {
+    "city": "Norfolk",
+    "latitude": 36.847,
+    "longitude": -76.285
+   },
    "stadiumCapacity": 4500,
    "conf": "MEAC"
   },
@@ -4114,6 +5464,11 @@
    "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/north-carolina-central.png",
    "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/north-carolina-central.png",
    "state": "NC",
+   "location": {
+    "city": "Durham",
+    "latitude": 35.994,
+    "longitude": -78.899
+   },
    "stadiumCapacity": 3500,
    "conf": "MEAC"
   },
@@ -4129,6 +5484,11 @@
    "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/south-carolina-state.png",
    "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/south-carolina-state.png",
    "state": "SC",
+   "location": {
+    "city": "Orangeburg",
+    "latitude": 33.492,
+    "longitude": -80.856
+   },
    "stadiumCapacity": 3200,
    "conf": "MEAC"
   },
@@ -4144,6 +5504,11 @@
    "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/campbell.png",
    "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/campbell.png",
    "state": "NC",
+   "location": {
+    "city": "Buies Creek",
+    "latitude": 35.413,
+    "longitude": -78.736
+   },
    "stadiumCapacity": 3095,
    "conf": "CAA"
   },
@@ -4159,6 +5524,11 @@
    "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/charleston.png",
    "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/charleston.png",
    "state": "SC",
+   "location": {
+    "city": "Charleston",
+    "latitude": 32.776,
+    "longitude": -79.933
+   },
    "stadiumCapacity": 5100,
    "conf": "CAA"
   },
@@ -4174,6 +5544,11 @@
    "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/drexel.png",
    "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/drexel.png",
    "state": "PA",
+   "location": {
+    "city": "Philadelphia",
+    "latitude": 39.952,
+    "longitude": -75.164
+   },
    "stadiumCapacity": 2509,
    "conf": "CAA"
   },
@@ -4189,6 +5564,11 @@
    "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/elon.png",
    "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/elon.png",
    "state": "NC",
+   "location": {
+    "city": "Elon",
+    "latitude": 36.103,
+    "longitude": -79.507
+   },
    "stadiumCapacity": 5100,
    "conf": "CAA"
   },
@@ -4204,6 +5584,11 @@
    "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/hampton.png",
    "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/hampton.png",
    "state": "VA",
+   "location": {
+    "city": "Hampton",
+    "latitude": 37.03,
+    "longitude": -76.345
+   },
    "stadiumCapacity": 7200,
    "conf": "CAA"
   },
@@ -4219,6 +5604,11 @@
    "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/hofstra.png",
    "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/hofstra.png",
    "state": "NY",
+   "location": {
+    "city": "Hempstead",
+    "latitude": 40.706,
+    "longitude": -73.619
+   },
    "stadiumCapacity": 5124,
    "conf": "CAA"
   },
@@ -4234,6 +5624,11 @@
    "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/monmouth.png",
    "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/monmouth.png",
    "state": "NJ",
+   "location": {
+    "city": "West Long Branch",
+    "latitude": 40.29,
+    "longitude": -74.018
+   },
    "stadiumCapacity": 4100,
    "conf": "CAA"
   },
@@ -4249,6 +5644,11 @@
    "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/north-carolina-at.png",
    "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/north-carolina-at.png",
    "state": "NC",
+   "location": {
+    "city": "Greensboro",
+    "latitude": 36.073,
+    "longitude": -79.792
+   },
    "stadiumCapacity": 5700,
    "conf": "CAA"
   },
@@ -4264,6 +5664,11 @@
    "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/northeastern.png",
    "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/northeastern.png",
    "state": "MA",
+   "location": {
+    "city": "Boston",
+    "latitude": 42.358,
+    "longitude": -71.06
+   },
    "stadiumCapacity": 1800,
    "conf": "CAA"
   },
@@ -4279,6 +5684,11 @@
    "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/stony-brook.png",
    "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/stony-brook.png",
    "state": "NY",
+   "location": {
+    "city": "Stony Brook",
+    "latitude": 40.926,
+    "longitude": -73.141
+   },
    "stadiumCapacity": 4160,
    "conf": "CAA"
   },
@@ -4294,6 +5704,11 @@
    "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/towson.png",
    "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/towson.png",
    "state": "MD",
+   "location": {
+    "city": "Towson",
+    "latitude": 39.401,
+    "longitude": -76.602
+   },
    "stadiumCapacity": 5200,
    "conf": "CAA"
   },
@@ -4309,6 +5724,11 @@
    "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/unc-wilmington.png",
    "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/unc-wilmington.png",
    "state": "NC",
+   "location": {
+    "city": "Wilmington",
+    "latitude": 34.236,
+    "longitude": -77.946
+   },
    "stadiumCapacity": 5200,
    "conf": "CAA"
   },
@@ -4324,6 +5744,11 @@
    "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/william-mary.png",
    "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/william-mary.png",
    "state": "VA",
+   "location": {
+    "city": "Williamsburg",
+    "latitude": 37.271,
+    "longitude": -76.707
+   },
    "stadiumCapacity": 11300,
    "conf": "CAA"
   },
@@ -4339,6 +5764,11 @@
    "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/american.png",
    "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/american.png",
    "state": "DC",
+   "location": {
+    "city": "Washington",
+    "latitude": 38.895,
+    "longitude": -77.036
+   },
    "stadiumCapacity": 4500,
    "conf": "PAT"
   },
@@ -4354,6 +5784,11 @@
    "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/army.png",
    "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/army.png",
    "state": "NY",
+   "location": {
+    "city": "West Point",
+    "latitude": 41.392,
+    "longitude": -73.956
+   },
    "stadiumCapacity": 5043,
    "conf": "PAT"
   },
@@ -4369,6 +5804,11 @@
    "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/boston-university.png",
    "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/boston-university.png",
    "state": "MA",
+   "location": {
+    "city": "Boston",
+    "latitude": 42.358,
+    "longitude": -71.06
+   },
    "stadiumCapacity": 1800,
    "conf": "PAT"
   },
@@ -4384,6 +5824,11 @@
    "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/bucknell.png",
    "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/bucknell.png",
    "state": "PA",
+   "location": {
+    "city": "Lewisburg",
+    "latitude": 40.965,
+    "longitude": -76.884
+   },
    "stadiumCapacity": 4000,
    "conf": "PAT"
   },
@@ -4399,6 +5844,11 @@
    "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/colgate.png",
    "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/colgate.png",
    "state": "NY",
+   "location": {
+    "city": "Hamilton",
+    "latitude": 42.827,
+    "longitude": -75.545
+   },
    "stadiumCapacity": 1750,
    "conf": "PAT"
   },
@@ -4414,6 +5864,11 @@
    "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/holy-cross.png",
    "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/holy-cross.png",
    "state": "MA",
+   "location": {
+    "city": "Worcester",
+    "latitude": 42.263,
+    "longitude": -71.802
+   },
    "stadiumCapacity": 3536,
    "conf": "PAT"
   },
@@ -4429,6 +5884,11 @@
    "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/lafayette.png",
    "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/lafayette.png",
    "state": "PA",
+   "location": {
+    "city": "Easton",
+    "latitude": 40.688,
+    "longitude": -75.221
+   },
    "stadiumCapacity": 2453,
    "conf": "PAT"
   },
@@ -4444,6 +5904,11 @@
    "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/lehigh.png",
    "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/lehigh.png",
    "state": "PA",
+   "location": {
+    "city": "Bethlehem",
+    "latitude": 40.626,
+    "longitude": -75.371
+   },
    "stadiumCapacity": 5600,
    "conf": "PAT"
   },
@@ -4459,6 +5924,11 @@
    "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/loyola-maryland.png",
    "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/loyola-maryland.png",
    "state": "MD",
+   "location": {
+    "city": "Baltimore",
+    "latitude": 39.29,
+    "longitude": -76.612
+   },
    "stadiumCapacity": 2100,
    "conf": "PAT"
   },
@@ -4474,6 +5944,11 @@
    "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/navy.png",
    "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/navy.png",
    "state": "MD",
+   "location": {
+    "city": "Annapolis",
+    "latitude": 38.979,
+    "longitude": -76.492
+   },
    "stadiumCapacity": 5710,
    "conf": "PAT"
   },
@@ -4489,6 +5964,11 @@
    "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/brown.png",
    "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/brown.png",
    "state": "RI",
+   "location": {
+    "city": "Providence",
+    "latitude": 41.824,
+    "longitude": -71.413
+   },
    "stadiumCapacity": 2800,
    "conf": "IVY"
   },
@@ -4504,6 +5984,11 @@
    "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/columbia.png",
    "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/columbia.png",
    "state": "NY",
+   "location": {
+    "city": "New York",
+    "latitude": 40.783,
+    "longitude": -73.966
+   },
    "stadiumCapacity": 2500,
    "conf": "IVY"
   },
@@ -4519,6 +6004,11 @@
    "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/cornell.png",
    "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/cornell.png",
    "state": "NY",
+   "location": {
+    "city": "Ithaca",
+    "latitude": 42.441,
+    "longitude": -76.497
+   },
    "stadiumCapacity": 4473,
    "conf": "IVY"
   },
@@ -4534,6 +6024,11 @@
    "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/dartmouth.png",
    "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/dartmouth.png",
    "state": "NH",
+   "location": {
+    "city": "Hanover",
+    "latitude": 43.702,
+    "longitude": -72.29
+   },
    "stadiumCapacity": 2100,
    "conf": "IVY"
   },
@@ -4549,6 +6044,11 @@
    "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/harvard.png",
    "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/harvard.png",
    "state": "MA",
+   "location": {
+    "city": "Allston",
+    "latitude": 42.358,
+    "longitude": -71.126
+   },
    "stadiumCapacity": 2195,
    "conf": "IVY"
   },
@@ -4564,6 +6064,11 @@
    "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/penn.png",
    "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/penn.png",
    "state": "PA",
+   "location": {
+    "city": "Philadelphia",
+    "latitude": 39.952,
+    "longitude": -75.164
+   },
    "stadiumCapacity": 8722,
    "conf": "IVY"
   },
@@ -4579,6 +6084,11 @@
    "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/princeton.png",
    "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/princeton.png",
    "state": "NJ",
+   "location": {
+    "city": "Princeton",
+    "latitude": 40.349,
+    "longitude": -74.659
+   },
    "stadiumCapacity": 6854,
    "conf": "IVY"
   },
@@ -4594,6 +6104,11 @@
    "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/yale.png",
    "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/yale.png",
    "state": "CT",
+   "location": {
+    "city": "New Haven",
+    "latitude": 41.308,
+    "longitude": -72.928
+   },
    "stadiumCapacity": 2532,
    "conf": "IVY"
   },
@@ -4609,6 +6124,11 @@
    "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/canisius.png",
    "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/canisius.png",
    "state": "NY",
+   "location": {
+    "city": "Buffalo",
+    "latitude": 42.886,
+    "longitude": -78.878
+   },
    "stadiumCapacity": 2196,
    "conf": "MAAC"
   },
@@ -4624,6 +6144,11 @@
    "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/fairfield.png",
    "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/fairfield.png",
    "state": "CT",
+   "location": {
+    "city": "Fairfield",
+    "latitude": 41.141,
+    "longitude": -73.264
+   },
    "stadiumCapacity": 3500,
    "conf": "MAAC"
   },
@@ -4639,6 +6164,11 @@
    "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/iona.png",
    "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/iona.png",
    "state": "NY",
+   "location": {
+    "city": "New Rochelle",
+    "latitude": 40.911,
+    "longitude": -73.782
+   },
    "stadiumCapacity": 2578,
    "conf": "MAAC"
   },
@@ -4654,6 +6184,11 @@
    "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/manhattan.png",
    "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/manhattan.png",
    "state": "NY",
+   "location": {
+    "city": "Riverdale",
+    "latitude": 40.901,
+    "longitude": -73.906
+   },
    "stadiumCapacity": 2345,
    "conf": "MAAC"
   },
@@ -4669,6 +6204,11 @@
    "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/marist.png",
    "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/marist.png",
    "state": "NY",
+   "location": {
+    "city": "Poughkeepsie",
+    "latitude": 41.7,
+    "longitude": -73.921
+   },
    "stadiumCapacity": 3200,
    "conf": "MAAC"
   },
@@ -4684,6 +6224,11 @@
    "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/merrimack.png",
    "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/merrimack.png",
    "state": "MA",
+   "location": {
+    "city": "North Andover",
+    "latitude": 42.699,
+    "longitude": -71.135
+   },
    "stadiumCapacity": 1200,
    "conf": "MAAC"
   },
@@ -4699,6 +6244,11 @@
    "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/mount-st-mary-s.png",
    "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/mount-st-mary-s.png",
    "state": "MD",
+   "location": {
+    "city": "Emmitsburg",
+    "latitude": 39.705,
+    "longitude": -77.327
+   },
    "stadiumCapacity": 3500,
    "conf": "MAAC"
   },
@@ -4714,6 +6264,11 @@
    "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/niagara.png",
    "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/niagara.png",
    "state": "NY",
+   "location": {
+    "city": "Lewiston",
+    "latitude": 43.173,
+    "longitude": -79.036
+   },
    "stadiumCapacity": 2400,
    "conf": "MAAC"
   },
@@ -4729,6 +6284,11 @@
    "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/quinnipiac.png",
    "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/quinnipiac.png",
    "state": "CT",
+   "location": {
+    "city": "Hamden",
+    "latitude": 41.396,
+    "longitude": -72.897
+   },
    "stadiumCapacity": 3570,
    "conf": "MAAC"
   },
@@ -4744,6 +6304,11 @@
    "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/rider.png",
    "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/rider.png",
    "state": "NJ",
+   "location": {
+    "city": "Lawrenceville",
+    "latitude": 40.297,
+    "longitude": -74.73
+   },
    "stadiumCapacity": 1650,
    "conf": "MAAC"
   },
@@ -4759,6 +6324,11 @@
    "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/sacred-heart.png",
    "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/sacred-heart.png",
    "state": "CT",
+   "location": {
+    "city": "Fairfield",
+    "latitude": 41.141,
+    "longitude": -73.264
+   },
    "stadiumCapacity": 2062,
    "conf": "MAAC"
   },
@@ -4774,6 +6344,11 @@
    "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/saint-peter-s.png",
    "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/saint-peter-s.png",
    "state": "NJ",
+   "location": {
+    "city": "Jersey City",
+    "latitude": 40.728,
+    "longitude": -74.078
+   },
    "stadiumCapacity": 3200,
    "conf": "MAAC"
   },
@@ -4789,6 +6364,11 @@
    "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/siena.png",
    "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/siena.png",
    "state": "NY",
+   "location": {
+    "city": "Albany",
+    "latitude": 42.653,
+    "longitude": -73.756
+   },
    "stadiumCapacity": 15229,
    "conf": "MAAC"
   },
@@ -4804,6 +6384,11 @@
    "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/central-connecticut.png",
    "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/central-connecticut.png",
    "state": "CT",
+   "location": {
+    "city": "New Britain",
+    "latitude": 41.661,
+    "longitude": -72.779
+   },
    "stadiumCapacity": 2654,
    "conf": "NEC"
   },
@@ -4819,6 +6404,11 @@
    "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/chicago-state.png",
    "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/chicago-state.png",
    "state": "IL",
+   "location": {
+    "city": "Chicago",
+    "latitude": 41.85,
+    "longitude": -87.65
+   },
    "stadiumCapacity": 7000,
    "conf": "NEC"
   },
@@ -4834,6 +6424,11 @@
    "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/fairleigh-dickinson.png",
    "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/fairleigh-dickinson.png",
    "state": "NJ",
+   "location": {
+    "city": "Hackensack",
+    "latitude": 40.886,
+    "longitude": -74.043
+   },
    "stadiumCapacity": 1862,
    "conf": "NEC"
   },
@@ -4849,6 +6444,11 @@
    "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/le-moyne.png",
    "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/le-moyne.png",
    "state": "NY",
+   "location": {
+    "city": "DeWitt",
+    "latitude": 43.035,
+    "longitude": -76.066
+   },
    "stadiumCapacity": 2000,
    "conf": "NEC"
   },
@@ -4864,6 +6464,11 @@
    "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/liu.png",
    "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/liu.png",
    "state": "NY",
+   "location": {
+    "city": "Brooklyn",
+    "latitude": 40.65,
+    "longitude": -73.95
+   },
    "stadiumCapacity": 2500,
    "conf": "NEC"
   },
@@ -4879,6 +6484,11 @@
    "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/mercyhurst.png",
    "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/mercyhurst.png",
    "state": "PA",
+   "location": {
+    "city": "Erie",
+    "latitude": 42.129,
+    "longitude": -80.085
+   },
    "stadiumCapacity": 1100,
    "conf": "NEC"
   },
@@ -4894,6 +6504,11 @@
    "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/new-haven.png",
    "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/new-haven.png",
    "state": "CT",
+   "location": {
+    "city": "West Haven",
+    "latitude": 41.271,
+    "longitude": -72.947
+   },
    "stadiumCapacity": 900,
    "conf": "NEC"
   },
@@ -4909,6 +6524,11 @@
    "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/west-florida.png",
    "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/west-florida.png",
    "state": "FL",
+   "location": {
+    "city": "Pensacola",
+    "latitude": 30.421,
+    "longitude": -87.217
+   },
    "stadiumCapacity": 1750,
    "conf": "ASUN"
   },
@@ -4924,6 +6544,11 @@
    "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/stonehill.png",
    "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/stonehill.png",
    "state": "MA",
+   "location": {
+    "city": "Easton",
+    "latitude": 42.025,
+    "longitude": -71.129
+   },
    "stadiumCapacity": 1560,
    "conf": "NEC"
   },
@@ -4939,6 +6564,11 @@
    "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/wagner.png",
    "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/wagner.png",
    "state": "NY",
+   "location": {
+    "city": "Staten Island",
+    "latitude": 40.562,
+    "longitude": -74.14
+   },
    "stadiumCapacity": 2100,
    "conf": "NEC"
   },
@@ -4954,6 +6584,11 @@
    "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/eastern-illinois.png",
    "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/eastern-illinois.png",
    "state": "IL",
+   "location": {
+    "city": "Charleston",
+    "latitude": 39.496,
+    "longitude": -88.176
+   },
    "stadiumCapacity": 5400,
    "conf": "OVC"
   },
@@ -4969,6 +6604,11 @@
    "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/lindenwood.png",
    "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/lindenwood.png",
    "state": "MO",
+   "location": {
+    "city": "St. Charles",
+    "latitude": 38.784,
+    "longitude": -90.481
+   },
    "stadiumCapacity": 3270,
    "conf": "OVC"
   },
@@ -4984,6 +6624,11 @@
    "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/little-rock.png",
    "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/little-rock.png",
    "state": "AR",
+   "location": {
+    "city": "Little Rock",
+    "latitude": 34.746,
+    "longitude": -92.29
+   },
    "stadiumCapacity": 5600,
    "conf": "WAC"
   },
@@ -4999,6 +6644,11 @@
    "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/morehead-state.png",
    "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/morehead-state.png",
    "state": "KY",
+   "location": {
+    "city": "Morehead",
+    "latitude": 37.271,
+    "longitude": -87.176
+   },
    "stadiumCapacity": 6500,
    "conf": "OVC"
   },
@@ -5014,6 +6664,11 @@
    "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/southeast-missouri-state.png",
    "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/southeast-missouri-state.png",
    "state": "MO",
+   "location": {
+    "city": "Cape Girardeau",
+    "latitude": 37.306,
+    "longitude": -89.518
+   },
    "stadiumCapacity": 7373,
    "conf": "OVC"
   },
@@ -5029,6 +6684,11 @@
    "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/siu-edwardsville.png",
    "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/siu-edwardsville.png",
    "state": "IL",
+   "location": {
+    "city": "Edwardsville",
+    "latitude": 38.811,
+    "longitude": -89.953
+   },
    "stadiumCapacity": 4000,
    "conf": "OVC"
   },
@@ -5044,6 +6704,11 @@
    "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/southern-indiana.png",
    "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/southern-indiana.png",
    "state": "IN",
+   "location": {
+    "city": "Evansville",
+    "latitude": 37.975,
+    "longitude": -87.556
+   },
    "stadiumCapacity": 4800,
    "conf": "OVC"
   },
@@ -5059,6 +6724,11 @@
    "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/tennessee-state.png",
    "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/tennessee-state.png",
    "state": "TN",
+   "location": {
+    "city": "Nashville",
+    "latitude": 36.166,
+    "longitude": -86.784
+   },
    "stadiumCapacity": 9100,
    "conf": "OVC"
   },
@@ -5074,6 +6744,11 @@
    "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/tennessee-tech.png",
    "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/tennessee-tech.png",
    "state": "TN",
+   "location": {
+    "city": "Cookeville",
+    "latitude": 36.163,
+    "longitude": -85.502
+   },
    "stadiumCapacity": 9280,
    "conf": "SOCON"
   },
@@ -5089,6 +6764,11 @@
    "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/ut-martin.png",
    "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/ut-martin.png",
    "state": "TN",
+   "location": {
+    "city": "Martin",
+    "latitude": 36.343,
+    "longitude": -88.85
+   },
    "stadiumCapacity": 4300,
    "conf": "OVC"
   },
@@ -5104,6 +6784,11 @@
    "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/western-illinois.png",
    "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/western-illinois.png",
    "state": "IL",
+   "location": {
+    "city": "Macomb",
+    "latitude": 40.459,
+    "longitude": -90.672
+   },
    "stadiumCapacity": 5139,
    "conf": "OVC"
   },
@@ -5119,6 +6804,11 @@
    "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/chattanooga.png",
    "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/chattanooga.png",
    "state": "TN",
+   "location": {
+    "city": "Chattanooga",
+    "latitude": 35.046,
+    "longitude": -85.31
+   },
    "stadiumCapacity": 10995,
    "conf": "SOCON"
   },
@@ -5134,6 +6824,11 @@
    "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/east-tennessee-state.png",
    "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/east-tennessee-state.png",
    "state": "TN",
+   "location": {
+    "city": "Johnson City",
+    "latitude": 36.313,
+    "longitude": -82.353
+   },
    "stadiumCapacity": 6149,
    "conf": "SOCON"
   },
@@ -5149,6 +6844,11 @@
    "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/furman.png",
    "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/furman.png",
    "state": "SC",
+   "location": {
+    "city": "Greenville",
+    "latitude": 34.853,
+    "longitude": -82.394
+   },
    "stadiumCapacity": 4000,
    "conf": "SOCON"
   },
@@ -5164,6 +6864,11 @@
    "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/mercer.png",
    "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/mercer.png",
    "state": "GA",
+   "location": {
+    "city": "Macon",
+    "latitude": 32.841,
+    "longitude": -83.632
+   },
    "stadiumCapacity": 3500,
    "conf": "SOCON"
   },
@@ -5179,6 +6884,11 @@
    "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/samford.png",
    "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/samford.png",
    "state": "AL",
+   "location": {
+    "city": "Homewood",
+    "latitude": 33.472,
+    "longitude": -86.801
+   },
    "stadiumCapacity": 4974,
    "conf": "SOCON"
   },
@@ -5194,6 +6904,11 @@
    "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/the-citadel.png",
    "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/the-citadel.png",
    "state": "SC",
+   "location": {
+    "city": "Charleston",
+    "latitude": 32.776,
+    "longitude": -79.933
+   },
    "stadiumCapacity": 6000,
    "conf": "SOCON"
   },
@@ -5209,6 +6924,11 @@
    "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/unc-greensboro.png",
    "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/unc-greensboro.png",
    "state": "NC",
+   "location": {
+    "city": "Greensboro",
+    "latitude": 36.073,
+    "longitude": -79.792
+   },
    "stadiumCapacity": 7613,
    "conf": "SOCON"
   },
@@ -5224,6 +6944,11 @@
    "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/vmi.png",
    "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/vmi.png",
    "state": "VA",
+   "location": {
+    "city": "Lexington",
+    "latitude": 37.784,
+    "longitude": -79.443
+   },
    "stadiumCapacity": 5029,
    "conf": "SOCON"
   },
@@ -5239,6 +6964,11 @@
    "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/western-carolina.png",
    "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/western-carolina.png",
    "state": "NC",
+   "location": {
+    "city": "Cullowhee",
+    "latitude": 35.314,
+    "longitude": -83.177
+   },
    "stadiumCapacity": 7826,
    "conf": "SOCON"
   },
@@ -5254,6 +6984,11 @@
    "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/wofford.png",
    "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/wofford.png",
    "state": "SC",
+   "location": {
+    "city": "Spartanburg",
+    "latitude": 34.95,
+    "longitude": -81.932
+   },
    "stadiumCapacity": 3400,
    "conf": "SOCON"
   },
@@ -5269,6 +7004,11 @@
    "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/charleston-southern.png",
    "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/charleston-southern.png",
    "state": "SC",
+   "location": {
+    "city": "North Charleston",
+    "latitude": 32.855,
+    "longitude": -79.975
+   },
    "stadiumCapacity": 881,
    "conf": "BSO"
   },
@@ -5284,6 +7024,11 @@
    "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/gardner-webb.png",
    "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/gardner-webb.png",
    "state": "NC",
+   "location": {
+    "city": "Boiling Springs",
+    "latitude": 35.254,
+    "longitude": -81.667
+   },
    "stadiumCapacity": 3500,
    "conf": "BSO"
   },
@@ -5299,6 +7044,11 @@
    "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/high-point.png",
    "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/high-point.png",
    "state": "NC",
+   "location": {
+    "city": "High Point",
+    "latitude": 35.956,
+    "longitude": -80.005
+   },
    "stadiumCapacity": 4500,
    "conf": "BSO"
   },
@@ -5314,6 +7064,11 @@
    "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/longwood.png",
    "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/longwood.png",
    "state": "VA",
+   "location": {
+    "city": "Farmville",
+    "latitude": 37.302,
+    "longitude": -78.392
+   },
    "stadiumCapacity": 3000,
    "conf": "BSO"
   },
@@ -5329,6 +7084,11 @@
    "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/presbyterian.png",
    "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/presbyterian.png",
    "state": "SC",
+   "location": {
+    "city": "Clinton",
+    "latitude": 34.473,
+    "longitude": -81.881
+   },
    "stadiumCapacity": 2300,
    "conf": "BSO"
   },
@@ -5344,6 +7104,11 @@
    "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/radford.png",
    "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/radford.png",
    "state": "VA",
+   "location": {
+    "city": "Radford",
+    "latitude": 37.132,
+    "longitude": -80.576
+   },
    "stadiumCapacity": 3205,
    "conf": "BSO"
   },
@@ -5359,6 +7124,11 @@
    "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/unc-asheville.png",
    "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/unc-asheville.png",
    "state": "NC",
+   "location": {
+    "city": "Asheville",
+    "latitude": 35.601,
+    "longitude": -82.554
+   },
    "stadiumCapacity": 3200,
    "conf": "BSO"
   },
@@ -5374,6 +7144,11 @@
    "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/usc-upstate.png",
    "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/usc-upstate.png",
    "state": "SC",
+   "location": {
+    "city": "Spartanburg",
+    "latitude": 34.95,
+    "longitude": -81.932
+   },
    "stadiumCapacity": 878,
    "conf": "BSO"
   },
@@ -5389,6 +7164,11 @@
    "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/winthrop.png",
    "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/winthrop.png",
    "state": "SC",
+   "location": {
+    "city": "Rock Hill",
+    "latitude": 34.925,
+    "longitude": -81.025
+   },
    "stadiumCapacity": 6100,
    "conf": "BSO"
   },
@@ -5404,6 +7184,11 @@
    "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/albany.png",
    "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/albany.png",
    "state": "NY",
+   "location": {
+    "city": "Albany",
+    "latitude": 42.653,
+    "longitude": -73.756
+   },
    "stadiumCapacity": 4538,
    "conf": "AE"
   },
@@ -5419,6 +7204,11 @@
    "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/binghamton.png",
    "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/binghamton.png",
    "state": "NY",
+   "location": {
+    "city": "Vestal",
+    "latitude": 42.085,
+    "longitude": -76.054
+   },
    "stadiumCapacity": 5142,
    "conf": "AE"
   },
@@ -5434,6 +7224,11 @@
    "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/bryant.png",
    "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/bryant.png",
    "state": "RI",
+   "location": {
+    "city": "Smithfield",
+    "latitude": 41.922,
+    "longitude": -71.549
+   },
    "stadiumCapacity": 2700,
    "conf": "AE"
   },
@@ -5449,6 +7244,11 @@
    "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/maine.png",
    "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/maine.png",
    "state": "ME",
+   "location": {
+    "city": "Bangor",
+    "latitude": 44.799,
+    "longitude": -68.773
+   },
    "stadiumCapacity": 5800,
    "conf": "AE"
   },
@@ -5464,6 +7264,11 @@
    "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/new-hampshire.png",
    "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/new-hampshire.png",
    "state": "NH",
+   "location": {
+    "city": "Durham",
+    "latitude": 43.134,
+    "longitude": -70.927
+   },
    "stadiumCapacity": 3000,
    "conf": "AE"
   },
@@ -5479,6 +7284,11 @@
    "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/njit.png",
    "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/njit.png",
    "state": "NJ",
+   "location": {
+    "city": "Newark",
+    "latitude": 40.736,
+    "longitude": -74.172
+   },
    "stadiumCapacity": 3500,
    "conf": "AE"
   },
@@ -5494,6 +7304,11 @@
    "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/umbc.png",
    "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/umbc.png",
    "state": "MD",
+   "location": {
+    "city": "Catonsville",
+    "latitude": 39.272,
+    "longitude": -76.732
+   },
    "stadiumCapacity": 5000,
    "conf": "AE"
   },
@@ -5509,6 +7324,11 @@
    "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/umass-lowell.png",
    "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/umass-lowell.png",
    "state": "MA",
+   "location": {
+    "city": "Lowell",
+    "latitude": 42.633,
+    "longitude": -71.316
+   },
    "stadiumCapacity": 2100,
    "conf": "AE"
   },
@@ -5524,6 +7344,11 @@
    "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/vermont.png",
    "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/vermont.png",
    "state": "VT",
+   "location": {
+    "city": "Burlington",
+    "latitude": 44.476,
+    "longitude": -73.212
+   },
    "stadiumCapacity": 3228,
    "conf": "AE"
   }
