@@ -1,0 +1,48 @@
+name: Fetch reference files
+# Downloads a list of links (pictures or pages the cloud box can't reach) and
+# hands them back as a workflow artifact, kept 3 days. Nothing is committed.
+# Each line of `urls`: "<file name> <url>" or just "<url>".
+on:
+  workflow_dispatch:
+    inputs:
+      name:
+        description: Artifact name
+        required: true
+      urls:
+        description: One "<file name> <url>" per line
+        required: true
+jobs:
+  fetch:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Download
+        env:
+          URLS: ${{ inputs.urls }}
+        shell: python
+        run: |
+          import os, re, urllib.request
+          os.makedirs("out", exist_ok=True)
+          log = []
+          for i, line in enumerate(l.strip() for l in os.environ["URLS"].splitlines()):
+              if not line:
+                  continue
+              parts = line.split(None, 1)
+              name, url = (parts if len(parts) == 2 else (f"{i:04d}", parts[0]))
+              name = re.sub(r"[^A-Za-z0-9._-]+", "_", name)
+              try:
+                  req = urllib.request.Request(url, headers={
+                      "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130 Safari/537.36",
+                      "Accept": "*/*"})
+                  r = urllib.request.urlopen(req, timeout=60)
+                  data = r.read()
+                  open(f"out/{name}", "wb").write(data)
+                  log.append(f"ok {name} {len(data)} {r.headers.get('Content-Type')} {url}")
+              except Exception as err:
+                  log.append(f"FAIL {name} {url} {err}")
+          open("out/_log.txt", "w").write("\n".join(log) + "\n")
+          print("\n".join(log))
+      - uses: actions/upload-artifact@v4
+        with:
+          name: ${{ inputs.name }}
+          path: out
+          retention-days: 3
