@@ -538,7 +538,13 @@
    "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/wisconsin.png",
    "state": "WI",
    "stadiumCapacity": 17249,
-   "conf": "B1G"
+   "conf": "B1G",
+   "arena": {
+    "building": "college2",
+    "bin": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/arenas/bowl-school-MAD.bin",
+    "light": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/arenas/bowl-school-MAD-light.webp",
+    "seat": "#b5121b"
+   }
   },
   "TUC": {
    "region": "Arizona",
@@ -868,7 +874,11 @@
    "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/kentucky.png",
    "state": "KY",
    "stadiumCapacity": 20545,
-   "conf": "SEC"
+   "conf": "SEC",
+   "arena": {
+    "building": "college1",
+    "seat": "#1f45a8"
+   }
   },
   "BTR": {
    "region": "LSU",
@@ -1573,7 +1583,14 @@
    "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/saint-louis.png",
    "state": "MO",
    "stadiumCapacity": 10600,
-   "conf": "A10"
+   "conf": "A10",
+   "arena": {
+    "building": "chaifetz",
+    "bin": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/arenas/bowl-school-GWY.bin",
+    "light": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/arenas/bowl-school-GWY-light.webp",
+    "seat": "#1d4fb8",
+    "seatDark": "#141518"
+   }
   },
   "RIC": {
    "region": "VCU",
