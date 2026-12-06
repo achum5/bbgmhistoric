@@ -59,7 +59,12 @@ for name in dict.fromkeys(r['network'] for r in shares):
         assert c in out['conferences'], c
     if carried: n['confs'] = carried
     other = [float(r['share']) for r in shares if r['network'] == name and r['conf'] == '*']
-    if other: n['others'] = other[0]
+    if other:
+        n['others'] = other[0]
+        # (Not the conferences that have partners of their own listed: their
+        # games stay on those, the ones built so far.)
+        for c in dict.fromkeys(r['conf'] for r in shares if r['conf'] != '*'):
+            n.setdefault('confs', {}).setdefault(c, 0)
     nets.append(n)
 for fn in sorted(os.listdir('college/networks')):
     if fn.endswith('.json'):
