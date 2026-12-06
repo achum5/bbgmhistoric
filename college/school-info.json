@@ -8710,6 +8710,358 @@
    "others": 1.0
   },
   {
+   "network": "FOX",
+   "scoreBug": {
+    "width": 1697,
+    "height": 130,
+    "span": 0.8839,
+    "bottom": 0.0244,
+    "place": "center",
+    "image": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/networks/art/fox-plate.webp",
+    "shadow": "none",
+    "font": "FOX Saira Wide",
+    "fonts": [
+     {
+      "name": "FOX Saira Name",
+      "src": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/networks/art/Saira-Name-Bold.woff2"
+     },
+     {
+      "name": "FOX Saira Wide",
+      "src": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/networks/art/Saira-Wide-ExtraBold.woff2"
+     },
+     {
+      "name": "FOX Saira Score",
+      "src": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/networks/art/Saira-Score-ExtraBold.woff2"
+     }
+    ],
+    "timeouts": 4,
+    "pieces": [
+     {
+      "show": "clock",
+      "x": 740.5,
+      "y": 9.5,
+      "w": 130,
+      "h": 40,
+      "color": "#212c45",
+      "size": 40.0,
+      "font": "FOX Saira Wide",
+      "align": "center"
+     },
+     {
+      "show": "shotClock",
+      "x": 895.0,
+      "y": 9.5,
+      "w": 50,
+      "h": 40,
+      "color": "#b0060f",
+      "size": 40.0,
+      "font": "FOX Saira Wide",
+      "align": "center"
+     },
+     {
+      "show": "period",
+      "x": 728.0,
+      "y": 57.0,
+      "w": 240,
+      "h": 36,
+      "color": "#212c45",
+      "size": 34.9,
+      "font": "FOX Saira Wide",
+      "align": "center",
+      "upper": true,
+      "text": "{n}{th} HALF"
+     },
+     {
+      "show": "box",
+      "x": 9,
+      "y": 2,
+      "w": 713,
+      "h": 99.5,
+      "background": "away0"
+     },
+     {
+      "show": "image",
+      "x": 9,
+      "y": 7,
+      "w": 713,
+      "h": 89,
+      "image": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/networks/art/fox-texture.webp",
+      "fit": "fill",
+      "blend": "overlay"
+     },
+     {
+      "show": "box",
+      "x": 543,
+      "y": 2,
+      "w": 179,
+      "h": 99.5,
+      "background": "rgba(0,0,0,.31)"
+     },
+     {
+      "show": "box",
+      "x": 710,
+      "y": 2,
+      "w": 12,
+      "h": 99.5,
+      "background": "linear-gradient(90deg, rgba(0,0,0,0), rgba(0,0,0,.5))"
+     },
+     {
+      "show": "box",
+      "x": 3,
+      "y": 5,
+      "w": 69,
+      "h": 64,
+      "background": "away1",
+      "clip": "polygon(4.3% 0.0%, 13.0% 0.0%, 95.7% 100.0%, 87.0% 100.0%)"
+     },
+     {
+      "show": "box",
+      "x": 6.4,
+      "y": 23,
+      "w": 50.2,
+      "h": 50,
+      "background": "away1",
+      "clip": "polygon(2.6% 0.0%, 7.8% 0.0%, 97.4% 100.0%, 92.2% 100.0%)"
+     },
+     {
+      "show": "box",
+      "x": 16.8,
+      "y": 5,
+      "w": 69.4,
+      "h": 73,
+      "background": "away1",
+      "clip": "polygon(1.6% 0.0%, 4.8% 0.0%, 98.4% 100.0%, 95.2% 100.0%)"
+     },
+     {
+      "show": "awayLogo",
+      "x": 17,
+      "y": 8,
+      "w": 160,
+      "h": 88
+     },
+     {
+      "show": "awayRegion",
+      "x": 158.0,
+      "y": 22.5,
+      "w": 385,
+      "h": 60,
+      "color": "#ffffff",
+      "size": 59.6,
+      "font": "FOX Saira Name",
+      "align": "center",
+      "upper": true,
+      "text": "{poll} {region}",
+      "sub": 36.3,
+      "subWeight": 700,
+      "subRaise": 13.5,
+      "letters": 14
+     },
+     {
+      "show": "awayScore",
+      "x": 550.5,
+      "y": 17.0,
+      "w": 150,
+      "h": 67.5,
+      "color": "linear-gradient(180deg, #f8fcfe 0%, #f8fcfe 46%, #bcc0c6 47%, #bcc0c6 100%)",
+      "size": 98.1,
+      "font": "FOX Saira Score",
+      "align": "center"
+     },
+     {
+      "show": "awayBall",
+      "x": 689,
+      "y": 36.3,
+      "w": 29,
+      "h": 29,
+      "color": "#ecd41a",
+      "rotate": 180
+     },
+     {
+      "show": "awayRecord",
+      "x": 2.0,
+      "y": 105.0,
+      "w": 190,
+      "h": 24,
+      "color": "#ffffff",
+      "size": 21.8,
+      "font": "FOX Saira Wide",
+      "align": "center",
+      "text": "{rec}, {crec}"
+     },
+     {
+      "show": "awayTimeouts",
+      "x": 248.0,
+      "y": 105.0,
+      "w": 220,
+      "h": 24,
+      "color": "#ffffff",
+      "size": 21.8,
+      "font": "FOX Saira Wide",
+      "align": "center",
+      "text": "TIMEOUTS: {n}"
+     },
+     {
+      "show": "awayBonus",
+      "x": 550.5,
+      "y": 105.0,
+      "w": 150,
+      "h": 24,
+      "color": "#ecd41a",
+      "size": 21.8,
+      "font": "FOX Saira Wide",
+      "align": "center",
+      "text": "BONUS"
+     },
+     {
+      "show": "box",
+      "x": 973.0,
+      "y": 2,
+      "w": 713,
+      "h": 99.5,
+      "background": "home0"
+     },
+     {
+      "show": "image",
+      "x": 973.0,
+      "y": 7,
+      "w": 713,
+      "h": 89,
+      "image": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/networks/art/fox-texture.webp",
+      "fit": "fill",
+      "blend": "overlay"
+     },
+     {
+      "show": "box",
+      "x": 973.0,
+      "y": 2,
+      "w": 179,
+      "h": 99.5,
+      "background": "rgba(0,0,0,.31)"
+     },
+     {
+      "show": "box",
+      "x": 973.0,
+      "y": 2,
+      "w": 12,
+      "h": 99.5,
+      "background": "linear-gradient(270deg, rgba(0,0,0,0), rgba(0,0,0,.5))"
+     },
+     {
+      "show": "box",
+      "x": 1623.0,
+      "y": 5,
+      "w": 69,
+      "h": 64,
+      "background": "home1",
+      "clip": "polygon(95.7% 0.0%, 87.0% 0.0%, 4.3% 100.0%, 13.0% 100.0%)"
+     },
+     {
+      "show": "box",
+      "x": 1638.4,
+      "y": 23,
+      "w": 50.2,
+      "h": 50,
+      "background": "home1",
+      "clip": "polygon(97.4% 0.0%, 92.2% 0.0%, 2.6% 100.0%, 7.8% 100.0%)"
+     },
+     {
+      "show": "box",
+      "x": 1608.8,
+      "y": 5,
+      "w": 69.4,
+      "h": 73,
+      "background": "home1",
+      "clip": "polygon(98.4% 0.0%, 95.2% 0.0%, 1.6% 100.0%, 4.8% 100.0%)"
+     },
+     {
+      "show": "homeLogo",
+      "x": 1518.0,
+      "y": 8,
+      "w": 160,
+      "h": 88
+     },
+     {
+      "show": "homeRegion",
+      "x": 1152.0,
+      "y": 22.5,
+      "w": 385,
+      "h": 60,
+      "color": "#ffffff",
+      "size": 59.6,
+      "font": "FOX Saira Name",
+      "align": "center",
+      "upper": true,
+      "text": "{poll} {region}",
+      "sub": 36.3,
+      "subWeight": 700,
+      "subRaise": 13.5,
+      "letters": 14
+     },
+     {
+      "show": "homeScore",
+      "x": 994.5,
+      "y": 17.0,
+      "w": 150,
+      "h": 67.5,
+      "color": "linear-gradient(180deg, #f8fcfe 0%, #f8fcfe 46%, #bcc0c6 47%, #bcc0c6 100%)",
+      "size": 98.1,
+      "font": "FOX Saira Score",
+      "align": "center"
+     },
+     {
+      "show": "homeBall",
+      "x": 977.0,
+      "y": 36.3,
+      "w": 29,
+      "h": 29,
+      "color": "#ecd41a"
+     },
+     {
+      "show": "homeRecord",
+      "x": 1503.0,
+      "y": 105.0,
+      "w": 190,
+      "h": 24,
+      "color": "#ffffff",
+      "size": 21.8,
+      "font": "FOX Saira Wide",
+      "align": "center",
+      "text": "{rec}, {crec}"
+     },
+     {
+      "show": "homeTimeouts",
+      "x": 1227.0,
+      "y": 105.0,
+      "w": 220,
+      "h": 24,
+      "color": "#ffffff",
+      "size": 21.8,
+      "font": "FOX Saira Wide",
+      "align": "center",
+      "text": "TIMEOUTS: {n}"
+     },
+     {
+      "show": "homeBonus",
+      "x": 994.5,
+      "y": 105.0,
+      "w": 150,
+      "h": 24,
+      "color": "#ecd41a",
+      "size": 21.8,
+      "font": "FOX Saira Wide",
+      "align": "center",
+      "text": "BONUS"
+     }
+    ]
+   },
+   "confs": {
+    "B1G": 0.3,
+    "B12": 0.2,
+    "BE": 0.45,
+    "MWC": 0.5
+   }
+  },
+  {
    "network": "CBS",
    "logo": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/networks/art/cbs-logo.png",
    "scoreBug": {
