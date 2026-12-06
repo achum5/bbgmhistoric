@@ -137,6 +137,9 @@ info['leagueLogos'] = {
     'pro': 'https://raw.githubusercontent.com/achum5/bbgmhistoric/main/leagues/nba.png',
     'college': 'https://raw.githubusercontent.com/achum5/bbgmhistoric/main/leagues/ncaa.png',
 }
+# And their names, in place of the word "League" in the game's menus, page
+# titles and news.
+info['leagueNames'] = {'pro': 'NBA', 'college': 'NCAA'}
 info['college'] = out
 with open('team-info.json', 'w') as fh:
     json.dump(info, fh, separators=(',', ':'), ensure_ascii=False)
