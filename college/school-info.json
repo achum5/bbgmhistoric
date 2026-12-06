@@ -85,6 +85,10 @@
     "light": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/arenas/bowl-school-DUR-light.webp",
     "seat": "#203a80",
     "trim": "#1d47a8"
+   },
+   "court": {
+    "floorImageURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/DUR.jpg",
+    "floorLines": "picture"
    }
   },
   "TAL": {
@@ -405,7 +409,11 @@
     "longitude": -86.526
    },
    "stadiumCapacity": 17472,
-   "conf": "B1G"
+   "conf": "B1G",
+   "court": {
+    "floorImageURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/BLO.jpg",
+    "floorLines": "picture"
+   }
   },
   "IAC": {
    "region": "Iowa",
@@ -634,6 +642,10 @@
     "seatDark": "#141517",
     "bench": "#c99a2e",
     "trim": "#cfb991"
+   },
+   "court": {
+    "floorImageURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/WLA.jpg",
+    "floorLines": "picture"
    }
   },
   "NBR": {
@@ -800,7 +812,11 @@
     "longitude": -97.147
    },
    "stadiumCapacity": 7500,
-   "conf": "B12"
+   "conf": "B12",
+   "court": {
+    "floorImageURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/WAC.jpg",
+    "floorLines": "picture"
+   }
   },
   "PRO": {
    "region": "BYU",
@@ -1184,6 +1200,10 @@
    "arena": {
     "building": "college1",
     "seat": "#1f45a8"
+   },
+   "court": {
+    "floorImageURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/LEX.jpg",
+    "floorLines": "picture"
    }
   },
   "BTR": {

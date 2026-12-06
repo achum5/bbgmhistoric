@@ -1,4 +1,4 @@
-import csv, json, re, unicodedata, sys
+import csv, json, os, re, unicodedata, sys
 rows = list(csv.DictReader(open('college/schools.csv')))
 confs = list(csv.DictReader(open('college/conferences.csv')))
 rivs = list(csv.DictReader(open('college/rivalries.csv')))
@@ -35,6 +35,29 @@ for a in csv.DictReader(open('college/arenas.csv')):
     for k, col in (('seat', 'seat'), ('seatDark', 'seat_dark'), ('bench', 'bench'), ('trim', 'trim')):
         if a[col]: e[k] = a[col]
     out['schools'][a['key']]['arena'] = e
+# Each school's real home floor (courts/<key>.jpg: the floor from above, on
+# the game's wide floor frame, its own lines drawn in) and uniforms
+# (jerseys/<key>-home|away.png), where courts.csv / jerseys.csv list them.
+if os.path.exists('college/courts.csv'):
+    for c in csv.DictReader(open('college/courts.csv')):
+        assert c['key'] in keys, c
+        assert os.path.exists('college/courts/' + c['key'] + '.jpg'), c
+        out['schools'][c['key']]['court'] = {'floorImageURL': BASE + 'courts/' + c['key'] + '.jpg', 'floorLines': 'picture'}
+if os.path.exists('college/jerseys.csv'):
+    # key (or abbrev): the school; home/away: yes (jerseys/<key>-<side>.png)
+    # or the picture's file name in jerseys/.
+    for j in csv.DictReader(open('college/jerseys.csv')):
+        k = j.get('key') or j.get('abbrev')
+        assert k in keys, j
+        skins = {}
+        for side in ('home', 'away'):
+            v = (j.get(side) or '').strip()
+            if v:
+                fn = v if v.endswith('.png') else k + '-' + side + '.png'
+                assert os.path.exists('college/jerseys/' + fn), (k, fn)
+                skins[side] = BASE + 'jerseys/' + fn
+        if skins:
+            out['schools'][k]['jerseySkins'] = skins
 for v in rivs:
     assert v['a'] in keys and v['b'] in keys, v
     e = {'schools': [v['a'], v['b']]}
