@@ -2,9 +2,14 @@ key,home,away
 DUR,yes,yes
 NAN,yes,yes
 SPO,yes,yes
+<<<<<<< HEAD
 WLA,yes,yes
 IAC,yes,yes
 LIN,yes,yes
 EVA,yes,yes
 STC,yes,yes
 WWD,yes,yes
+=======
+CIN,yes,yes
+ORL,yes,yes
+>>>>>>> a46684e6485e609dd68ac76e4dfde087be18632f
