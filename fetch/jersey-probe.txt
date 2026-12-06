@@ -1,0 +1,12 @@
+duke-roster.html https://goduke.com/sports/mens-basketball/roster
+merrimack-roster.html https://merrimackathletics.com/sports/mens-basketball/roster
+lafayette-roster.html https://goleopards.com/sports/mens-basketball/roster
+kentucky-roster.html https://ukathletics.com/sports/mbasketball/roster/
+gonzaga-roster.html https://gozags.com/sports/mens-basketball/roster
+duke-galleries.html https://goduke.com/galleries?sport=mens-basketball
+merrimack-galleries.html https://merrimackathletics.com/galleries?sport=mens-basketball
+fanatics-cbb.html https://www.fanatics.com/college/basketball-jerseys/o-1205+d-2374883021+z-9-3609447041
+fanatics-nil.html https://www.fanatics.com/college/basketball-nil-player-jerseys/o-38+sp-17+c-1258634771+z-9193-2034045450
+nike-cbb.html https://www.nike.com/w/college-basketball-jerseys-3glsmzbqk9z
+adidas-cbb.html https://www.adidas.com/us/college-basketball-jerseys
+ua-cbb.html https://www.underarmour.com/en-us/c/collegiate/basketball/
