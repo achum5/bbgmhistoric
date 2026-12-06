@@ -4,7 +4,8 @@ confs = list(csv.DictReader(open('college/conferences.csv')))
 rivs = list(csv.DictReader(open('college/rivalries.csv')))
 BASE = 'https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/'
 def slug(s):
-    s=unicodedata.normalize('NFKD',s).encode('ascii','ignore').decode().lower().replace('&','and')
+    s=s.replace('\u2013','-').replace('\u2014','-')
+    s=unicodedata.normalize('NFKD',s).encode('ascii','ignore').decode().lower().replace('&','')
     return re.sub(r'[^a-z0-9]+','-',s).strip('-')
 out = {'schools': {}, 'conferences': {}, 'rivalries': [], 'tourneyNames': {'national': 'NCAA Tournament', 'second': 'NIT'}}
 for c in confs:
@@ -30,6 +31,6 @@ for v in rivs:
 json.dump(out, open('college/school-info.json', 'w'), indent=1, ensure_ascii=False)
 # logo sources for the download job
 src = [{'path': 'college/logos/' + slug(r['school']) + '.png', 'url': f"https://a.espncdn.com/i/teamlogos/ncaa/500/{r['espn_id']}.png"} for r in rows]
-src += [{'path': 'college/conferences/' + slug(c['abbrev']) + '.png', 'url': f"https://a.espncdn.com/i/teamlogos/ncaa_conf/500/{c['espn_id']}.png"} for c in confs]
+src += [{'path': 'college/conferences/' + slug(c['abbrev']) + '.png', 'url': 'https://en.wikipedia.org/w/index.php?title=Special:Redirect/file/' + c['logo_file'].replace(' ', '_') + '&width=500'} for c in confs]
 json.dump(src, open('college/logo-sources.json', 'w'), indent=1)
 print(len(out['schools']), len(out['conferences']), len(out['rivalries']), len(src))

@@ -1,33 +1,33 @@
-key,name,abbrev,tier,espn_id
-ACC,Atlantic Coast,ACC,,2
-B1G,Big Ten,Big Ten,,7
-B12,Big 12,Big 12,,8
-SEC,Southeastern,SEC,,23
-BE,Big East,Big East,,4
-AAC,American,American,,62
-A10,Atlantic 10,A-10,,3
-MWC,Mountain West,MW,,44
-WCC,West Coast,WCC,,29
-MVC,Missouri Valley,MVC,,18
-CUSA,Conference USA,CUSA,,11
-SBC,Sun Belt,Sun Belt,,27
-MAC,Mid-American,MAC,,14
-BW,Big West,Big West,,9
-WAC,United Athletic,UAC,,30
-BSKY,Big Sky,Big Sky,,5
-SUM,Summit League,Summit,,49
-HOR,Horizon League,Horizon,,45
-ASUN,ASUN,ASUN,,46
-SLC,Southland,Southland,,25
-SWAC,Southwestern Athletic,SWAC,,26
-MEAC,Mid-Eastern Athletic,MEAC,,16
-CAA,Coastal Athletic,CAA,,10
-PAT,Patriot League,Patriot,,22
-IVY,Ivy League,Ivy,,12
-MAAC,Metro Atlantic,MAAC,,13
-NEC,Northeast,NEC,,19
-OVC,Ohio Valley,OVC,,20
-SOCON,Southern,SoCon,,24
-BSO,Big South,Big South,,6
-AE,America East,America East,,1
-PAC12,Pac-12,Pac-12,2,21
+key,name,abbrev,tier,logo_file
+ACC,Atlantic Coast,ACC,,Atlantic Coast Conference logo.svg
+B1G,Big Ten,Big Ten,,Big Ten Conference logo (2012).svg
+B12,Big 12,Big 12,,Big 12 Conference (cropped) logo.svg
+SEC,Southeastern,SEC,,Southeastern Conference logo (2024).svg
+BE,Big East,Big East,,Big East Conference logo.svg
+AAC,American,American,,American Athletic Conference logo.svg
+A10,Atlantic 10,A-10,,Atlantic 10 Conference logo.svg
+MWC,Mountain West,MW,,Mountain West Conference logo.svg
+WCC,West Coast,WCC,,West Coast Conference logo 2019 with name.svg
+MVC,Missouri Valley,MVC,,Missouri Valley Conference logo.svg
+CUSA,Conference USA,CUSA,,CUSA logo.svg
+SBC,Sun Belt,Sun Belt,,Sun Belt Conference 2020 logo and name.svg
+MAC,Mid-American,MAC,,Mid-American Conference logo.svg
+BW,Big West,Big West,,Big West Conference logo 2021.svg
+WAC,United Athletic,UAC,,United_Athletic_Conference.png
+BSKY,Big Sky,Big Sky,,Big Sky Conference logo.svg
+SUM,Summit League,Summit,,Summit League logo.svg
+HOR,Horizon League,Horizon,,Horizon League 2024 logo.svg
+ASUN,ASUN,ASUN,,ASUN Primary Mark.png
+SLC,Southland,Southland,,Southland Conference primary logo.svg
+SWAC,Southwestern Athletic,SWAC,,Southwestern Athletic Conference logo.svg
+MEAC,Mid-Eastern Athletic,MEAC,,Mid-Eastern Athletic Conference logo.svg
+CAA,Coastal Athletic,CAA,,Coastal Athletic Association logo.svg
+PAT,Patriot League,Patriot,,Patriot league conference logo.svg
+IVY,Ivy League,Ivy,,Ivy League Logo.svg
+MAAC,Metro,Metro,,METRO_Primary_LtBG.png
+NEC,Northeast,NEC,,NEC nameless logo.svg
+OVC,Ohio Valley,OVC,,Ohio Valley Conference logo.svg
+SOCON,Southern,SoCon,,PrimaryBlue SoCon.svg
+BSO,Big South,Big South,,Big South Conference logo.svg
+AE,America East,America East,,America East Conference logo 2024.svg
+PAC12,Pac-12,Pac-12,2,Pac-12 2026 Logo.svg
