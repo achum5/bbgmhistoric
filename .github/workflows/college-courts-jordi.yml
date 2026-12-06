@@ -7,6 +7,7 @@ on:
   push:
     branches: [main]
     paths: [college/courts/jordi-sources.csv, .github/workflows/college-courts-jordi.yml]
+  workflow_dispatch:
 permissions:
   contents: write
 jobs:
@@ -27,11 +28,12 @@ jobs:
           os.makedirs("college/courts/jordi", exist_ok=True)
           for r in csv.DictReader(open("college/courts/jordi-sources.csv")):
               path = f"college/courts/jordi/{r['abbrev']}-{r['season']}.jpg"
-              if os.path.exists(path):
+              if os.path.exists(path) and os.path.getsize(path) > 0:
                   continue
               try:
                   req = urllib.request.Request(r["url"], headers={"User-Agent": "Mozilla/5.0"})
-                  open(path, "wb").write(urllib.request.urlopen(req, timeout=60).read())
+                  data = urllib.request.urlopen(req, timeout=60).read()
+                  open(path, "wb").write(data)
               except Exception as err:
                   missing.append(f"{path} {r['url']} {err}")
               time.sleep(1)
@@ -41,6 +43,6 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898283+github-actions[bot]@users.noreply.github.com"
-          git add college/courts
+          git add -A college/courts
           git diff --cached --quiet || git commit -m "College courts: Jordi's drawings downloaded"
           git pull --rebase -q origin main && git push
