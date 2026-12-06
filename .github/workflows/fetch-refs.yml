@@ -1,29 +1,36 @@
 name: Fetch reference files
 # Downloads a list of links (pictures or pages the cloud box can't reach) and
 # hands them back as a workflow artifact, kept 3 days. Nothing is committed.
-# Each line of `urls`: "<file name> <url>" or just "<url>".
+# Push a list to fetch/<name>.txt, one "<file name> <url>" (or "<url>") per
+# line; the artifact is named after the list. Only lists changed by the push
+# are fetched.
 on:
-  workflow_dispatch:
-    inputs:
-      name:
-        description: Artifact name
-        required: true
-      urls:
-        description: One "<file name> <url>" per line
-        required: true
+  push:
+    branches: [main]
+    paths: ["fetch/*.txt"]
 jobs:
   fetch:
     runs-on: ubuntu-latest
     steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 2
+          sparse-checkout: fetch
+      - name: Which list
+        id: list
+        run: |
+          f=$(git diff --name-only HEAD~1 HEAD -- 'fetch/*.txt' | head -1)
+          echo "file=$f" >> "$GITHUB_OUTPUT"
+          echo "name=$(basename "$f" .txt)" >> "$GITHUB_OUTPUT"
       - name: Download
         env:
-          URLS: ${{ inputs.urls }}
+          LIST: ${{ steps.list.outputs.file }}
         shell: python
         run: |
           import os, re, urllib.request
           os.makedirs("out", exist_ok=True)
           log = []
-          for i, line in enumerate(l.strip() for l in os.environ["URLS"].splitlines()):
+          for i, line in enumerate(l.strip() for l in open(os.environ["LIST"]).read().splitlines()):
               if not line:
                   continue
               parts = line.split(None, 1)
@@ -43,6 +50,6 @@ jobs:
           print("\n".join(log))
       - uses: actions/upload-artifact@v4
         with:
-          name: ${{ inputs.name }}
+          name: ${{ steps.list.outputs.name }}
           path: out
           retention-days: 3
