@@ -51,6 +51,9 @@ Top-down drawings of college floors, used with Jordi's express written consent
 https://www.flickr.com/photos/8179152@N02/albums/72157633057186373
 The drawings used are listed in college/courts/jordi-sources.csv (Flickr title and link);
 the game's floors drawn from them, updated to today's floors and lines, are in college/courts/.
+What each floor was drawn from (Jordi's drawing, the school's own floor render, TV and
+photos of today's floor) is in college/courts.csv. The Baylor bear head is from
+SportsLogos.net (sportslogos.net), the Lilly mark on Purdue's floor from Wikimedia Commons.
 
 ## Courts: Jordi Kodrinsky, NBA court database (Flickr)
 
