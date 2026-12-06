@@ -6317,5 +6317,238 @@
  "tourneyNames": {
   "national": "NCAA Tournament",
   "second": "NIT"
- }
+ },
+ "networks": [
+  {
+   "network": "ESPN",
+   "logo": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/bugs/5395b8340572a612.png",
+   "top": true,
+   "tourneys": [
+    "second"
+   ],
+   "scoreBug": {
+    "width": 2304,
+    "height": 328,
+    "span": 0.5461,
+    "bottom": 0.0136,
+    "place": "center",
+    "image": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/networks/art/espn-plate.webp",
+    "shadow": "none",
+    "font": "Roboto Black",
+    "fonts": [
+     {
+      "name": "Roboto Black",
+      "src": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/networks/art/Roboto-Black.woff2"
+     },
+     {
+      "name": "Roboto Bold",
+      "src": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/networks/art/Roboto-Bold.woff2"
+     }
+    ],
+    "timeouts": 4,
+    "pieces": [
+     {
+      "show": "series",
+      "x": 60,
+      "y": 2,
+      "w": 2184,
+      "h": 74,
+      "color": "#f5f5f7",
+      "size": 52.7,
+      "font": "Roboto Black",
+      "align": "center",
+      "upper": true,
+      "letters": 52
+     },
+     {
+      "show": "period",
+      "x": 899,
+      "y": 135,
+      "w": 128,
+      "h": 50,
+      "color": "#1b1b1f",
+      "size": 52.0,
+      "font": "Roboto Bold",
+      "align": "center",
+      "ordinal": "sup"
+     },
+     {
+      "show": "clock",
+      "x": 1027,
+      "y": 132,
+      "w": 249,
+      "h": 50,
+      "color": "#1b1b1f",
+      "size": 73.8,
+      "font": "Roboto Black",
+      "align": "center"
+     },
+     {
+      "show": "shotClock",
+      "x": 1290,
+      "y": 135,
+      "w": 100,
+      "h": 50,
+      "color": "#1b1b1f",
+      "size": 52.0,
+      "font": "Roboto Bold",
+      "align": "center"
+     },
+     {
+      "show": "awayRegion",
+      "x": 48,
+      "y": 100,
+      "w": 560,
+      "h": 50,
+      "color": "#f5f5f7",
+      "size": 52.7,
+      "font": "Roboto Black",
+      "align": "left",
+      "upper": true,
+      "text": "{poll} {region}",
+      "sub": 52.7,
+      "subWeight": 700,
+      "letters": 17
+     },
+     {
+      "show": "awayLogo",
+      "x": 36,
+      "y": 170,
+      "w": 200,
+      "h": 136
+     },
+     {
+      "show": "awayScore",
+      "x": 603,
+      "y": 120,
+      "w": 220,
+      "h": 130,
+      "color": "#f5f5f7",
+      "size": 172.3,
+      "font": "Roboto Black",
+      "align": "center"
+     },
+     {
+      "show": "awayTimeouts",
+      "x": 591,
+      "y": 275,
+      "w": 238,
+      "h": 13.5,
+      "color": "#f2f2f2",
+      "off": "rgba(255,255,255,.2)",
+      "spacing": 23.3,
+      "italic": true
+     },
+     {
+      "show": "awayBonus",
+      "x": 450,
+      "y": 262,
+      "w": 130,
+      "h": 40,
+      "color": "#f5f5f7",
+      "size": 28.1,
+      "font": "Roboto Black",
+      "align": "right",
+      "text": "BONUS"
+     },
+     {
+      "show": "awayBall",
+      "x": 876,
+      "y": 252,
+      "w": 53,
+      "h": 38,
+      "color": "#1b1b1f",
+      "background": "#f2f2f2",
+      "size": 29.5,
+      "font": "Roboto Black",
+      "align": "center",
+      "text": "P",
+      "clip": "polygon(22% 0, 100% 0, 100% 100%, 22% 100%, 0 50%)"
+     },
+     {
+      "show": "homeRegion",
+      "x": 1696,
+      "y": 100,
+      "w": 560,
+      "h": 50,
+      "color": "#f5f5f7",
+      "size": 52.7,
+      "font": "Roboto Black",
+      "align": "right",
+      "upper": true,
+      "text": "{poll} {region}",
+      "sub": 52.7,
+      "subWeight": 700,
+      "letters": 17
+     },
+     {
+      "show": "homeLogo",
+      "x": 2068,
+      "y": 170,
+      "w": 200,
+      "h": 136
+     },
+     {
+      "show": "homeScore",
+      "x": 1481,
+      "y": 120,
+      "w": 220,
+      "h": 130,
+      "color": "#f5f5f7",
+      "size": 172.3,
+      "font": "Roboto Black",
+      "align": "center"
+     },
+     {
+      "show": "homeTimeouts",
+      "x": 1475,
+      "y": 275,
+      "w": 238,
+      "h": 13.5,
+      "color": "#f2f2f2",
+      "off": "rgba(255,255,255,.2)",
+      "spacing": 23.3,
+      "italic": true
+     },
+     {
+      "show": "homeBonus",
+      "x": 1724,
+      "y": 262,
+      "w": 130,
+      "h": 40,
+      "color": "#f5f5f7",
+      "size": 28.1,
+      "font": "Roboto Black",
+      "align": "left",
+      "text": "BONUS"
+     },
+     {
+      "show": "homeBall",
+      "x": 1375,
+      "y": 252,
+      "w": 53,
+      "h": 38,
+      "color": "#1b1b1f",
+      "background": "#f2f2f2",
+      "size": 29.5,
+      "font": "Roboto Black",
+      "align": "center",
+      "text": "P",
+      "clip": "polygon(0 0, 78% 0, 100% 50%, 78% 100%, 0 100%)"
+     }
+    ]
+   },
+   "confs": {
+    "ACC": 0.45,
+    "SEC": 0.45,
+    "B12": 0.55,
+    "BE": 0.1,
+    "A10": 0.4,
+    "WCC": 0.6,
+    "AAC": 1.0,
+    "MVC": 0.7
+   },
+   "others": 1.0
+  }
+ ]
 }

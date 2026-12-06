@@ -40,6 +40,31 @@ for v in rivs:
     if v['when']: e['when'] = v['when']
     if v['neutral'] == 'yes': e['neutral'] = True
     out['rivalries'].append(e)
+# TV networks for college games: each one's bug from networks/<slug>.json,
+# the conferences it carries (and its share of their games) from
+# networks.csv ("*": every conference not listed).
+import os
+shares = list(csv.DictReader(open('college/networks.csv')))
+nets = []
+for name in dict.fromkeys(r['network'] for r in shares):
+    fn = 'college/networks/' + slug(name) + '.json'
+    if not os.path.exists(fn):
+        continue
+    n = json.load(open(fn))
+    assert n['network'] == name, fn
+    carried = {r['conf']: float(r['share']) for r in shares if r['network'] == name and r['conf'] != '*'}
+    for c in carried:
+        assert c in out['conferences'], c
+    if carried: n['confs'] = carried
+    other = [float(r['share']) for r in shares if r['network'] == name and r['conf'] == '*']
+    if other: n['others'] = other[0]
+    nets.append(n)
+for fn in sorted(os.listdir('college/networks')):
+    if fn.endswith('.json'):
+        n = json.load(open('college/networks/' + fn))
+        if n.get('tourneys') and n['network'] not in [x['network'] for x in nets]:
+            nets.append(n)
+if nets: out['networks'] = nets
 json.dump(out, open('college/school-info.json', 'w'), indent=1, ensure_ascii=False)
 # The same, as "college" in team-info.json: one Team Info link for the pro
 # teams and the schools (Global Settings > Team Info).
