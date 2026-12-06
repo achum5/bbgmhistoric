@@ -44,6 +44,14 @@ Celtics drawings used (bballjerseys.com/celtics, originals at 2500-2917 px):
 | 2014-15 to 2016-17 | Boston Celtics 2014-2017 home, 2014-2017 road |
 | 2017-18 on | Boston Celtics 2017-present Association, 2017-present Icon |
 
+## College courts: Jordi Kodrinsky, NCAA court database (Flickr)
+
+Top-down drawings of college floors, used with Jordi's express written consent
+(given to the repo owner, 2026-12-06):
+https://www.flickr.com/photos/8179152@N02/albums/72157633057186373
+The drawings used are listed in college/courts/jordi-sources.csv (Flickr title and link);
+the game's floors drawn from them, updated to today's floors and lines, are in college/courts/.
+
 ## Courts: Jordi Kodrinsky, NBA court database (Flickr)
 
 Top-down drawings of NBA floors, season by season:

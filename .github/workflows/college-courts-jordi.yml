@@ -1,0 +1,46 @@
+name: College courts (Jordi's drawings)
+# Downloads each floor drawing listed in college/courts/jordi-sources.csv that
+# isn't in the repo yet into college/courts/jordi/<abbrev>-<season>.jpg and
+# commits it. Drawings by Jordi Kodrinsky (Flickr "NCAA court database"),
+# used with his written consent; see CREDITS.md.
+on:
+  push:
+    branches: [main]
+    paths: [college/courts/jordi-sources.csv, .github/workflows/college-courts-jordi.yml]
+permissions:
+  contents: write
+jobs:
+  jordi:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          filter: blob:none
+          sparse-checkout: |
+            college/courts
+            .github
+      - name: Download
+        shell: python
+        run: |
+          import csv, os, time, urllib.request
+          missing = []
+          os.makedirs("college/courts/jordi", exist_ok=True)
+          for r in csv.DictReader(open("college/courts/jordi-sources.csv")):
+              path = f"college/courts/jordi/{r['abbrev']}-{r['season']}.jpg"
+              if os.path.exists(path):
+                  continue
+              try:
+                  req = urllib.request.Request(r["url"], headers={"User-Agent": "Mozilla/5.0"})
+                  open(path, "wb").write(urllib.request.urlopen(req, timeout=60).read())
+              except Exception as err:
+                  missing.append(f"{path} {r['url']} {err}")
+              time.sleep(1)
+          open("college/courts/jordi-missing.txt", "w").write("\n".join(missing) + ("\n" if missing else ""))
+          print(len(missing), "missing")
+      - name: Commit
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898283+github-actions[bot]@users.noreply.github.com"
+          git add college/courts
+          git diff --cached --quiet || git commit -m "College courts: Jordi's drawings downloaded"
+          git pull --rebase -q origin main && git push
