@@ -437,7 +437,11 @@
     "longitude": -91.53
    },
    "stadiumCapacity": 15500,
-   "conf": "B1G"
+   "conf": "B1G",
+   "jerseySkins": {
+    "home": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/IAC-home.png",
+    "away": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/IAC-away.png"
+   }
   },
   "CPK": {
    "region": "Maryland",
@@ -537,7 +541,11 @@
     "longitude": -96.667
    },
    "stadiumCapacity": 15147,
-   "conf": "B1G"
+   "conf": "B1G",
+   "jerseySkins": {
+    "home": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/LIN-home.png",
+    "away": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/LIN-away.png"
+   }
   },
   "EVA": {
    "region": "Northwestern",
@@ -557,7 +565,11 @@
     "longitude": -87.69
    },
    "stadiumCapacity": 7039,
-   "conf": "B1G"
+   "conf": "B1G",
+   "jerseySkins": {
+    "home": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/EVA-home.png",
+    "away": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/EVA-away.png"
+   }
   },
   "COL": {
    "region": "Ohio State",
@@ -617,7 +629,11 @@
     "longitude": -77.856
    },
    "stadiumCapacity": 15261,
-   "conf": "B1G"
+   "conf": "B1G",
+   "jerseySkins": {
+    "home": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/STC-home.png",
+    "away": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/STC-away.png"
+   }
   },
   "WLA": {
    "region": "Purdue",
@@ -650,6 +666,10 @@
    "court": {
     "floorImageURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/WLA.jpg",
     "floorLines": "picture"
+   },
+   "jerseySkins": {
+    "home": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/WLA-home.png",
+    "away": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/WLA-away.png"
    }
   },
   "NBR": {
@@ -690,7 +710,11 @@
     "longitude": -118.244
    },
    "stadiumCapacity": 13800,
-   "conf": "B1G"
+   "conf": "B1G",
+   "jerseySkins": {
+    "home": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/WWD-home.png",
+    "away": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/WWD-away.png"
+   }
   },
   "LA": {
    "region": "USC",
