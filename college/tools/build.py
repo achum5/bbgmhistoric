@@ -109,6 +109,17 @@ for fn in sorted(os.listdir('college/networks')):
         if n.get('tourneys') and n['network'] not in [x['network'] for x in nets]:
             nets.append(n)
 if nets: out['networks'] = nets
+# The real names and logos of the college pages, poll and national awards
+# (brands.csv: the game's key, the name, a logo in brands/; the game's own
+# name and no logo for what isn't listed).
+brands = {}
+for b in csv.DictReader(open('college/brands.csv')):
+    e = {'name': b['name']} if b['name'] else {}
+    if b['logo']:
+        assert os.path.exists('college/brands/' + b['logo']), b
+        e['imgURL'] = BASE + 'brands/' + b['logo']
+    if e: brands[b['key']] = e
+if brands: out['brands'] = brands
 json.dump(out, open('college/school-info.json', 'w'), indent=1, ensure_ascii=False)
 # The same, as "college" in team-info.json: one Team Info link for the pro
 # teams and the schools (Global Settings > Team Info).
