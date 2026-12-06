@@ -860,7 +860,11 @@
     "longitude": -84.514
    },
    "stadiumCapacity": 12012,
-   "conf": "B12"
+   "conf": "B12",
+   "jerseySkins": {
+    "home": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/CIN-home.png",
+    "away": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/CIN-away.png"
+   }
   },
   "BOU": {
    "region": "Colorado",
@@ -1040,7 +1044,11 @@
     "longitude": -81.379
    },
    "stadiumCapacity": 9432,
-   "conf": "B12"
+   "conf": "B12",
+   "jerseySkins": {
+    "home": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/ORL-home.png",
+    "away": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/ORL-away.png"
+   }
   },
   "SLC": {
    "region": "Utah",
