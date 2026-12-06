@@ -1,0 +1,15 @@
+college/courts/jordi/TUS-2017-18.jpg https://live.staticflickr.com/786/40845994332_a95054b2f2_k.jpg HTTP Error 403: Forbidden
+college/courts/jordi/FAY-2017-18.jpg https://live.staticflickr.com/812/25958006437_cca0a1b88f_k.jpg HTTP Error 403: Forbidden
+college/courts/jordi/AUB-2017-18.jpg https://live.staticflickr.com/4617/38646758290_7d2111eeab_k.jpg HTTP Error 403: Forbidden
+college/courts/jordi/GNV-2017-18.jpg https://live.staticflickr.com/808/39017444260_b9ce27aed8_k.jpg HTTP Error 403: Forbidden
+college/courts/jordi/ATH-2017-18.jpg https://live.staticflickr.com/906/41701985712_9eb01902f8_k.jpg HTTP Error 403: Forbidden
+college/courts/jordi/BTR-2017-18.jpg https://live.staticflickr.com/788/40491684664_0c03f73b8c_k.jpg HTTP Error 403: Forbidden
+college/courts/jordi/STK-2018-19.jpg https://live.staticflickr.com/7864/47236487211_9fc2d37067_k.jpg HTTP Error 403: Forbidden
+college/courts/jordi/CMO-2017-18.jpg https://live.staticflickr.com/809/40122771564_a6863fb9e8_k.jpg HTTP Error 403: Forbidden
+college/courts/jordi/NOR-2018-19.jpg https://live.staticflickr.com/7893/40101598403_2494ce5207_k.jpg HTTP Error 403: Forbidden
+college/courts/jordi/OXF-2017-18.jpg https://live.staticflickr.com/4786/40059478825_5df117f85e_k.jpg HTTP Error 403: Forbidden
+college/courts/jordi/MDL-2018-19.jpg https://live.staticflickr.com/65535/47568386792_abe7a63967_k.jpg HTTP Error 403: Forbidden
+college/courts/jordi/MDL-2018-19b.jpg https://live.staticflickr.com/65535/47569851552_4a641f6b08_k.jpg HTTP Error 403: Forbidden
+college/courts/jordi/KNX-2017-18.jpg https://live.staticflickr.com/4671/26650115328_bdffca0a40_k.jpg HTTP Error 403: Forbidden
+college/courts/jordi/CST-2017-18.jpg https://live.staticflickr.com/802/26183596707_b47e2263bb_k.jpg HTTP Error 403: Forbidden
+college/courts/jordi/NSH-2018-19.jpg https://live.staticflickr.com/7843/46512964004_de56509e6a_k.jpg HTTP Error 403: Forbidden
