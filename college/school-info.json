@@ -58,7 +58,14 @@
    "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/duke.png",
    "state": "NC",
    "stadiumCapacity": 9314,
-   "conf": "ACC"
+   "conf": "ACC",
+   "arena": {
+    "building": "cameron",
+    "bin": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/arenas/bowl-school-DUR.bin",
+    "light": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/arenas/bowl-school-DUR-light.webp",
+    "seat": "#203a80",
+    "trim": "#1d47a8"
+   }
   },
   "TAL": {
    "region": "Florida State",
