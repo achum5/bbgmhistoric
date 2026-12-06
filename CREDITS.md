@@ -2287,3 +2287,9 @@ Floors from 2021-22 (NBA LockerVision, main floor CT_1):
 - Schools, nicknames, 2026-27 conferences, arenas, NCAA history: Wikipedia, "List of NCAA Division I men's basketball programs" and "List of NCAA Division I basketball arenas" (CC BY-SA 4.0), December 2026.
 - ESPN team ids and abbreviations: ncaahoopR (lbenz730/ncaahoopR, `data/ids.rda`).
 - Logos: ESPN's team and conference logos (a.espncdn.com), copied for personal use.
+
+# League logos
+
+`leagues/nba.png` and `leagues/ncaa.png`: the NBA and NCAA logos, drawn from the vector
+files on Wikipedia/Wikimedia Commons ("National Basketball Association logo.svg",
+"NCAA logo.svg"). Listed in team-info.json as "leagueLogos" for the game's Pro/College switch.
