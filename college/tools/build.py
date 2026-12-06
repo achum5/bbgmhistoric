@@ -7,12 +7,26 @@ def slug(s):
     s=s.replace('\u2013','-').replace('\u2014','-')
     s=unicodedata.normalize('NFKD',s).encode('ascii','ignore').decode().lower().replace('&','')
     return re.sub(r'[^a-z0-9]+','-',s).strip('-')
-out = {'schools': {}, 'conferences': {}, 'rivalries': [], 'tourneyNames': {'national': 'NCAA Tournament', 'second': 'NIT'}}
+# Tournament and event names (tourneys.json: the national and second
+# tournaments, regions, rounds last first, the score bug strip's line and
+# rounds, conference challenges; events.csv: the early-season events, most
+# prestigious first, size 4 or 8 as the game plays them, when early / feast /
+# xmas; conferences.csv tourney: each conference's tournament).
+names = json.load(open('college/tourneys.json'))
+names['events'] = []
+for v in csv.DictReader(open('college/events.csv')):
+    assert v['size'] in ('4', '8') and v['when'] in ('early', 'feast', 'xmas'), v
+    names['events'].append({'name': v['name'], 'size': int(v['size']), 'when': v['when']})
+assert len({e['name'] for e in names['events']}) == len(names['events'])
+out = {'schools': {}, 'conferences': {}, 'rivalries': [], 'tourneyNames': names}
 for c in confs:
     e = {'name': c['name'], 'abbrev': c['abbrev'], 'imgURL': BASE + 'conferences/' + slug(c['abbrev']) + '.png'}
     if c['tier']: e['tier'] = int(c['tier'])
+    if c.get('tourney'): e['tourney'] = c['tourney']
     out['conferences'][c['key']] = e
 keys = {r['key'] for r in rows}
+for ch in names['challenges']:
+    assert all(k in out['conferences'] for k in ch['confs']), ch
 for r in rows:
     f = slug(r['school'])
     out['schools'][r['key']] = {

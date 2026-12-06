@@ -1,33 +1,33 @@
-key,name,abbrev,tier,logo_file
-ACC,Atlantic Coast,ACC,,Atlantic Coast Conference logo.svg
-B1G,Big Ten,Big Ten,,Big Ten Conference logo (2012).svg
-B12,Big 12,Big 12,,Big 12 Conference (cropped) logo.svg
-SEC,Southeastern,SEC,,Southeastern Conference logo (2024).svg
-BE,Big East,Big East,,Big East Conference logo.svg
-AAC,American,American,,American Athletic Conference logo.svg
-A10,Atlantic 10,A-10,,Atlantic 10 Conference logo.svg
-MWC,Mountain West,MW,,Mountain West Conference logo.svg
-WCC,West Coast,WCC,,West Coast Conference logo 2019 with name.svg
-MVC,Missouri Valley,MVC,,Missouri Valley Conference logo.svg
-CUSA,Conference USA,CUSA,,CUSA logo.svg
-SBC,Sun Belt,Sun Belt,,Sun Belt Conference 2020 logo and name.svg
-MAC,Mid-American,MAC,,Mid-American Conference logo.svg
-BW,Big West,Big West,,Big West Conference logo 2021.svg
-WAC,United Athletic,UAC,,United_Athletic_Conference.png
-BSKY,Big Sky,Big Sky,,Big Sky Conference logo.svg
-SUM,Summit League,Summit,,Summit League logo.svg
-HOR,Horizon League,Horizon,,Horizon League 2024 logo.svg
-ASUN,ASUN,ASUN,,ASUN Primary Mark.png
-SLC,Southland,Southland,,Southland Conference primary logo.svg
-SWAC,Southwestern Athletic,SWAC,,Southwestern Athletic Conference logo.svg
-MEAC,Mid-Eastern Athletic,MEAC,,Mid-Eastern Athletic Conference logo.svg
-CAA,Coastal Athletic,CAA,,Coastal Athletic Association logo.svg
-PAT,Patriot League,Patriot,,Patriot league conference logo.svg
-IVY,Ivy League,Ivy,,Ivy League Logo.svg
-MAAC,Metro,Metro,,METRO_Primary_LtBG.png
-NEC,Northeast,NEC,,NEC nameless logo.svg
-OVC,Ohio Valley,OVC,,Ohio Valley Conference logo.svg
-SOCON,Southern,SoCon,,PrimaryBlue SoCon.svg
-BSO,Big South,Big South,,Big South Conference logo.svg
-AE,America East,America East,,America East Conference logo 2024.svg
-PAC12,Pac-12,Pac-12,2,Pac-12 2026 Logo.svg
+key,name,abbrev,tier,tourney,logo_file
+ACC,Atlantic Coast,ACC,,ACC Tournament,Atlantic Coast Conference logo.svg
+B1G,Big Ten,Big Ten,,Big Ten Tournament,Big Ten Conference logo (2012).svg
+B12,Big 12,Big 12,,Big 12 Tournament,Big 12 Conference (cropped) logo.svg
+SEC,Southeastern,SEC,,SEC Tournament,Southeastern Conference logo (2024).svg
+BE,Big East,Big East,,Big East Tournament,Big East Conference logo.svg
+AAC,American,American,,American Tournament,American Athletic Conference logo.svg
+A10,Atlantic 10,A-10,,Atlantic 10 Tournament,Atlantic 10 Conference logo.svg
+MWC,Mountain West,MW,,Mountain West Tournament,Mountain West Conference logo.svg
+WCC,West Coast,WCC,,WCC Tournament,West Coast Conference logo 2019 with name.svg
+MVC,Missouri Valley,MVC,,MVC Tournament,Missouri Valley Conference logo.svg
+CUSA,Conference USA,CUSA,,Conference USA Tournament,CUSA logo.svg
+SBC,Sun Belt,Sun Belt,,Sun Belt Tournament,Sun Belt Conference 2020 logo and name.svg
+MAC,Mid-American,MAC,,MAC Tournament,Mid-American Conference logo.svg
+BW,Big West,Big West,,Big West Tournament,Big West Conference logo 2021.svg
+WAC,United Athletic,UAC,,UAC Tournament,United_Athletic_Conference.png
+BSKY,Big Sky,Big Sky,,Big Sky Tournament,Big Sky Conference logo.svg
+SUM,Summit League,Summit,,Summit League Tournament,Summit League logo.svg
+HOR,Horizon League,Horizon,,Horizon League Tournament,Horizon League 2024 logo.svg
+ASUN,ASUN,ASUN,,ASUN Tournament,ASUN Primary Mark.png
+SLC,Southland,Southland,,Southland Tournament,Southland Conference primary logo.svg
+SWAC,Southwestern Athletic,SWAC,,SWAC Tournament,Southwestern Athletic Conference logo.svg
+MEAC,Mid-Eastern Athletic,MEAC,,MEAC Tournament,Mid-Eastern Athletic Conference logo.svg
+CAA,Coastal Athletic,CAA,,CAA Tournament,Coastal Athletic Association logo.svg
+PAT,Patriot League,Patriot,,Patriot League Tournament,Patriot league conference logo.svg
+IVY,Ivy League,Ivy,,Ivy League Tournament,Ivy League Logo.svg
+MAAC,Metro,Metro,,Metro Tournament,METRO_Primary_LtBG.png
+NEC,Northeast,NEC,,NEC Tournament,NEC nameless logo.svg
+OVC,Ohio Valley,OVC,,OVC Tournament,Ohio Valley Conference logo.svg
+SOCON,Southern,SoCon,,SoCon Tournament,PrimaryBlue SoCon.svg
+BSO,Big South,Big South,,Big South Tournament,Big South Conference logo.svg
+AE,America East,America East,,America East Tournament,America East Conference logo 2024.svg
+PAC12,Pac-12,Pac-12,2,Pac-12 Tournament,Pac-12 2026 Logo.svg

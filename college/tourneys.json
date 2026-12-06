@@ -1,0 +1,121 @@
+{
+ "national": "NCAA Tournament",
+ "second": "NIT",
+ "regions": [
+  "East",
+  "West",
+  "South",
+  "Midwest"
+ ],
+ "rounds": {
+  "national": [
+   "National Championship",
+   "Final Four",
+   "Elite Eight",
+   "Sweet 16",
+   "Second Round",
+   "First Round",
+   "Opening Round"
+  ],
+  "second": [
+   "Championship",
+   "Semifinals",
+   "Quarterfinals",
+   "Second Round",
+   "First Round"
+  ],
+  "conf": [
+   "Championship",
+   "Semifinals",
+   "Quarterfinals",
+   "Second Round",
+   "First Round"
+  ],
+  "event": [
+   "Championship",
+   "Semifinals",
+   "Quarterfinals"
+  ]
+ },
+ "bug": {
+  "national": "NCAA {region} {round}",
+  "second": "{name} {round}",
+  "conf": "{name} {round}",
+  "event": "{name} {round}",
+  "challenge": "{name}"
+ },
+ "bugRounds": {
+  "national": [
+   "National Championship",
+   "Final Four",
+   "Elite Eight",
+   "Sweet 16",
+   "2nd Round",
+   "1st Round",
+   "Opening Round"
+  ],
+  "second": [
+   "Championship",
+   "Semifinal",
+   "Quarterfinal",
+   "2nd Round",
+   "1st Round"
+  ],
+  "conf": [
+   "Championship",
+   "Semifinal",
+   "Quarterfinal",
+   "2nd Round",
+   "1st Round"
+  ],
+  "event": [
+   "Championship",
+   "Semifinal",
+   "Quarterfinal"
+  ]
+ },
+ "challenges": [
+  {
+   "confs": [
+    "ACC",
+    "SEC"
+   ],
+   "name": "ACC–SEC Challenge"
+  },
+  {
+   "confs": [
+    "MAC",
+    "SBC"
+   ],
+   "name": "MAC–SBC Challenge"
+  },
+  {
+   "confs": [
+    "BSKY",
+    "SUM"
+   ],
+   "name": "Big Sky–Summit Challenge"
+  },
+  {
+   "confs": [
+    "BSO",
+    "SOCON"
+   ],
+   "name": "Big South–SoCon Challenge"
+  },
+  {
+   "confs": [
+    "AE",
+    "MAAC"
+   ],
+   "name": "America East–Metro Challenge"
+  },
+  {
+   "confs": [
+    "ASUN",
+    "SOCON"
+   ],
+   "name": "ASUN–SoCon Challenge"
+  }
+ ]
+}

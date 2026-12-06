@@ -7357,163 +7357,195 @@
   "ACC": {
    "name": "Atlantic Coast",
    "abbrev": "ACC",
-   "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/acc.png"
+   "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/acc.png",
+   "tourney": "ACC Tournament"
   },
   "B1G": {
    "name": "Big Ten",
    "abbrev": "Big Ten",
-   "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/big-ten.png"
+   "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/big-ten.png",
+   "tourney": "Big Ten Tournament"
   },
   "B12": {
    "name": "Big 12",
    "abbrev": "Big 12",
-   "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/big-12.png"
+   "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/big-12.png",
+   "tourney": "Big 12 Tournament"
   },
   "SEC": {
    "name": "Southeastern",
    "abbrev": "SEC",
-   "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/sec.png"
+   "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/sec.png",
+   "tourney": "SEC Tournament"
   },
   "BE": {
    "name": "Big East",
    "abbrev": "Big East",
-   "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/big-east.png"
+   "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/big-east.png",
+   "tourney": "Big East Tournament"
   },
   "AAC": {
    "name": "American",
    "abbrev": "American",
-   "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/american.png"
+   "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/american.png",
+   "tourney": "American Tournament"
   },
   "A10": {
    "name": "Atlantic 10",
    "abbrev": "A-10",
-   "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/a-10.png"
+   "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/a-10.png",
+   "tourney": "Atlantic 10 Tournament"
   },
   "MWC": {
    "name": "Mountain West",
    "abbrev": "MW",
-   "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/mw.png"
+   "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/mw.png",
+   "tourney": "Mountain West Tournament"
   },
   "WCC": {
    "name": "West Coast",
    "abbrev": "WCC",
-   "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/wcc.png"
+   "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/wcc.png",
+   "tourney": "WCC Tournament"
   },
   "MVC": {
    "name": "Missouri Valley",
    "abbrev": "MVC",
-   "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/mvc.png"
+   "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/mvc.png",
+   "tourney": "MVC Tournament"
   },
   "CUSA": {
    "name": "Conference USA",
    "abbrev": "CUSA",
-   "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/cusa.png"
+   "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/cusa.png",
+   "tourney": "Conference USA Tournament"
   },
   "SBC": {
    "name": "Sun Belt",
    "abbrev": "Sun Belt",
-   "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/sun-belt.png"
+   "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/sun-belt.png",
+   "tourney": "Sun Belt Tournament"
   },
   "MAC": {
    "name": "Mid-American",
    "abbrev": "MAC",
-   "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/mac.png"
+   "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/mac.png",
+   "tourney": "MAC Tournament"
   },
   "BW": {
    "name": "Big West",
    "abbrev": "Big West",
-   "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/big-west.png"
+   "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/big-west.png",
+   "tourney": "Big West Tournament"
   },
   "WAC": {
    "name": "United Athletic",
    "abbrev": "UAC",
-   "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/uac.png"
+   "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/uac.png",
+   "tourney": "UAC Tournament"
   },
   "BSKY": {
    "name": "Big Sky",
    "abbrev": "Big Sky",
-   "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/big-sky.png"
+   "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/big-sky.png",
+   "tourney": "Big Sky Tournament"
   },
   "SUM": {
    "name": "Summit League",
    "abbrev": "Summit",
-   "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/summit.png"
+   "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/summit.png",
+   "tourney": "Summit League Tournament"
   },
   "HOR": {
    "name": "Horizon League",
    "abbrev": "Horizon",
-   "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/horizon.png"
+   "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/horizon.png",
+   "tourney": "Horizon League Tournament"
   },
   "ASUN": {
    "name": "ASUN",
    "abbrev": "ASUN",
-   "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/asun.png"
+   "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/asun.png",
+   "tourney": "ASUN Tournament"
   },
   "SLC": {
    "name": "Southland",
    "abbrev": "Southland",
-   "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/southland.png"
+   "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/southland.png",
+   "tourney": "Southland Tournament"
   },
   "SWAC": {
    "name": "Southwestern Athletic",
    "abbrev": "SWAC",
-   "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/swac.png"
+   "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/swac.png",
+   "tourney": "SWAC Tournament"
   },
   "MEAC": {
    "name": "Mid-Eastern Athletic",
    "abbrev": "MEAC",
-   "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/meac.png"
+   "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/meac.png",
+   "tourney": "MEAC Tournament"
   },
   "CAA": {
    "name": "Coastal Athletic",
    "abbrev": "CAA",
-   "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/caa.png"
+   "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/caa.png",
+   "tourney": "CAA Tournament"
   },
   "PAT": {
    "name": "Patriot League",
    "abbrev": "Patriot",
-   "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/patriot.png"
+   "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/patriot.png",
+   "tourney": "Patriot League Tournament"
   },
   "IVY": {
    "name": "Ivy League",
    "abbrev": "Ivy",
-   "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/ivy.png"
+   "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/ivy.png",
+   "tourney": "Ivy League Tournament"
   },
   "MAAC": {
    "name": "Metro",
    "abbrev": "Metro",
-   "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/metro.png"
+   "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/metro.png",
+   "tourney": "Metro Tournament"
   },
   "NEC": {
    "name": "Northeast",
    "abbrev": "NEC",
-   "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/nec.png"
+   "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/nec.png",
+   "tourney": "NEC Tournament"
   },
   "OVC": {
    "name": "Ohio Valley",
    "abbrev": "OVC",
-   "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/ovc.png"
+   "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/ovc.png",
+   "tourney": "OVC Tournament"
   },
   "SOCON": {
    "name": "Southern",
    "abbrev": "SoCon",
-   "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/socon.png"
+   "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/socon.png",
+   "tourney": "SoCon Tournament"
   },
   "BSO": {
    "name": "Big South",
    "abbrev": "Big South",
-   "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/big-south.png"
+   "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/big-south.png",
+   "tourney": "Big South Tournament"
   },
   "AE": {
    "name": "America East",
    "abbrev": "America East",
-   "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/america-east.png"
+   "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/america-east.png",
+   "tourney": "America East Tournament"
   },
   "PAC12": {
    "name": "Pac-12",
    "abbrev": "Pac-12",
    "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/pac-12.png",
-   "tier": 2
+   "tier": 2,
+   "tourney": "Pac-12 Tournament"
   }
  },
  "rivalries": [
@@ -8141,7 +8173,286 @@
  ],
  "tourneyNames": {
   "national": "NCAA Tournament",
-  "second": "NIT"
+  "second": "NIT",
+  "regions": [
+   "East",
+   "West",
+   "South",
+   "Midwest"
+  ],
+  "rounds": {
+   "national": [
+    "National Championship",
+    "Final Four",
+    "Elite Eight",
+    "Sweet 16",
+    "Second Round",
+    "First Round",
+    "Opening Round"
+   ],
+   "second": [
+    "Championship",
+    "Semifinals",
+    "Quarterfinals",
+    "Second Round",
+    "First Round"
+   ],
+   "conf": [
+    "Championship",
+    "Semifinals",
+    "Quarterfinals",
+    "Second Round",
+    "First Round"
+   ],
+   "event": [
+    "Championship",
+    "Semifinals",
+    "Quarterfinals"
+   ]
+  },
+  "bug": {
+   "national": "NCAA {region} {round}",
+   "second": "{name} {round}",
+   "conf": "{name} {round}",
+   "event": "{name} {round}",
+   "challenge": "{name}"
+  },
+  "bugRounds": {
+   "national": [
+    "National Championship",
+    "Final Four",
+    "Elite Eight",
+    "Sweet 16",
+    "2nd Round",
+    "1st Round",
+    "Opening Round"
+   ],
+   "second": [
+    "Championship",
+    "Semifinal",
+    "Quarterfinal",
+    "2nd Round",
+    "1st Round"
+   ],
+   "conf": [
+    "Championship",
+    "Semifinal",
+    "Quarterfinal",
+    "2nd Round",
+    "1st Round"
+   ],
+   "event": [
+    "Championship",
+    "Semifinal",
+    "Quarterfinal"
+   ]
+  },
+  "challenges": [
+   {
+    "confs": [
+     "ACC",
+     "SEC"
+    ],
+    "name": "ACC–SEC Challenge"
+   },
+   {
+    "confs": [
+     "MAC",
+     "SBC"
+    ],
+    "name": "MAC–SBC Challenge"
+   },
+   {
+    "confs": [
+     "BSKY",
+     "SUM"
+    ],
+    "name": "Big Sky–Summit Challenge"
+   },
+   {
+    "confs": [
+     "BSO",
+     "SOCON"
+    ],
+    "name": "Big South–SoCon Challenge"
+   },
+   {
+    "confs": [
+     "AE",
+     "MAAC"
+    ],
+    "name": "America East–Metro Challenge"
+   },
+   {
+    "confs": [
+     "ASUN",
+     "SOCON"
+    ],
+    "name": "ASUN–SoCon Challenge"
+   }
+  ],
+  "events": [
+   {
+    "name": "Players Era 16",
+    "size": 8,
+    "when": "feast"
+   },
+   {
+    "name": "Players Era 8",
+    "size": 8,
+    "when": "early"
+   },
+   {
+    "name": "Maui Invitational",
+    "size": 8,
+    "when": "feast"
+   },
+   {
+    "name": "Battle 4 Atlantis",
+    "size": 8,
+    "when": "feast"
+   },
+   {
+    "name": "Bahamas Championship",
+    "size": 4,
+    "when": "early"
+   },
+   {
+    "name": "Rady Children's Invitational",
+    "size": 4,
+    "when": "feast"
+   },
+   {
+    "name": "Acrisure Series",
+    "size": 8,
+    "when": "feast"
+   },
+   {
+    "name": "Fort Myers Tip-Off",
+    "size": 8,
+    "when": "feast"
+   },
+   {
+    "name": "ESPN Events Invitational",
+    "size": 8,
+    "when": "feast"
+   },
+   {
+    "name": "Charleston Classic",
+    "size": 8,
+    "when": "early"
+   },
+   {
+    "name": "Texas Legends Classic",
+    "size": 8,
+    "when": "xmas"
+   },
+   {
+    "name": "Greenbrier Tip-Off",
+    "size": 8,
+    "when": "early"
+   },
+   {
+    "name": "Paradise Jam",
+    "size": 8,
+    "when": "early"
+   },
+   {
+    "name": "Cancún Challenge",
+    "size": 8,
+    "when": "feast"
+   },
+   {
+    "name": "Jacksonville Classic",
+    "size": 8,
+    "when": "feast"
+   },
+   {
+    "name": "Sunshine Slam",
+    "size": 4,
+    "when": "feast"
+   },
+   {
+    "name": "Resorts World Classic",
+    "size": 4,
+    "when": "feast"
+   },
+   {
+    "name": "Capistrano Invitational",
+    "size": 4,
+    "when": "xmas"
+   },
+   {
+    "name": "Sun Bowl Invitational",
+    "size": 4,
+    "when": "xmas"
+   },
+   {
+    "name": "Live Oak Holiday Classic",
+    "size": 4,
+    "when": "feast"
+   },
+   {
+    "name": "Snake River Invitational",
+    "size": 4,
+    "when": "feast"
+   },
+   {
+    "name": "Big 5 Classic",
+    "size": 4,
+    "when": "early"
+   },
+   {
+    "name": "Cathedral Classic",
+    "size": 4,
+    "when": "feast"
+   },
+   {
+    "name": "Capital Thanksgiving Classic",
+    "size": 4,
+    "when": "feast"
+   },
+   {
+    "name": "Lafayette Classic",
+    "size": 4,
+    "when": "feast"
+   },
+   {
+    "name": "Queen City Classic",
+    "size": 4,
+    "when": "early"
+   },
+   {
+    "name": "410 Invitational",
+    "size": 4,
+    "when": "early"
+   },
+   {
+    "name": "Showdown in St. Pete",
+    "size": 4,
+    "when": "early"
+   },
+   {
+    "name": "Rainbow Classic",
+    "size": 4,
+    "when": "early"
+   },
+   {
+    "name": "Military Classic",
+    "size": 4,
+    "when": "feast"
+   },
+   {
+    "name": "Brawl on Bourbon Street",
+    "size": 4,
+    "when": "feast"
+   },
+   {
+    "name": "Gratitude Thanksgiving Classic",
+    "size": 4,
+    "when": "feast"
+   }
+  ]
  },
  "networks": [
   {
