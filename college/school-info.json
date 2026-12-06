@@ -463,7 +463,16 @@
    "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/purdue.png",
    "state": "IN",
    "stadiumCapacity": 14848,
-   "conf": "B1G"
+   "conf": "B1G",
+   "arena": {
+    "building": "college3",
+    "bin": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/arenas/bowl-school-WLA.bin",
+    "light": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/arenas/bowl-school-WLA-light.webp",
+    "seat": "#2a2b2e",
+    "seatDark": "#141517",
+    "bench": "#c99a2e",
+    "trim": "#cfb991"
+   }
   },
   "NBR": {
    "region": "Rutgers",

@@ -23,14 +23,14 @@ for r in rows:
     }
 # Each school's own building (the game's SchoolArena): one of the game's
 # college buildings by key, and its branded copy's bake (arenas/), its seat
-# colors.
+# colors (and its benches', where it has them).
 for a in csv.DictReader(open('college/arenas.csv')):
     assert a['key'] in keys, a
     e = {'building': a['building']}
     if a['files'] == 'yes':
         e['bin'] = BASE + 'arenas/bowl-school-' + a['key'] + '.bin'
         e['light'] = BASE + 'arenas/bowl-school-' + a['key'] + '-light.webp'
-    for k, col in (('seat', 'seat'), ('seatDark', 'seat_dark'), ('trim', 'trim')):
+    for k, col in (('seat', 'seat'), ('seatDark', 'seat_dark'), ('bench', 'bench'), ('trim', 'trim')):
         if a[col]: e[k] = a[col]
     out['schools'][a['key']]['arena'] = e
 for v in rivs:
