@@ -2040,7 +2040,13 @@
    "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/illinois-state.png",
    "state": "IL",
    "stadiumCapacity": 10200,
-   "conf": "MVC"
+   "conf": "MVC",
+   "arena": {
+    "building": "redbird",
+    "bin": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/arenas/bowl-school-NML.bin",
+    "light": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/arenas/bowl-school-NML-light.webp",
+    "seat": "#8e1a22"
+   }
   },
   "TRH": {
    "region": "Indiana State",
