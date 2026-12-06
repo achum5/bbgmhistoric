@@ -125,6 +125,12 @@ json.dump(out, open('college/school-info.json', 'w'), indent=1, ensure_ascii=Fal
 # teams and the schools (Global Settings > Team Info).
 info = json.load(open('team-info.json'))
 info.pop('college', None)
+# The pro and college leagues' own logos (copies in leagues/), shown in place
+# of the words on the game's Pro/College switch and on its history pages.
+info['leagueLogos'] = {
+    'pro': 'https://raw.githubusercontent.com/achum5/bbgmhistoric/main/leagues/nba.png',
+    'college': 'https://raw.githubusercontent.com/achum5/bbgmhistoric/main/leagues/ncaa.png',
+}
 info['college'] = out
 with open('team-info.json', 'w') as fh:
     json.dump(info, fh, separators=(',', ':'), ensure_ascii=False)
