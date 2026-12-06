@@ -1,0 +1,12 @@
+# College School Info
+
+Real names, colors, logos, 2026-27 conferences, arena seats and rivalries for the college level's 365 schools.
+
+Load `school-info.json` in Global Settings > Real Data > School Info, then press Apply School Info in a league's League Settings:
+
+https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/school-info.json
+
+- `schools.csv`: one row per school. `key` is the game's built-in school it replaces (never change it); the rest is what the game shows. Arena name, city and NCAA history are kept here for reference.
+- `conferences.csv`, `rivalries.csv`: the same for conferences and rivalries (`when`: nov, dec or holiday for schools in different conferences).
+- `logos/<school>.png` (and `logos/small/`), `conferences/<conf>.png`: replace any picture with your own under the same name.
+- After editing a CSV, rebuild the file: `python3 college/tools/build.py`. Logos missing from the repo are downloaded by the College logos workflow (pictures already here are never replaced).

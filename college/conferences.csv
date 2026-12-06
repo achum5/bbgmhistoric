@@ -1,0 +1,33 @@
+key,name,abbrev,tier,espn_id
+ACC,Atlantic Coast,ACC,,2
+B1G,Big Ten,Big Ten,,7
+B12,Big 12,Big 12,,8
+SEC,Southeastern,SEC,,23
+BE,Big East,Big East,,4
+AAC,American,American,,62
+A10,Atlantic 10,A-10,,3
+MWC,Mountain West,MW,,44
+WCC,West Coast,WCC,,29
+MVC,Missouri Valley,MVC,,18
+CUSA,Conference USA,CUSA,,11
+SBC,Sun Belt,Sun Belt,,27
+MAC,Mid-American,MAC,,14
+BW,Big West,Big West,,9
+WAC,United Athletic,UAC,,30
+BSKY,Big Sky,Big Sky,,5
+SUM,Summit League,Summit,,49
+HOR,Horizon League,Horizon,,45
+ASUN,ASUN,ASUN,,46
+SLC,Southland,Southland,,25
+SWAC,Southwestern Athletic,SWAC,,26
+MEAC,Mid-Eastern Athletic,MEAC,,16
+CAA,Coastal Athletic,CAA,,10
+PAT,Patriot League,Patriot,,22
+IVY,Ivy League,Ivy,,12
+MAAC,Metro Atlantic,MAAC,,13
+NEC,Northeast,NEC,,19
+OVC,Ohio Valley,OVC,,20
+SOCON,Southern,SoCon,,24
+BSO,Big South,Big South,,6
+AE,America East,America East,,1
+PAC12,Pac-12,Pac-12,2,21

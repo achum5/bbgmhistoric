@@ -1,0 +1,35 @@
+import csv, json, re, unicodedata, sys
+rows = list(csv.DictReader(open('college/schools.csv')))
+confs = list(csv.DictReader(open('college/conferences.csv')))
+rivs = list(csv.DictReader(open('college/rivalries.csv')))
+BASE = 'https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/'
+def slug(s):
+    s=unicodedata.normalize('NFKD',s).encode('ascii','ignore').decode().lower().replace('&','and')
+    return re.sub(r'[^a-z0-9]+','-',s).strip('-')
+out = {'schools': {}, 'conferences': {}, 'rivalries': [], 'tourneyNames': {'national': 'NCAA Tournament', 'second': 'NIT'}}
+for c in confs:
+    e = {'name': c['name'], 'abbrev': c['abbrev'], 'imgURL': BASE + 'conferences/' + slug(c['abbrev']) + '.png'}
+    if c['tier']: e['tier'] = int(c['tier'])
+    out['conferences'][c['key']] = e
+keys = {r['key'] for r in rows}
+for r in rows:
+    f = slug(r['school'])
+    out['schools'][r['key']] = {
+        'region': r['school'], 'name': r['nickname'], 'abbrev': r['abbrev'],
+        'colors': [r['color1'], r['color2'], r['color3']],
+        'imgURL': BASE + 'logos/' + f + '.png', 'imgURLSmall': BASE + 'logos/small/' + f + '.png',
+        'state': r['state'], 'stadiumCapacity': int(r['capacity']), 'conf': r['conf'],
+    }
+for v in rivs:
+    assert v['a'] in keys and v['b'] in keys, v
+    e = {'schools': [v['a'], v['b']]}
+    if v['name']: e['name'] = v['name']
+    if v['when']: e['when'] = v['when']
+    if v['neutral'] == 'yes': e['neutral'] = True
+    out['rivalries'].append(e)
+json.dump(out, open('college/school-info.json', 'w'), indent=1, ensure_ascii=False)
+# logo sources for the download job
+src = [{'path': 'college/logos/' + slug(r['school']) + '.png', 'url': f"https://a.espncdn.com/i/teamlogos/ncaa/500/{r['espn_id']}.png"} for r in rows]
+src += [{'path': 'college/conferences/' + slug(c['abbrev']) + '.png', 'url': f"https://a.espncdn.com/i/teamlogos/ncaa_conf/500/{c['espn_id']}.png"} for c in confs]
+json.dump(src, open('college/logo-sources.json', 'w'), indent=1)
+print(len(out['schools']), len(out['conferences']), len(out['rivalries']), len(src))

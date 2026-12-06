@@ -2270,3 +2270,9 @@ Floors from 2021-22 (NBA LockerVision, main floor CT_1):
 | 2023-24 | 2023/Courts/Washington Wizards/WAS_CT_1.jpg |
 | 2024-25 | 2024/Courts/Washington Wizards/WAS_CT_1.jpg (also 2025-26) |
 | 2026-27 | 2026/Courts/Washington Wizards/WAS_CT_1.jpg |
+
+## College School Info (`college/`)
+
+- Schools, nicknames, 2026-27 conferences, arenas, NCAA history: Wikipedia, "List of NCAA Division I men's basketball programs" and "List of NCAA Division I basketball arenas" (CC BY-SA 4.0), December 2026.
+- ESPN team ids and abbreviations: ncaahoopR (lbenz730/ncaahoopR, `data/ids.rda`).
+- Logos: ESPN's team and conference logos (a.espncdn.com), copied for personal use.

@@ -1,0 +1,55 @@
+name: College logos
+# Downloads every logo listed in college/logo-sources.json that isn't in the
+# repo yet (a picture already there is never replaced, so your own stay),
+# makes its small copy, and commits them.
+on:
+  push:
+    branches: [main]
+    paths: [college/logo-sources.json, .github/workflows/college-logos.yml]
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  logos:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          filter: blob:none
+          sparse-checkout: |
+            college
+            .github
+      - run: pip install pillow
+      - name: Download
+        shell: python
+        run: |
+          import json, os, urllib.request
+          from PIL import Image
+          missing = []
+          for e in json.load(open("college/logo-sources.json")):
+              path = e["path"]
+              if not os.path.exists(path):
+                  os.makedirs(os.path.dirname(path), exist_ok=True)
+                  try:
+                      req = urllib.request.Request(e["url"], headers={"User-Agent": "Mozilla/5.0"})
+                      data = urllib.request.urlopen(req, timeout=30).read()
+                      open(path, "wb").write(data)
+                  except Exception as err:
+                      missing.append(f"{path} {e['url']} {err}")
+                      continue
+              if "/logos/" in path:
+                  small = path.replace("/logos/", "/logos/small/")
+                  if not os.path.exists(small):
+                      os.makedirs(os.path.dirname(small), exist_ok=True)
+                      img = Image.open(path).convert("RGBA")
+                      img.thumbnail((100, 100), Image.LANCZOS)
+                      img.save(small, optimize=True)
+          open("college/logo-missing.txt", "w").write("\n".join(missing) + ("\n" if missing else ""))
+          print(len(missing), "missing")
+      - name: Commit
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898283+github-actions[bot]@users.noreply.github.com"
+          git add college
+          git diff --cached --quiet || git commit -m "College logos downloaded"
+          git push

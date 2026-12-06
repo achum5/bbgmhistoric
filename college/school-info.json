@@ -1,0 +1,6269 @@
+{
+ "schools": {
+  "CHE": {
+   "region": "Boston College",
+   "name": "Eagles",
+   "abbrev": "BC",
+   "colors": [
+    "#8a100b",
+    "#b29d6c",
+    "#ffffff"
+   ],
+   "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/boston-college.png",
+   "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/boston-college.png",
+   "state": "MA",
+   "stadiumCapacity": 8606,
+   "conf": "ACC"
+  },
+  "BRK": {
+   "region": "California",
+   "name": "Golden Bears",
+   "abbrev": "CAL",
+   "colors": [
+    "#003262",
+    "#fdb515",
+    "#ffffff"
+   ],
+   "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/california.png",
+   "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/california.png",
+   "state": "CA",
+   "stadiumCapacity": 11858,
+   "conf": "ACC"
+  },
+  "CLM": {
+   "region": "Clemson",
+   "name": "Tigers",
+   "abbrev": "CLEM",
+   "colors": [
+    "#f56600",
+    "#522d80",
+    "#ffffff"
+   ],
+   "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/clemson.png",
+   "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/clemson.png",
+   "state": "SC",
+   "stadiumCapacity": 9000,
+   "conf": "ACC"
+  },
+  "DUR": {
+   "region": "Duke",
+   "name": "Blue Devils",
+   "abbrev": "DUKE",
+   "colors": [
+    "#003087",
+    "#ffffff",
+    "#000000"
+   ],
+   "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/duke.png",
+   "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/duke.png",
+   "state": "NC",
+   "stadiumCapacity": 9314,
+   "conf": "ACC"
+  },
+  "TAL": {
+   "region": "Florida State",
+   "name": "Seminoles",
+   "abbrev": "FSU",
+   "colors": [
+    "#782f40",
+    "#ceb888",
+    "#ffffff"
+   ],
+   "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/florida-state.png",
+   "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/florida-state.png",
+   "state": "FL",
+   "stadiumCapacity": 12100,
+   "conf": "ACC"
+  },
+  "ATL": {
+   "region": "Georgia Tech",
+   "name": "Yellow Jackets",
+   "abbrev": "GT",
+   "colors": [
+    "#003057",
+    "#b3a369",
+    "#ffffff"
+   ],
+   "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/georgia-tech.png",
+   "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/georgia-tech.png",
+   "state": "GA",
+   "stadiumCapacity": 8600,
+   "conf": "ACC"
+  },
+  "LOU": {
+   "region": "Louisville",
+   "name": "Cardinals",
+   "abbrev": "LOU",
+   "colors": [
+    "#ad0000",
+    "#000000",
+    "#ffffff"
+   ],
+   "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/louisville.png",
+   "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/louisville.png",
+   "state": "KY",
+   "stadiumCapacity": 22090,
+   "conf": "ACC"
+  },
+  "CGB": {
+   "region": "Miami",
+   "name": "Hurricanes",
+   "abbrev": "MIA",
+   "colors": [
+    "#005030",
+    "#f47321",
+    "#ffffff"
+   ],
+   "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/miami.png",
+   "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/miami.png",
+   "state": "FL",
+   "stadiumCapacity": 7972,
+   "conf": "ACC"
+  },
+  "RAL": {
+   "region": "NC State",
+   "name": "Wolfpack",
+   "abbrev": "NCST",
+   "colors": [
+    "#cc0000",
+    "#000000",
+    "#ffffff"
+   ],
+   "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/nc-state.png",
+   "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/nc-state.png",
+   "state": "NC",
+   "stadiumCapacity": 19500,
+   "conf": "ACC"
+  },
+  "CHH": {
+   "region": "North Carolina",
+   "name": "Tar Heels",
+   "abbrev": "UNC",
+   "colors": [
+    "#7bafd4",
+    "#13294b",
+    "#ffffff"
+   ],
+   "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/north-carolina.png",
+   "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/north-carolina.png",
+   "state": "NC",
+   "stadiumCapacity": 21750,
+   "conf": "ACC"
+  },
+  "SBN": {
+   "region": "Notre Dame",
+   "name": "Fighting Irish",
+   "abbrev": "ND",
+   "colors": [
+    "#0c2340",
+    "#c99700",
+    "#00843d"
+   ],
+   "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/notre-dame.png",
+   "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/notre-dame.png",
+   "state": "IN",
+   "stadiumCapacity": 9149,
+   "conf": "ACC"
+  },
+  "PIT": {
+   "region": "Pittsburgh",
+   "name": "Panthers",
+   "abbrev": "PITT",
+   "colors": [
+    "#003594",
+    "#ffb81c",
+    "#ffffff"
+   ],
+   "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/pittsburgh.png",
+   "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/pittsburgh.png",
+   "state": "PA",
+   "stadiumCapacity": 12508,
+   "conf": "ACC"
+  },
+  "DAL": {
+   "region": "SMU",
+   "name": "Mustangs",
+   "abbrev": "SMU",
+   "colors": [
+    "#0033a0",
+    "#c8102e",
+    "#ffffff"
+   ],
+   "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/smu.png",
+   "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/smu.png",
+   "state": "TX",
+   "stadiumCapacity": 7000,
+   "conf": "ACC"
+  },
+  "PAL": {
+   "region": "Stanford",
+   "name": "Cardinal",
+   "abbrev": "STAN",
+   "colors": [
+    "#8c1515",
+    "#ffffff",
+    "#2e2d29"
+   ],
+   "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/stanford.png",
+   "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/stanford.png",
+   "state": "CA",
+   "stadiumCapacity": 7233,
+   "conf": "ACC"
+  },
+  "SYR": {
+   "region": "Syracuse",
+   "name": "Orange",
+   "abbrev": "SYR",
+   "colors": [
+    "#f76900",
+    "#000e54",
+    "#ffffff"
+   ],
+   "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/syracuse.png",
+   "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/syracuse.png",
+   "state": "NY",
+   "stadiumCapacity": 35446,
+   "conf": "ACC"
+  },
+  "CVL": {
+   "region": "Virginia",
+   "name": "Cavaliers",
+   "abbrev": "UVA",
+   "colors": [
+    "#232d4b",
+    "#f84c1e",
+    "#ffffff"
+   ],
+   "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/virginia.png",
+   "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/virginia.png",
+   "state": "VA",
+   "stadiumCapacity": 14593,
+   "conf": "ACC"
+  },
+  "BLA": {
+   "region": "Virginia Tech",
+   "name": "Hokies",
+   "abbrev": "VT",
+   "colors": [
+    "#630031",
+    "#cf4420",
+    "#ffffff"
+   ],
+   "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/virginia-tech.png",
+   "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/virginia-tech.png",
+   "state": "VA",
+   "stadiumCapacity": 10052,
+   "conf": "ACC"
+  },
+  "WIN": {
+   "region": "Wake Forest",
+   "name": "Demon Deacons",
+   "abbrev": "WAKE",
+   "colors": [
+    "#000000",
+    "#9e7e38",
+    "#ffffff"
+   ],
+   "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/wake-forest.png",
+   "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/wake-forest.png",
+   "state": "NC",
+   "stadiumCapacity": 14407,
+   "conf": "ACC"
+  },
+  "CHA": {
+   "region": "Illinois",
+   "name": "Fighting Illini",
+   "abbrev": "ILL",
+   "colors": [
+    "#13294b",
+    "#e84a27",
+    "#ffffff"
+   ],
+   "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/illinois.png",
+   "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/illinois.png",
+   "state": "IL",
+   "stadiumCapacity": 15544,
+   "conf": "B1G"
+  },
+  "BLO": {
+   "region": "Indiana",
+   "name": "Hoosiers",
+   "abbrev": "IU",
+   "colors": [
+    "#990000",
+    "#ffffff",
+    "#000000"
+   ],
+   "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/indiana.png",
+   "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/indiana.png",
+   "state": "IN",
+   "stadiumCapacity": 17472,
+   "conf": "B1G"
+  },
+  "IAC": {
+   "region": "Iowa",
+   "name": "Hawkeyes",
+   "abbrev": "IOWA",
+   "colors": [
+    "#ffcd00",
+    "#000000",
+    "#ffffff"
+   ],
+   "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/iowa.png",
+   "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/iowa.png",
+   "state": "IA",
+   "stadiumCapacity": 15500,
+   "conf": "B1G"
+  },
+  "CPK": {
+   "region": "Maryland",
+   "name": "Terrapins",
+   "abbrev": "MD",
+   "colors": [
+    "#e03a3e",
+    "#ffd520",
+    "#000000"
+   ],
+   "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/maryland.png",
+   "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/maryland.png",
+   "state": "MD",
+   "stadiumCapacity": 17300,
+   "conf": "B1G"
+  },
+  "ANN": {
+   "region": "Michigan",
+   "name": "Wolverines",
+   "abbrev": "MICH",
+   "colors": [
+    "#00274c",
+    "#ffcb05",
+    "#ffffff"
+   ],
+   "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/michigan.png",
+   "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/michigan.png",
+   "state": "MI",
+   "stadiumCapacity": 12707,
+   "conf": "B1G"
+  },
+  "ELA": {
+   "region": "Michigan State",
+   "name": "Spartans",
+   "abbrev": "MST",
+   "colors": [
+    "#18453b",
+    "#ffffff",
+    "#000000"
+   ],
+   "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/michigan-state.png",
+   "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/michigan-state.png",
+   "state": "MI",
+   "stadiumCapacity": 14797,
+   "conf": "B1G"
+  },
+  "MIN": {
+   "region": "Minnesota",
+   "name": "Golden Gophers",
+   "abbrev": "MINN",
+   "colors": [
+    "#7a0019",
+    "#ffcc33",
+    "#ffffff"
+   ],
+   "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/minnesota.png",
+   "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/minnesota.png",
+   "state": "MN",
+   "stadiumCapacity": 14625,
+   "conf": "B1G"
+  },
+  "LIN": {
+   "region": "Nebraska",
+   "name": "Cornhuskers",
+   "abbrev": "NEB",
+   "colors": [
+    "#e41c38",
+    "#ffffff",
+    "#000000"
+   ],
+   "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/nebraska.png",
+   "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/nebraska.png",
+   "state": "NE",
+   "stadiumCapacity": 15147,
+   "conf": "B1G"
+  },
+  "EVA": {
+   "region": "Northwestern",
+   "name": "Wildcats",
+   "abbrev": "NU",
+   "colors": [
+    "#4e2a84",
+    "#ffffff",
+    "#000000"
+   ],
+   "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/northwestern.png",
+   "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/northwestern.png",
+   "state": "IL",
+   "stadiumCapacity": 7039,
+   "conf": "B1G"
+  },
+  "COL": {
+   "region": "Ohio State",
+   "name": "Buckeyes",
+   "abbrev": "OSU",
+   "colors": [
+    "#bb0000",
+    "#666666",
+    "#ffffff"
+   ],
+   "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/ohio-state.png",
+   "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/ohio-state.png",
+   "state": "OH",
+   "stadiumCapacity": 18809,
+   "conf": "B1G"
+  },
+  "EUG": {
+   "region": "Oregon",
+   "name": "Ducks",
+   "abbrev": "ORE",
+   "colors": [
+    "#154733",
+    "#fee123",
+    "#ffffff"
+   ],
+   "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/oregon.png",
+   "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/oregon.png",
+   "state": "OR",
+   "stadiumCapacity": 12369,
+   "conf": "B1G"
+  },
+  "STC": {
+   "region": "Penn State",
+   "name": "Nittany Lions",
+   "abbrev": "PSU",
+   "colors": [
+    "#041e42",
+    "#ffffff",
+    "#000000"
+   ],
+   "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/penn-state.png",
+   "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/penn-state.png",
+   "state": "PA",
+   "stadiumCapacity": 15261,
+   "conf": "B1G"
+  },
+  "WLA": {
+   "region": "Purdue",
+   "name": "Boilermakers",
+   "abbrev": "PUR",
+   "colors": [
+    "#000000",
+    "#cfb991",
+    "#ffffff"
+   ],
+   "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/purdue.png",
+   "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/purdue.png",
+   "state": "IN",
+   "stadiumCapacity": 14848,
+   "conf": "B1G"
+  },
+  "NBR": {
+   "region": "Rutgers",
+   "name": "Scarlet Knights",
+   "abbrev": "RUTG",
+   "colors": [
+    "#cc0033",
+    "#000000",
+    "#ffffff"
+   ],
+   "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/rutgers.png",
+   "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/rutgers.png",
+   "state": "NJ",
+   "stadiumCapacity": 8000,
+   "conf": "B1G"
+  },
+  "WWD": {
+   "region": "UCLA",
+   "name": "Bruins",
+   "abbrev": "UCLA",
+   "colors": [
+    "#2d68c4",
+    "#f2a900",
+    "#ffffff"
+   ],
+   "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/ucla.png",
+   "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/ucla.png",
+   "state": "CA",
+   "stadiumCapacity": 13800,
+   "conf": "B1G"
+  },
+  "LA": {
+   "region": "USC",
+   "name": "Trojans",
+   "abbrev": "USC",
+   "colors": [
+    "#990000",
+    "#ffc72c",
+    "#ffffff"
+   ],
+   "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/usc.png",
+   "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/usc.png",
+   "state": "CA",
+   "stadiumCapacity": 10258,
+   "conf": "B1G"
+  },
+  "SEA": {
+   "region": "Washington",
+   "name": "Huskies",
+   "abbrev": "WASH",
+   "colors": [
+    "#4b2e83",
+    "#b7a57a",
+    "#ffffff"
+   ],
+   "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/washington.png",
+   "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/washington.png",
+   "state": "WA",
+   "stadiumCapacity": 10000,
+   "conf": "B1G"
+  },
+  "MAD": {
+   "region": "Wisconsin",
+   "name": "Badgers",
+   "abbrev": "WISC",
+   "colors": [
+    "#c5050c",
+    "#ffffff",
+    "#000000"
+   ],
+   "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/wisconsin.png",
+   "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/wisconsin.png",
+   "state": "WI",
+   "stadiumCapacity": 17249,
+   "conf": "B1G"
+  },
+  "TUC": {
+   "region": "Arizona",
+   "name": "Wildcats",
+   "abbrev": "ARIZ",
+   "colors": [
+    "#003366",
+    "#cc0033",
+    "#ffffff"
+   ],
+   "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/arizona.png",
+   "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/arizona.png",
+   "state": "AZ",
+   "stadiumCapacity": 14688,
+   "conf": "B12"
+  },
+  "TEM": {
+   "region": "Arizona State",
+   "name": "Sun Devils",
+   "abbrev": "ASU",
+   "colors": [
+    "#8c1d40",
+    "#ffc627",
+    "#ffffff"
+   ],
+   "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/arizona-state.png",
+   "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/arizona-state.png",
+   "state": "AZ",
+   "stadiumCapacity": 14198,
+   "conf": "B12"
+  },
+  "WAC": {
+   "region": "Baylor",
+   "name": "Bears",
+   "abbrev": "BAY",
+   "colors": [
+    "#154734",
+    "#ffb81c",
+    "#ffffff"
+   ],
+   "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/baylor.png",
+   "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/baylor.png",
+   "state": "TX",
+   "stadiumCapacity": 7500,
+   "conf": "B12"
+  },
+  "PRO": {
+   "region": "BYU",
+   "name": "Cougars",
+   "abbrev": "BYU",
+   "colors": [
+    "#002e5d",
+    "#ffffff",
+    "#0062b8"
+   ],
+   "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/byu.png",
+   "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/byu.png",
+   "state": "UT",
+   "stadiumCapacity": 19000,
+   "conf": "B12"
+  },
+  "CIN": {
+   "region": "Cincinnati",
+   "name": "Bearcats",
+   "abbrev": "CIN",
+   "colors": [
+    "#e00122",
+    "#000000",
+    "#ffffff"
+   ],
+   "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/cincinnati.png",
+   "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/cincinnati.png",
+   "state": "OH",
+   "stadiumCapacity": 12012,
+   "conf": "B12"
+  },
+  "BOU": {
+   "region": "Colorado",
+   "name": "Buffaloes",
+   "abbrev": "COLO",
+   "colors": [
+    "#000000",
+    "#cfb87c",
+    "#ffffff"
+   ],
+   "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/colorado.png",
+   "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/colorado.png",
+   "state": "CO",
+   "stadiumCapacity": 11064,
+   "conf": "B12"
+  },
+  "HOU": {
+   "region": "Houston",
+   "name": "Cougars",
+   "abbrev": "HOU",
+   "colors": [
+    "#c8102e",
+    "#ffffff",
+    "#000000"
+   ],
+   "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/houston.png",
+   "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/houston.png",
+   "state": "TX",
+   "stadiumCapacity": 7100,
+   "conf": "B12"
+  },
+  "AME": {
+   "region": "Iowa State",
+   "name": "Cyclones",
+   "abbrev": "IOWS",
+   "colors": [
+    "#c8102e",
+    "#f1be48",
+    "#ffffff"
+   ],
+   "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/iowa-state.png",
+   "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/iowa-state.png",
+   "state": "IA",
+   "stadiumCapacity": 14267,
+   "conf": "B12"
+  },
+  "LAW": {
+   "region": "Kansas",
+   "name": "Jayhawks",
+   "abbrev": "KU",
+   "colors": [
+    "#0051ba",
+    "#e8000d",
+    "#ffffff"
+   ],
+   "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/kansas.png",
+   "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/kansas.png",
+   "state": "KS",
+   "stadiumCapacity": 15300,
+   "conf": "B12"
+  },
+  "MAN": {
+   "region": "Kansas State",
+   "name": "Wildcats",
+   "abbrev": "KSU",
+   "colors": [
+    "#512888",
+    "#ffffff",
+    "#000000"
+   ],
+   "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/kansas-state.png",
+   "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/kansas-state.png",
+   "state": "KS",
+   "stadiumCapacity": 11000,
+   "conf": "B12"
+  },
+  "STW": {
+   "region": "Oklahoma State",
+   "name": "Cowboys",
+   "abbrev": "OKST",
+   "colors": [
+    "#ff7300",
+    "#000000",
+    "#ffffff"
+   ],
+   "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/oklahoma-state.png",
+   "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/oklahoma-state.png",
+   "state": "OK",
+   "stadiumCapacity": 13611,
+   "conf": "B12"
+  },
+  "FTW": {
+   "region": "TCU",
+   "name": "Horned Frogs",
+   "abbrev": "TCU",
+   "colors": [
+    "#4d1979",
+    "#a3a9ac",
+    "#ffffff"
+   ],
+   "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/tcu.png",
+   "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/tcu.png",
+   "state": "TX",
+   "stadiumCapacity": 8500,
+   "conf": "B12"
+  },
+  "LUB": {
+   "region": "Texas Tech",
+   "name": "Red Raiders",
+   "abbrev": "TTU",
+   "colors": [
+    "#cc0000",
+    "#000000",
+    "#ffffff"
+   ],
+   "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/texas-tech.png",
+   "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/texas-tech.png",
+   "state": "TX",
+   "stadiumCapacity": 15300,
+   "conf": "B12"
+  },
+  "ORL": {
+   "region": "UCF",
+   "name": "Knights",
+   "abbrev": "UCF",
+   "colors": [
+    "#000000",
+    "#ffc904",
+    "#ffffff"
+   ],
+   "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/ucf.png",
+   "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/ucf.png",
+   "state": "FL",
+   "stadiumCapacity": 9432,
+   "conf": "B12"
+  },
+  "SLC": {
+   "region": "Utah",
+   "name": "Utes",
+   "abbrev": "UTAH",
+   "colors": [
+    "#cc0000",
+    "#ffffff",
+    "#000000"
+   ],
+   "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/utah.png",
+   "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/utah.png",
+   "state": "UT",
+   "stadiumCapacity": 15000,
+   "conf": "B12"
+  },
+  "MOR": {
+   "region": "West Virginia",
+   "name": "Mountaineers",
+   "abbrev": "WVU",
+   "colors": [
+    "#002855",
+    "#eaaa00",
+    "#ffffff"
+   ],
+   "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/west-virginia.png",
+   "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/west-virginia.png",
+   "state": "WV",
+   "stadiumCapacity": 14000,
+   "conf": "B12"
+  },
+  "TUS": {
+   "region": "Alabama",
+   "name": "Crimson Tide",
+   "abbrev": "ALA",
+   "colors": [
+    "#9e1b32",
+    "#828a8f",
+    "#ffffff"
+   ],
+   "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/alabama.png",
+   "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/alabama.png",
+   "state": "AL",
+   "stadiumCapacity": 15383,
+   "conf": "SEC"
+  },
+  "FAY": {
+   "region": "Arkansas",
+   "name": "Razorbacks",
+   "abbrev": "ARK",
+   "colors": [
+    "#9d2235",
+    "#ffffff",
+    "#000000"
+   ],
+   "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/arkansas.png",
+   "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/arkansas.png",
+   "state": "AR",
+   "stadiumCapacity": 19368,
+   "conf": "SEC"
+  },
+  "AUB": {
+   "region": "Auburn",
+   "name": "Tigers",
+   "abbrev": "AUB",
+   "colors": [
+    "#0c2340",
+    "#e87722",
+    "#ffffff"
+   ],
+   "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/auburn.png",
+   "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/auburn.png",
+   "state": "AL",
+   "stadiumCapacity": 9121,
+   "conf": "SEC"
+  },
+  "GNV": {
+   "region": "Florida",
+   "name": "Gators",
+   "abbrev": "FLA",
+   "colors": [
+    "#0021a5",
+    "#fa4616",
+    "#ffffff"
+   ],
+   "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/florida.png",
+   "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/florida.png",
+   "state": "FL",
+   "stadiumCapacity": 10500,
+   "conf": "SEC"
+  },
+  "ATH": {
+   "region": "Georgia",
+   "name": "Bulldogs",
+   "abbrev": "UGA",
+   "colors": [
+    "#ba0c2f",
+    "#000000",
+    "#ffffff"
+   ],
+   "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/georgia.png",
+   "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/georgia.png",
+   "state": "GA",
+   "stadiumCapacity": 10523,
+   "conf": "SEC"
+  },
+  "LEX": {
+   "region": "Kentucky",
+   "name": "Wildcats",
+   "abbrev": "UK",
+   "colors": [
+    "#0033a0",
+    "#ffffff",
+    "#000000"
+   ],
+   "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/kentucky.png",
+   "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/kentucky.png",
+   "state": "KY",
+   "stadiumCapacity": 20545,
+   "conf": "SEC"
+  },
+  "BTR": {
+   "region": "LSU",
+   "name": "Tigers",
+   "abbrev": "LSU",
+   "colors": [
+    "#461d7c",
+    "#fdd023",
+    "#ffffff"
+   ],
+   "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/lsu.png",
+   "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/lsu.png",
+   "state": "LA",
+   "stadiumCapacity": 13215,
+   "conf": "SEC"
+  },
+  "STK": {
+   "region": "Mississippi State",
+   "name": "Bulldogs",
+   "abbrev": "MSST",
+   "colors": [
+    "#660000",
+    "#ffffff",
+    "#000000"
+   ],
+   "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/mississippi-state.png",
+   "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/mississippi-state.png",
+   "state": "MS",
+   "stadiumCapacity": 10575,
+   "conf": "SEC"
+  },
+  "CMO": {
+   "region": "Missouri",
+   "name": "Tigers",
+   "abbrev": "MIZ",
+   "colors": [
+    "#000000",
+    "#f1b82d",
+    "#ffffff"
+   ],
+   "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/missouri.png",
+   "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/missouri.png",
+   "state": "MO",
+   "stadiumCapacity": 15061,
+   "conf": "SEC"
+  },
+  "NOR": {
+   "region": "Oklahoma",
+   "name": "Sooners",
+   "abbrev": "OU",
+   "colors": [
+    "#841617",
+    "#fdf9d8",
+    "#000000"
+   ],
+   "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/oklahoma.png",
+   "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/oklahoma.png",
+   "state": "OK",
+   "stadiumCapacity": 11528,
+   "conf": "SEC"
+  },
+  "OXF": {
+   "region": "Ole Miss",
+   "name": "Rebels",
+   "abbrev": "MISS",
+   "colors": [
+    "#ce1126",
+    "#14213d",
+    "#ffffff"
+   ],
+   "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/ole-miss.png",
+   "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/ole-miss.png",
+   "state": "MS",
+   "stadiumCapacity": 9500,
+   "conf": "SEC"
+  },
+  "MDL": {
+   "region": "South Carolina",
+   "name": "Gamecocks",
+   "abbrev": "SC",
+   "colors": [
+    "#73000a",
+    "#000000",
+    "#ffffff"
+   ],
+   "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/south-carolina.png",
+   "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/south-carolina.png",
+   "state": "SC",
+   "stadiumCapacity": 18000,
+   "conf": "SEC"
+  },
+  "KNX": {
+   "region": "Tennessee",
+   "name": "Volunteers",
+   "abbrev": "TENN",
+   "colors": [
+    "#ff8200",
+    "#ffffff",
+    "#58595b"
+   ],
+   "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/tennessee.png",
+   "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/tennessee.png",
+   "state": "TN",
+   "stadiumCapacity": 21678,
+   "conf": "SEC"
+  },
+  "AUS": {
+   "region": "Texas",
+   "name": "Longhorns",
+   "abbrev": "TEX",
+   "colors": [
+    "#bf5700",
+    "#ffffff",
+    "#333f48"
+   ],
+   "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/texas.png",
+   "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/texas.png",
+   "state": "TX",
+   "stadiumCapacity": 10763,
+   "conf": "SEC"
+  },
+  "CST": {
+   "region": "Texas A&M",
+   "name": "Aggies",
+   "abbrev": "TA&M",
+   "colors": [
+    "#500000",
+    "#ffffff",
+    "#000000"
+   ],
+   "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/texas-aandm.png",
+   "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/texas-aandm.png",
+   "state": "TX",
+   "stadiumCapacity": 12989,
+   "conf": "SEC"
+  },
+  "NSH": {
+   "region": "Vanderbilt",
+   "name": "Commodores",
+   "abbrev": "VAN",
+   "colors": [
+    "#000000",
+    "#cfae70",
+    "#ffffff"
+   ],
+   "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/vanderbilt.png",
+   "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/vanderbilt.png",
+   "state": "TN",
+   "stadiumCapacity": 14316,
+   "conf": "SEC"
+  },
+  "IND": {
+   "region": "Butler",
+   "name": "Bulldogs",
+   "abbrev": "BUT",
+   "colors": [
+    "#13294b",
+    "#ffffff",
+    "#a7a8aa"
+   ],
+   "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/butler.png",
+   "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/butler.png",
+   "state": "IN",
+   "stadiumCapacity": 9100,
+   "conf": "BE"
+  },
+  "STO": {
+   "region": "UConn",
+   "name": "Huskies",
+   "abbrev": "CONN",
+   "colors": [
+    "#000e2f",
+    "#ffffff",
+    "#e4002b"
+   ],
+   "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/uconn.png",
+   "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/uconn.png",
+   "state": "CT",
+   "stadiumCapacity": 10167,
+   "conf": "BE"
+  },
+  "OMA": {
+   "region": "Creighton",
+   "name": "Bluejays",
+   "abbrev": "CREI",
+   "colors": [
+    "#005ca9",
+    "#ffffff",
+    "#000000"
+   ],
+   "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/creighton.png",
+   "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/creighton.png",
+   "state": "NE",
+   "stadiumCapacity": 18320,
+   "conf": "BE"
+  },
+  "CHI": {
+   "region": "DePaul",
+   "name": "Blue Demons",
+   "abbrev": "DEP",
+   "colors": [
+    "#005eb8",
+    "#e4002b",
+    "#ffffff"
+   ],
+   "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/depaul.png",
+   "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/depaul.png",
+   "state": "IL",
+   "stadiumCapacity": 10387,
+   "conf": "BE"
+  },
+  "WAS": {
+   "region": "Georgetown",
+   "name": "Hoyas",
+   "abbrev": "GTWN",
+   "colors": [
+    "#041e42",
+    "#8d817b",
+    "#ffffff"
+   ],
+   "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/georgetown.png",
+   "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/georgetown.png",
+   "state": "DC",
+   "stadiumCapacity": 20308,
+   "conf": "BE"
+  },
+  "MIL": {
+   "region": "Marquette",
+   "name": "Golden Eagles",
+   "abbrev": "MARQ",
+   "colors": [
+    "#003366",
+    "#ffcc00",
+    "#ffffff"
+   ],
+   "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/marquette.png",
+   "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/marquette.png",
+   "state": "WI",
+   "stadiumCapacity": 17385,
+   "conf": "BE"
+  },
+  "PRV": {
+   "region": "Providence",
+   "name": "Friars",
+   "abbrev": "PROV",
+   "colors": [
+    "#000000",
+    "#ffffff",
+    "#8a8d8f"
+   ],
+   "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/providence.png",
+   "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/providence.png",
+   "state": "RI",
+   "stadiumCapacity": 12400,
+   "conf": "BE"
+  },
+  "QNS": {
+   "region": "St. John's",
+   "name": "Red Storm",
+   "abbrev": "SJU",
+   "colors": [
+    "#ba0c2f",
+    "#ffffff",
+    "#041e42"
+   ],
+   "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/st-john-s.png",
+   "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/st-john-s.png",
+   "state": "NY",
+   "stadiumCapacity": 19812,
+   "conf": "BE"
+  },
+  "SOR": {
+   "region": "Seton Hall",
+   "name": "Pirates",
+   "abbrev": "HALL",
+   "colors": [
+    "#004488",
+    "#a2aaad",
+    "#ffffff"
+   ],
+   "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/seton-hall.png",
+   "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/seton-hall.png",
+   "state": "NJ",
+   "stadiumCapacity": 18711,
+   "conf": "BE"
+  },
+  "MLN": {
+   "region": "Villanova",
+   "name": "Wildcats",
+   "abbrev": "VILL",
+   "colors": [
+    "#00205b",
+    "#13b5ea",
+    "#ffffff"
+   ],
+   "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/villanova.png",
+   "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/villanova.png",
+   "state": "PA",
+   "stadiumCapacity": 6500,
+   "conf": "BE"
+  },
+  "QCY": {
+   "region": "Xavier",
+   "name": "Musketeers",
+   "abbrev": "XAV",
+   "colors": [
+    "#0c2340",
+    "#9ea2a2",
+    "#ffffff"
+   ],
+   "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/xavier.png",
+   "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/xavier.png",
+   "state": "OH",
+   "stadiumCapacity": 10250,
+   "conf": "BE"
+  },
+  "CLT": {
+   "region": "Charlotte",
+   "name": "49ers",
+   "abbrev": "CHAR",
+   "colors": [
+    "#046a38",
+    "#b9975b",
+    "#ffffff"
+   ],
+   "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/charlotte.png",
+   "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/charlotte.png",
+   "state": "NC",
+   "stadiumCapacity": 9105,
+   "conf": "AAC"
+  },
+  "GRV": {
+   "region": "East Carolina",
+   "name": "Pirates",
+   "abbrev": "ECU",
+   "colors": [
+    "#592a8a",
+    "#fdc82f",
+    "#ffffff"
+   ],
+   "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/east-carolina.png",
+   "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/east-carolina.png",
+   "state": "NC",
+   "stadiumCapacity": 8000,
+   "conf": "AAC"
+  },
+  "BOC": {
+   "region": "Florida Atlantic",
+   "name": "Owls",
+   "abbrev": "FAU",
+   "colors": [
+    "#003366",
+    "#cc0000",
+    "#ffffff"
+   ],
+   "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/florida-atlantic.png",
+   "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/florida-atlantic.png",
+   "state": "FL",
+   "stadiumCapacity": 3161,
+   "conf": "AAC"
+  },
+  "MEM": {
+   "region": "Memphis",
+   "name": "Tigers",
+   "abbrev": "MEM",
+   "colors": [
+    "#003087",
+    "#898d8d",
+    "#ffffff"
+   ],
+   "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/memphis.png",
+   "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/memphis.png",
+   "state": "TN",
+   "stadiumCapacity": 18119,
+   "conf": "AAC"
+  },
+  "DEN": {
+   "region": "North Texas",
+   "name": "Mean Green",
+   "abbrev": "UNT",
+   "colors": [
+    "#00853e",
+    "#ffffff",
+    "#000000"
+   ],
+   "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/north-texas.png",
+   "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/north-texas.png",
+   "state": "TX",
+   "stadiumCapacity": 9797,
+   "conf": "AAC"
+  },
+  "BAY": {
+   "region": "Rice",
+   "name": "Owls",
+   "abbrev": "RICE",
+   "colors": [
+    "#00205b",
+    "#c1c6c8",
+    "#ffffff"
+   ],
+   "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/rice.png",
+   "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/rice.png",
+   "state": "TX",
+   "stadiumCapacity": 5208,
+   "conf": "AAC"
+  },
+  "TPA": {
+   "region": "South Florida",
+   "name": "Bulls",
+   "abbrev": "USF",
+   "colors": [
+    "#006747",
+    "#cfc493",
+    "#ffffff"
+   ],
+   "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/south-florida.png",
+   "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/south-florida.png",
+   "state": "FL",
+   "stadiumCapacity": 10411,
+   "conf": "AAC"
+  },
+  "NPH": {
+   "region": "Temple",
+   "name": "Owls",
+   "abbrev": "TEM",
+   "colors": [
+    "#9d2235",
+    "#ffffff",
+    "#a2aaad"
+   ],
+   "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/temple.png",
+   "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/temple.png",
+   "state": "PA",
+   "stadiumCapacity": 10206,
+   "conf": "AAC"
+  },
+  "NOL": {
+   "region": "Tulane",
+   "name": "Green Wave",
+   "abbrev": "TULN",
+   "colors": [
+    "#006747",
+    "#418fde",
+    "#ffffff"
+   ],
+   "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/tulane.png",
+   "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/tulane.png",
+   "state": "LA",
+   "stadiumCapacity": 4100,
+   "conf": "AAC"
+  },
+  "TUL": {
+   "region": "Tulsa",
+   "name": "Golden Hurricane",
+   "abbrev": "TLSA",
+   "colors": [
+    "#002d72",
+    "#c5b783",
+    "#ffffff"
+   ],
+   "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/tulsa.png",
+   "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/tulsa.png",
+   "state": "OK",
+   "stadiumCapacity": 8355,
+   "conf": "AAC"
+  },
+  "BHM": {
+   "region": "UAB",
+   "name": "Blazers",
+   "abbrev": "UAB",
+   "colors": [
+    "#1e6b52",
+    "#f4c300",
+    "#ffffff"
+   ],
+   "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/uab.png",
+   "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/uab.png",
+   "state": "AL",
+   "stadiumCapacity": 8508,
+   "conf": "AAC"
+  },
+  "SA": {
+   "region": "UTSA",
+   "name": "Roadrunners",
+   "abbrev": "UTSA",
+   "colors": [
+    "#0c2340",
+    "#f15a22",
+    "#ffffff"
+   ],
+   "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/utsa.png",
+   "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/utsa.png",
+   "state": "TX",
+   "stadiumCapacity": 4080,
+   "conf": "AAC"
+  },
+  "WIC": {
+   "region": "Wichita State",
+   "name": "Shockers",
+   "abbrev": "WICH",
+   "colors": [
+    "#000000",
+    "#ffcd00",
+    "#ffffff"
+   ],
+   "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/wichita-state.png",
+   "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/wichita-state.png",
+   "state": "KS",
+   "stadiumCapacity": 10506,
+   "conf": "AAC"
+  },
+  "LKN": {
+   "region": "Davidson",
+   "name": "Wildcats",
+   "abbrev": "DAV",
+   "colors": [
+    "#ac1a2f",
+    "#000000",
+    "#ffffff"
+   ],
+   "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/davidson.png",
+   "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/davidson.png",
+   "state": "NC",
+   "stadiumCapacity": 5223,
+   "conf": "A10"
+  },
+  "DAY": {
+   "region": "Dayton",
+   "name": "Flyers",
+   "abbrev": "DAY",
+   "colors": [
+    "#ce1141",
+    "#004b8d",
+    "#ffffff"
+   ],
+   "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/dayton.png",
+   "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/dayton.png",
+   "state": "OH",
+   "stadiumCapacity": 13409,
+   "conf": "A10"
+  },
+  "UPT": {
+   "region": "Duquesne",
+   "name": "Dukes",
+   "abbrev": "DUQ",
+   "colors": [
+    "#041e42",
+    "#ba0c2f",
+    "#ffffff"
+   ],
+   "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/duquesne.png",
+   "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/duquesne.png",
+   "state": "PA",
+   "stadiumCapacity": 3500,
+   "conf": "A10"
+  },
+  "BRX": {
+   "region": "Fordham",
+   "name": "Rams",
+   "abbrev": "FOR",
+   "colors": [
+    "#860038",
+    "#ffffff",
+    "#000000"
+   ],
+   "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/fordham.png",
+   "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/fordham.png",
+   "state": "NY",
+   "stadiumCapacity": 3200,
+   "conf": "A10"
+  },
+  "FFX": {
+   "region": "George Mason",
+   "name": "Patriots",
+   "abbrev": "GMU",
+   "colors": [
+    "#006633",
+    "#ffcc33",
+    "#ffffff"
+   ],
+   "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/george-mason.png",
+   "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/george-mason.png",
+   "state": "VA",
+   "stadiumCapacity": 10000,
+   "conf": "A10"
+  },
+  "FOG": {
+   "region": "George Washington",
+   "name": "Revolutionaries",
+   "abbrev": "GW",
+   "colors": [
+    "#033c5a",
+    "#a69362",
+    "#ffffff"
+   ],
+   "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/george-washington.png",
+   "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/george-washington.png",
+   "state": "DC",
+   "stadiumCapacity": 5000,
+   "conf": "A10"
+  },
+  "OLN": {
+   "region": "La Salle",
+   "name": "Explorers",
+   "abbrev": "LAS",
+   "colors": [
+    "#00285e",
+    "#fcc93a",
+    "#ffffff"
+   ],
+   "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/la-salle.png",
+   "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/la-salle.png",
+   "state": "PA",
+   "stadiumCapacity": 3000,
+   "conf": "A10"
+  },
+  "RGP": {
+   "region": "Loyola Chicago",
+   "name": "Ramblers",
+   "abbrev": "LUC",
+   "colors": [
+    "#8a1538",
+    "#ffb81c",
+    "#ffffff"
+   ],
+   "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/loyola-chicago.png",
+   "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/loyola-chicago.png",
+   "state": "IL",
+   "stadiumCapacity": 4486,
+   "conf": "A10"
+  },
+  "KIN": {
+   "region": "Rhode Island",
+   "name": "Rams",
+   "abbrev": "URI",
+   "colors": [
+    "#002147",
+    "#75b2dd",
+    "#ffffff"
+   ],
+   "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/rhode-island.png",
+   "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/rhode-island.png",
+   "state": "RI",
+   "stadiumCapacity": 7657,
+   "conf": "A10"
+  },
+  "RVC": {
+   "region": "Richmond",
+   "name": "Spiders",
+   "abbrev": "RICH",
+   "colors": [
+    "#990000",
+    "#000066",
+    "#ffffff"
+   ],
+   "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/richmond.png",
+   "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/richmond.png",
+   "state": "VA",
+   "stadiumCapacity": 7201,
+   "conf": "A10"
+  },
+  "OLE": {
+   "region": "St. Bonaventure",
+   "name": "Bonnies",
+   "abbrev": "SBU",
+   "colors": [
+    "#54261a",
+    "#ffffff",
+    "#000000"
+   ],
+   "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/st-bonaventure.png",
+   "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/st-bonaventure.png",
+   "state": "NY",
+   "stadiumCapacity": 5480,
+   "conf": "A10"
+  },
+  "CLH": {
+   "region": "Saint Joseph's",
+   "name": "Hawks",
+   "abbrev": "JOES",
+   "colors": [
+    "#9e1b32",
+    "#a2aaad",
+    "#ffffff"
+   ],
+   "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/saint-joseph-s.png",
+   "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/saint-joseph-s.png",
+   "state": "PA",
+   "stadiumCapacity": 3800,
+   "conf": "A10"
+  },
+  "GWY": {
+   "region": "Saint Louis",
+   "name": "Billikens",
+   "abbrev": "SLU",
+   "colors": [
+    "#003da5",
+    "#ffffff",
+    "#000000"
+   ],
+   "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/saint-louis.png",
+   "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/saint-louis.png",
+   "state": "MO",
+   "stadiumCapacity": 10600,
+   "conf": "A10"
+  },
+  "RIC": {
+   "region": "VCU",
+   "name": "Rams",
+   "abbrev": "VCU",
+   "colors": [
+    "#000000",
+    "#ffb300",
+    "#ffffff"
+   ],
+   "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/vcu.png",
+   "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/vcu.png",
+   "state": "VA",
+   "stadiumCapacity": 7637,
+   "conf": "A10"
+  },
+  "COS": {
+   "region": "Air Force",
+   "name": "Falcons",
+   "abbrev": "AFA",
+   "colors": [
+    "#003087",
+    "#8a8d8f",
+    "#ffffff"
+   ],
+   "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/air-force.png",
+   "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/air-force.png",
+   "state": "CO",
+   "stadiumCapacity": 5508,
+   "conf": "MWC"
+  },
+  "BOI": {
+   "region": "Boise State",
+   "name": "Broncos",
+   "abbrev": "BSU",
+   "colors": [
+    "#0033a0",
+    "#d64309",
+    "#ffffff"
+   ],
+   "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/boise-state.png",
+   "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/boise-state.png",
+   "state": "ID",
+   "stadiumCapacity": 12644,
+   "conf": "PAC12"
+  },
+  "FTC": {
+   "region": "Colorado State",
+   "name": "Rams",
+   "abbrev": "CSU",
+   "colors": [
+    "#1e4d2b",
+    "#c8c372",
+    "#ffffff"
+   ],
+   "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/colorado-state.png",
+   "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/colorado-state.png",
+   "state": "CO",
+   "stadiumCapacity": 8083,
+   "conf": "PAC12"
+  },
+  "FRE": {
+   "region": "Fresno State",
+   "name": "Bulldogs",
+   "abbrev": "FRES",
+   "colors": [
+    "#db0032",
+    "#002e6d",
+    "#ffffff"
+   ],
+   "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/fresno-state.png",
+   "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/fresno-state.png",
+   "state": "CA",
+   "stadiumCapacity": 15596,
+   "conf": "PAC12"
+  },
+  "PHX": {
+   "region": "Grand Canyon",
+   "name": "Antelopes",
+   "abbrev": "GCU",
+   "colors": [
+    "#522398",
+    "#000000",
+    "#ffffff"
+   ],
+   "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/grand-canyon.png",
+   "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/grand-canyon.png",
+   "state": "AZ",
+   "stadiumCapacity": 7000,
+   "conf": "MWC"
+  },
+  "REN": {
+   "region": "Nevada",
+   "name": "Wolf Pack",
+   "abbrev": "NEV",
+   "colors": [
+    "#003366",
+    "#807f84",
+    "#ffffff"
+   ],
+   "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/nevada.png",
+   "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/nevada.png",
+   "state": "NV",
+   "stadiumCapacity": 11536,
+   "conf": "MWC"
+  },
+  "ABQ": {
+   "region": "New Mexico",
+   "name": "Lobos",
+   "abbrev": "UNM",
+   "colors": [
+    "#ba0c2f",
+    "#a7a8aa",
+    "#ffffff"
+   ],
+   "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/new-mexico.png",
+   "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/new-mexico.png",
+   "state": "NM",
+   "stadiumCapacity": 15411,
+   "conf": "MWC"
+  },
+  "SD": {
+   "region": "San Diego State",
+   "name": "Aztecs",
+   "abbrev": "SDSU",
+   "colors": [
+    "#a6192e",
+    "#000000",
+    "#ffffff"
+   ],
+   "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/san-diego-state.png",
+   "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/san-diego-state.png",
+   "state": "CA",
+   "stadiumCapacity": 12414,
+   "conf": "PAC12"
+  },
+  "SJ": {
+   "region": "San Jose State",
+   "name": "Spartans",
+   "abbrev": "SJSU",
+   "colors": [
+    "#0055a2",
+    "#e5a823",
+    "#ffffff"
+   ],
+   "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/san-jose-state.png",
+   "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/san-jose-state.png",
+   "state": "CA",
+   "stadiumCapacity": 5000,
+   "conf": "MWC"
+  },
+  "LV": {
+   "region": "UNLV",
+   "name": "Runnin' Rebels",
+   "abbrev": "UNLV",
+   "colors": [
+    "#cf0a2c",
+    "#666666",
+    "#ffffff"
+   ],
+   "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/unlv.png",
+   "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/unlv.png",
+   "state": "NV",
+   "stadiumCapacity": 18776,
+   "conf": "MWC"
+  },
+  "LOG": {
+   "region": "Utah State",
+   "name": "Aggies",
+   "abbrev": "USU",
+   "colors": [
+    "#0f2439",
+    "#ffffff",
+    "#8a8d8f"
+   ],
+   "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/utah-state.png",
+   "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/utah-state.png",
+   "state": "UT",
+   "stadiumCapacity": 10270,
+   "conf": "PAC12"
+  },
+  "LAR": {
+   "region": "Wyoming",
+   "name": "Cowboys",
+   "abbrev": "WYO",
+   "colors": [
+    "#492f24",
+    "#ffc425",
+    "#ffffff"
+   ],
+   "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/wyoming.png",
+   "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/wyoming.png",
+   "state": "WY",
+   "stadiumCapacity": 11612,
+   "conf": "MWC"
+  },
+  "SPO": {
+   "region": "Gonzaga",
+   "name": "Bulldogs",
+   "abbrev": "GONZ",
+   "colors": [
+    "#041e42",
+    "#c8102e",
+    "#ffffff"
+   ],
+   "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/gonzaga.png",
+   "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/gonzaga.png",
+   "state": "WA",
+   "stadiumCapacity": 6000,
+   "conf": "PAC12"
+  },
+  "MRG": {
+   "region": "Saint Mary's",
+   "name": "Gaels",
+   "abbrev": "SMC",
+   "colors": [
+    "#d80024",
+    "#06315b",
+    "#ffffff"
+   ],
+   "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/saint-mary-s.png",
+   "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/saint-mary-s.png",
+   "state": "CA",
+   "stadiumCapacity": 3500,
+   "conf": "WCC"
+  },
+  "GGT": {
+   "region": "San Francisco",
+   "name": "Dons",
+   "abbrev": "SF",
+   "colors": [
+    "#00543c",
+    "#fdbb30",
+    "#ffffff"
+   ],
+   "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/san-francisco.png",
+   "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/san-francisco.png",
+   "state": "CA",
+   "stadiumCapacity": 3005,
+   "conf": "WCC"
+  },
+  "MIS": {
+   "region": "Santa Clara",
+   "name": "Broncos",
+   "abbrev": "SCU",
+   "colors": [
+    "#862633",
+    "#ffffff",
+    "#000000"
+   ],
+   "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/santa-clara.png",
+   "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/santa-clara.png",
+   "state": "CA",
+   "stadiumCapacity": 4500,
+   "conf": "WCC"
+  },
+  "WCH": {
+   "region": "Loyola Marymount",
+   "name": "Lions",
+   "abbrev": "LMU",
+   "colors": [
+    "#ab0c2f",
+    "#00447c",
+    "#ffffff"
+   ],
+   "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/loyola-marymount.png",
+   "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/loyola-marymount.png",
+   "state": "CA",
+   "stadiumCapacity": 3900,
+   "conf": "WCC"
+  },
+  "MAL": {
+   "region": "Pepperdine",
+   "name": "Waves",
+   "abbrev": "PEPP",
+   "colors": [
+    "#00205c",
+    "#ee7623",
+    "#ffffff"
+   ],
+   "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/pepperdine.png",
+   "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/pepperdine.png",
+   "state": "CA",
+   "stadiumCapacity": 3104,
+   "conf": "WCC"
+  },
+  "NPO": {
+   "region": "Portland",
+   "name": "Pilots",
+   "abbrev": "PORT",
+   "colors": [
+    "#5e2d91",
+    "#ffffff",
+    "#000000"
+   ],
+   "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/portland.png",
+   "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/portland.png",
+   "state": "OR",
+   "stadiumCapacity": 4852,
+   "conf": "WCC"
+  },
+  "STN": {
+   "region": "Pacific",
+   "name": "Tigers",
+   "abbrev": "PAC",
+   "colors": [
+    "#f47920",
+    "#000000",
+    "#ffffff"
+   ],
+   "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/pacific.png",
+   "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/pacific.png",
+   "state": "CA",
+   "stadiumCapacity": 6150,
+   "conf": "WCC"
+  },
+  "LVT": {
+   "region": "San Diego",
+   "name": "Toreros",
+   "abbrev": "USD",
+   "colors": [
+    "#002f87",
+    "#75bee9",
+    "#ffffff"
+   ],
+   "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/san-diego.png",
+   "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/san-diego.png",
+   "state": "CA",
+   "stadiumCapacity": 5100,
+   "conf": "WCC"
+  },
+  "PUL": {
+   "region": "Washington State",
+   "name": "Cougars",
+   "abbrev": "WSU",
+   "colors": [
+    "#981e32",
+    "#5e6a71",
+    "#ffffff"
+   ],
+   "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/washington-state.png",
+   "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/washington-state.png",
+   "state": "WA",
+   "stadiumCapacity": 12058,
+   "conf": "PAC12"
+  },
+  "CRV": {
+   "region": "Oregon State",
+   "name": "Beavers",
+   "abbrev": "ORST",
+   "colors": [
+    "#dc4405",
+    "#000000",
+    "#ffffff"
+   ],
+   "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/oregon-state.png",
+   "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/oregon-state.png",
+   "state": "OR",
+   "stadiumCapacity": 9301,
+   "conf": "PAC12"
+  },
+  "CAP": {
+   "region": "Seattle",
+   "name": "Redhawks",
+   "abbrev": "SEA",
+   "colors": [
+    "#aa0000",
+    "#ffffff",
+    "#000000"
+   ],
+   "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/seattle.png",
+   "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/seattle.png",
+   "state": "WA",
+   "stadiumCapacity": 999,
+   "conf": "WCC"
+  },
+  "MUS": {
+   "region": "Belmont",
+   "name": "Bruins",
+   "abbrev": "BEL",
+   "colors": [
+    "#002469",
+    "#c8102e",
+    "#ffffff"
+   ],
+   "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/belmont.png",
+   "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/belmont.png",
+   "state": "TN",
+   "stadiumCapacity": 5085,
+   "conf": "MVC"
+  },
+  "PEO": {
+   "region": "Bradley",
+   "name": "Braves",
+   "abbrev": "BRAD",
+   "colors": [
+    "#a50000",
+    "#ffffff",
+    "#000000"
+   ],
+   "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/bradley.png",
+   "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/bradley.png",
+   "state": "IL",
+   "stadiumCapacity": 11433,
+   "conf": "MVC"
+  },
+  "DSM": {
+   "region": "Drake",
+   "name": "Bulldogs",
+   "abbrev": "DRKE",
+   "colors": [
+    "#004477",
+    "#ffffff",
+    "#000000"
+   ],
+   "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/drake.png",
+   "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/drake.png",
+   "state": "IA",
+   "stadiumCapacity": 6424,
+   "conf": "MVC"
+  },
+  "EVV": {
+   "region": "Evansville",
+   "name": "Purple Aces",
+   "abbrev": "EVAN",
+   "colors": [
+    "#4f2683",
+    "#f26522",
+    "#ffffff"
+   ],
+   "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/evansville.png",
+   "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/evansville.png",
+   "state": "IN",
+   "stadiumCapacity": 10000,
+   "conf": "MVC"
+  },
+  "NML": {
+   "region": "Illinois State",
+   "name": "Redbirds",
+   "abbrev": "ILST",
+   "colors": [
+    "#ce1126",
+    "#ffffff",
+    "#000000"
+   ],
+   "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/illinois-state.png",
+   "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/illinois-state.png",
+   "state": "IL",
+   "stadiumCapacity": 10200,
+   "conf": "MVC"
+  },
+  "TRH": {
+   "region": "Indiana State",
+   "name": "Sycamores",
+   "abbrev": "INST",
+   "colors": [
+    "#00669a",
+    "#ffffff",
+    "#000000"
+   ],
+   "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/indiana-state.png",
+   "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/indiana-state.png",
+   "state": "IN",
+   "stadiumCapacity": 10200,
+   "conf": "MVC"
+  },
+  "MUR": {
+   "region": "Murray State",
+   "name": "Racers",
+   "abbrev": "MUR",
+   "colors": [
+    "#002144",
+    "#ecac00",
+    "#ffffff"
+   ],
+   "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/murray-state.png",
+   "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/murray-state.png",
+   "state": "KY",
+   "stadiumCapacity": 8602,
+   "conf": "MVC"
+  },
+  "CDF": {
+   "region": "Northern Iowa",
+   "name": "Panthers",
+   "abbrev": "UNI",
+   "colors": [
+    "#4b116f",
+    "#ffcc00",
+    "#ffffff"
+   ],
+   "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/northern-iowa.png",
+   "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/northern-iowa.png",
+   "state": "IA",
+   "stadiumCapacity": 7018,
+   "conf": "MVC"
+  },
+  "CBD": {
+   "region": "Southern Illinois",
+   "name": "Salukis",
+   "abbrev": "SIU",
+   "colors": [
+    "#720000",
+    "#ffffff",
+    "#000000"
+   ],
+   "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/southern-illinois.png",
+   "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/southern-illinois.png",
+   "state": "IL",
+   "stadiumCapacity": 8284,
+   "conf": "MVC"
+  },
+  "PLS": {
+   "region": "UIC",
+   "name": "Flames",
+   "abbrev": "UIC",
+   "colors": [
+    "#001e62",
+    "#d50032",
+    "#ffffff"
+   ],
+   "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/uic.png",
+   "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/uic.png",
+   "state": "IL",
+   "stadiumCapacity": 6958,
+   "conf": "MVC"
+  },
+  "POR": {
+   "region": "Valparaiso",
+   "name": "Beacons",
+   "abbrev": "VAL",
+   "colors": [
+    "#613318",
+    "#ffcc00",
+    "#ffffff"
+   ],
+   "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/valparaiso.png",
+   "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/valparaiso.png",
+   "state": "IN",
+   "stadiumCapacity": 5000,
+   "conf": "MVC"
+  },
+  "SWT": {
+   "region": "FIU",
+   "name": "Panthers",
+   "abbrev": "FIU",
+   "colors": [
+    "#081e3f",
+    "#b6862c",
+    "#ffffff"
+   ],
+   "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/fiu.png",
+   "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/fiu.png",
+   "state": "FL",
+   "stadiumCapacity": 5000,
+   "conf": "CUSA"
+  },
+  "ANS": {
+   "region": "Jacksonville State",
+   "name": "Gamecocks",
+   "abbrev": "JVST",
+   "colors": [
+    "#cc0000",
+    "#ffffff",
+    "#000000"
+   ],
+   "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/jacksonville-state.png",
+   "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/jacksonville-state.png",
+   "state": "AL",
+   "stadiumCapacity": 3500,
+   "conf": "CUSA"
+  },
+  "KEN": {
+   "region": "Kennesaw State",
+   "name": "Owls",
+   "abbrev": "KENN",
+   "colors": [
+    "#000000",
+    "#fdbb30",
+    "#ffffff"
+   ],
+   "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/kennesaw-state.png",
+   "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/kennesaw-state.png",
+   "state": "GA",
+   "stadiumCapacity": 4600,
+   "conf": "CUSA"
+  },
+  "LYN": {
+   "region": "Liberty",
+   "name": "Flames",
+   "abbrev": "LIB",
+   "colors": [
+    "#002d62",
+    "#c41230",
+    "#ffffff"
+   ],
+   "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/liberty.png",
+   "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/liberty.png",
+   "state": "VA",
+   "stadiumCapacity": 4000,
+   "conf": "CUSA"
+  },
+  "RUS": {
+   "region": "Louisiana Tech",
+   "name": "Bulldogs",
+   "abbrev": "LT",
+   "colors": [
+    "#002f8b",
+    "#e31b23",
+    "#ffffff"
+   ],
+   "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/louisiana-tech.png",
+   "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/louisiana-tech.png",
+   "state": "LA",
+   "stadiumCapacity": 8000,
+   "conf": "SBC"
+  },
+  "MBO": {
+   "region": "Middle Tennessee",
+   "name": "Blue Raiders",
+   "abbrev": "MTU",
+   "colors": [
+    "#0066cc",
+    "#000000",
+    "#ffffff"
+   ],
+   "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/middle-tennessee.png",
+   "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/middle-tennessee.png",
+   "state": "TN",
+   "stadiumCapacity": 11520,
+   "conf": "CUSA"
+  },
+  "LCR": {
+   "region": "New Mexico State",
+   "name": "Aggies",
+   "abbrev": "NMSU",
+   "colors": [
+    "#8c0b42",
+    "#ffffff",
+    "#000000"
+   ],
+   "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/new-mexico-state.png",
+   "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/new-mexico-state.png",
+   "state": "NM",
+   "stadiumCapacity": 12482,
+   "conf": "CUSA"
+  },
+  "HVL": {
+   "region": "Sam Houston",
+   "name": "Bearkats",
+   "abbrev": "SHSU",
+   "colors": [
+    "#f47321",
+    "#ffffff",
+    "#000000"
+   ],
+   "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/sam-houston.png",
+   "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/sam-houston.png",
+   "state": "TX",
+   "stadiumCapacity": 6100,
+   "conf": "CUSA"
+  },
+  "ELP": {
+   "region": "UTEP",
+   "name": "Miners",
+   "abbrev": "UTEP",
+   "colors": [
+    "#ff8200",
+    "#041e42",
+    "#ffffff"
+   ],
+   "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/utep.png",
+   "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/utep.png",
+   "state": "TX",
+   "stadiumCapacity": 12222,
+   "conf": "MWC"
+  },
+  "BGR": {
+   "region": "Western Kentucky",
+   "name": "Hilltoppers",
+   "abbrev": "WKU",
+   "colors": [
+    "#c60c30",
+    "#ffffff",
+    "#000000"
+   ],
+   "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/western-kentucky.png",
+   "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/western-kentucky.png",
+   "state": "KY",
+   "stadiumCapacity": 7326,
+   "conf": "CUSA"
+  },
+  "NWK": {
+   "region": "Delaware",
+   "name": "Fightin' Blue Hens",
+   "abbrev": "DEL",
+   "colors": [
+    "#00539f",
+    "#ffd200",
+    "#ffffff"
+   ],
+   "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/delaware.png",
+   "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/delaware.png",
+   "state": "DE",
+   "stadiumCapacity": 5000,
+   "conf": "CUSA"
+  },
+  "SPR": {
+   "region": "Missouri State",
+   "name": "Bears",
+   "abbrev": "MOST",
+   "colors": [
+    "#5e0009",
+    "#ffffff",
+    "#000000"
+   ],
+   "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/missouri-state.png",
+   "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/missouri-state.png",
+   "state": "MO",
+   "stadiumCapacity": 11000,
+   "conf": "CUSA"
+  },
+  "BOO": {
+   "region": "Appalachian State",
+   "name": "Mountaineers",
+   "abbrev": "APP",
+   "colors": [
+    "#000000",
+    "#ffcc00",
+    "#ffffff"
+   ],
+   "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/appalachian-state.png",
+   "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/appalachian-state.png",
+   "state": "NC",
+   "stadiumCapacity": 8325,
+   "conf": "SBC"
+  },
+  "JON": {
+   "region": "Arkansas State",
+   "name": "Red Wolves",
+   "abbrev": "ARST",
+   "colors": [
+    "#cc092f",
+    "#000000",
+    "#ffffff"
+   ],
+   "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/arkansas-state.png",
+   "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/arkansas-state.png",
+   "state": "AR",
+   "stadiumCapacity": 10038,
+   "conf": "SBC"
+  },
+  "MYR": {
+   "region": "Coastal Carolina",
+   "name": "Chanticleers",
+   "abbrev": "CCU",
+   "colors": [
+    "#006f71",
+    "#a27752",
+    "#000000"
+   ],
+   "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/coastal-carolina.png",
+   "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/coastal-carolina.png",
+   "state": "SC",
+   "stadiumCapacity": 3212,
+   "conf": "SBC"
+  },
+  "SBO": {
+   "region": "Georgia Southern",
+   "name": "Eagles",
+   "abbrev": "GASO",
+   "colors": [
+    "#011e41",
+    "#87714d",
+    "#ffffff"
+   ],
+   "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/georgia-southern.png",
+   "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/georgia-southern.png",
+   "state": "GA",
+   "stadiumCapacity": 5500,
+   "conf": "SBC"
+  },
+  "FIV": {
+   "region": "Georgia State",
+   "name": "Panthers",
+   "abbrev": "GAST",
+   "colors": [
+    "#0039a6",
+    "#cc0000",
+    "#ffffff"
+   ],
+   "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/georgia-state.png",
+   "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/georgia-state.png",
+   "state": "GA",
+   "stadiumCapacity": 7500,
+   "conf": "SBC"
+  },
+  "HAR": {
+   "region": "James Madison",
+   "name": "Dukes",
+   "abbrev": "JMU",
+   "colors": [
+    "#450084",
+    "#cbb677",
+    "#ffffff"
+   ],
+   "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/james-madison.png",
+   "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/james-madison.png",
+   "state": "VA",
+   "stadiumCapacity": 8500,
+   "conf": "SBC"
+  },
+  "LAF": {
+   "region": "Louisiana",
+   "name": "Ragin' Cajuns",
+   "abbrev": "UL",
+   "colors": [
+    "#ce181e",
+    "#ffffff",
+    "#000000"
+   ],
+   "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/louisiana.png",
+   "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/louisiana.png",
+   "state": "LA",
+   "stadiumCapacity": 13500,
+   "conf": "SBC"
+  },
+  "MON": {
+   "region": "Louisiana–Monroe",
+   "name": "Warhawks",
+   "abbrev": "ULM",
+   "colors": [
+    "#840029",
+    "#bd955a",
+    "#ffffff"
+   ],
+   "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/louisianamonroe.png",
+   "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/louisianamonroe.png",
+   "state": "LA",
+   "stadiumCapacity": 7085,
+   "conf": "SBC"
+  },
+  "HNT": {
+   "region": "Marshall",
+   "name": "Thundering Herd",
+   "abbrev": "MRSH",
+   "colors": [
+    "#00b140",
+    "#ffffff",
+    "#000000"
+   ],
+   "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/marshall.png",
+   "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/marshall.png",
+   "state": "WV",
+   "stadiumCapacity": 9048,
+   "conf": "SBC"
+  },
+  "NFK": {
+   "region": "Old Dominion",
+   "name": "Monarchs",
+   "abbrev": "ODU",
+   "colors": [
+    "#003057",
+    "#7c878e",
+    "#ffffff"
+   ],
+   "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/old-dominion.png",
+   "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/old-dominion.png",
+   "state": "VA",
+   "stadiumCapacity": 8472,
+   "conf": "SBC"
+  },
+  "MOB": {
+   "region": "South Alabama",
+   "name": "Jaguars",
+   "abbrev": "USA",
+   "colors": [
+    "#00205b",
+    "#bf0d3e",
+    "#ffffff"
+   ],
+   "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/south-alabama.png",
+   "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/south-alabama.png",
+   "state": "AL",
+   "stadiumCapacity": 10041,
+   "conf": "SBC"
+  },
+  "HAT": {
+   "region": "Southern Miss",
+   "name": "Golden Eagles",
+   "abbrev": "USM",
+   "colors": [
+    "#000000",
+    "#ffab00",
+    "#ffffff"
+   ],
+   "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/southern-miss.png",
+   "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/southern-miss.png",
+   "state": "MS",
+   "stadiumCapacity": 8095,
+   "conf": "SBC"
+  },
+  "SMC": {
+   "region": "Texas State",
+   "name": "Bobcats",
+   "abbrev": "TXST",
+   "colors": [
+    "#501214",
+    "#8d734a",
+    "#ffffff"
+   ],
+   "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/texas-state.png",
+   "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/texas-state.png",
+   "state": "TX",
+   "stadiumCapacity": 10000,
+   "conf": "PAC12"
+  },
+  "WIR": {
+   "region": "Troy",
+   "name": "Trojans",
+   "abbrev": "TROY",
+   "colors": [
+    "#8a2432",
+    "#b3b5b8",
+    "#ffffff"
+   ],
+   "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/troy.png",
+   "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/troy.png",
+   "state": "AL",
+   "stadiumCapacity": 5200,
+   "conf": "SBC"
+  },
+  "AKR": {
+   "region": "Akron",
+   "name": "Zips",
+   "abbrev": "AKR",
+   "colors": [
+    "#041e42",
+    "#a89968",
+    "#ffffff"
+   ],
+   "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/akron.png",
+   "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/akron.png",
+   "state": "OH",
+   "stadiumCapacity": 5500,
+   "conf": "MAC"
+  },
+  "MUN": {
+   "region": "Ball State",
+   "name": "Cardinals",
+   "abbrev": "BALL",
+   "colors": [
+    "#ba0c2f",
+    "#ffffff",
+    "#000000"
+   ],
+   "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/ball-state.png",
+   "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/ball-state.png",
+   "state": "IN",
+   "stadiumCapacity": 11500,
+   "conf": "MAC"
+  },
+  "WDC": {
+   "region": "Bowling Green",
+   "name": "Falcons",
+   "abbrev": "BGSU",
+   "colors": [
+    "#4f2c1d",
+    "#fe5000",
+    "#ffffff"
+   ],
+   "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/bowling-green.png",
+   "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/bowling-green.png",
+   "state": "OH",
+   "stadiumCapacity": 4700,
+   "conf": "MAC"
+  },
+  "BUF": {
+   "region": "Buffalo",
+   "name": "Bulls",
+   "abbrev": "BUFF",
+   "colors": [
+    "#005bbb",
+    "#ffffff",
+    "#000000"
+   ],
+   "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/buffalo.png",
+   "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/buffalo.png",
+   "state": "NY",
+   "stadiumCapacity": 6783,
+   "conf": "MAC"
+  },
+  "MTP": {
+   "region": "Central Michigan",
+   "name": "Chippewas",
+   "abbrev": "CMU",
+   "colors": [
+    "#6a0032",
+    "#ffc82e",
+    "#ffffff"
+   ],
+   "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/central-michigan.png",
+   "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/central-michigan.png",
+   "state": "MI",
+   "stadiumCapacity": 5300,
+   "conf": "MAC"
+  },
+  "YPS": {
+   "region": "Eastern Michigan",
+   "name": "Eagles",
+   "abbrev": "EMU",
+   "colors": [
+    "#006633",
+    "#ffffff",
+    "#000000"
+   ],
+   "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/eastern-michigan.png",
+   "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/eastern-michigan.png",
+   "state": "MI",
+   "stadiumCapacity": 8824,
+   "conf": "MAC"
+  },
+  "KNT": {
+   "region": "Kent State",
+   "name": "Golden Flashes",
+   "abbrev": "KENT",
+   "colors": [
+    "#002664",
+    "#eaab00",
+    "#ffffff"
+   ],
+   "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/kent-state.png",
+   "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/kent-state.png",
+   "state": "OH",
+   "stadiumCapacity": 6327,
+   "conf": "MAC"
+  },
+  "OXO": {
+   "region": "Miami (OH)",
+   "name": "RedHawks",
+   "abbrev": "M-OH",
+   "colors": [
+    "#c3142d",
+    "#000000",
+    "#ffffff"
+   ],
+   "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/miami-oh.png",
+   "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/miami-oh.png",
+   "state": "OH",
+   "stadiumCapacity": 10640,
+   "conf": "MAC"
+  },
+  "DKB": {
+   "region": "Northern Illinois",
+   "name": "Huskies",
+   "abbrev": "NIU",
+   "colors": [
+    "#c8102e",
+    "#000000",
+    "#ffffff"
+   ],
+   "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/northern-illinois.png",
+   "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/northern-illinois.png",
+   "state": "IL",
+   "stadiumCapacity": 10000,
+   "conf": "HOR"
+  },
+  "HOC": {
+   "region": "Ohio",
+   "name": "Bobcats",
+   "abbrev": "OHIO",
+   "colors": [
+    "#00694e",
+    "#ffffff",
+    "#000000"
+   ],
+   "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/ohio.png",
+   "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/ohio.png",
+   "state": "OH",
+   "stadiumCapacity": 13080,
+   "conf": "MAC"
+  },
+  "TOL": {
+   "region": "Toledo",
+   "name": "Rockets",
+   "abbrev": "TOL",
+   "colors": [
+    "#003e7e",
+    "#ffd200",
+    "#ffffff"
+   ],
+   "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/toledo.png",
+   "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/toledo.png",
+   "state": "OH",
+   "stadiumCapacity": 7300,
+   "conf": "MAC"
+  },
+  "KAL": {
+   "region": "Western Michigan",
+   "name": "Broncos",
+   "abbrev": "WMU",
+   "colors": [
+    "#6c4023",
+    "#b5a167",
+    "#ffffff"
+   ],
+   "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/western-michigan.png",
+   "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/western-michigan.png",
+   "state": "MI",
+   "stadiumCapacity": 5421,
+   "conf": "MAC"
+  },
+  "AMH": {
+   "region": "UMass",
+   "name": "Minutemen",
+   "abbrev": "MASS",
+   "colors": [
+    "#881c1c",
+    "#000000",
+    "#ffffff"
+   ],
+   "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/umass.png",
+   "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/umass.png",
+   "state": "MA",
+   "stadiumCapacity": 9493,
+   "conf": "MAC"
+  },
+  "SLO": {
+   "region": "Cal Poly",
+   "name": "Mustangs",
+   "abbrev": "CP",
+   "colors": [
+    "#154734",
+    "#c69214",
+    "#ffffff"
+   ],
+   "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/cal-poly.png",
+   "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/cal-poly.png",
+   "state": "CA",
+   "stadiumCapacity": 3032,
+   "conf": "BW"
+  },
+  "BAK": {
+   "region": "Cal State Bakersfield",
+   "name": "Roadrunners",
+   "abbrev": "CSUB",
+   "colors": [
+    "#003594",
+    "#ffc72c",
+    "#ffffff"
+   ],
+   "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/cal-state-bakersfield.png",
+   "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/cal-state-bakersfield.png",
+   "state": "CA",
+   "stadiumCapacity": 3497,
+   "conf": "BW"
+  },
+  "NRD": {
+   "region": "Cal State Northridge",
+   "name": "Matadors",
+   "abbrev": "CSUN",
+   "colors": [
+    "#d22030",
+    "#000000",
+    "#ffffff"
+   ],
+   "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/cal-state-northridge.png",
+   "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/cal-state-northridge.png",
+   "state": "CA",
+   "stadiumCapacity": 2500,
+   "conf": "BW"
+  },
+  "FUL": {
+   "region": "Cal State Fullerton",
+   "name": "Titans",
+   "abbrev": "CSUF",
+   "colors": [
+    "#00274c",
+    "#ff7900",
+    "#ffffff"
+   ],
+   "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/cal-state-fullerton.png",
+   "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/cal-state-fullerton.png",
+   "state": "CA",
+   "stadiumCapacity": 4000,
+   "conf": "BW"
+  },
+  "HON": {
+   "region": "Hawaii",
+   "name": "Rainbow Warriors",
+   "abbrev": "HAW",
+   "colors": [
+    "#024731",
+    "#ffffff",
+    "#000000"
+   ],
+   "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/hawaii.png",
+   "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/hawaii.png",
+   "state": "HI",
+   "stadiumCapacity": 10300,
+   "conf": "MWC"
+  },
+  "LBC": {
+   "region": "Long Beach State",
+   "name": "Beach",
+   "abbrev": "LBSU",
+   "colors": [
+    "#000000",
+    "#f0b323",
+    "#ffffff"
+   ],
+   "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/long-beach-state.png",
+   "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/long-beach-state.png",
+   "state": "CA",
+   "stadiumCapacity": 4000,
+   "conf": "BW"
+  },
+  "DAV": {
+   "region": "UC Davis",
+   "name": "Aggies",
+   "abbrev": "UCD",
+   "colors": [
+    "#022851",
+    "#ffbf00",
+    "#ffffff"
+   ],
+   "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/uc-davis.png",
+   "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/uc-davis.png",
+   "state": "CA",
+   "stadiumCapacity": 7600,
+   "conf": "MWC"
+  },
+  "IRV": {
+   "region": "UC Irvine",
+   "name": "Anteaters",
+   "abbrev": "UCI",
+   "colors": [
+    "#0064a4",
+    "#ffd200",
+    "#ffffff"
+   ],
+   "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/uc-irvine.png",
+   "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/uc-irvine.png",
+   "state": "CA",
+   "stadiumCapacity": 4984,
+   "conf": "BW"
+  },
+  "RIV": {
+   "region": "UC Riverside",
+   "name": "Highlanders",
+   "abbrev": "UCR",
+   "colors": [
+    "#003da5",
+    "#ffb81c",
+    "#ffffff"
+   ],
+   "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/uc-riverside.png",
+   "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/uc-riverside.png",
+   "state": "CA",
+   "stadiumCapacity": 3168,
+   "conf": "BW"
+  },
+  "LAJ": {
+   "region": "UC San Diego",
+   "name": "Tritons",
+   "abbrev": "UCSD",
+   "colors": [
+    "#182b49",
+    "#c69214",
+    "#ffffff"
+   ],
+   "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/uc-san-diego.png",
+   "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/uc-san-diego.png",
+   "state": "CA",
+   "stadiumCapacity": 4200,
+   "conf": "BW"
+  },
+  "SBA": {
+   "region": "UC Santa Barbara",
+   "name": "Gauchos",
+   "abbrev": "UCSB",
+   "colors": [
+    "#003660",
+    "#febc11",
+    "#ffffff"
+   ],
+   "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/uc-santa-barbara.png",
+   "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/uc-santa-barbara.png",
+   "state": "CA",
+   "stadiumCapacity": 5600,
+   "conf": "BW"
+  },
+  "ABI": {
+   "region": "Abilene Christian",
+   "name": "Wildcats",
+   "abbrev": "ACU",
+   "colors": [
+    "#4f2170",
+    "#ffffff",
+    "#000000"
+   ],
+   "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/abilene-christian.png",
+   "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/abilene-christian.png",
+   "state": "TX",
+   "stadiumCapacity": 3600,
+   "conf": "WAC"
+  },
+  "IEM": {
+   "region": "California Baptist",
+   "name": "Lancers",
+   "abbrev": "CBU",
+   "colors": [
+    "#002554",
+    "#a59563",
+    "#ffffff"
+   ],
+   "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/california-baptist.png",
+   "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/california-baptist.png",
+   "state": "CA",
+   "stadiumCapacity": 5050,
+   "conf": "BW"
+  },
+  "CDC": {
+   "region": "Southern Utah",
+   "name": "Thunderbirds",
+   "abbrev": "SUU",
+   "colors": [
+    "#c8102e",
+    "#ffffff",
+    "#000000"
+   ],
+   "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/southern-utah.png",
+   "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/southern-utah.png",
+   "state": "UT",
+   "stadiumCapacity": 5300,
+   "conf": "BSKY"
+  },
+  "STV": {
+   "region": "Tarleton State",
+   "name": "Texans",
+   "abbrev": "TAR",
+   "colors": [
+    "#4f2d7f",
+    "#ffffff",
+    "#000000"
+   ],
+   "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/tarleton-state.png",
+   "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/tarleton-state.png",
+   "state": "TX",
+   "stadiumCapacity": 8000,
+   "conf": "WAC"
+  },
+  "ARL": {
+   "region": "UT Arlington",
+   "name": "Mavericks",
+   "abbrev": "UTA",
+   "colors": [
+    "#0064b1",
+    "#f58025",
+    "#ffffff"
+   ],
+   "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/ut-arlington.png",
+   "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/ut-arlington.png",
+   "state": "TX",
+   "stadiumCapacity": 7000,
+   "conf": "WAC"
+  },
+  "STG": {
+   "region": "Utah Tech",
+   "name": "Trailblazers",
+   "abbrev": "UTU",
+   "colors": [
+    "#ba1c21",
+    "#003058",
+    "#ffffff"
+   ],
+   "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/utah-tech.png",
+   "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/utah-tech.png",
+   "state": "UT",
+   "stadiumCapacity": 4779,
+   "conf": "BSKY"
+  },
+  "ORE": {
+   "region": "Utah Valley",
+   "name": "Wolverines",
+   "abbrev": "UVU",
+   "colors": [
+    "#275d38",
+    "#ffffff",
+    "#000000"
+   ],
+   "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/utah-valley.png",
+   "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/utah-valley.png",
+   "state": "UT",
+   "stadiumCapacity": 7500,
+   "conf": "BW"
+  },
+  "CHN": {
+   "region": "Eastern Washington",
+   "name": "Eagles",
+   "abbrev": "EWU",
+   "colors": [
+    "#a10022",
+    "#000000",
+    "#ffffff"
+   ],
+   "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/eastern-washington.png",
+   "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/eastern-washington.png",
+   "state": "WA",
+   "stadiumCapacity": 6000,
+   "conf": "BSKY"
+  },
+  "MOS": {
+   "region": "Idaho",
+   "name": "Vandals",
+   "abbrev": "IDHO",
+   "colors": [
+    "#000000",
+    "#b3a369",
+    "#ffffff"
+   ],
+   "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/idaho.png",
+   "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/idaho.png",
+   "state": "ID",
+   "stadiumCapacity": 4200,
+   "conf": "BSKY"
+  },
+  "POC": {
+   "region": "Idaho State",
+   "name": "Bengals",
+   "abbrev": "IDST",
+   "colors": [
+    "#f47920",
+    "#000000",
+    "#ffffff"
+   ],
+   "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/idaho-state.png",
+   "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/idaho-state.png",
+   "state": "ID",
+   "stadiumCapacity": 3214,
+   "conf": "BSKY"
+  },
+  "MSL": {
+   "region": "Montana",
+   "name": "Grizzlies",
+   "abbrev": "MT",
+   "colors": [
+    "#70003c",
+    "#999999",
+    "#ffffff"
+   ],
+   "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/montana.png",
+   "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/montana.png",
+   "state": "MT",
+   "stadiumCapacity": 7321,
+   "conf": "BSKY"
+  },
+  "BOZ": {
+   "region": "Montana State",
+   "name": "Bobcats",
+   "abbrev": "MTST",
+   "colors": [
+    "#003875",
+    "#b9975b",
+    "#ffffff"
+   ],
+   "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/montana-state.png",
+   "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/montana-state.png",
+   "state": "MT",
+   "stadiumCapacity": 7250,
+   "conf": "BSKY"
+  },
+  "FLG": {
+   "region": "Northern Arizona",
+   "name": "Lumberjacks",
+   "abbrev": "NAU",
+   "colors": [
+    "#003466",
+    "#ffd200",
+    "#ffffff"
+   ],
+   "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/northern-arizona.png",
+   "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/northern-arizona.png",
+   "state": "AZ",
+   "stadiumCapacity": 11230,
+   "conf": "BSKY"
+  },
+  "GRE": {
+   "region": "Northern Colorado",
+   "name": "Bears",
+   "abbrev": "UNCO",
+   "colors": [
+    "#013c65",
+    "#f6b000",
+    "#ffffff"
+   ],
+   "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/northern-colorado.png",
+   "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/northern-colorado.png",
+   "state": "CO",
+   "stadiumCapacity": 2992,
+   "conf": "BSKY"
+  },
+  "PDX": {
+   "region": "Portland State",
+   "name": "Vikings",
+   "abbrev": "PRST",
+   "colors": [
+    "#154734",
+    "#ffffff",
+    "#000000"
+   ],
+   "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/portland-state.png",
+   "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/portland-state.png",
+   "state": "OR",
+   "stadiumCapacity": 3094,
+   "conf": "BSKY"
+  },
+  "SAC": {
+   "region": "Sacramento State",
+   "name": "Hornets",
+   "abbrev": "SAC",
+   "colors": [
+    "#043927",
+    "#c4b581",
+    "#ffffff"
+   ],
+   "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/sacramento-state.png",
+   "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/sacramento-state.png",
+   "state": "CA",
+   "stadiumCapacity": 3000,
+   "conf": "BW"
+  },
+  "OGD": {
+   "region": "Weber State",
+   "name": "Wildcats",
+   "abbrev": "WEB",
+   "colors": [
+    "#492365",
+    "#ffffff",
+    "#000000"
+   ],
+   "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/weber-state.png",
+   "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/weber-state.png",
+   "state": "UT",
+   "stadiumCapacity": 11592,
+   "conf": "BSKY"
+  },
+  "DNV": {
+   "region": "Denver",
+   "name": "Pioneers",
+   "abbrev": "DEN",
+   "colors": [
+    "#8b2332",
+    "#8b6f4e",
+    "#ffffff"
+   ],
+   "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/denver.png",
+   "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/denver.png",
+   "state": "CO",
+   "stadiumCapacity": 2500,
+   "conf": "WCC"
+  },
+  "KC": {
+   "region": "Kansas City",
+   "name": "Roos",
+   "abbrev": "UMKC",
+   "colors": [
+    "#0062a8",
+    "#ffc82e",
+    "#ffffff"
+   ],
+   "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/kansas-city.png",
+   "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/kansas-city.png",
+   "state": "MO",
+   "stadiumCapacity": 1500,
+   "conf": "SUM"
+  },
+  "GFK": {
+   "region": "North Dakota",
+   "name": "Fighting Hawks",
+   "abbrev": "UND",
+   "colors": [
+    "#009a44",
+    "#000000",
+    "#ffffff"
+   ],
+   "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/north-dakota.png",
+   "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/north-dakota.png",
+   "state": "ND",
+   "stadiumCapacity": 3300,
+   "conf": "SUM"
+  },
+  "FAR": {
+   "region": "North Dakota State",
+   "name": "Bison",
+   "abbrev": "NDSU",
+   "colors": [
+    "#0a5640",
+    "#ffc72a",
+    "#ffffff"
+   ],
+   "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/north-dakota-state.png",
+   "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/north-dakota-state.png",
+   "state": "ND",
+   "stadiumCapacity": 5460,
+   "conf": "SUM"
+  },
+  "ELK": {
+   "region": "Omaha",
+   "name": "Mavericks",
+   "abbrev": "OMA",
+   "colors": [
+    "#d71920",
+    "#000000",
+    "#ffffff"
+   ],
+   "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/omaha.png",
+   "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/omaha.png",
+   "state": "NE",
+   "stadiumCapacity": 7898,
+   "conf": "SUM"
+  },
+  "STU": {
+   "region": "Oral Roberts",
+   "name": "Golden Eagles",
+   "abbrev": "ORU",
+   "colors": [
+    "#002f5f",
+    "#c5b783",
+    "#ffffff"
+   ],
+   "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/oral-roberts.png",
+   "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/oral-roberts.png",
+   "state": "OK",
+   "stadiumCapacity": 10154,
+   "conf": "SUM"
+  },
+  "VER": {
+   "region": "South Dakota",
+   "name": "Coyotes",
+   "abbrev": "SD",
+   "colors": [
+    "#ad0000",
+    "#ffffff",
+    "#000000"
+   ],
+   "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/south-dakota.png",
+   "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/south-dakota.png",
+   "state": "SD",
+   "stadiumCapacity": 6000,
+   "conf": "SUM"
+  },
+  "BRO": {
+   "region": "South Dakota State",
+   "name": "Jackrabbits",
+   "abbrev": "SDST",
+   "colors": [
+    "#0033a0",
+    "#ffd100",
+    "#ffffff"
+   ],
+   "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/south-dakota-state.png",
+   "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/south-dakota-state.png",
+   "state": "SD",
+   "stadiumCapacity": 6500,
+   "conf": "SUM"
+  },
+  "STP": {
+   "region": "St. Thomas",
+   "name": "Tommies",
+   "abbrev": "STMN",
+   "colors": [
+    "#500778",
+    "#97999b",
+    "#ffffff"
+   ],
+   "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/st-thomas.png",
+   "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/st-thomas.png",
+   "state": "MN",
+   "stadiumCapacity": 5000,
+   "conf": "SUM"
+  },
+  "CLE": {
+   "region": "Cleveland State",
+   "name": "Vikings",
+   "abbrev": "CLEV",
+   "colors": [
+    "#006a4d",
+    "#ffffff",
+    "#000000"
+   ],
+   "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/cleveland-state.png",
+   "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/cleveland-state.png",
+   "state": "OH",
+   "stadiumCapacity": 13610,
+   "conf": "HOR"
+  },
+  "DET": {
+   "region": "Detroit Mercy",
+   "name": "Titans",
+   "abbrev": "DETM",
+   "colors": [
+    "#a5093e",
+    "#002d72",
+    "#ffffff"
+   ],
+   "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/detroit-mercy.png",
+   "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/detroit-mercy.png",
+   "state": "MI",
+   "stadiumCapacity": 7917,
+   "conf": "HOR"
+  },
+  "GB": {
+   "region": "Green Bay",
+   "name": "Phoenix",
+   "abbrev": "GP",
+   "colors": [
+    "#006f44",
+    "#ffffff",
+    "#000000"
+   ],
+   "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/green-bay.png",
+   "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/green-bay.png",
+   "state": "WI",
+   "stadiumCapacity": 9729,
+   "conf": "HOR"
+  },
+  "IDY": {
+   "region": "IU Indy",
+   "name": "Jaguars",
+   "abbrev": "IUPU",
+   "colors": [
+    "#990000",
+    "#ffd700",
+    "#ffffff"
+   ],
+   "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/iu-indy.png",
+   "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/iu-indy.png",
+   "state": "IN",
+   "stadiumCapacity": 4500,
+   "conf": "HOR"
+  },
+  "ESD": {
+   "region": "Milwaukee",
+   "name": "Panthers",
+   "abbrev": "MILW",
+   "colors": [
+    "#000000",
+    "#ffbd00",
+    "#ffffff"
+   ],
+   "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/milwaukee.png",
+   "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/milwaukee.png",
+   "state": "WI",
+   "stadiumCapacity": 10783,
+   "conf": "HOR"
+  },
+  "HLH": {
+   "region": "Northern Kentucky",
+   "name": "Norse",
+   "abbrev": "NKU",
+   "colors": [
+    "#ffc72c",
+    "#000000",
+    "#ffffff"
+   ],
+   "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/northern-kentucky.png",
+   "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/northern-kentucky.png",
+   "state": "KY",
+   "stadiumCapacity": 9400,
+   "conf": "HOR"
+  },
+  "ROC": {
+   "region": "Oakland",
+   "name": "Golden Grizzlies",
+   "abbrev": "OAK",
+   "colors": [
+    "#000000",
+    "#b59a57",
+    "#ffffff"
+   ],
+   "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/oakland.png",
+   "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/oakland.png",
+   "state": "MI",
+   "stadiumCapacity": 4000,
+   "conf": "HOR"
+  },
+  "FWA": {
+   "region": "Purdue Fort Wayne",
+   "name": "Mastodons",
+   "abbrev": "PFW",
+   "colors": [
+    "#000000",
+    "#cfb991",
+    "#ffffff"
+   ],
+   "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/purdue-fort-wayne.png",
+   "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/purdue-fort-wayne.png",
+   "state": "IN",
+   "stadiumCapacity": 2300,
+   "conf": "HOR"
+  },
+  "MOO": {
+   "region": "Robert Morris",
+   "name": "Colonials",
+   "abbrev": "RMU",
+   "colors": [
+    "#14234b",
+    "#a6192e",
+    "#ffffff"
+   ],
+   "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/robert-morris.png",
+   "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/robert-morris.png",
+   "state": "PA",
+   "stadiumCapacity": 4000,
+   "conf": "HOR"
+  },
+  "FRB": {
+   "region": "Wright State",
+   "name": "Raiders",
+   "abbrev": "WRST",
+   "colors": [
+    "#046a38",
+    "#cba052",
+    "#ffffff"
+   ],
+   "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/wright-state.png",
+   "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/wright-state.png",
+   "state": "OH",
+   "stadiumCapacity": 9500,
+   "conf": "HOR"
+  },
+  "YOU": {
+   "region": "Youngstown State",
+   "name": "Penguins",
+   "abbrev": "YSU",
+   "colors": [
+    "#e31837",
+    "#ffffff",
+    "#000000"
+   ],
+   "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/youngstown-state.png",
+   "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/youngstown-state.png",
+   "state": "OH",
+   "stadiumCapacity": 6300,
+   "conf": "HOR"
+  },
+  "CLV": {
+   "region": "Austin Peay",
+   "name": "Governors",
+   "abbrev": "APSU",
+   "colors": [
+    "#c41e3a",
+    "#ffffff",
+    "#000000"
+   ],
+   "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/austin-peay.png",
+   "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/austin-peay.png",
+   "state": "TN",
+   "stadiumCapacity": 5500,
+   "conf": "WAC"
+  },
+  "HGL": {
+   "region": "Bellarmine",
+   "name": "Knights",
+   "abbrev": "BELL",
+   "colors": [
+    "#a6192e",
+    "#a2aaad",
+    "#ffffff"
+   ],
+   "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/bellarmine.png",
+   "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/bellarmine.png",
+   "state": "KY",
+   "stadiumCapacity": 2196,
+   "conf": "ASUN"
+  },
+  "CNW": {
+   "region": "Central Arkansas",
+   "name": "Bears",
+   "abbrev": "CARK",
+   "colors": [
+    "#4f2d7f",
+    "#a7a8aa",
+    "#ffffff"
+   ],
+   "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/central-arkansas.png",
+   "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/central-arkansas.png",
+   "state": "AR",
+   "stadiumCapacity": 6000,
+   "conf": "WAC"
+  },
+  "BLG": {
+   "region": "Eastern Kentucky",
+   "name": "Colonels",
+   "abbrev": "EKU",
+   "colors": [
+    "#861f41",
+    "#ffffff",
+    "#000000"
+   ],
+   "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/eastern-kentucky.png",
+   "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/eastern-kentucky.png",
+   "state": "KY",
+   "stadiumCapacity": 6500,
+   "conf": "WAC"
+  },
+  "FMY": {
+   "region": "Florida Gulf Coast",
+   "name": "Eagles",
+   "abbrev": "FGCU",
+   "colors": [
+    "#00285e",
+    "#00843d",
+    "#ffffff"
+   ],
+   "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/florida-gulf-coast.png",
+   "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/florida-gulf-coast.png",
+   "state": "FL",
+   "stadiumCapacity": 4633,
+   "conf": "ASUN"
+  },
+  "JAX": {
+   "region": "Jacksonville",
+   "name": "Dolphins",
+   "abbrev": "JAX",
+   "colors": [
+    "#005a3c",
+    "#ffffff",
+    "#000000"
+   ],
+   "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/jacksonville.png",
+   "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/jacksonville.png",
+   "state": "FL",
+   "stadiumCapacity": 1360,
+   "conf": "ASUN"
+  },
+  "GRH": {
+   "region": "Lipscomb",
+   "name": "Bisons",
+   "abbrev": "LIP",
+   "colors": [
+    "#331e54",
+    "#f4aa00",
+    "#ffffff"
+   ],
+   "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/lipscomb.png",
+   "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/lipscomb.png",
+   "state": "TN",
+   "stadiumCapacity": 5028,
+   "conf": "ASUN"
+  },
+  "FLO": {
+   "region": "North Alabama",
+   "name": "Lions",
+   "abbrev": "UNA",
+   "colors": [
+    "#46166b",
+    "#dba70b",
+    "#ffffff"
+   ],
+   "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/north-alabama.png",
+   "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/north-alabama.png",
+   "state": "AL",
+   "stadiumCapacity": 4000,
+   "conf": "WAC"
+  },
+  "FCO": {
+   "region": "North Florida",
+   "name": "Ospreys",
+   "abbrev": "UNF",
+   "colors": [
+    "#002856",
+    "#6e7f80",
+    "#ffffff"
+   ],
+   "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/north-florida.png",
+   "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/north-florida.png",
+   "state": "FL",
+   "stadiumCapacity": 5800,
+   "conf": "ASUN"
+  },
+  "MYP": {
+   "region": "Queens",
+   "name": "Royals",
+   "abbrev": "QUOC",
+   "colors": [
+    "#002855",
+    "#b3a369",
+    "#ffffff"
+   ],
+   "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/queens.png",
+   "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/queens.png",
+   "state": "NC",
+   "stadiumCapacity": 2500,
+   "conf": "ASUN"
+  },
+  "DEL": {
+   "region": "Stetson",
+   "name": "Hatters",
+   "abbrev": "STET",
+   "colors": [
+    "#006747",
+    "#ffffff",
+    "#000000"
+   ],
+   "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/stetson.png",
+   "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/stetson.png",
+   "state": "FL",
+   "stadiumCapacity": 5000,
+   "conf": "ASUN"
+  },
+  "CAR": {
+   "region": "West Georgia",
+   "name": "Wolves",
+   "abbrev": "WGA",
+   "colors": [
+    "#0656a5",
+    "#c8102e",
+    "#ffffff"
+   ],
+   "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/west-georgia.png",
+   "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/west-georgia.png",
+   "state": "GA",
+   "stadiumCapacity": 5953,
+   "conf": "WAC"
+  },
+  "SHP": {
+   "region": "Houston Christian",
+   "name": "Huskies",
+   "abbrev": "HCU",
+   "colors": [
+    "#00205b",
+    "#f47321",
+    "#ffffff"
+   ],
+   "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/houston-christian.png",
+   "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/houston-christian.png",
+   "state": "TX",
+   "stadiumCapacity": 1000,
+   "conf": "SLC"
+  },
+  "ALH": {
+   "region": "Incarnate Word",
+   "name": "Cardinals",
+   "abbrev": "UIW",
+   "colors": [
+    "#cb333b",
+    "#000000",
+    "#ffffff"
+   ],
+   "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/incarnate-word.png",
+   "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/incarnate-word.png",
+   "state": "TX",
+   "stadiumCapacity": 2000,
+   "conf": "SLC"
+  },
+  "BMT": {
+   "region": "Lamar",
+   "name": "Cardinals",
+   "abbrev": "LAM",
+   "colors": [
+    "#e31837",
+    "#ffffff",
+    "#000000"
+   ],
+   "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/lamar.png",
+   "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/lamar.png",
+   "state": "TX",
+   "stadiumCapacity": 10080,
+   "conf": "SLC"
+  },
+  "LCH": {
+   "region": "McNeese",
+   "name": "Cowboys",
+   "abbrev": "MCN",
+   "colors": [
+    "#00529b",
+    "#ffd204",
+    "#ffffff"
+   ],
+   "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/mcneese.png",
+   "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/mcneese.png",
+   "state": "LA",
+   "stadiumCapacity": 4242,
+   "conf": "SLC"
+  },
+  "LKF": {
+   "region": "New Orleans",
+   "name": "Privateers",
+   "abbrev": "UNO",
+   "colors": [
+    "#003593",
+    "#8a8d8f",
+    "#ffffff"
+   ],
+   "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/new-orleans.png",
+   "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/new-orleans.png",
+   "state": "LA",
+   "stadiumCapacity": 8933,
+   "conf": "SLC"
+  },
+  "THI": {
+   "region": "Nicholls",
+   "name": "Colonels",
+   "abbrev": "NICH",
+   "colors": [
+    "#c41230",
+    "#a6a8ab",
+    "#ffffff"
+   ],
+   "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/nicholls.png",
+   "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/nicholls.png",
+   "state": "LA",
+   "stadiumCapacity": 3800,
+   "conf": "SLC"
+  },
+  "NAT": {
+   "region": "Northwestern State",
+   "name": "Demons",
+   "abbrev": "NWST",
+   "colors": [
+    "#492f92",
+    "#f47d30",
+    "#ffffff"
+   ],
+   "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/northwestern-state.png",
+   "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/northwestern-state.png",
+   "state": "LA",
+   "stadiumCapacity": 3900,
+   "conf": "SLC"
+  },
+  "HAM": {
+   "region": "Southeastern Louisiana",
+   "name": "Lions",
+   "abbrev": "SELA",
+   "colors": [
+    "#006341",
+    "#eaaa00",
+    "#ffffff"
+   ],
+   "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/southeastern-louisiana.png",
+   "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/southeastern-louisiana.png",
+   "state": "LA",
+   "stadiumCapacity": 7500,
+   "conf": "SLC"
+  },
+  "NAC": {
+   "region": "Stephen F. Austin",
+   "name": "Lumberjacks",
+   "abbrev": "SFA",
+   "colors": [
+    "#5f259f",
+    "#ffffff",
+    "#000000"
+   ],
+   "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/stephen-f-austin.png",
+   "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/stephen-f-austin.png",
+   "state": "TX",
+   "stadiumCapacity": 7203,
+   "conf": "SLC"
+  },
+  "CC": {
+   "region": "Texas A&M–Corpus Christi",
+   "name": "Islanders",
+   "abbrev": "AMCC",
+   "colors": [
+    "#0067c5",
+    "#007f3e",
+    "#ffffff"
+   ],
+   "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/texas-aandmcorpus-christi.png",
+   "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/texas-aandmcorpus-christi.png",
+   "state": "TX",
+   "stadiumCapacity": 8000,
+   "conf": "SLC"
+  },
+  "EDI": {
+   "region": "UT Rio Grande Valley",
+   "name": "Vaqueros",
+   "abbrev": "RGV",
+   "colors": [
+    "#f05023",
+    "#646469",
+    "#ffffff"
+   ],
+   "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/ut-rio-grande-valley.png",
+   "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/ut-rio-grande-valley.png",
+   "state": "TX",
+   "stadiumCapacity": 2500,
+   "conf": "SLC"
+  },
+  "COM": {
+   "region": "East Texas A&M",
+   "name": "Lions",
+   "abbrev": "ETAM",
+   "colors": [
+    "#002d72",
+    "#ffc72c",
+    "#ffffff"
+   ],
+   "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/east-texas-aandm.png",
+   "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/east-texas-aandm.png",
+   "state": "TX",
+   "stadiumCapacity": 3055,
+   "conf": "SLC"
+  },
+  "MDC": {
+   "region": "Alabama A&M",
+   "name": "Bulldogs",
+   "abbrev": "AAMU",
+   "colors": [
+    "#660000",
+    "#ffffff",
+    "#000000"
+   ],
+   "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/alabama-aandm.png",
+   "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/alabama-aandm.png",
+   "state": "AL",
+   "stadiumCapacity": 6000,
+   "conf": "SWAC"
+  },
+  "MGY": {
+   "region": "Alabama State",
+   "name": "Hornets",
+   "abbrev": "ALST",
+   "colors": [
+    "#000000",
+    "#e3a835",
+    "#ffffff"
+   ],
+   "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/alabama-state.png",
+   "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/alabama-state.png",
+   "state": "AL",
+   "stadiumCapacity": 7400,
+   "conf": "SWAC"
+  },
+  "LOR": {
+   "region": "Alcorn State",
+   "name": "Braves",
+   "abbrev": "ALCN",
+   "colors": [
+    "#4b2e84",
+    "#e9a900",
+    "#ffffff"
+   ],
+   "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/alcorn-state.png",
+   "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/alcorn-state.png",
+   "state": "MS",
+   "stadiumCapacity": 7000,
+   "conf": "SWAC"
+  },
+  "PBF": {
+   "region": "Arkansas–Pine Bluff",
+   "name": "Golden Lions",
+   "abbrev": "UAPB",
+   "colors": [
+    "#000000",
+    "#ffbf00",
+    "#ffffff"
+   ],
+   "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/arkansaspine-bluff.png",
+   "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/arkansaspine-bluff.png",
+   "state": "AR",
+   "stadiumCapacity": 4500,
+   "conf": "SWAC"
+  },
+  "DYB": {
+   "region": "Bethune–Cookman",
+   "name": "Wildcats",
+   "abbrev": "BCU",
+   "colors": [
+    "#7a1f3e",
+    "#f5a800",
+    "#ffffff"
+   ],
+   "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/bethunecookman.png",
+   "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/bethunecookman.png",
+   "state": "FL",
+   "stadiumCapacity": 3000,
+   "conf": "SWAC"
+  },
+  "TLR": {
+   "region": "Florida A&M",
+   "name": "Rattlers",
+   "abbrev": "FAMU",
+   "colors": [
+    "#f47920",
+    "#00843d",
+    "#ffffff"
+   ],
+   "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/florida-aandm.png",
+   "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/florida-aandm.png",
+   "state": "FL",
+   "stadiumCapacity": 9639,
+   "conf": "SWAC"
+  },
+  "LPH": {
+   "region": "Grambling State",
+   "name": "Tigers",
+   "abbrev": "GRAM",
+   "colors": [
+    "#000000",
+    "#fdb913",
+    "#ffffff"
+   ],
+   "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/grambling-state.png",
+   "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/grambling-state.png",
+   "state": "LA",
+   "stadiumCapacity": 7500,
+   "conf": "SWAC"
+  },
+  "JAC": {
+   "region": "Jackson State",
+   "name": "Tigers",
+   "abbrev": "JKST",
+   "colors": [
+    "#002147",
+    "#ffffff",
+    "#c8102e"
+   ],
+   "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/jackson-state.png",
+   "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/jackson-state.png",
+   "state": "MS",
+   "stadiumCapacity": 8000,
+   "conf": "SWAC"
+  },
+  "ITB": {
+   "region": "Mississippi Valley State",
+   "name": "Delta Devils",
+   "abbrev": "MVST",
+   "colors": [
+    "#046a38",
+    "#c8102e",
+    "#ffffff"
+   ],
+   "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/mississippi-valley-state.png",
+   "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/mississippi-valley-state.png",
+   "state": "MS",
+   "stadiumCapacity": 5000,
+   "conf": "SWAC"
+  },
+  "WLR": {
+   "region": "Prairie View A&M",
+   "name": "Panthers",
+   "abbrev": "PV",
+   "colors": [
+    "#4f2d7f",
+    "#ffc72c",
+    "#ffffff"
+   ],
+   "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/prairie-view-aandm.png",
+   "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/prairie-view-aandm.png",
+   "state": "TX",
+   "stadiumCapacity": 4000,
+   "conf": "SWAC"
+  },
+  "SCO": {
+   "region": "Southern",
+   "name": "Jaguars",
+   "abbrev": "SOU",
+   "colors": [
+    "#0055a4",
+    "#fdb827",
+    "#ffffff"
+   ],
+   "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/southern.png",
+   "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/southern.png",
+   "state": "LA",
+   "stadiumCapacity": 7500,
+   "conf": "SWAC"
+  },
+  "TWD": {
+   "region": "Texas Southern",
+   "name": "Tigers",
+   "abbrev": "TXSO",
+   "colors": [
+    "#6c1d45",
+    "#8e9295",
+    "#ffffff"
+   ],
+   "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/texas-southern.png",
+   "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/texas-southern.png",
+   "state": "TX",
+   "stadiumCapacity": 8100,
+   "conf": "SWAC"
+  },
+  "WBA": {
+   "region": "Coppin State",
+   "name": "Eagles",
+   "abbrev": "COPP",
+   "colors": [
+    "#003da5",
+    "#ffc72c",
+    "#ffffff"
+   ],
+   "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/coppin-state.png",
+   "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/coppin-state.png",
+   "state": "MD",
+   "stadiumCapacity": 4100,
+   "conf": "MEAC"
+  },
+  "DOV": {
+   "region": "Delaware State",
+   "name": "Hornets",
+   "abbrev": "DSU",
+   "colors": [
+    "#cc0000",
+    "#74aadb",
+    "#ffffff"
+   ],
+   "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/delaware-state.png",
+   "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/delaware-state.png",
+   "state": "DE",
+   "stadiumCapacity": 1800,
+   "conf": "MEAC"
+  },
+  "LDP": {
+   "region": "Howard",
+   "name": "Bison",
+   "abbrev": "HOW",
+   "colors": [
+    "#003a63",
+    "#e51937",
+    "#ffffff"
+   ],
+   "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/howard.png",
+   "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/howard.png",
+   "state": "DC",
+   "stadiumCapacity": 2700,
+   "conf": "MEAC"
+  },
+  "PRA": {
+   "region": "Maryland Eastern Shore",
+   "name": "Hawks",
+   "abbrev": "MDES",
+   "colors": [
+    "#890b2f",
+    "#95999d",
+    "#ffffff"
+   ],
+   "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/maryland-eastern-shore.png",
+   "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/maryland-eastern-shore.png",
+   "state": "MD",
+   "stadiumCapacity": 5500,
+   "conf": "MEAC"
+  },
+  "BAL": {
+   "region": "Morgan State",
+   "name": "Bears",
+   "abbrev": "MORG",
+   "colors": [
+    "#0033a0",
+    "#f47920",
+    "#ffffff"
+   ],
+   "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/morgan-state.png",
+   "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/morgan-state.png",
+   "state": "MD",
+   "stadiumCapacity": 4250,
+   "conf": "MEAC"
+  },
+  "TID": {
+   "region": "Norfolk State",
+   "name": "Spartans",
+   "abbrev": "NORF",
+   "colors": [
+    "#007a53",
+    "#f3d03e",
+    "#ffffff"
+   ],
+   "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/norfolk-state.png",
+   "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/norfolk-state.png",
+   "state": "VA",
+   "stadiumCapacity": 4500,
+   "conf": "MEAC"
+  },
+  "BUL": {
+   "region": "North Carolina Central",
+   "name": "Eagles",
+   "abbrev": "NCCU",
+   "colors": [
+    "#880023",
+    "#a7a9ac",
+    "#ffffff"
+   ],
+   "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/north-carolina-central.png",
+   "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/north-carolina-central.png",
+   "state": "NC",
+   "stadiumCapacity": 3500,
+   "conf": "MEAC"
+  },
+  "ORG": {
+   "region": "South Carolina State",
+   "name": "Bulldogs",
+   "abbrev": "SCST",
+   "colors": [
+    "#841c26",
+    "#00205b",
+    "#ffffff"
+   ],
+   "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/south-carolina-state.png",
+   "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/south-carolina-state.png",
+   "state": "SC",
+   "stadiumCapacity": 3200,
+   "conf": "MEAC"
+  },
+  "BUI": {
+   "region": "Campbell",
+   "name": "Fighting Camels",
+   "abbrev": "CAMP",
+   "colors": [
+    "#f58025",
+    "#000000",
+    "#ffffff"
+   ],
+   "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/campbell.png",
+   "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/campbell.png",
+   "state": "NC",
+   "stadiumCapacity": 3095,
+   "conf": "CAA"
+  },
+  "CHS": {
+   "region": "Charleston",
+   "name": "Cougars",
+   "abbrev": "COFC",
+   "colors": [
+    "#800000",
+    "#c5b783",
+    "#ffffff"
+   ],
+   "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/charleston.png",
+   "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/charleston.png",
+   "state": "SC",
+   "stadiumCapacity": 5100,
+   "conf": "CAA"
+  },
+  "PHI": {
+   "region": "Drexel",
+   "name": "Dragons",
+   "abbrev": "DREX",
+   "colors": [
+    "#07294d",
+    "#ffc600",
+    "#ffffff"
+   ],
+   "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/drexel.png",
+   "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/drexel.png",
+   "state": "PA",
+   "stadiumCapacity": 2509,
+   "conf": "CAA"
+  },
+  "ALA": {
+   "region": "Elon",
+   "name": "Phoenix",
+   "abbrev": "ELON",
+   "colors": [
+    "#73000a",
+    "#b59a57",
+    "#ffffff"
+   ],
+   "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/elon.png",
+   "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/elon.png",
+   "state": "NC",
+   "stadiumCapacity": 5100,
+   "conf": "CAA"
+  },
+  "HPT": {
+   "region": "Hampton",
+   "name": "Pirates",
+   "abbrev": "HAMP",
+   "colors": [
+    "#0060a9",
+    "#ffffff",
+    "#000000"
+   ],
+   "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/hampton.png",
+   "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/hampton.png",
+   "state": "VA",
+   "stadiumCapacity": 7200,
+   "conf": "CAA"
+  },
+  "HEM": {
+   "region": "Hofstra",
+   "name": "Pride",
+   "abbrev": "HOF",
+   "colors": [
+    "#00337f",
+    "#ffc72c",
+    "#ffffff"
+   ],
+   "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/hofstra.png",
+   "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/hofstra.png",
+   "state": "NY",
+   "stadiumCapacity": 5124,
+   "conf": "CAA"
+  },
+  "WLB": {
+   "region": "Monmouth",
+   "name": "Hawks",
+   "abbrev": "MONM",
+   "colors": [
+    "#051c2c",
+    "#ffffff",
+    "#8a8d8f"
+   ],
+   "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/monmouth.png",
+   "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/monmouth.png",
+   "state": "NJ",
+   "stadiumCapacity": 4100,
+   "conf": "CAA"
+  },
+  "GSO": {
+   "region": "North Carolina A&T",
+   "name": "Aggies",
+   "abbrev": "NCAT",
+   "colors": [
+    "#004684",
+    "#fdb927",
+    "#ffffff"
+   ],
+   "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/north-carolina-aandt.png",
+   "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/north-carolina-aandt.png",
+   "state": "NC",
+   "stadiumCapacity": 5700,
+   "conf": "CAA"
+  },
+  "BOS": {
+   "region": "Northeastern",
+   "name": "Huskies",
+   "abbrev": "NE",
+   "colors": [
+    "#c8102e",
+    "#000000",
+    "#ffffff"
+   ],
+   "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/northeastern.png",
+   "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/northeastern.png",
+   "state": "MA",
+   "stadiumCapacity": 1800,
+   "conf": "CAA"
+  },
+  "SUF": {
+   "region": "Stony Brook",
+   "name": "Seawolves",
+   "abbrev": "STBK",
+   "colors": [
+    "#990000",
+    "#16243e",
+    "#ffffff"
+   ],
+   "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/stony-brook.png",
+   "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/stony-brook.png",
+   "state": "NY",
+   "stadiumCapacity": 4160,
+   "conf": "CAA"
+  },
+  "TOW": {
+   "region": "Towson",
+   "name": "Tigers",
+   "abbrev": "TOW",
+   "colors": [
+    "#ffbb00",
+    "#000000",
+    "#ffffff"
+   ],
+   "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/towson.png",
+   "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/towson.png",
+   "state": "MD",
+   "stadiumCapacity": 5200,
+   "conf": "CAA"
+  },
+  "WIL": {
+   "region": "UNC Wilmington",
+   "name": "Seahawks",
+   "abbrev": "UNCW",
+   "colors": [
+    "#006666",
+    "#ffd457",
+    "#003366"
+   ],
+   "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/unc-wilmington.png",
+   "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/unc-wilmington.png",
+   "state": "NC",
+   "stadiumCapacity": 5200,
+   "conf": "CAA"
+  },
+  "WMB": {
+   "region": "William & Mary",
+   "name": "Tribe",
+   "abbrev": "W&M",
+   "colors": [
+    "#115740",
+    "#b9975b",
+    "#ffffff"
+   ],
+   "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/william-and-mary.png",
+   "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/william-and-mary.png",
+   "state": "VA",
+   "stadiumCapacity": 11300,
+   "conf": "CAA"
+  },
+  "TEN": {
+   "region": "American",
+   "name": "Eagles",
+   "abbrev": "AMER",
+   "colors": [
+    "#c4122f",
+    "#00539b",
+    "#ffffff"
+   ],
+   "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/american.png",
+   "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/american.png",
+   "state": "DC",
+   "stadiumCapacity": 4500,
+   "conf": "PAT"
+  },
+  "WPT": {
+   "region": "Army",
+   "name": "Black Knights",
+   "abbrev": "ARMY",
+   "colors": [
+    "#000000",
+    "#d3bc8d",
+    "#ffffff"
+   ],
+   "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/army.png",
+   "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/army.png",
+   "state": "NY",
+   "stadiumCapacity": 5043,
+   "conf": "PAT"
+  },
+  "CMW": {
+   "region": "Boston University",
+   "name": "Terriers",
+   "abbrev": "BU",
+   "colors": [
+    "#cc0000",
+    "#ffffff",
+    "#000000"
+   ],
+   "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/boston-university.png",
+   "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/boston-university.png",
+   "state": "MA",
+   "stadiumCapacity": 1800,
+   "conf": "PAT"
+  },
+  "LEW": {
+   "region": "Bucknell",
+   "name": "Bison",
+   "abbrev": "BUCK",
+   "colors": [
+    "#e87722",
+    "#003865",
+    "#ffffff"
+   ],
+   "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/bucknell.png",
+   "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/bucknell.png",
+   "state": "PA",
+   "stadiumCapacity": 4000,
+   "conf": "PAT"
+  },
+  "HML": {
+   "region": "Colgate",
+   "name": "Raiders",
+   "abbrev": "COLG",
+   "colors": [
+    "#821019",
+    "#ffffff",
+    "#000000"
+   ],
+   "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/colgate.png",
+   "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/colgate.png",
+   "state": "NY",
+   "stadiumCapacity": 1750,
+   "conf": "PAT"
+  },
+  "WOR": {
+   "region": "Holy Cross",
+   "name": "Crusaders",
+   "abbrev": "HC",
+   "colors": [
+    "#602d89",
+    "#ffffff",
+    "#000000"
+   ],
+   "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/holy-cross.png",
+   "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/holy-cross.png",
+   "state": "MA",
+   "stadiumCapacity": 3536,
+   "conf": "PAT"
+  },
+  "EAS": {
+   "region": "Lafayette",
+   "name": "Leopards",
+   "abbrev": "LAF",
+   "colors": [
+    "#98002e",
+    "#ffffff",
+    "#000000"
+   ],
+   "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/lafayette.png",
+   "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/lafayette.png",
+   "state": "PA",
+   "stadiumCapacity": 2453,
+   "conf": "PAT"
+  },
+  "BET": {
+   "region": "Lehigh",
+   "name": "Mountain Hawks",
+   "abbrev": "LEH",
+   "colors": [
+    "#653819",
+    "#ffffff",
+    "#000000"
+   ],
+   "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/lehigh.png",
+   "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/lehigh.png",
+   "state": "PA",
+   "stadiumCapacity": 5600,
+   "conf": "PAT"
+  },
+  "EVG": {
+   "region": "Loyola Maryland",
+   "name": "Greyhounds",
+   "abbrev": "L-MD",
+   "colors": [
+    "#00563f",
+    "#b9b9b9",
+    "#ffffff"
+   ],
+   "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/loyola-maryland.png",
+   "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/loyola-maryland.png",
+   "state": "MD",
+   "stadiumCapacity": 2100,
+   "conf": "PAT"
+  },
+  "ANP": {
+   "region": "Navy",
+   "name": "Midshipmen",
+   "abbrev": "NAVY",
+   "colors": [
+    "#00205b",
+    "#c5b783",
+    "#ffffff"
+   ],
+   "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/navy.png",
+   "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/navy.png",
+   "state": "MD",
+   "stadiumCapacity": 5710,
+   "conf": "PAT"
+  },
+  "CHL": {
+   "region": "Brown",
+   "name": "Bears",
+   "abbrev": "BRWN",
+   "colors": [
+    "#4e3629",
+    "#c00404",
+    "#ffffff"
+   ],
+   "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/brown.png",
+   "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/brown.png",
+   "state": "RI",
+   "stadiumCapacity": 2800,
+   "conf": "IVY"
+  },
+  "MSD": {
+   "region": "Columbia",
+   "name": "Lions",
+   "abbrev": "COLU",
+   "colors": [
+    "#1d4f91",
+    "#b9d9eb",
+    "#ffffff"
+   ],
+   "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/columbia.png",
+   "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/columbia.png",
+   "state": "NY",
+   "stadiumCapacity": 2500,
+   "conf": "IVY"
+  },
+  "ITH": {
+   "region": "Cornell",
+   "name": "Big Red",
+   "abbrev": "CORN",
+   "colors": [
+    "#b31b1b",
+    "#ffffff",
+    "#000000"
+   ],
+   "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/cornell.png",
+   "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/cornell.png",
+   "state": "NY",
+   "stadiumCapacity": 4473,
+   "conf": "IVY"
+  },
+  "HAN": {
+   "region": "Dartmouth",
+   "name": "Big Green",
+   "abbrev": "DART",
+   "colors": [
+    "#00693e",
+    "#ffffff",
+    "#000000"
+   ],
+   "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/dartmouth.png",
+   "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/dartmouth.png",
+   "state": "NH",
+   "stadiumCapacity": 2100,
+   "conf": "IVY"
+  },
+  "CAM": {
+   "region": "Harvard",
+   "name": "Crimson",
+   "abbrev": "HARV",
+   "colors": [
+    "#a51c30",
+    "#000000",
+    "#ffffff"
+   ],
+   "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/harvard.png",
+   "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/harvard.png",
+   "state": "MA",
+   "stadiumCapacity": 2195,
+   "conf": "IVY"
+  },
+  "UCY": {
+   "region": "Penn",
+   "name": "Quakers",
+   "abbrev": "PENN",
+   "colors": [
+    "#011f5b",
+    "#990000",
+    "#ffffff"
+   ],
+   "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/penn.png",
+   "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/penn.png",
+   "state": "PA",
+   "stadiumCapacity": 8722,
+   "conf": "IVY"
+  },
+  "NAS": {
+   "region": "Princeton",
+   "name": "Tigers",
+   "abbrev": "PRIN",
+   "colors": [
+    "#e77500",
+    "#000000",
+    "#ffffff"
+   ],
+   "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/princeton.png",
+   "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/princeton.png",
+   "state": "NJ",
+   "stadiumCapacity": 6854,
+   "conf": "IVY"
+  },
+  "NHV": {
+   "region": "Yale",
+   "name": "Bulldogs",
+   "abbrev": "YALE",
+   "colors": [
+    "#00356b",
+    "#ffffff",
+    "#000000"
+   ],
+   "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/yale.png",
+   "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/yale.png",
+   "state": "CT",
+   "stadiumCapacity": 2532,
+   "conf": "IVY"
+  },
+  "MST": {
+   "region": "Canisius",
+   "name": "Golden Griffins",
+   "abbrev": "CAN",
+   "colors": [
+    "#0e2756",
+    "#ffc72c",
+    "#ffffff"
+   ],
+   "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/canisius.png",
+   "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/canisius.png",
+   "state": "NY",
+   "stadiumCapacity": 2196,
+   "conf": "MAAC"
+  },
+  "GLD": {
+   "region": "Fairfield",
+   "name": "Stags",
+   "abbrev": "FAIR",
+   "colors": [
+    "#c8102e",
+    "#000000",
+    "#ffffff"
+   ],
+   "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/fairfield.png",
+   "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/fairfield.png",
+   "state": "CT",
+   "stadiumCapacity": 3500,
+   "conf": "MAAC"
+  },
+  "NRO": {
+   "region": "Iona",
+   "name": "Gaels",
+   "abbrev": "IONA",
+   "colors": [
+    "#6f2c3f",
+    "#fdb913",
+    "#ffffff"
+   ],
+   "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/iona.png",
+   "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/iona.png",
+   "state": "NY",
+   "stadiumCapacity": 2578,
+   "conf": "MAAC"
+  },
+  "RDL": {
+   "region": "Manhattan",
+   "name": "Jaspers",
+   "abbrev": "MAN",
+   "colors": [
+    "#00703c",
+    "#ffffff",
+    "#000000"
+   ],
+   "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/manhattan.png",
+   "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/manhattan.png",
+   "state": "NY",
+   "stadiumCapacity": 2345,
+   "conf": "MAAC"
+  },
+  "POU": {
+   "region": "Marist",
+   "name": "Red Foxes",
+   "abbrev": "MRST",
+   "colors": [
+    "#c8102e",
+    "#ffffff",
+    "#000000"
+   ],
+   "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/marist.png",
+   "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/marist.png",
+   "state": "NY",
+   "stadiumCapacity": 3200,
+   "conf": "MAAC"
+  },
+  "NAN": {
+   "region": "Merrimack",
+   "name": "Warriors",
+   "abbrev": "MRMK",
+   "colors": [
+    "#003768",
+    "#f2a900",
+    "#ffffff"
+   ],
+   "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/merrimack.png",
+   "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/merrimack.png",
+   "state": "MA",
+   "stadiumCapacity": 1200,
+   "conf": "MAAC"
+  },
+  "EMM": {
+   "region": "Mount St. Mary's",
+   "name": "Mountaineers",
+   "abbrev": "MSM",
+   "colors": [
+    "#005596",
+    "#ffffff",
+    "#000000"
+   ],
+   "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/mount-st-mary-s.png",
+   "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/mount-st-mary-s.png",
+   "state": "MD",
+   "stadiumCapacity": 3500,
+   "conf": "MAAC"
+  },
+  "LWS": {
+   "region": "Niagara",
+   "name": "Purple Eagles",
+   "abbrev": "NIA",
+   "colors": [
+    "#582c83",
+    "#ffffff",
+    "#000000"
+   ],
+   "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/niagara.png",
+   "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/niagara.png",
+   "state": "NY",
+   "stadiumCapacity": 2400,
+   "conf": "MAAC"
+  },
+  "HMD": {
+   "region": "Quinnipiac",
+   "name": "Bobcats",
+   "abbrev": "QUIN",
+   "colors": [
+    "#0a2240",
+    "#ffb81c",
+    "#ffffff"
+   ],
+   "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/quinnipiac.png",
+   "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/quinnipiac.png",
+   "state": "CT",
+   "stadiumCapacity": 3570,
+   "conf": "MAAC"
+  },
+  "LVL": {
+   "region": "Rider",
+   "name": "Broncs",
+   "abbrev": "RID",
+   "colors": [
+    "#9d2235",
+    "#a2aaad",
+    "#ffffff"
+   ],
+   "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/rider.png",
+   "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/rider.png",
+   "state": "NJ",
+   "stadiumCapacity": 1650,
+   "conf": "MAAC"
+  },
+  "BRI": {
+   "region": "Sacred Heart",
+   "name": "Pioneers",
+   "abbrev": "SHU",
+   "colors": [
+    "#ce1141",
+    "#9ea2a2",
+    "#ffffff"
+   ],
+   "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/sacred-heart.png",
+   "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/sacred-heart.png",
+   "state": "CT",
+   "stadiumCapacity": 2062,
+   "conf": "MAAC"
+  },
+  "JCY": {
+   "region": "Saint Peter's",
+   "name": "Peacocks",
+   "abbrev": "SPU",
+   "colors": [
+    "#003a70",
+    "#ffffff",
+    "#000000"
+   ],
+   "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/saint-peter-s.png",
+   "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/saint-peter-s.png",
+   "state": "NJ",
+   "stadiumCapacity": 3200,
+   "conf": "MAAC"
+  },
+  "LDV": {
+   "region": "Siena",
+   "name": "Saints",
+   "abbrev": "SIE",
+   "colors": [
+    "#006a4d",
+    "#ffc72c",
+    "#ffffff"
+   ],
+   "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/siena.png",
+   "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/siena.png",
+   "state": "NY",
+   "stadiumCapacity": 15229,
+   "conf": "MAAC"
+  },
+  "NBT": {
+   "region": "Central Connecticut",
+   "name": "Blue Devils",
+   "abbrev": "CCSU",
+   "colors": [
+    "#1b49a2",
+    "#ffffff",
+    "#000000"
+   ],
+   "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/central-connecticut.png",
+   "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/central-connecticut.png",
+   "state": "CT",
+   "stadiumCapacity": 2654,
+   "conf": "NEC"
+  },
+  "SSD": {
+   "region": "Chicago State",
+   "name": "Cougars",
+   "abbrev": "CHST",
+   "colors": [
+    "#006a4e",
+    "#ffffff",
+    "#000000"
+   ],
+   "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/chicago-state.png",
+   "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/chicago-state.png",
+   "state": "IL",
+   "stadiumCapacity": 7000,
+   "conf": "NEC"
+  },
+  "TEA": {
+   "region": "Fairleigh Dickinson",
+   "name": "Knights",
+   "abbrev": "FDU",
+   "colors": [
+    "#72293c",
+    "#002d62",
+    "#ffffff"
+   ],
+   "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/fairleigh-dickinson.png",
+   "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/fairleigh-dickinson.png",
+   "state": "NJ",
+   "stadiumCapacity": 1862,
+   "conf": "NEC"
+  },
+  "DEW": {
+   "region": "Le Moyne",
+   "name": "Dolphins",
+   "abbrev": "LEM",
+   "colors": [
+    "#006b3f",
+    "#ffc72c",
+    "#ffffff"
+   ],
+   "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/le-moyne.png",
+   "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/le-moyne.png",
+   "state": "NY",
+   "stadiumCapacity": 2000,
+   "conf": "NEC"
+  },
+  "BKN": {
+   "region": "LIU",
+   "name": "Sharks",
+   "abbrev": "LIU",
+   "colors": [
+    "#69b3e7",
+    "#ffc72c",
+    "#000000"
+   ],
+   "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/liu.png",
+   "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/liu.png",
+   "state": "NY",
+   "stadiumCapacity": 2500,
+   "conf": "NEC"
+  },
+  "ERI": {
+   "region": "Mercyhurst",
+   "name": "Lakers",
+   "abbrev": "MERC",
+   "colors": [
+    "#0a5c2e",
+    "#13294b",
+    "#ffffff"
+   ],
+   "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/mercyhurst.png",
+   "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/mercyhurst.png",
+   "state": "PA",
+   "stadiumCapacity": 1100,
+   "conf": "NEC"
+  },
+  "WHV": {
+   "region": "New Haven",
+   "name": "Chargers",
+   "abbrev": "NHVN",
+   "colors": [
+    "#002d72",
+    "#ffc72c",
+    "#ffffff"
+   ],
+   "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/new-haven.png",
+   "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/new-haven.png",
+   "state": "CT",
+   "stadiumCapacity": 900,
+   "conf": "NEC"
+  },
+  "LRT": {
+   "region": "West Florida",
+   "name": "Argonauts",
+   "abbrev": "UWF",
+   "colors": [
+    "#00205b",
+    "#00a346",
+    "#ffffff"
+   ],
+   "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/west-florida.png",
+   "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/west-florida.png",
+   "state": "FL",
+   "stadiumCapacity": 1750,
+   "conf": "ASUN"
+  },
+  "BKT": {
+   "region": "Stonehill",
+   "name": "Skyhawks",
+   "abbrev": "STO",
+   "colors": [
+    "#2f2a6b",
+    "#ffffff",
+    "#000000"
+   ],
+   "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/stonehill.png",
+   "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/stonehill.png",
+   "state": "MA",
+   "stadiumCapacity": 1560,
+   "conf": "NEC"
+  },
+  "SIS": {
+   "region": "Wagner",
+   "name": "Seahawks",
+   "abbrev": "WAG",
+   "colors": [
+    "#00483a",
+    "#ffffff",
+    "#000000"
+   ],
+   "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/wagner.png",
+   "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/wagner.png",
+   "state": "NY",
+   "stadiumCapacity": 2100,
+   "conf": "NEC"
+  },
+  "CCO": {
+   "region": "Eastern Illinois",
+   "name": "Panthers",
+   "abbrev": "EIU",
+   "colors": [
+    "#004b83",
+    "#c5c5c5",
+    "#ffffff"
+   ],
+   "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/eastern-illinois.png",
+   "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/eastern-illinois.png",
+   "state": "IL",
+   "stadiumCapacity": 5400,
+   "conf": "OVC"
+  },
+  "STL": {
+   "region": "Lindenwood",
+   "name": "Lions",
+   "abbrev": "LIN",
+   "colors": [
+    "#000000",
+    "#b5a36a",
+    "#ffffff"
+   ],
+   "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/lindenwood.png",
+   "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/lindenwood.png",
+   "state": "MO",
+   "stadiumCapacity": 3270,
+   "conf": "OVC"
+  },
+  "LR": {
+   "region": "Little Rock",
+   "name": "Trojans",
+   "abbrev": "LR",
+   "colors": [
+    "#6f263d",
+    "#a2aaad",
+    "#ffffff"
+   ],
+   "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/little-rock.png",
+   "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/little-rock.png",
+   "state": "AR",
+   "stadiumCapacity": 5600,
+   "conf": "WAC"
+  },
+  "MHD": {
+   "region": "Morehead State",
+   "name": "Eagles",
+   "abbrev": "MORE",
+   "colors": [
+    "#005eb8",
+    "#ffc72c",
+    "#ffffff"
+   ],
+   "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/morehead-state.png",
+   "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/morehead-state.png",
+   "state": "KY",
+   "stadiumCapacity": 6500,
+   "conf": "OVC"
+  },
+  "CGI": {
+   "region": "Southeast Missouri State",
+   "name": "Redhawks",
+   "abbrev": "SEMO",
+   "colors": [
+    "#c8102e",
+    "#000000",
+    "#ffffff"
+   ],
+   "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/southeast-missouri-state.png",
+   "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/southeast-missouri-state.png",
+   "state": "MO",
+   "stadiumCapacity": 7373,
+   "conf": "OVC"
+  },
+  "EDW": {
+   "region": "SIU Edwardsville",
+   "name": "Cougars",
+   "abbrev": "SIUE",
+   "colors": [
+    "#cc092f",
+    "#000000",
+    "#ffffff"
+   ],
+   "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/siu-edwardsville.png",
+   "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/siu-edwardsville.png",
+   "state": "IL",
+   "stadiumCapacity": 4000,
+   "conf": "OVC"
+  },
+  "VAN": {
+   "region": "Southern Indiana",
+   "name": "Screaming Eagles",
+   "abbrev": "USI",
+   "colors": [
+    "#002d72",
+    "#c8102e",
+    "#ffffff"
+   ],
+   "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/southern-indiana.png",
+   "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/southern-indiana.png",
+   "state": "IN",
+   "stadiumCapacity": 4800,
+   "conf": "OVC"
+  },
+  "NNA": {
+   "region": "Tennessee State",
+   "name": "Tigers",
+   "abbrev": "TNST",
+   "colors": [
+    "#00539f",
+    "#ffffff",
+    "#c8102e"
+   ],
+   "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/tennessee-state.png",
+   "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/tennessee-state.png",
+   "state": "TN",
+   "stadiumCapacity": 9100,
+   "conf": "OVC"
+  },
+  "COO": {
+   "region": "Tennessee Tech",
+   "name": "Golden Eagles",
+   "abbrev": "TNTC",
+   "colors": [
+    "#4f2984",
+    "#ffdd00",
+    "#ffffff"
+   ],
+   "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/tennessee-tech.png",
+   "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/tennessee-tech.png",
+   "state": "TN",
+   "stadiumCapacity": 9280,
+   "conf": "SOCON"
+  },
+  "MRT": {
+   "region": "UT Martin",
+   "name": "Skyhawks",
+   "abbrev": "UTM",
+   "colors": [
+    "#0e1f5b",
+    "#ff8200",
+    "#ffffff"
+   ],
+   "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/ut-martin.png",
+   "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/ut-martin.png",
+   "state": "TN",
+   "stadiumCapacity": 4300,
+   "conf": "OVC"
+  },
+  "MAC": {
+   "region": "Western Illinois",
+   "name": "Leathernecks",
+   "abbrev": "WIU",
+   "colors": [
+    "#663399",
+    "#ffcc00",
+    "#ffffff"
+   ],
+   "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/western-illinois.png",
+   "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/western-illinois.png",
+   "state": "IL",
+   "stadiumCapacity": 5139,
+   "conf": "OVC"
+  },
+  "CHT": {
+   "region": "Chattanooga",
+   "name": "Mocs",
+   "abbrev": "UTC",
+   "colors": [
+    "#00386b",
+    "#e0aa0f",
+    "#ffffff"
+   ],
+   "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/chattanooga.png",
+   "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/chattanooga.png",
+   "state": "TN",
+   "stadiumCapacity": 10995,
+   "conf": "SOCON"
+  },
+  "JCI": {
+   "region": "East Tennessee State",
+   "name": "Buccaneers",
+   "abbrev": "ESTU",
+   "colors": [
+    "#041e42",
+    "#ffc72c",
+    "#ffffff"
+   ],
+   "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/east-tennessee-state.png",
+   "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/east-tennessee-state.png",
+   "state": "TN",
+   "stadiumCapacity": 6149,
+   "conf": "SOCON"
+  },
+  "PMT": {
+   "region": "Furman",
+   "name": "Paladins",
+   "abbrev": "FUR",
+   "colors": [
+    "#582c83",
+    "#ffffff",
+    "#000000"
+   ],
+   "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/furman.png",
+   "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/furman.png",
+   "state": "SC",
+   "stadiumCapacity": 4000,
+   "conf": "SOCON"
+  },
+  "MCN": {
+   "region": "Mercer",
+   "name": "Bears",
+   "abbrev": "MER",
+   "colors": [
+    "#f76800",
+    "#000000",
+    "#ffffff"
+   ],
+   "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/mercer.png",
+   "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/mercer.png",
+   "state": "GA",
+   "stadiumCapacity": 3500,
+   "conf": "SOCON"
+  },
+  "HWD": {
+   "region": "Samford",
+   "name": "Bulldogs",
+   "abbrev": "SAM",
+   "colors": [
+    "#002855",
+    "#c8102e",
+    "#ffffff"
+   ],
+   "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/samford.png",
+   "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/samford.png",
+   "state": "AL",
+   "stadiumCapacity": 4974,
+   "conf": "SOCON"
+  },
+  "LOW": {
+   "region": "The Citadel",
+   "name": "Bulldogs",
+   "abbrev": "CIT",
+   "colors": [
+    "#3975b7",
+    "#ffffff",
+    "#000000"
+   ],
+   "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/the-citadel.png",
+   "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/the-citadel.png",
+   "state": "SC",
+   "stadiumCapacity": 6000,
+   "conf": "SOCON"
+  },
+  "GTC": {
+   "region": "UNC Greensboro",
+   "name": "Spartans",
+   "abbrev": "UNCG",
+   "colors": [
+    "#0f2044",
+    "#ffb71b",
+    "#ffffff"
+   ],
+   "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/unc-greensboro.png",
+   "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/unc-greensboro.png",
+   "state": "NC",
+   "stadiumCapacity": 7613,
+   "conf": "SOCON"
+  },
+  "SHE": {
+   "region": "VMI",
+   "name": "Keydets",
+   "abbrev": "VMI",
+   "colors": [
+    "#c41e3a",
+    "#ffd100",
+    "#ffffff"
+   ],
+   "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/vmi.png",
+   "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/vmi.png",
+   "state": "VA",
+   "stadiumCapacity": 5029,
+   "conf": "SOCON"
+  },
+  "CUL": {
+   "region": "Western Carolina",
+   "name": "Catamounts",
+   "abbrev": "WCU",
+   "colors": [
+    "#592c88",
+    "#c1a875",
+    "#ffffff"
+   ],
+   "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/western-carolina.png",
+   "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/western-carolina.png",
+   "state": "NC",
+   "stadiumCapacity": 7826,
+   "conf": "SOCON"
+  },
+  "SPB": {
+   "region": "Wofford",
+   "name": "Terriers",
+   "abbrev": "WOF",
+   "colors": [
+    "#000000",
+    "#886e4c",
+    "#ffffff"
+   ],
+   "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/wofford.png",
+   "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/wofford.png",
+   "state": "SC",
+   "stadiumCapacity": 3400,
+   "conf": "SOCON"
+  },
+  "NCH": {
+   "region": "Charleston Southern",
+   "name": "Buccaneers",
+   "abbrev": "CHSO",
+   "colors": [
+    "#002649",
+    "#a89968",
+    "#ffffff"
+   ],
+   "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/charleston-southern.png",
+   "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/charleston-southern.png",
+   "state": "SC",
+   "stadiumCapacity": 881,
+   "conf": "BSO"
+  },
+  "BSP": {
+   "region": "Gardner–Webb",
+   "name": "Runnin' Bulldogs",
+   "abbrev": "WEBB",
+   "colors": [
+    "#bb0000",
+    "#000000",
+    "#ffffff"
+   ],
+   "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/gardnerwebb.png",
+   "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/gardnerwebb.png",
+   "state": "NC",
+   "stadiumCapacity": 3500,
+   "conf": "BSO"
+  },
+  "HPU": {
+   "region": "High Point",
+   "name": "Panthers",
+   "abbrev": "HP",
+   "colors": [
+    "#330072",
+    "#ffffff",
+    "#000000"
+   ],
+   "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/high-point.png",
+   "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/high-point.png",
+   "state": "NC",
+   "stadiumCapacity": 4500,
+   "conf": "BSO"
+  },
+  "FRM": {
+   "region": "Longwood",
+   "name": "Lancers",
+   "abbrev": "LONG",
+   "colors": [
+    "#002f6c",
+    "#a1a1a4",
+    "#ffffff"
+   ],
+   "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/longwood.png",
+   "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/longwood.png",
+   "state": "VA",
+   "stadiumCapacity": 3000,
+   "conf": "BSO"
+  },
+  "CLI": {
+   "region": "Presbyterian",
+   "name": "Blue Hose",
+   "abbrev": "PRE",
+   "colors": [
+    "#0060a9",
+    "#9e1b32",
+    "#ffffff"
+   ],
+   "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/presbyterian.png",
+   "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/presbyterian.png",
+   "state": "SC",
+   "stadiumCapacity": 2300,
+   "conf": "BSO"
+  },
+  "NRV": {
+   "region": "Radford",
+   "name": "Highlanders",
+   "abbrev": "RAD",
+   "colors": [
+    "#c2011b",
+    "#5a5a5a",
+    "#ffffff"
+   ],
+   "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/radford.png",
+   "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/radford.png",
+   "state": "VA",
+   "stadiumCapacity": 3205,
+   "conf": "BSO"
+  },
+  "ASH": {
+   "region": "UNC Asheville",
+   "name": "Bulldogs",
+   "abbrev": "UNCA",
+   "colors": [
+    "#003da5",
+    "#ffffff",
+    "#000000"
+   ],
+   "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/unc-asheville.png",
+   "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/unc-asheville.png",
+   "state": "NC",
+   "stadiumCapacity": 3200,
+   "conf": "BSO"
+  },
+  "VLF": {
+   "region": "USC Upstate",
+   "name": "Spartans",
+   "abbrev": "UPST",
+   "colors": [
+    "#00703c",
+    "#000000",
+    "#ffffff"
+   ],
+   "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/usc-upstate.png",
+   "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/usc-upstate.png",
+   "state": "SC",
+   "stadiumCapacity": 878,
+   "conf": "BSO"
+  },
+  "RHL": {
+   "region": "Winthrop",
+   "name": "Eagles",
+   "abbrev": "WIN",
+   "colors": [
+    "#872434",
+    "#ffc72c",
+    "#ffffff"
+   ],
+   "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/winthrop.png",
+   "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/winthrop.png",
+   "state": "SC",
+   "stadiumCapacity": 6100,
+   "conf": "BSO"
+  },
+  "ALB": {
+   "region": "Albany",
+   "name": "Great Danes",
+   "abbrev": "ALB",
+   "colors": [
+    "#46166b",
+    "#eeb211",
+    "#ffffff"
+   ],
+   "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/albany.png",
+   "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/albany.png",
+   "state": "NY",
+   "stadiumCapacity": 4538,
+   "conf": "AE"
+  },
+  "VES": {
+   "region": "Binghamton",
+   "name": "Bearcats",
+   "abbrev": "BING",
+   "colors": [
+    "#005a43",
+    "#ffffff",
+    "#000000"
+   ],
+   "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/binghamton.png",
+   "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/binghamton.png",
+   "state": "NY",
+   "stadiumCapacity": 5142,
+   "conf": "AE"
+  },
+  "SMI": {
+   "region": "Bryant",
+   "name": "Bulldogs",
+   "abbrev": "BRY",
+   "colors": [
+    "#000000",
+    "#b4975a",
+    "#ffffff"
+   ],
+   "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/bryant.png",
+   "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/bryant.png",
+   "state": "RI",
+   "stadiumCapacity": 2700,
+   "conf": "AE"
+  },
+  "ORO": {
+   "region": "Maine",
+   "name": "Black Bears",
+   "abbrev": "ME",
+   "colors": [
+    "#003263",
+    "#b0d7ff",
+    "#ffffff"
+   ],
+   "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/maine.png",
+   "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/maine.png",
+   "state": "ME",
+   "stadiumCapacity": 5800,
+   "conf": "AE"
+  },
+  "SCT": {
+   "region": "New Hampshire",
+   "name": "Wildcats",
+   "abbrev": "UNH",
+   "colors": [
+    "#003591",
+    "#ffffff",
+    "#000000"
+   ],
+   "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/new-hampshire.png",
+   "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/new-hampshire.png",
+   "state": "NH",
+   "stadiumCapacity": 3000,
+   "conf": "AE"
+  },
+  "BRC": {
+   "region": "NJIT",
+   "name": "Highlanders",
+   "abbrev": "NJIT",
+   "colors": [
+    "#d22630",
+    "#071d49",
+    "#ffffff"
+   ],
+   "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/njit.png",
+   "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/njit.png",
+   "state": "NJ",
+   "stadiumCapacity": 3500,
+   "conf": "AE"
+  },
+  "CTV": {
+   "region": "UMBC",
+   "name": "Retrievers",
+   "abbrev": "UMBC",
+   "colors": [
+    "#000000",
+    "#fdb515",
+    "#ffffff"
+   ],
+   "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/umbc.png",
+   "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/umbc.png",
+   "state": "MD",
+   "stadiumCapacity": 5000,
+   "conf": "AE"
+  },
+  "LWL": {
+   "region": "UMass Lowell",
+   "name": "River Hawks",
+   "abbrev": "UML",
+   "colors": [
+    "#0067b1",
+    "#cc0000",
+    "#ffffff"
+   ],
+   "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/umass-lowell.png",
+   "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/umass-lowell.png",
+   "state": "MA",
+   "stadiumCapacity": 2100,
+   "conf": "AE"
+  },
+  "BUR": {
+   "region": "Vermont",
+   "name": "Catamounts",
+   "abbrev": "UVM",
+   "colors": [
+    "#154734",
+    "#ffd416",
+    "#ffffff"
+   ],
+   "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/vermont.png",
+   "imgURLSmall": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/logos/small/vermont.png",
+   "state": "VT",
+   "stadiumCapacity": 3228,
+   "conf": "AE"
+  }
+ },
+ "conferences": {
+  "ACC": {
+   "name": "Atlantic Coast",
+   "abbrev": "ACC",
+   "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/acc.png"
+  },
+  "B1G": {
+   "name": "Big Ten",
+   "abbrev": "Big Ten",
+   "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/big-ten.png"
+  },
+  "B12": {
+   "name": "Big 12",
+   "abbrev": "Big 12",
+   "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/big-12.png"
+  },
+  "SEC": {
+   "name": "Southeastern",
+   "abbrev": "SEC",
+   "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/sec.png"
+  },
+  "BE": {
+   "name": "Big East",
+   "abbrev": "Big East",
+   "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/big-east.png"
+  },
+  "AAC": {
+   "name": "American",
+   "abbrev": "American",
+   "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/american.png"
+  },
+  "A10": {
+   "name": "Atlantic 10",
+   "abbrev": "A-10",
+   "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/a-10.png"
+  },
+  "MWC": {
+   "name": "Mountain West",
+   "abbrev": "MW",
+   "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/mw.png"
+  },
+  "WCC": {
+   "name": "West Coast",
+   "abbrev": "WCC",
+   "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/wcc.png"
+  },
+  "MVC": {
+   "name": "Missouri Valley",
+   "abbrev": "MVC",
+   "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/mvc.png"
+  },
+  "CUSA": {
+   "name": "Conference USA",
+   "abbrev": "CUSA",
+   "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/cusa.png"
+  },
+  "SBC": {
+   "name": "Sun Belt",
+   "abbrev": "Sun Belt",
+   "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/sun-belt.png"
+  },
+  "MAC": {
+   "name": "Mid-American",
+   "abbrev": "MAC",
+   "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/mac.png"
+  },
+  "BW": {
+   "name": "Big West",
+   "abbrev": "Big West",
+   "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/big-west.png"
+  },
+  "WAC": {
+   "name": "United Athletic",
+   "abbrev": "UAC",
+   "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/uac.png"
+  },
+  "BSKY": {
+   "name": "Big Sky",
+   "abbrev": "Big Sky",
+   "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/big-sky.png"
+  },
+  "SUM": {
+   "name": "Summit League",
+   "abbrev": "Summit",
+   "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/summit.png"
+  },
+  "HOR": {
+   "name": "Horizon League",
+   "abbrev": "Horizon",
+   "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/horizon.png"
+  },
+  "ASUN": {
+   "name": "ASUN",
+   "abbrev": "ASUN",
+   "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/asun.png"
+  },
+  "SLC": {
+   "name": "Southland",
+   "abbrev": "Southland",
+   "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/southland.png"
+  },
+  "SWAC": {
+   "name": "Southwestern Athletic",
+   "abbrev": "SWAC",
+   "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/swac.png"
+  },
+  "MEAC": {
+   "name": "Mid-Eastern Athletic",
+   "abbrev": "MEAC",
+   "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/meac.png"
+  },
+  "CAA": {
+   "name": "Coastal Athletic",
+   "abbrev": "CAA",
+   "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/caa.png"
+  },
+  "PAT": {
+   "name": "Patriot League",
+   "abbrev": "Patriot",
+   "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/patriot.png"
+  },
+  "IVY": {
+   "name": "Ivy League",
+   "abbrev": "Ivy",
+   "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/ivy.png"
+  },
+  "MAAC": {
+   "name": "Metro Atlantic",
+   "abbrev": "MAAC",
+   "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/maac.png"
+  },
+  "NEC": {
+   "name": "Northeast",
+   "abbrev": "NEC",
+   "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/nec.png"
+  },
+  "OVC": {
+   "name": "Ohio Valley",
+   "abbrev": "OVC",
+   "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/ovc.png"
+  },
+  "SOCON": {
+   "name": "Southern",
+   "abbrev": "SoCon",
+   "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/socon.png"
+  },
+  "BSO": {
+   "name": "Big South",
+   "abbrev": "Big South",
+   "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/big-south.png"
+  },
+  "AE": {
+   "name": "America East",
+   "abbrev": "America East",
+   "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/america-east.png"
+  },
+  "PAC12": {
+   "name": "Pac-12",
+   "abbrev": "Pac-12",
+   "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/pac-12.png",
+   "tier": 2
+  }
+ },
+ "rivalries": [
+  {
+   "schools": [
+    "DUR",
+    "CHH"
+   ]
+  },
+  {
+   "schools": [
+    "CVL",
+    "BLA"
+   ]
+  },
+  {
+   "schools": [
+    "TAL",
+    "CGB"
+   ]
+  },
+  {
+   "schools": [
+    "BRK",
+    "PAL"
+   ]
+  },
+  {
+   "schools": [
+    "RAL",
+    "WIN"
+   ]
+  },
+  {
+   "schools": [
+    "BLO",
+    "WLA"
+   ]
+  },
+  {
+   "schools": [
+    "ANN",
+    "ELA"
+   ]
+  },
+  {
+   "schools": [
+    "WWD",
+    "LA"
+   ]
+  },
+  {
+   "schools": [
+    "MIN",
+    "MAD"
+   ]
+  },
+  {
+   "schools": [
+    "CHA",
+    "EVA"
+   ]
+  },
+  {
+   "schools": [
+    "EUG",
+    "SEA"
+   ]
+  },
+  {
+   "schools": [
+    "IAC",
+    "LIN"
+   ]
+  },
+  {
+   "schools": [
+    "TUC",
+    "TEM"
+   ],
+   "name": "Duel in the Desert"
+  },
+  {
+   "schools": [
+    "LAW",
+    "MAN"
+   ],
+   "name": "Sunflower Showdown"
+  },
+  {
+   "schools": [
+    "PRO",
+    "SLC"
+   ],
+   "name": "Holy War"
+  },
+  {
+   "schools": [
+    "WAC",
+    "FTW"
+   ]
+  },
+  {
+   "schools": [
+    "HOU",
+    "CIN"
+   ]
+  },
+  {
+   "schools": [
+    "TUS",
+    "AUB"
+   ]
+  },
+  {
+   "schools": [
+    "OXF",
+    "STK"
+   ]
+  },
+  {
+   "schools": [
+    "AUS",
+    "CST"
+   ],
+   "name": "Lone Star Showdown"
+  },
+  {
+   "schools": [
+    "NSH",
+    "KNX"
+   ]
+  },
+  {
+   "schools": [
+    "GNV",
+    "ATH"
+   ]
+  },
+  {
+   "schools": [
+    "CMO",
+    "FAY"
+   ]
+  },
+  {
+   "schools": [
+    "QNS",
+    "WAS"
+   ]
+  },
+  {
+   "schools": [
+    "MLN",
+    "SOR"
+   ]
+  },
+  {
+   "schools": [
+    "MIL",
+    "CHI"
+   ]
+  },
+  {
+   "schools": [
+    "WIC",
+    "TUL"
+   ]
+  },
+  {
+   "schools": [
+    "RIC",
+    "RVC"
+   ]
+  },
+  {
+   "schools": [
+    "OLN",
+    "CLH"
+   ]
+  },
+  {
+   "schools": [
+    "SPO",
+    "MRG"
+   ],
+   "when": "dec"
+  },
+  {
+   "schools": [
+    "MIS",
+    "GGT"
+   ]
+  },
+  {
+   "schools": [
+    "LV",
+    "REN"
+   ]
+  },
+  {
+   "schools": [
+    "PEO",
+    "NML"
+   ]
+  },
+  {
+   "schools": [
+    "DSM",
+    "CDF"
+   ]
+  },
+  {
+   "schools": [
+    "BGR",
+    "MBO"
+   ]
+  },
+  {
+   "schools": [
+    "ELP",
+    "LCR"
+   ],
+   "when": "dec"
+  },
+  {
+   "schools": [
+    "SBO",
+    "FIV"
+   ]
+  },
+  {
+   "schools": [
+    "LAF",
+    "MON"
+   ]
+  },
+  {
+   "schools": [
+    "MOB",
+    "WIR"
+   ]
+  },
+  {
+   "schools": [
+    "HAR",
+    "NFK"
+   ]
+  },
+  {
+   "schools": [
+    "KNT",
+    "AKR"
+   ]
+  },
+  {
+   "schools": [
+    "TOL",
+    "WDC"
+   ]
+  },
+  {
+   "schools": [
+    "MTP",
+    "KAL"
+   ]
+  },
+  {
+   "schools": [
+    "OXO",
+    "HOC"
+   ]
+  },
+  {
+   "schools": [
+    "SBA",
+    "SLO"
+   ]
+  },
+  {
+   "schools": [
+    "IRV",
+    "LBC"
+   ]
+  },
+  {
+   "schools": [
+    "CDC",
+    "STG"
+   ]
+  },
+  {
+   "schools": [
+    "ABI",
+    "STV"
+   ]
+  },
+  {
+   "schools": [
+    "MSL",
+    "BOZ"
+   ],
+   "name": "Brawl of the Wild"
+  },
+  {
+   "schools": [
+    "MOS",
+    "CHN"
+   ]
+  },
+  {
+   "schools": [
+    "POC",
+    "OGD"
+   ]
+  },
+  {
+   "schools": [
+    "GFK",
+    "FAR"
+   ]
+  },
+  {
+   "schools": [
+    "VER",
+    "BRO"
+   ],
+   "name": "South Dakota Showdown Series"
+  },
+  {
+   "schools": [
+    "GB",
+    "ESD"
+   ]
+  },
+  {
+   "schools": [
+    "DET",
+    "ROC"
+   ]
+  },
+  {
+   "schools": [
+    "JAX",
+    "FCO"
+   ]
+  },
+  {
+   "schools": [
+    "HAM",
+    "THI"
+   ]
+  },
+  {
+   "schools": [
+    "CC",
+    "EDI"
+   ]
+  },
+  {
+   "schools": [
+    "MDC",
+    "MGY"
+   ]
+  },
+  {
+   "schools": [
+    "TLR",
+    "DYB"
+   ]
+  },
+  {
+   "schools": [
+    "WLR",
+    "TWD"
+   ]
+  },
+  {
+   "schools": [
+    "LOR",
+    "JAC"
+   ]
+  },
+  {
+   "schools": [
+    "SCO",
+    "LPH"
+   ]
+  },
+  {
+   "schools": [
+    "WBA",
+    "BAL"
+   ]
+  },
+  {
+   "schools": [
+    "DOV",
+    "PRA"
+   ]
+  },
+  {
+   "schools": [
+    "CHS",
+    "WIL"
+   ]
+  },
+  {
+   "schools": [
+    "HEM",
+    "SUF"
+   ]
+  },
+  {
+   "schools": [
+    "WPT",
+    "ANP"
+   ]
+  },
+  {
+   "schools": [
+    "EAS",
+    "BET"
+   ]
+  },
+  {
+   "schools": [
+    "CAM",
+    "NHV"
+   ]
+  },
+  {
+   "schools": [
+    "UCY",
+    "NAS"
+   ]
+  },
+  {
+   "schools": [
+    "MST",
+    "LWS"
+   ]
+  },
+  {
+   "schools": [
+    "CCO",
+    "MAC"
+   ]
+  },
+  {
+   "schools": [
+    "CHT",
+    "JCI"
+   ]
+  },
+  {
+   "schools": [
+    "PMT",
+    "SPB"
+   ]
+  },
+  {
+   "schools": [
+    "ORO",
+    "SCT"
+   ]
+  },
+  {
+   "schools": [
+    "ALB",
+    "VES"
+   ]
+  },
+  {
+   "schools": [
+    "LEX",
+    "LOU"
+   ],
+   "name": "Battle for the Bluegrass",
+   "when": "holiday"
+  },
+  {
+   "schools": [
+    "IAC",
+    "AME"
+   ],
+   "name": "Cy-Hawk Series",
+   "when": "dec"
+  },
+  {
+   "schools": [
+    "QCY",
+    "CIN"
+   ],
+   "name": "Crosstown Shootout",
+   "when": "dec"
+  },
+  {
+   "schools": [
+    "CMO",
+    "CHA"
+   ],
+   "name": "Braggin' Rights",
+   "when": "holiday",
+   "neutral": true
+  },
+  {
+   "schools": [
+    "PIT",
+    "MOR"
+   ],
+   "name": "Backyard Brawl",
+   "when": "dec"
+  },
+  {
+   "schools": [
+    "GNV",
+    "TAL"
+   ],
+   "name": "Sunshine Showdown",
+   "when": "nov"
+  },
+  {
+   "schools": [
+    "ATH",
+    "ATL"
+   ],
+   "when": "dec"
+  },
+  {
+   "schools": [
+    "CLM",
+    "MDL"
+   ],
+   "when": "dec"
+  },
+  {
+   "schools": [
+    "MIL",
+    "MAD"
+   ],
+   "when": "dec"
+  },
+  {
+   "schools": [
+    "OMA",
+    "LIN"
+   ],
+   "when": "dec"
+  },
+  {
+   "schools": [
+    "SYR",
+    "WAS"
+   ],
+   "when": "dec"
+  },
+  {
+   "schools": [
+    "KIN",
+    "PRV"
+   ],
+   "when": "dec"
+  },
+  {
+   "schools": [
+    "SLC",
+    "LOG"
+   ],
+   "when": "dec"
+  },
+  {
+   "schools": [
+    "ABQ",
+    "LCR"
+   ],
+   "name": "Rio Grande Rivalry",
+   "when": "nov"
+  },
+  {
+   "schools": [
+    "NOR",
+    "STW"
+   ],
+   "name": "Bedlam",
+   "when": "dec"
+  },
+  {
+   "schools": [
+    "BAY",
+    "HOU"
+   ],
+   "name": "Bayou Bucket",
+   "when": "dec"
+  },
+  {
+   "schools": [
+    "DAY",
+    "CIN"
+   ],
+   "when": "nov"
+  },
+  {
+   "schools": [
+    "LDV",
+    "ALB"
+   ],
+   "name": "Albany Cup",
+   "when": "dec"
+  },
+  {
+   "schools": [
+    "EUG",
+    "CRV"
+   ],
+   "when": "dec"
+  },
+  {
+   "schools": [
+    "SEA",
+    "PUL"
+   ],
+   "when": "dec"
+  }
+ ],
+ "tourneyNames": {
+  "national": "NCAA Tournament",
+  "second": "NIT"
+ }
+}
