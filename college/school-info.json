@@ -2625,7 +2625,11 @@
     "longitude": -116.204
    },
    "stadiumCapacity": 12644,
-   "conf": "PAC12"
+   "conf": "PAC12",
+   "jerseySkins": {
+    "home": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/BOI-home.png",
+    "away": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/BOI-away.png"
+   }
   },
   "FTC": {
    "region": "Colorado State",
@@ -2645,7 +2649,11 @@
     "longitude": -105.084
    },
    "stadiumCapacity": 8083,
-   "conf": "PAC12"
+   "conf": "PAC12",
+   "jerseySkins": {
+    "home": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/FTC-home.png",
+    "away": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/FTC-away.png"
+   }
   },
   "FRE": {
    "region": "Fresno State",
@@ -2665,7 +2673,11 @@
     "longitude": -119.772
    },
    "stadiumCapacity": 15596,
-   "conf": "PAC12"
+   "conf": "PAC12",
+   "jerseySkins": {
+    "home": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/FRE-home.png",
+    "away": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/FRE-away.png"
+   }
   },
   "PHX": {
    "region": "Grand Canyon",
@@ -2757,7 +2769,11 @@
     "longitude": -117.165
    },
    "stadiumCapacity": 12414,
-   "conf": "PAC12"
+   "conf": "PAC12",
+   "jerseySkins": {
+    "home": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/SD-home.png",
+    "away": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/SD-away.png"
+   }
   },
   "SJ": {
    "region": "San Jose State",
@@ -2825,7 +2841,11 @@
     "longitude": -111.834
    },
    "stadiumCapacity": 10270,
-   "conf": "PAC12"
+   "conf": "PAC12",
+   "jerseySkins": {
+    "home": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/LOG-home.png",
+    "away": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/LOG-away.png"
+   }
   },
   "LAR": {
    "region": "Wyoming",
@@ -3053,7 +3073,11 @@
     "longitude": -117.18
    },
    "stadiumCapacity": 12058,
-   "conf": "PAC12"
+   "conf": "PAC12",
+   "jerseySkins": {
+    "home": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/PUL-home.png",
+    "away": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/PUL-away.png"
+   }
   },
   "CRV": {
    "region": "Oregon State",
@@ -3073,7 +3097,11 @@
     "longitude": -123.262
    },
    "stadiumCapacity": 9301,
-   "conf": "PAC12"
+   "conf": "PAC12",
+   "jerseySkins": {
+    "home": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/CRV-home.png",
+    "away": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/CRV-away.png"
+   }
   },
   "CAP": {
    "region": "Seattle",
@@ -3830,7 +3858,11 @@
     "longitude": -97.941
    },
    "stadiumCapacity": 10000,
-   "conf": "PAC12"
+   "conf": "PAC12",
+   "jerseySkins": {
+    "home": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/SMC-home.png",
+    "away": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/SMC-away.png"
+   }
   },
   "WIR": {
    "region": "Troy",
