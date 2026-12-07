@@ -2613,7 +2613,11 @@
     "longitude": -106.651
    },
    "stadiumCapacity": 15411,
-   "conf": "MWC"
+   "conf": "MWC",
+   "jerseySkins": {
+    "home": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/ABQ-home.png",
+    "away": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/ABQ-away.png"
+   }
   },
   "SD": {
    "region": "San Diego State",
@@ -4086,7 +4090,11 @@
     "longitude": -157.858
    },
    "stadiumCapacity": 10300,
-   "conf": "MWC"
+   "conf": "MWC",
+   "jerseySkins": {
+    "home": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/HON-home.png",
+    "away": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/HON-away.png"
+   }
   },
   "LBC": {
    "region": "Long Beach State",
@@ -4126,7 +4134,11 @@
     "longitude": -121.74
    },
    "stadiumCapacity": 7600,
-   "conf": "MWC"
+   "conf": "MWC",
+   "jerseySkins": {
+    "home": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/DAV-home.png",
+    "away": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/DAV-away.png"
+   }
   },
   "IRV": {
    "region": "UC Irvine",
