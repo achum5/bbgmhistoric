@@ -1379,7 +1379,11 @@
     "longitude": -83.378
    },
    "stadiumCapacity": 10523,
-   "conf": "SEC"
+   "conf": "SEC",
+   "court": {
+    "floorImageURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/ATH.jpg",
+    "floorLines": "picture"
+   }
   },
   "LEX": {
    "region": "Kentucky",
