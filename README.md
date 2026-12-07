@@ -10,6 +10,7 @@ https://raw.githubusercontent.com/achum5/bbgmhistoric/main/team-info.json
 - `looks/<team>/courts/<season>.jpg`: whole floors
 - `bugs/`: score bug fonts and pictures (today's team bugs and the national networks by era, under `national`)
 - `trophy` (first in team-info.json): the finals trophy at center court, written in as a picture
+- `logos/ibb/<id>/<name>`: copies of the logos in `team-info.json` hosted on ImgBB (`https://i.ibb.co/<id>/<name>`). ImgBB often sends its CORS header twice, which browsers refuse, so the game's 3D pictures load these copies instead
 - `balls/<season>-<maker>.png`: the printed side of the real game ball from that season on (`ball` in team-info.json), seen square on
 - `college` (last in team-info.json): the college level's 365 schools and their conferences, built from `college/` (see college/README.md), applied with Apply School Info in a league's League Settings
 
