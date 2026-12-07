@@ -4652,7 +4652,11 @@
     "longitude": -113.062
    },
    "stadiumCapacity": 5300,
-   "conf": "BSKY"
+   "conf": "BSKY",
+   "jerseySkins": {
+    "home": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/CDC-home.png",
+    "away": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/CDC-away.png"
+   }
   },
   "STV": {
    "region": "Tarleton State",
@@ -4712,7 +4716,11 @@
     "longitude": -113.584
    },
    "stadiumCapacity": 4779,
-   "conf": "BSKY"
+   "conf": "BSKY",
+   "jerseySkins": {
+    "home": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/STG-home.png",
+    "away": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/STG-away.png"
+   }
   },
   "ORE": {
    "region": "Utah Valley",
@@ -4756,7 +4764,10 @@
     "longitude": -117.576
    },
    "stadiumCapacity": 6000,
-   "conf": "BSKY"
+   "conf": "BSKY",
+   "jerseySkins": {
+    "home": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/CHN-home.png"
+   }
   },
   "MOS": {
    "region": "Idaho",
@@ -4776,7 +4787,11 @@
     "longitude": -117.0
    },
    "stadiumCapacity": 4200,
-   "conf": "BSKY"
+   "conf": "BSKY",
+   "jerseySkins": {
+    "home": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/MOS-home.png",
+    "away": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/MOS-away.png"
+   }
   },
   "POC": {
    "region": "Idaho State",
@@ -4796,7 +4811,11 @@
     "longitude": -112.445
    },
    "stadiumCapacity": 3214,
-   "conf": "BSKY"
+   "conf": "BSKY",
+   "jerseySkins": {
+    "home": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/POC-home.png",
+    "away": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/POC-away.png"
+   }
   },
   "MSL": {
    "region": "Montana",
@@ -4816,7 +4835,11 @@
     "longitude": -113.994
    },
    "stadiumCapacity": 7321,
-   "conf": "BSKY"
+   "conf": "BSKY",
+   "jerseySkins": {
+    "home": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/MSL-home.png",
+    "away": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/MSL-away.png"
+   }
   },
   "BOZ": {
    "region": "Montana State",
@@ -4836,7 +4859,11 @@
     "longitude": -111.039
    },
    "stadiumCapacity": 7250,
-   "conf": "BSKY"
+   "conf": "BSKY",
+   "jerseySkins": {
+    "home": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/BOZ-home.png",
+    "away": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/BOZ-away.png"
+   }
   },
   "FLG": {
    "region": "Northern Arizona",
@@ -4856,7 +4883,11 @@
     "longitude": -111.651
    },
    "stadiumCapacity": 11230,
-   "conf": "BSKY"
+   "conf": "BSKY",
+   "jerseySkins": {
+    "home": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/FLG-home.png",
+    "away": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/FLG-away.png"
+   }
   },
   "GRE": {
    "region": "Northern Colorado",
@@ -4876,7 +4907,11 @@
     "longitude": -104.709
    },
    "stadiumCapacity": 2992,
-   "conf": "BSKY"
+   "conf": "BSKY",
+   "jerseySkins": {
+    "home": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/GRE-home.png",
+    "away": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/GRE-away.png"
+   }
   },
   "PDX": {
    "region": "Portland State",
@@ -4896,7 +4931,11 @@
     "longitude": -122.676
    },
    "stadiumCapacity": 3094,
-   "conf": "BSKY"
+   "conf": "BSKY",
+   "jerseySkins": {
+    "home": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/PDX-home.png",
+    "away": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/PDX-away.png"
+   }
   },
   "SAC": {
    "region": "Sacramento State",
@@ -4940,7 +4979,11 @@
     "longitude": -111.974
    },
    "stadiumCapacity": 11592,
-   "conf": "BSKY"
+   "conf": "BSKY",
+   "jerseySkins": {
+    "home": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/OGD-home.png",
+    "away": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/OGD-away.png"
+   }
   },
   "DNV": {
    "region": "Denver",
