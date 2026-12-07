@@ -2481,7 +2481,11 @@
     "longitude": -104.864
    },
    "stadiumCapacity": 5508,
-   "conf": "MWC"
+   "conf": "MWC",
+   "jerseySkins": {
+    "home": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/COS-home.png",
+    "away": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/COS-away.png"
+   }
   },
   "BOI": {
    "region": "Boise State",
@@ -2561,7 +2565,11 @@
     "longitude": -112.074
    },
    "stadiumCapacity": 7000,
-   "conf": "MWC"
+   "conf": "MWC",
+   "jerseySkins": {
+    "home": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/PHX-home.png",
+    "away": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/PHX-away.png"
+   }
   },
   "REN": {
    "region": "Nevada",
@@ -2581,7 +2589,11 @@
     "longitude": -119.814
    },
    "stadiumCapacity": 11536,
-   "conf": "MWC"
+   "conf": "MWC",
+   "jerseySkins": {
+    "home": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/REN-home.png",
+    "away": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/REN-away.png"
+   }
   },
   "ABQ": {
    "region": "New Mexico",
@@ -2641,7 +2653,11 @@
     "longitude": -121.895
    },
    "stadiumCapacity": 5000,
-   "conf": "MWC"
+   "conf": "MWC",
+   "jerseySkins": {
+    "home": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/SJ-home.png",
+    "away": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/SJ-away.png"
+   }
   },
   "LV": {
    "region": "UNLV",
@@ -2661,7 +2677,11 @@
     "longitude": -115.147
    },
    "stadiumCapacity": 18776,
-   "conf": "MWC"
+   "conf": "MWC",
+   "jerseySkins": {
+    "home": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/LV-home.png",
+    "away": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/LV-away.png"
+   }
   },
   "LOG": {
    "region": "Utah State",
@@ -2701,7 +2721,11 @@
     "longitude": -105.591
    },
    "stadiumCapacity": 11612,
-   "conf": "MWC"
+   "conf": "MWC",
+   "jerseySkins": {
+    "home": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/LAR-home.png",
+    "away": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/LAR-away.png"
+   }
   },
   "SPO": {
    "region": "Gonzaga",
@@ -3358,7 +3382,11 @@
     "longitude": -106.487
    },
    "stadiumCapacity": 12222,
-   "conf": "MWC"
+   "conf": "MWC",
+   "jerseySkins": {
+    "home": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/ELP-home.png",
+    "away": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/ELP-away.png"
+   }
   },
   "BGR": {
    "region": "Western Kentucky",
