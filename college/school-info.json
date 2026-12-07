@@ -1481,7 +1481,11 @@
     "longitude": -92.334
    },
    "stadiumCapacity": 15061,
-   "conf": "SEC"
+   "conf": "SEC",
+   "court": {
+    "floorImageURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/CMO.jpg",
+    "floorLines": "picture"
+   }
   },
   "NOR": {
    "region": "Oklahoma",
