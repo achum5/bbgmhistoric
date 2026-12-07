@@ -1998,7 +1998,11 @@
     "longitude": -80.843
    },
    "stadiumCapacity": 9105,
-   "conf": "AAC"
+   "conf": "AAC",
+   "jerseySkins": {
+    "home": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/CLT-home.png",
+    "away": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/CLT-away.png"
+   }
   },
   "GRV": {
    "region": "East Carolina",
@@ -2018,7 +2022,11 @@
     "longitude": -77.366
    },
    "stadiumCapacity": 8000,
-   "conf": "AAC"
+   "conf": "AAC",
+   "jerseySkins": {
+    "home": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/GRV-home.png",
+    "away": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/GRV-away.png"
+   }
   },
   "BOC": {
    "region": "Florida Atlantic",
@@ -2038,7 +2046,11 @@
     "longitude": -80.083
    },
    "stadiumCapacity": 3161,
-   "conf": "AAC"
+   "conf": "AAC",
+   "jerseySkins": {
+    "home": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/BOC-home.png",
+    "away": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/BOC-away.png"
+   }
   },
   "MEM": {
    "region": "Memphis",
@@ -2058,7 +2070,11 @@
     "longitude": -90.049
    },
    "stadiumCapacity": 18119,
-   "conf": "AAC"
+   "conf": "AAC",
+   "jerseySkins": {
+    "home": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/MEM-home.png",
+    "away": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/MEM-away.png"
+   }
   },
   "DEN": {
    "region": "North Texas",
@@ -2078,7 +2094,11 @@
     "longitude": -97.133
    },
    "stadiumCapacity": 9797,
-   "conf": "AAC"
+   "conf": "AAC",
+   "jerseySkins": {
+    "home": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/DEN-home.png",
+    "away": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/DEN-away.png"
+   }
   },
   "BAY": {
    "region": "Rice",
@@ -2098,7 +2118,11 @@
     "longitude": -95.363
    },
    "stadiumCapacity": 5208,
-   "conf": "AAC"
+   "conf": "AAC",
+   "jerseySkins": {
+    "home": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/BAY-home.png",
+    "away": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/BAY-away.png"
+   }
   },
   "TPA": {
    "region": "South Florida",
@@ -2118,7 +2142,11 @@
     "longitude": -82.458
    },
    "stadiumCapacity": 10411,
-   "conf": "AAC"
+   "conf": "AAC",
+   "jerseySkins": {
+    "home": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/TPA-home.png",
+    "away": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/TPA-away.png"
+   }
   },
   "NPH": {
    "region": "Temple",
@@ -2138,7 +2166,11 @@
     "longitude": -75.164
    },
    "stadiumCapacity": 10206,
-   "conf": "AAC"
+   "conf": "AAC",
+   "jerseySkins": {
+    "home": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/NPH-home.png",
+    "away": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/NPH-away.png"
+   }
   },
   "NOL": {
    "region": "Tulane",
@@ -2158,7 +2190,11 @@
     "longitude": -90.075
    },
    "stadiumCapacity": 4100,
-   "conf": "AAC"
+   "conf": "AAC",
+   "jerseySkins": {
+    "home": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/NOL-home.png",
+    "away": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/NOL-away.png"
+   }
   },
   "TUL": {
    "region": "Tulsa",
@@ -2178,7 +2214,11 @@
     "longitude": -95.993
    },
    "stadiumCapacity": 8355,
-   "conf": "AAC"
+   "conf": "AAC",
+   "jerseySkins": {
+    "home": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/TUL-home.png",
+    "away": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/TUL-away.png"
+   }
   },
   "BHM": {
    "region": "UAB",
@@ -2198,7 +2238,11 @@
     "longitude": -86.802
    },
    "stadiumCapacity": 8508,
-   "conf": "AAC"
+   "conf": "AAC",
+   "jerseySkins": {
+    "home": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/BHM-home.png",
+    "away": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/BHM-away.png"
+   }
   },
   "SA": {
    "region": "UTSA",
@@ -2218,7 +2262,11 @@
     "longitude": -98.494
    },
    "stadiumCapacity": 4080,
-   "conf": "AAC"
+   "conf": "AAC",
+   "jerseySkins": {
+    "home": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/SA-home.png",
+    "away": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/SA-away.png"
+   }
   },
   "WIC": {
    "region": "Wichita State",
@@ -2238,7 +2286,11 @@
     "longitude": -97.338
    },
    "stadiumCapacity": 10506,
-   "conf": "AAC"
+   "conf": "AAC",
+   "jerseySkins": {
+    "home": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/WIC-home.png",
+    "away": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/WIC-away.png"
+   }
   },
   "LKN": {
    "region": "Davidson",
