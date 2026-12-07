@@ -127,17 +127,122 @@
     "LEX",
     "ELA"
    ],
-   "when": "nov"
+   "when": "nov",
+   "sites": [
+    "gainbridge",
+    "statefarm",
+    "msg",
+    "unitedcenter"
+   ]
   },
   {
    "name": "CBS Sports Classic",
    "schools": [
+    "LAW",
     "LEX",
-    "QNS",
     "CHH",
     "COL"
    ],
-   "when": "dec"
+   "when": "dec",
+   "seasons": {
+    "2026": [
+     [
+      "LEX",
+      "QNS"
+     ],
+     [
+      "CHH",
+      "COL"
+     ]
+    ]
+   },
+   "sites": [
+    "statefarm",
+    "msg"
+   ]
   }
- ]
+ ],
+ "sites": {
+  "seasons": {
+   "2026": {
+    "opening": [
+     "ud"
+    ],
+    "first": [
+     "keybank",
+     "bonsecours",
+     "paycom",
+     "moda",
+     "benchmark",
+     "xfinitymobile",
+     "viejas",
+     "enterprise"
+    ],
+    "regional": [
+     "capitalone",
+     "sap",
+     "toyota",
+     "unitedcenter"
+    ],
+    "final": "lucasoil",
+    "second": "hinkle"
+   },
+   "2027": {
+    "opening": [
+     "ud",
+     "intrust"
+    ],
+    "first": [
+     "ppgpaints",
+     "chihealth",
+     "ariat",
+     "numerica",
+     "spectrum",
+     "targetcenter",
+     "kfcyum",
+     "golden1"
+    ],
+    "regional": [
+     "msg",
+     "cryptocom",
+     "frostbank",
+     "tmobilekc"
+    ],
+    "final": "fordfield",
+    "second": "calihan"
+   },
+   "2028": {
+    "opening": [
+     "ud",
+     "intrust"
+    ],
+    "first": [
+     "bok",
+     "kia",
+     "nationwide",
+     "delta",
+     "barclays",
+     "caseys",
+     "legacy",
+     "climatepledge"
+    ],
+    "regional": [
+     "lenovo",
+     "chase",
+     "aac",
+     "lca"
+    ],
+    "final": "allegiant"
+   },
+   "2029": {
+    "final": "lucasoil"
+   },
+   "2030": {
+    "final": "att"
+   },
+   "2031": {
+    "final": "mercedesbenz"
+   }
+  }
+ }
 }

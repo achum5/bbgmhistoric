@@ -12,17 +12,42 @@ def slug(s):
 # rounds, conference challenges; events.csv: the early-season events, most
 # prestigious first, size 4 or 8 as the game plays them, when early / feast /
 # xmas; conferences.csv tourney: each conference's tournament).
+# Where they're played (sites.csv: the real buildings, by id - the game's
+# GameSite: city, state, arena, seats, where, kind arena / dome / gym /
+# ballroom; no arena where the event's building isn't known): an event's
+# venue, a conference's tourney_site, the national tournament's sites by
+# season and the showcases' (tourneys.json, ids).
+SITES = {}
+for v in csv.DictReader(open('college/sites.csv')):
+    assert v['id'] not in SITES and v['kind'] in ('arena', 'dome', 'gym', 'ballroom'), v
+    e = {'city': v['city'], 'state': v['state']}
+    if v['arena']: e['arena'] = v['arena']
+    e.update({'seats': int(v['seats']), 'latitude': float(v['latitude']), 'longitude': float(v['longitude']), 'kind': v['kind']})
+    SITES[v['id']] = e
+def site_of(i):
+    assert i in SITES, i
+    return dict(SITES[i])
 names = json.load(open('college/tourneys.json'))
 names['events'] = []
 for v in csv.DictReader(open('college/events.csv')):
     assert v['size'] in ('4', '8') and v['when'] in ('early', 'feast', 'xmas'), v
-    names['events'].append({'name': v['name'], 'size': int(v['size']), 'when': v['when']})
+    e = {'name': v['name'], 'size': int(v['size']), 'when': v['when']}
+    if v.get('venue'): e['site'] = site_of(v['venue'])
+    names['events'].append(e)
+for season, ns in names.get('sites', {}).get('seasons', {}).items():
+    for k, val in list(ns.items()):
+        assert k in ('opening', 'first', 'regional', 'final', 'second'), (season, k)
+        ns[k] = [site_of(i) for i in val] if isinstance(val, list) else site_of(val)
+    assert len(ns.get('first', [0] * 8)) == 8 and len(ns.get('regional', [0] * 4)) == 4, season
+for sc in names.get('showcases', []):
+    if 'sites' in sc: sc['sites'] = [site_of(i) for i in sc['sites']]
 assert len({e['name'] for e in names['events']}) == len(names['events'])
 out = {'schools': {}, 'conferences': {}, 'rivalries': [], 'tourneyNames': names}
 for c in confs:
     e = {'name': c['name'], 'abbrev': c['abbrev'], 'imgURL': BASE + 'conferences/' + slug(c['abbrev']) + '.png'}
     if c['tier']: e['tier'] = int(c['tier'])
     if c.get('tourney'): e['tourney'] = c['tourney']
+    if c.get('tourney_site'): e['tourneySite'] = site_of(c['tourney_site'])
     out['conferences'][c['key']] = e
 keys = {r['key'] for r in rows}
 for ch in names['challenges']:
@@ -33,6 +58,8 @@ for ch in names['challenges']:
 for sc in names.get('showcases', []):
     assert len(sc['schools']) == 4 and all(k in keys for k in sc['schools']), sc
     assert sc['when'] in ('nov', 'dec'), sc
+    for season, pairs in sc.get('seasons', {}).items():
+        assert int(season) and all(len(p) == 2 and all(k in keys for k in p) for p in pairs), sc
 for r in rows:
     f = slug(r['school'])
     out['schools'][r['key']] = {

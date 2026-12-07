@@ -8139,109 +8139,271 @@
    "name": "Atlantic Coast",
    "abbrev": "ACC",
    "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/acc.png",
-   "tourney": "ACC Tournament"
+   "tourney": "ACC Tournament",
+   "tourneySite": {
+    "city": "Greensboro",
+    "state": "NC",
+    "arena": "Greensboro Coliseum",
+    "seats": 21500,
+    "latitude": 36.0597,
+    "longitude": -79.8256,
+    "kind": "arena"
+   }
   },
   "B1G": {
    "name": "Big Ten",
    "abbrev": "Big Ten",
    "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/big-ten.png",
-   "tourney": "Big Ten Tournament"
+   "tourney": "Big Ten Tournament",
+   "tourneySite": {
+    "city": "Indianapolis",
+    "state": "IN",
+    "arena": "Gainbridge Fieldhouse",
+    "seats": 17923,
+    "latitude": 39.764,
+    "longitude": -86.1555,
+    "kind": "arena"
+   }
   },
   "B12": {
    "name": "Big 12",
    "abbrev": "Big 12",
    "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/big-12.png",
-   "tourney": "Big 12 Tournament"
+   "tourney": "Big 12 Tournament",
+   "tourneySite": {
+    "city": "Kansas City",
+    "state": "MO",
+    "arena": "T-Mobile Center",
+    "seats": 18972,
+    "latitude": 39.0974,
+    "longitude": -94.58,
+    "kind": "arena"
+   }
   },
   "SEC": {
    "name": "Southeastern",
    "abbrev": "SEC",
    "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/sec.png",
-   "tourney": "SEC Tournament"
+   "tourney": "SEC Tournament",
+   "tourneySite": {
+    "city": "Nashville",
+    "state": "TN",
+    "arena": "Bridgestone Arena",
+    "seats": 19395,
+    "latitude": 36.1592,
+    "longitude": -86.7785,
+    "kind": "arena"
+   }
   },
   "BE": {
    "name": "Big East",
    "abbrev": "Big East",
    "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/big-east.png",
-   "tourney": "Big East Tournament"
+   "tourney": "Big East Tournament",
+   "tourneySite": {
+    "city": "New York",
+    "state": "NY",
+    "arena": "Madison Square Garden",
+    "seats": 19812,
+    "latitude": 40.7505,
+    "longitude": -73.9934,
+    "kind": "arena"
+   }
   },
   "AAC": {
    "name": "American",
    "abbrev": "American",
    "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/american.png",
-   "tourney": "American Tournament"
+   "tourney": "American Tournament",
+   "tourneySite": {
+    "city": "Tampa",
+    "state": "FL",
+    "arena": "Yuengling Center",
+    "seats": 10411,
+    "latitude": 28.0592,
+    "longitude": -82.4069,
+    "kind": "arena"
+   }
   },
   "A10": {
    "name": "Atlantic 10",
    "abbrev": "A-10",
    "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/a-10.png",
-   "tourney": "Atlantic 10 Tournament"
+   "tourney": "Atlantic 10 Tournament",
+   "tourneySite": {
+    "city": "Brooklyn",
+    "state": "NY",
+    "arena": "Barclays Center",
+    "seats": 17732,
+    "latitude": 40.6826,
+    "longitude": -73.9754,
+    "kind": "arena"
+   }
   },
   "MWC": {
    "name": "Mountain West",
    "abbrev": "MW",
    "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/mw.png",
-   "tourney": "Mountain West Tournament"
+   "tourney": "Mountain West Tournament",
+   "tourneySite": {
+    "city": "Las Vegas",
+    "state": "NV",
+    "arena": "Thomas & Mack Center",
+    "seats": 17923,
+    "latitude": 36.1056,
+    "longitude": -115.1428,
+    "kind": "arena"
+   }
   },
   "WCC": {
    "name": "West Coast",
    "abbrev": "WCC",
    "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/wcc.png",
-   "tourney": "WCC Tournament"
+   "tourney": "WCC Tournament",
+   "tourneySite": {
+    "city": "Las Vegas",
+    "state": "NV",
+    "arena": "Orleans Arena",
+    "seats": 7471,
+    "latitude": 36.1029,
+    "longitude": -115.202,
+    "kind": "arena"
+   }
   },
   "MVC": {
    "name": "Missouri Valley",
    "abbrev": "MVC",
    "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/mvc.png",
-   "tourney": "MVC Tournament"
+   "tourney": "MVC Tournament",
+   "tourneySite": {
+    "city": "St. Louis",
+    "state": "MO",
+    "arena": "Enterprise Center",
+    "seats": 19000,
+    "latitude": 38.6268,
+    "longitude": -90.2026,
+    "kind": "arena"
+   }
   },
   "CUSA": {
    "name": "Conference USA",
    "abbrev": "CUSA",
    "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/cusa.png",
-   "tourney": "Conference USA Tournament"
+   "tourney": "Conference USA Tournament",
+   "tourneySite": {
+    "city": "Huntsville",
+    "state": "AL",
+    "arena": "Propst Arena at the Von Braun Center",
+    "seats": 9000,
+    "latitude": 34.7244,
+    "longitude": -86.5869,
+    "kind": "arena"
+   }
   },
   "SBC": {
    "name": "Sun Belt",
    "abbrev": "Sun Belt",
    "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/sun-belt.png",
-   "tourney": "Sun Belt Tournament"
+   "tourney": "Sun Belt Tournament",
+   "tourneySite": {
+    "city": "Pensacola",
+    "state": "FL",
+    "arena": "Pensacola Bay Center",
+    "seats": 8000,
+    "latitude": 30.4155,
+    "longitude": -87.2109,
+    "kind": "arena"
+   }
   },
   "MAC": {
    "name": "Mid-American",
    "abbrev": "MAC",
    "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/mac.png",
-   "tourney": "MAC Tournament"
+   "tourney": "MAC Tournament",
+   "tourneySite": {
+    "city": "Cleveland",
+    "state": "OH",
+    "arena": "Rocket Arena",
+    "seats": 19432,
+    "latitude": 41.4965,
+    "longitude": -81.6882,
+    "kind": "arena"
+   }
   },
   "BW": {
    "name": "Big West",
    "abbrev": "Big West",
    "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/big-west.png",
-   "tourney": "Big West Tournament"
+   "tourney": "Big West Tournament",
+   "tourneySite": {
+    "city": "Henderson",
+    "state": "NV",
+    "arena": "Lee's Family Forum",
+    "seats": 6019,
+    "latitude": 36.0122,
+    "longitude": -115.0377,
+    "kind": "arena"
+   }
   },
   "WAC": {
    "name": "United Athletic",
    "abbrev": "UAC",
    "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/uac.png",
-   "tourney": "UAC Tournament"
+   "tourney": "UAC Tournament",
+   "tourneySite": {
+    "city": "Allen",
+    "state": "TX",
+    "arena": "Credit Union of Texas Event Center",
+    "seats": 6275,
+    "latitude": 33.1165,
+    "longitude": -96.6631,
+    "kind": "arena"
+   }
   },
   "BSKY": {
    "name": "Big Sky",
    "abbrev": "Big Sky",
    "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/big-sky.png",
-   "tourney": "Big Sky Tournament"
+   "tourney": "Big Sky Tournament",
+   "tourneySite": {
+    "city": "Boise",
+    "state": "ID",
+    "arena": "Idaho Central Arena",
+    "seats": 5732,
+    "latitude": 43.6141,
+    "longitude": -116.205,
+    "kind": "arena"
+   }
   },
   "SUM": {
    "name": "Summit League",
    "abbrev": "Summit",
    "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/summit.png",
-   "tourney": "Summit League Tournament"
+   "tourney": "Summit League Tournament",
+   "tourneySite": {
+    "city": "Sioux Falls",
+    "state": "SD",
+    "arena": "Denny Sanford PREMIER Center",
+    "seats": 12000,
+    "latitude": 43.5612,
+    "longitude": -96.7323,
+    "kind": "arena"
+   }
   },
   "HOR": {
    "name": "Horizon League",
    "abbrev": "Horizon",
    "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/horizon.png",
-   "tourney": "Horizon League Tournament"
+   "tourney": "Horizon League Tournament",
+   "tourneySite": {
+    "city": "Noblesville",
+    "state": "IN",
+    "arena": "Riverview Health Arena at Innovation Mile",
+    "seats": 3500,
+    "latitude": 40.0456,
+    "longitude": -86.0086,
+    "kind": "gym"
+   }
   },
   "ASUN": {
    "name": "ASUN",
@@ -8265,13 +8427,31 @@
    "name": "Mid-Eastern Athletic",
    "abbrev": "MEAC",
    "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/meac.png",
-   "tourney": "MEAC Tournament"
+   "tourney": "MEAC Tournament",
+   "tourneySite": {
+    "city": "Norfolk",
+    "state": "VA",
+    "arena": "Norfolk Scope",
+    "seats": 8600,
+    "latitude": 36.8508,
+    "longitude": -76.2876,
+    "kind": "arena"
+   }
   },
   "CAA": {
    "name": "Coastal Athletic",
    "abbrev": "CAA",
    "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/caa.png",
-   "tourney": "CAA Tournament"
+   "tourney": "CAA Tournament",
+   "tourneySite": {
+    "city": "Washington",
+    "state": "DC",
+    "arena": "CareFirst Arena",
+    "seats": 4200,
+    "latitude": 38.8452,
+    "longitude": -76.9898,
+    "kind": "gym"
+   }
   },
   "PAT": {
    "name": "Patriot League",
@@ -8283,13 +8463,31 @@
    "name": "Ivy League",
    "abbrev": "Ivy",
    "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/ivy.png",
-   "tourney": "Ivy League Tournament"
+   "tourney": "Ivy League Tournament",
+   "tourneySite": {
+    "city": "Philadelphia",
+    "state": "PA",
+    "arena": "The Palestra",
+    "seats": 8722,
+    "latitude": 39.9502,
+    "longitude": -75.1897,
+    "kind": "gym"
+   }
   },
   "MAAC": {
    "name": "Metro",
    "abbrev": "Metro",
    "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/metro.png",
-   "tourney": "Metro Tournament"
+   "tourney": "Metro Tournament",
+   "tourneySite": {
+    "city": "Atlantic City",
+    "state": "NJ",
+    "arena": "Boardwalk Hall",
+    "seats": 10500,
+    "latitude": 39.3567,
+    "longitude": -74.4387,
+    "kind": "arena"
+   }
   },
   "NEC": {
    "name": "Northeast",
@@ -8301,7 +8499,16 @@
    "name": "Ohio Valley",
    "abbrev": "OVC",
    "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/ovc.png",
-   "tourney": "OVC Tournament"
+   "tourney": "OVC Tournament",
+   "tourneySite": {
+    "city": "Evansville",
+    "state": "IN",
+    "arena": "Ford Center",
+    "seats": 11000,
+    "latitude": 37.9704,
+    "longitude": -87.5717,
+    "kind": "arena"
+   }
   },
   "SOCON": {
    "name": "Southern",
@@ -8313,7 +8520,16 @@
    "name": "Big South",
    "abbrev": "Big South",
    "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/big-south.png",
-   "tourney": "Big South Tournament"
+   "tourney": "Big South Tournament",
+   "tourneySite": {
+    "city": "Johnson City",
+    "state": "TN",
+    "arena": "Freedom Hall Civic Center",
+    "seats": 6000,
+    "latitude": 36.3332,
+    "longitude": -82.3746,
+    "kind": "arena"
+   }
   },
   "AE": {
    "name": "America East",
@@ -8326,7 +8542,16 @@
    "abbrev": "Pac-12",
    "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/pac-12.png",
    "tier": 2,
-   "tourney": "Pac-12 Tournament"
+   "tourney": "Pac-12 Tournament",
+   "tourneySite": {
+    "city": "Las Vegas",
+    "state": "NV",
+    "arena": "MGM Grand Garden Arena",
+    "seats": 16800,
+    "latitude": 36.1029,
+    "longitude": -115.1662,
+    "kind": "arena"
+   }
   }
  },
  "rivalries": [
@@ -9081,179 +9306,1001 @@
      "LEX",
      "ELA"
     ],
-    "when": "nov"
+    "when": "nov",
+    "sites": [
+     {
+      "city": "Indianapolis",
+      "state": "IN",
+      "arena": "Gainbridge Fieldhouse",
+      "seats": 17923,
+      "latitude": 39.764,
+      "longitude": -86.1555,
+      "kind": "arena"
+     },
+     {
+      "city": "Atlanta",
+      "state": "GA",
+      "arena": "State Farm Arena",
+      "seats": 17044,
+      "latitude": 33.7573,
+      "longitude": -84.3963,
+      "kind": "arena"
+     },
+     {
+      "city": "New York",
+      "state": "NY",
+      "arena": "Madison Square Garden",
+      "seats": 19812,
+      "latitude": 40.7505,
+      "longitude": -73.9934,
+      "kind": "arena"
+     },
+     {
+      "city": "Chicago",
+      "state": "IL",
+      "arena": "United Center",
+      "seats": 20917,
+      "latitude": 41.8807,
+      "longitude": -87.6742,
+      "kind": "arena"
+     }
+    ]
    },
    {
     "name": "CBS Sports Classic",
     "schools": [
+     "LAW",
      "LEX",
-     "QNS",
      "CHH",
      "COL"
     ],
-    "when": "dec"
+    "when": "dec",
+    "seasons": {
+     "2026": [
+      [
+       "LEX",
+       "QNS"
+      ],
+      [
+       "CHH",
+       "COL"
+      ]
+     ]
+    },
+    "sites": [
+     {
+      "city": "Atlanta",
+      "state": "GA",
+      "arena": "State Farm Arena",
+      "seats": 17044,
+      "latitude": 33.7573,
+      "longitude": -84.3963,
+      "kind": "arena"
+     },
+     {
+      "city": "New York",
+      "state": "NY",
+      "arena": "Madison Square Garden",
+      "seats": 19812,
+      "latitude": 40.7505,
+      "longitude": -73.9934,
+      "kind": "arena"
+     }
+    ]
    }
   ],
+  "sites": {
+   "seasons": {
+    "2026": {
+     "opening": [
+      {
+       "city": "Dayton",
+       "state": "OH",
+       "arena": "UD Arena",
+       "seats": 13409,
+       "latitude": 39.7404,
+       "longitude": -84.1792,
+       "kind": "arena"
+      }
+     ],
+     "first": [
+      {
+       "city": "Buffalo",
+       "state": "NY",
+       "arena": "KeyBank Center",
+       "seats": 19070,
+       "latitude": 42.875,
+       "longitude": -78.8764,
+       "kind": "arena"
+      },
+      {
+       "city": "Greenville",
+       "state": "SC",
+       "arena": "Bon Secours Wellness Arena",
+       "seats": 15951,
+       "latitude": 34.8526,
+       "longitude": -82.394,
+       "kind": "arena"
+      },
+      {
+       "city": "Oklahoma City",
+       "state": "OK",
+       "arena": "Paycom Center",
+       "seats": 18203,
+       "latitude": 35.4634,
+       "longitude": -97.5151,
+       "kind": "arena"
+      },
+      {
+       "city": "Portland",
+       "state": "OR",
+       "arena": "Moda Center",
+       "seats": 19393,
+       "latitude": 45.5316,
+       "longitude": -122.6668,
+       "kind": "arena"
+      },
+      {
+       "city": "Tampa",
+       "state": "FL",
+       "arena": "Benchmark International Arena",
+       "seats": 19092,
+       "latitude": 27.9427,
+       "longitude": -82.4518,
+       "kind": "arena"
+      },
+      {
+       "city": "Philadelphia",
+       "state": "PA",
+       "arena": "Xfinity Mobile Arena",
+       "seats": 20478,
+       "latitude": 39.9012,
+       "longitude": -75.172,
+       "kind": "arena"
+      },
+      {
+       "city": "San Diego",
+       "state": "CA",
+       "arena": "Viejas Arena",
+       "seats": 12414,
+       "latitude": 32.7731,
+       "longitude": -117.0726,
+       "kind": "arena"
+      },
+      {
+       "city": "St. Louis",
+       "state": "MO",
+       "arena": "Enterprise Center",
+       "seats": 19000,
+       "latitude": 38.6268,
+       "longitude": -90.2026,
+       "kind": "arena"
+      }
+     ],
+     "regional": [
+      {
+       "city": "Washington",
+       "state": "DC",
+       "arena": "Capital One Arena",
+       "seats": 20356,
+       "latitude": 38.8981,
+       "longitude": -77.0209,
+       "kind": "arena"
+      },
+      {
+       "city": "San Jose",
+       "state": "CA",
+       "arena": "SAP Center",
+       "seats": 17562,
+       "latitude": 37.3328,
+       "longitude": -121.9012,
+       "kind": "arena"
+      },
+      {
+       "city": "Houston",
+       "state": "TX",
+       "arena": "Toyota Center",
+       "seats": 18055,
+       "latitude": 29.7508,
+       "longitude": -95.3621,
+       "kind": "arena"
+      },
+      {
+       "city": "Chicago",
+       "state": "IL",
+       "arena": "United Center",
+       "seats": 20917,
+       "latitude": 41.8807,
+       "longitude": -87.6742,
+       "kind": "arena"
+      }
+     ],
+     "final": {
+      "city": "Indianapolis",
+      "state": "IN",
+      "arena": "Lucas Oil Stadium",
+      "seats": 70000,
+      "latitude": 39.7601,
+      "longitude": -86.1639,
+      "kind": "dome"
+     },
+     "second": {
+      "city": "Indianapolis",
+      "state": "IN",
+      "arena": "Hinkle Fieldhouse",
+      "seats": 9100,
+      "latitude": 39.8446,
+      "longitude": -86.1689,
+      "kind": "gym"
+     }
+    },
+    "2027": {
+     "opening": [
+      {
+       "city": "Dayton",
+       "state": "OH",
+       "arena": "UD Arena",
+       "seats": 13409,
+       "latitude": 39.7404,
+       "longitude": -84.1792,
+       "kind": "arena"
+      },
+      {
+       "city": "Wichita",
+       "state": "KS",
+       "arena": "INTRUST Bank Arena",
+       "seats": 15004,
+       "latitude": 37.6831,
+       "longitude": -97.3314,
+       "kind": "arena"
+      }
+     ],
+     "first": [
+      {
+       "city": "Pittsburgh",
+       "state": "PA",
+       "arena": "PPG Paints Arena",
+       "seats": 18387,
+       "latitude": 40.4396,
+       "longitude": -79.9893,
+       "kind": "arena"
+      },
+      {
+       "city": "Omaha",
+       "state": "NE",
+       "arena": "CHI Health Center",
+       "seats": 17560,
+       "latitude": 41.2627,
+       "longitude": -95.9282,
+       "kind": "arena"
+      },
+      {
+       "city": "Fort Worth",
+       "state": "TX",
+       "arena": "Ariat Arena",
+       "seats": 14000,
+       "latitude": 32.741,
+       "longitude": -97.3685,
+       "kind": "arena"
+      },
+      {
+       "city": "Spokane",
+       "state": "WA",
+       "arena": "Numerica Veterans Arena",
+       "seats": 12210,
+       "latitude": 47.6663,
+       "longitude": -117.4228,
+       "kind": "arena"
+      },
+      {
+       "city": "Charlotte",
+       "state": "NC",
+       "arena": "Spectrum Center",
+       "seats": 19077,
+       "latitude": 35.2251,
+       "longitude": -80.8392,
+       "kind": "arena"
+      },
+      {
+       "city": "Minneapolis",
+       "state": "MN",
+       "arena": "Target Center",
+       "seats": 18978,
+       "latitude": 44.9795,
+       "longitude": -93.2762,
+       "kind": "arena"
+      },
+      {
+       "city": "Louisville",
+       "state": "KY",
+       "arena": "KFC Yum! Center",
+       "seats": 22090,
+       "latitude": 38.2579,
+       "longitude": -85.754,
+       "kind": "arena"
+      },
+      {
+       "city": "Sacramento",
+       "state": "CA",
+       "arena": "Golden 1 Center",
+       "seats": 17583,
+       "latitude": 38.5802,
+       "longitude": -121.4997,
+       "kind": "arena"
+      }
+     ],
+     "regional": [
+      {
+       "city": "New York",
+       "state": "NY",
+       "arena": "Madison Square Garden",
+       "seats": 19812,
+       "latitude": 40.7505,
+       "longitude": -73.9934,
+       "kind": "arena"
+      },
+      {
+       "city": "Los Angeles",
+       "state": "CA",
+       "arena": "Crypto.com Arena",
+       "seats": 19079,
+       "latitude": 34.043,
+       "longitude": -118.2673,
+       "kind": "arena"
+      },
+      {
+       "city": "San Antonio",
+       "state": "TX",
+       "arena": "Frost Bank Center",
+       "seats": 18418,
+       "latitude": 29.427,
+       "longitude": -98.4375,
+       "kind": "arena"
+      },
+      {
+       "city": "Kansas City",
+       "state": "MO",
+       "arena": "T-Mobile Center",
+       "seats": 18972,
+       "latitude": 39.0974,
+       "longitude": -94.58,
+       "kind": "arena"
+      }
+     ],
+     "final": {
+      "city": "Detroit",
+      "state": "MI",
+      "arena": "Ford Field",
+      "seats": 70000,
+      "latitude": 42.34,
+      "longitude": -83.0456,
+      "kind": "dome"
+     },
+     "second": {
+      "city": "Detroit",
+      "state": "MI",
+      "arena": "Calihan Hall",
+      "seats": 8295,
+      "latitude": 42.4141,
+      "longitude": -83.1395,
+      "kind": "gym"
+     }
+    },
+    "2028": {
+     "opening": [
+      {
+       "city": "Dayton",
+       "state": "OH",
+       "arena": "UD Arena",
+       "seats": 13409,
+       "latitude": 39.7404,
+       "longitude": -84.1792,
+       "kind": "arena"
+      },
+      {
+       "city": "Wichita",
+       "state": "KS",
+       "arena": "INTRUST Bank Arena",
+       "seats": 15004,
+       "latitude": 37.6831,
+       "longitude": -97.3314,
+       "kind": "arena"
+      }
+     ],
+     "first": [
+      {
+       "city": "Tulsa",
+       "state": "OK",
+       "arena": "BOK Center",
+       "seats": 17839,
+       "latitude": 36.1525,
+       "longitude": -95.9963,
+       "kind": "arena"
+      },
+      {
+       "city": "Orlando",
+       "state": "FL",
+       "arena": "Kia Center",
+       "seats": 18846,
+       "latitude": 28.5392,
+       "longitude": -81.3839,
+       "kind": "arena"
+      },
+      {
+       "city": "Columbus",
+       "state": "OH",
+       "arena": "Nationwide Arena",
+       "seats": 19500,
+       "latitude": 39.9693,
+       "longitude": -83.0061,
+       "kind": "arena"
+      },
+      {
+       "city": "Salt Lake City",
+       "state": "UT",
+       "arena": "Delta Center",
+       "seats": 18306,
+       "latitude": 40.7683,
+       "longitude": -111.9011,
+       "kind": "arena"
+      },
+      {
+       "city": "Brooklyn",
+       "state": "NY",
+       "arena": "Barclays Center",
+       "seats": 17732,
+       "latitude": 40.6826,
+       "longitude": -73.9754,
+       "kind": "arena"
+      },
+      {
+       "city": "Des Moines",
+       "state": "IA",
+       "arena": "Casey's Center",
+       "seats": 16110,
+       "latitude": 41.5925,
+       "longitude": -93.6213,
+       "kind": "arena"
+      },
+      {
+       "city": "Birmingham",
+       "state": "AL",
+       "arena": "Legacy Arena at the BJCC",
+       "seats": 17000,
+       "latitude": 33.5225,
+       "longitude": -86.809,
+       "kind": "arena"
+      },
+      {
+       "city": "Seattle",
+       "state": "WA",
+       "arena": "Climate Pledge Arena",
+       "seats": 18100,
+       "latitude": 47.6221,
+       "longitude": -122.354,
+       "kind": "arena"
+      }
+     ],
+     "regional": [
+      {
+       "city": "Raleigh",
+       "state": "NC",
+       "arena": "Lenovo Center",
+       "seats": 19700,
+       "latitude": 35.8033,
+       "longitude": -78.7219,
+       "kind": "arena"
+      },
+      {
+       "city": "San Francisco",
+       "state": "CA",
+       "arena": "Chase Center",
+       "seats": 18064,
+       "latitude": 37.768,
+       "longitude": -122.3877,
+       "kind": "arena"
+      },
+      {
+       "city": "Dallas",
+       "state": "TX",
+       "arena": "American Airlines Center",
+       "seats": 19200,
+       "latitude": 32.7905,
+       "longitude": -96.8103,
+       "kind": "arena"
+      },
+      {
+       "city": "Detroit",
+       "state": "MI",
+       "arena": "Little Caesars Arena",
+       "seats": 20332,
+       "latitude": 42.3411,
+       "longitude": -83.0553,
+       "kind": "arena"
+      }
+     ],
+     "final": {
+      "city": "Las Vegas",
+      "state": "NV",
+      "arena": "Allegiant Stadium",
+      "seats": 70000,
+      "latitude": 36.0909,
+      "longitude": -115.1833,
+      "kind": "dome"
+     }
+    },
+    "2029": {
+     "final": {
+      "city": "Indianapolis",
+      "state": "IN",
+      "arena": "Lucas Oil Stadium",
+      "seats": 70000,
+      "latitude": 39.7601,
+      "longitude": -86.1639,
+      "kind": "dome"
+     }
+    },
+    "2030": {
+     "final": {
+      "city": "Arlington",
+      "state": "TX",
+      "arena": "AT&T Stadium",
+      "seats": 75000,
+      "latitude": 32.7473,
+      "longitude": -97.0945,
+      "kind": "dome"
+     }
+    },
+    "2031": {
+     "final": {
+      "city": "Atlanta",
+      "state": "GA",
+      "arena": "Mercedes-Benz Stadium",
+      "seats": 72000,
+      "latitude": 33.7554,
+      "longitude": -84.4008,
+      "kind": "dome"
+     }
+    }
+   }
+  },
   "events": [
    {
     "name": "Players Era 16",
     "size": 8,
-    "when": "feast"
+    "when": "feast",
+    "site": {
+     "city": "Las Vegas",
+     "state": "NV",
+     "arena": "MGM Grand Garden Arena",
+     "seats": 16800,
+     "latitude": 36.1029,
+     "longitude": -115.1662,
+     "kind": "arena"
+    }
    },
    {
     "name": "Players Era 8",
     "size": 8,
-    "when": "early"
+    "when": "early",
+    "site": {
+     "city": "Las Vegas",
+     "state": "NV",
+     "arena": "Michelob Ultra Arena",
+     "seats": 12000,
+     "latitude": 36.0909,
+     "longitude": -115.1755,
+     "kind": "arena"
+    }
    },
    {
     "name": "Maui Invitational",
     "size": 8,
-    "when": "feast"
+    "when": "feast",
+    "site": {
+     "city": "Lahaina",
+     "state": "HI",
+     "arena": "Lahaina Civic Center",
+     "seats": 2400,
+     "latitude": 20.9156,
+     "longitude": -156.6905,
+     "kind": "gym"
+    }
    },
    {
     "name": "Battle 4 Atlantis",
     "size": 8,
-    "when": "feast"
+    "when": "feast",
+    "site": {
+     "city": "Paradise Island",
+     "state": "Bahamas",
+     "arena": "Imperial Arena",
+     "seats": 3500,
+     "latitude": 25.087,
+     "longitude": -77.323,
+     "kind": "ballroom"
+    }
    },
    {
     "name": "Bahamas Championship",
     "size": 4,
-    "when": "early"
+    "when": "early",
+    "site": {
+     "city": "Nassau",
+     "state": "Bahamas",
+     "arena": "Baha Mar Convention Center",
+     "seats": 3000,
+     "latitude": 25.0717,
+     "longitude": -77.4053,
+     "kind": "ballroom"
+    }
    },
    {
     "name": "Rady Children's Invitational",
     "size": 4,
-    "when": "feast"
+    "when": "feast",
+    "site": {
+     "city": "San Diego",
+     "state": "CA",
+     "arena": "Jenny Craig Pavilion",
+     "seats": 5100,
+     "latitude": 32.7716,
+     "longitude": -117.1876,
+     "kind": "gym"
+    }
    },
    {
     "name": "Acrisure Series",
     "size": 8,
-    "when": "feast"
+    "when": "feast",
+    "site": {
+     "city": "Thousand Palms",
+     "state": "CA",
+     "arena": "Acrisure Arena",
+     "seats": 11000,
+     "latitude": 33.803,
+     "longitude": -116.3866,
+     "kind": "arena"
+    }
    },
    {
     "name": "Fort Myers Tip-Off",
     "size": 8,
-    "when": "feast"
+    "when": "feast",
+    "site": {
+     "city": "Fort Myers",
+     "state": "FL",
+     "arena": "Alico Arena",
+     "seats": 4633,
+     "latitude": 26.4636,
+     "longitude": -81.7727,
+     "kind": "gym"
+    }
    },
    {
     "name": "ESPN Events Invitational",
     "size": 8,
-    "when": "feast"
+    "when": "feast",
+    "site": {
+     "city": "Kissimmee",
+     "state": "FL",
+     "arena": "State Farm Field House",
+     "seats": 5000,
+     "latitude": 28.3374,
+     "longitude": -81.5554,
+     "kind": "gym"
+    }
    },
    {
     "name": "Charleston Classic",
     "size": 8,
-    "when": "early"
+    "when": "early",
+    "site": {
+     "city": "Charleston",
+     "state": "SC",
+     "arena": "TD Arena",
+     "seats": 5100,
+     "latitude": 32.7848,
+     "longitude": -79.9396,
+     "kind": "gym"
+    }
    },
    {
     "name": "Texas Legends Classic",
     "size": 8,
-    "when": "xmas"
+    "when": "xmas",
+    "site": {
+     "city": "Frisco",
+     "state": "TX",
+     "arena": "Comerica Center",
+     "seats": 4500,
+     "latitude": 33.152,
+     "longitude": -96.8278,
+     "kind": "gym"
+    }
    },
    {
     "name": "Greenbrier Tip-Off",
     "size": 8,
-    "when": "early"
+    "when": "early",
+    "site": {
+     "city": "White Sulphur Springs",
+     "state": "WV",
+     "arena": "The Greenbrier",
+     "seats": 2000,
+     "latitude": 37.7864,
+     "longitude": -80.307,
+     "kind": "ballroom"
+    }
    },
    {
     "name": "Paradise Jam",
     "size": 8,
-    "when": "early"
+    "when": "early",
+    "site": {
+     "city": "Charlotte Amalie",
+     "state": "Virgin Islands",
+     "arena": "Sports and Fitness Center",
+     "seats": 3000,
+     "latitude": 18.3418,
+     "longitude": -64.9714,
+     "kind": "gym"
+    }
    },
    {
     "name": "Cancún Challenge",
     "size": 8,
-    "when": "feast"
+    "when": "feast",
+    "site": {
+     "city": "Cancún",
+     "state": "Mexico",
+     "arena": "Hard Rock Hotel Riviera Maya",
+     "seats": 1500,
+     "latitude": 20.6696,
+     "longitude": -87.0331,
+     "kind": "ballroom"
+    }
    },
    {
     "name": "Jacksonville Classic",
     "size": 8,
-    "when": "feast"
+    "when": "feast",
+    "site": {
+     "city": "Jacksonville",
+     "state": "FL",
+     "seats": 5000,
+     "latitude": 30.3322,
+     "longitude": -81.6557,
+     "kind": "gym"
+    }
    },
    {
     "name": "Sunshine Slam",
     "size": 4,
-    "when": "feast"
+    "when": "feast",
+    "site": {
+     "city": "Daytona Beach",
+     "state": "FL",
+     "arena": "Ocean Center",
+     "seats": 9000,
+     "latitude": 29.2279,
+     "longitude": -81.007,
+     "kind": "arena"
+    }
    },
    {
     "name": "Resorts World Classic",
     "size": 4,
-    "when": "feast"
+    "when": "feast",
+    "site": {
+     "city": "Las Vegas",
+     "state": "NV",
+     "arena": "Resorts World Event Center",
+     "seats": 5000,
+     "latitude": 36.1365,
+     "longitude": -115.168,
+     "kind": "ballroom"
+    }
    },
    {
     "name": "Capistrano Invitational",
     "size": 4,
-    "when": "xmas"
+    "when": "xmas",
+    "site": {
+     "city": "San Juan Capistrano",
+     "state": "CA",
+     "seats": 1500,
+     "latitude": 33.5017,
+     "longitude": -117.6625,
+     "kind": "gym"
+    }
    },
    {
     "name": "Sun Bowl Invitational",
     "size": 4,
-    "when": "xmas"
+    "when": "xmas",
+    "site": {
+     "city": "El Paso",
+     "state": "TX",
+     "arena": "Don Haskins Center",
+     "seats": 12222,
+     "latitude": 31.7713,
+     "longitude": -106.5053,
+     "kind": "arena"
+    }
    },
    {
     "name": "Live Oak Holiday Classic",
     "size": 4,
-    "when": "feast"
+    "when": "feast",
+    "site": {
+     "city": "Wilmington",
+     "state": "NC",
+     "seats": 5000,
+     "latitude": 34.2257,
+     "longitude": -77.9447,
+     "kind": "gym"
+    }
    },
    {
     "name": "Snake River Invitational",
     "size": 4,
-    "when": "feast"
+    "when": "feast",
+    "site": {
+     "city": "Idaho Falls",
+     "state": "ID",
+     "seats": 5000,
+     "latitude": 43.4917,
+     "longitude": -112.0339,
+     "kind": "gym"
+    }
    },
    {
     "name": "Big 5 Classic",
     "size": 4,
-    "when": "early"
+    "when": "early",
+    "site": {
+     "city": "Philadelphia",
+     "state": "PA",
+     "arena": "Xfinity Mobile Arena",
+     "seats": 20478,
+     "latitude": 39.9012,
+     "longitude": -75.172,
+     "kind": "arena"
+    }
    },
    {
     "name": "Cathedral Classic",
     "size": 4,
-    "when": "feast"
+    "when": "feast",
+    "site": {
+     "city": "Philadelphia",
+     "state": "PA",
+     "arena": "The Palestra",
+     "seats": 8722,
+     "latitude": 39.9502,
+     "longitude": -75.1897,
+     "kind": "gym"
+    }
    },
    {
     "name": "Capital Thanksgiving Classic",
     "size": 4,
-    "when": "feast"
+    "when": "feast",
+    "site": {
+     "city": "Washington",
+     "state": "DC",
+     "seats": 4000,
+     "latitude": 38.9072,
+     "longitude": -77.0369,
+     "kind": "gym"
+    }
    },
    {
     "name": "Lafayette Classic",
     "size": 4,
-    "when": "feast"
+    "when": "feast",
+    "site": {
+     "city": "Easton",
+     "state": "PA",
+     "seats": 2300,
+     "latitude": 40.6984,
+     "longitude": -75.2094,
+     "kind": "gym"
+    }
    },
    {
     "name": "Queen City Classic",
     "size": 4,
-    "when": "early"
+    "when": "early",
+    "site": {
+     "city": "Buffalo",
+     "state": "NY",
+     "seats": 4000,
+     "latitude": 42.8864,
+     "longitude": -78.8784,
+     "kind": "gym"
+    }
    },
    {
     "name": "410 Invitational",
     "size": 4,
-    "when": "early"
+    "when": "early",
+    "site": {
+     "city": "Towson",
+     "state": "MD",
+     "arena": "SECU Arena",
+     "seats": 5200,
+     "latitude": 39.391,
+     "longitude": -76.611,
+     "kind": "gym"
+    }
    },
    {
     "name": "Showdown in St. Pete",
     "size": 4,
-    "when": "early"
+    "when": "early",
+    "site": {
+     "city": "St. Petersburg",
+     "state": "FL",
+     "seats": 3000,
+     "latitude": 27.7676,
+     "longitude": -82.6403,
+     "kind": "gym"
+    }
    },
    {
     "name": "Rainbow Classic",
     "size": 4,
-    "when": "early"
+    "when": "early",
+    "site": {
+     "city": "Honolulu",
+     "state": "HI",
+     "arena": "SimpliFi Arena at Stan Sheriff Center",
+     "seats": 10300,
+     "latitude": 21.2969,
+     "longitude": -157.8183,
+     "kind": "arena"
+    }
    },
    {
     "name": "Military Classic",
     "size": 4,
-    "when": "feast"
+    "when": "feast",
+    "site": {
+     "city": "San Antonio",
+     "state": "TX",
+     "seats": 4000,
+     "latitude": 29.4241,
+     "longitude": -98.4936,
+     "kind": "gym"
+    }
    },
    {
     "name": "Brawl on Bourbon Street",
     "size": 4,
-    "when": "feast"
+    "when": "feast",
+    "site": {
+     "city": "New Orleans",
+     "state": "LA",
+     "seats": 4000,
+     "latitude": 29.9511,
+     "longitude": -90.0715,
+     "kind": "gym"
+    }
    },
    {
     "name": "Gratitude Thanksgiving Classic",
     "size": 4,
-    "when": "feast"
+    "when": "feast",
+    "site": {
+     "city": "Thousand Oaks",
+     "state": "CA",
+     "seats": 2000,
+     "latitude": 34.1706,
+     "longitude": -118.8376,
+     "kind": "gym"
+    }
    }
   ]
  },

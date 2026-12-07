@@ -1,0 +1,97 @@
+id,arena,city,state,seats,latitude,longitude,kind
+ud,UD Arena,Dayton,OH,13409,39.7404,-84.1792,arena
+intrust,INTRUST Bank Arena,Wichita,KS,15004,37.6831,-97.3314,arena
+keybank,KeyBank Center,Buffalo,NY,19070,42.8750,-78.8764,arena
+bonsecours,Bon Secours Wellness Arena,Greenville,SC,15951,34.8526,-82.3940,arena
+paycom,Paycom Center,Oklahoma City,OK,18203,35.4634,-97.5151,arena
+moda,Moda Center,Portland,OR,19393,45.5316,-122.6668,arena
+benchmark,Benchmark International Arena,Tampa,FL,19092,27.9427,-82.4518,arena
+xfinitymobile,Xfinity Mobile Arena,Philadelphia,PA,20478,39.9012,-75.1720,arena
+viejas,Viejas Arena,San Diego,CA,12414,32.7731,-117.0726,arena
+enterprise,Enterprise Center,St. Louis,MO,19000,38.6268,-90.2026,arena
+capitalone,Capital One Arena,Washington,DC,20356,38.8981,-77.0209,arena
+sap,SAP Center,San Jose,CA,17562,37.3328,-121.9012,arena
+toyota,Toyota Center,Houston,TX,18055,29.7508,-95.3621,arena
+unitedcenter,United Center,Chicago,IL,20917,41.8807,-87.6742,arena
+lucasoil,Lucas Oil Stadium,Indianapolis,IN,70000,39.7601,-86.1639,dome
+hinkle,Hinkle Fieldhouse,Indianapolis,IN,9100,39.8446,-86.1689,gym
+ppgpaints,PPG Paints Arena,Pittsburgh,PA,18387,40.4396,-79.9893,arena
+chihealth,CHI Health Center,Omaha,NE,17560,41.2627,-95.9282,arena
+ariat,Ariat Arena,Fort Worth,TX,14000,32.7410,-97.3685,arena
+numerica,Numerica Veterans Arena,Spokane,WA,12210,47.6663,-117.4228,arena
+spectrum,Spectrum Center,Charlotte,NC,19077,35.2251,-80.8392,arena
+targetcenter,Target Center,Minneapolis,MN,18978,44.9795,-93.2762,arena
+kfcyum,KFC Yum! Center,Louisville,KY,22090,38.2579,-85.7540,arena
+golden1,Golden 1 Center,Sacramento,CA,17583,38.5802,-121.4997,arena
+msg,Madison Square Garden,New York,NY,19812,40.7505,-73.9934,arena
+cryptocom,Crypto.com Arena,Los Angeles,CA,19079,34.0430,-118.2673,arena
+frostbank,Frost Bank Center,San Antonio,TX,18418,29.4270,-98.4375,arena
+tmobilekc,T-Mobile Center,Kansas City,MO,18972,39.0974,-94.5800,arena
+fordfield,Ford Field,Detroit,MI,70000,42.3400,-83.0456,dome
+calihan,Calihan Hall,Detroit,MI,8295,42.4141,-83.1395,gym
+bok,BOK Center,Tulsa,OK,17839,36.1525,-95.9963,arena
+kia,Kia Center,Orlando,FL,18846,28.5392,-81.3839,arena
+nationwide,Nationwide Arena,Columbus,OH,19500,39.9693,-83.0061,arena
+delta,Delta Center,Salt Lake City,UT,18306,40.7683,-111.9011,arena
+barclays,Barclays Center,Brooklyn,NY,17732,40.6826,-73.9754,arena
+caseys,Casey's Center,Des Moines,IA,16110,41.5925,-93.6213,arena
+legacy,Legacy Arena at the BJCC,Birmingham,AL,17000,33.5225,-86.8090,arena
+climatepledge,Climate Pledge Arena,Seattle,WA,18100,47.6221,-122.3540,arena
+lenovo,Lenovo Center,Raleigh,NC,19700,35.8033,-78.7219,arena
+chase,Chase Center,San Francisco,CA,18064,37.7680,-122.3877,arena
+aac,American Airlines Center,Dallas,TX,19200,32.7905,-96.8103,arena
+lca,Little Caesars Arena,Detroit,MI,20332,42.3411,-83.0553,arena
+allegiant,Allegiant Stadium,Las Vegas,NV,70000,36.0909,-115.1833,dome
+att,AT&T Stadium,Arlington,TX,75000,32.7473,-97.0945,dome
+mercedesbenz,Mercedes-Benz Stadium,Atlanta,GA,72000,33.7554,-84.4008,dome
+gainbridge,Gainbridge Fieldhouse,Indianapolis,IN,17923,39.7640,-86.1555,arena
+statefarm,State Farm Arena,Atlanta,GA,17044,33.7573,-84.3963,arena
+yuengling,Yuengling Center,Tampa,FL,10411,28.0592,-82.4069,arena
+greensboro,Greensboro Coliseum,Greensboro,NC,21500,36.0597,-79.8256,arena
+idahocentral,Idaho Central Arena,Boise,ID,5732,43.6141,-116.2050,arena
+freedomhall,Freedom Hall Civic Center,Johnson City,TN,6000,36.3332,-82.3746,arena
+leesfamily,Lee's Family Forum,Henderson,NV,6019,36.0122,-115.0377,arena
+carefirst,CareFirst Arena,Washington,DC,4200,38.8452,-76.9898,gym
+propst,Propst Arena at the Von Braun Center,Huntsville,AL,9000,34.7244,-86.5869,arena
+riverview,Riverview Health Arena at Innovation Mile,Noblesville,IN,3500,40.0456,-86.0086,gym
+palestra,The Palestra,Philadelphia,PA,8722,39.9502,-75.1897,gym
+boardwalk,Boardwalk Hall,Atlantic City,NJ,10500,39.3567,-74.4387,arena
+rocket,Rocket Arena,Cleveland,OH,19432,41.4965,-81.6882,arena
+scope,Norfolk Scope,Norfolk,VA,8600,36.8508,-76.2876,arena
+thomasmack,Thomas & Mack Center,Las Vegas,NV,17923,36.1056,-115.1428,arena
+fordcenter,Ford Center,Evansville,IN,11000,37.9704,-87.5717,arena
+mgmgrand,MGM Grand Garden Arena,Las Vegas,NV,16800,36.1029,-115.1662,arena
+bridgestone,Bridgestone Arena,Nashville,TN,19395,36.1592,-86.7785,arena
+sanford,Denny Sanford PREMIER Center,Sioux Falls,SD,12000,43.5612,-96.7323,arena
+pensacola,Pensacola Bay Center,Pensacola,FL,8000,30.4155,-87.2109,arena
+cutx,Credit Union of Texas Event Center,Allen,TX,6275,33.1165,-96.6631,arena
+orleans,Orleans Arena,Las Vegas,NV,7471,36.1029,-115.2020,arena
+michelob,Michelob Ultra Arena,Las Vegas,NV,12000,36.0909,-115.1755,arena
+lahaina,Lahaina Civic Center,Lahaina,HI,2400,20.9156,-156.6905,gym
+imperial,Imperial Arena,Paradise Island,Bahamas,3500,25.0870,-77.3230,ballroom
+bahamar,Baha Mar Convention Center,Nassau,Bahamas,3000,25.0717,-77.4053,ballroom
+jennycraig,Jenny Craig Pavilion,San Diego,CA,5100,32.7716,-117.1876,gym
+acrisure,Acrisure Arena,Thousand Palms,CA,11000,33.8030,-116.3866,arena
+alico,Alico Arena,Fort Myers,FL,4633,26.4636,-81.7727,gym
+statefarmfh,State Farm Field House,Kissimmee,FL,5000,28.3374,-81.5554,gym
+tdarena,TD Arena,Charleston,SC,5100,32.7848,-79.9396,gym
+comerica,Comerica Center,Frisco,TX,4500,33.1520,-96.8278,gym
+greenbrier,The Greenbrier,White Sulphur Springs,WV,2000,37.7864,-80.3070,ballroom
+uvisfc,Sports and Fitness Center,Charlotte Amalie,Virgin Islands,3000,18.3418,-64.9714,gym
+hardrockrm,Hard Rock Hotel Riviera Maya,Cancún,Mexico,1500,20.6696,-87.0331,ballroom
+jacksonville,,Jacksonville,FL,5000,30.3322,-81.6557,gym
+oceancenter,Ocean Center,Daytona Beach,FL,9000,29.2279,-81.0070,arena
+resortsworld,Resorts World Event Center,Las Vegas,NV,5000,36.1365,-115.1680,ballroom
+capistrano,,San Juan Capistrano,CA,1500,33.5017,-117.6625,gym
+haskins,Don Haskins Center,El Paso,TX,12222,31.7713,-106.5053,arena
+wilmington,,Wilmington,NC,5000,34.2257,-77.9447,gym
+idahofalls,,Idaho Falls,ID,5000,43.4917,-112.0339,gym
+washington,,Washington,DC,4000,38.9072,-77.0369,gym
+easton,,Easton,PA,2300,40.6984,-75.2094,gym
+buffalo,,Buffalo,NY,4000,42.8864,-78.8784,gym
+secu,SECU Arena,Towson,MD,5200,39.3910,-76.6110,gym
+stpete,,St. Petersburg,FL,3000,27.7676,-82.6403,gym
+simplifi,SimpliFi Arena at Stan Sheriff Center,Honolulu,HI,10300,21.2969,-157.8183,arena
+sanantonio,,San Antonio,TX,4000,29.4241,-98.4936,gym
+neworleans,,New Orleans,LA,4000,29.9511,-90.0715,gym
+thousandoaks,,Thousand Oaks,CA,2000,34.1706,-118.8376,gym
