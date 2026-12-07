@@ -9522,7 +9522,11 @@
       "seats": 70000,
       "latitude": 39.7601,
       "longitude": -86.1639,
-      "kind": "dome"
+      "kind": "dome",
+      "court": {
+       "floorImageURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/neutral/ncaa-2026-final.jpg",
+       "floorLines": "picture"
+      }
      },
      "second": {
       "city": "Indianapolis",

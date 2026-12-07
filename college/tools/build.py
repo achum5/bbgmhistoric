@@ -25,8 +25,17 @@ for v in csv.DictReader(open('college/sites.csv')):
     e.update({'seats': int(v['seats']), 'latitude': float(v['latitude']), 'longitude': float(v['longitude']), 'kind': v['kind']})
     SITES[v['id']] = e
 def site_of(i):
+    # an id, or {"id": ..., "court": "<file in courts/neutral/>"}: the real
+    # floor there that season
+    court = None
+    if isinstance(i, dict):
+        court = i.get('court'); i = i['id']
     assert i in SITES, i
-    return dict(SITES[i])
+    e = dict(SITES[i])
+    if court:
+        assert os.path.exists('college/courts/neutral/' + court), court
+        e['court'] = {'floorImageURL': BASE + 'courts/neutral/' + court, 'floorLines': 'picture'}
+    return e
 names = json.load(open('college/tourneys.json'))
 names['events'] = []
 for v in csv.DictReader(open('college/events.csv')):

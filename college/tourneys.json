@@ -184,7 +184,10 @@
      "toyota",
      "unitedcenter"
     ],
-    "final": "lucasoil",
+    "final": {
+     "id": "lucasoil",
+     "court": "ncaa-2026-final.jpg"
+    },
     "second": "hinkle"
    },
    "2027": {
