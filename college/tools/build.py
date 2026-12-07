@@ -36,6 +36,11 @@ def site_of(i):
         assert os.path.exists('college/courts/neutral/' + court), court
         e['court'] = {'floorImageURL': BASE + 'courts/neutral/' + court, 'floorLines': 'picture'}
     return e
+def png_size(f):
+    with open(f, 'rb') as fh:
+        head = fh.read(24)
+    assert head[:8] == b'\x89PNG\r\n\x1a\n', f
+    return int.from_bytes(head[16:20], 'big'), int.from_bytes(head[20:24], 'big')
 names = json.load(open('college/tourneys.json'))
 names['events'] = []
 for v in csv.DictReader(open('college/events.csv')):
@@ -99,6 +104,32 @@ if os.path.exists('college/courts.csv'):
         assert c['key'] in keys, c
         assert os.path.exists('college/courts/' + c['key'] + '.jpg'), c
         out['schools'][c['key']]['court'] = {'floorImageURL': BASE + 'courts/' + c['key'] + '.jpg', 'floorLines': 'picture'}
+        # Its conference's marks, painted in by the game (courts/conf-marks/
+        # <key>.json: the floor picture comes without them): where each goes,
+        # the mark as painted (a PNG at 40 px/ft, upright) while the school is
+        # in that conference, and a new conference's logo's colors.
+        # (The floor without them is <key>-clean.jpg; <key>.jpg keeps them
+        # painted in, for leagues that took the file before.)
+        cm = 'college/courts/conf-marks/' + c['key'] + '.json'
+        if os.path.exists(cm):
+            assert os.path.exists('college/courts/' + c['key'] + '-clean.jpg'), c
+            out['schools'][c['key']]['court']['floorImageURL'] = BASE + 'courts/' + c['key'] + '-clean.jpg'
+            slots = json.load(open(cm))['slots']
+            for sl in slots:
+                assert sl['conf'] in out['conferences'], (c['key'], sl)
+                assert all(isinstance(sl[k], (int, float)) for k in ('x', 'y', 'w', 'h')), (c['key'], sl)
+                for k in ('ink', 'light', 'ring', 'gap'):
+                    if sl.get(k) is None: sl.pop(k, None)
+                    else: assert re.fullmatch(r'#[0-9a-fA-F]{6}', sl[k]), (c['key'], k, sl[k])
+                if sl.get('mark'):
+                    f = 'college/courts/conf-marks/' + sl['mark']
+                    w, h = png_size(f)
+                    sl['markW'], sl['markH'] = round(w / 40, 3), round(h / 40, 3)
+                    sl['mark'] = BASE + 'courts/conf-marks/' + sl['mark']
+                    sl['logo'] = out['conferences'][sl['conf']]['imgURL']
+                else:
+                    sl.pop('mark', None)
+            out['schools'][c['key']]['court']['confSlots'] = slots
 if os.path.exists('college/jerseys.csv'):
     # key (or abbrev): the school; home/away: yes (jerseys/<key>-<side>.png)
     # or the picture's file name in jerseys/.
