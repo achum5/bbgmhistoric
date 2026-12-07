@@ -2258,7 +2258,11 @@
     "longitude": -80.839
    },
    "stadiumCapacity": 5223,
-   "conf": "A10"
+   "conf": "A10",
+   "jerseySkins": {
+    "home": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/LKN-home.png",
+    "away": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/LKN-away.png"
+   }
   },
   "DAY": {
    "region": "Dayton",
@@ -2278,7 +2282,11 @@
     "longitude": -84.192
    },
    "stadiumCapacity": 13409,
-   "conf": "A10"
+   "conf": "A10",
+   "jerseySkins": {
+    "home": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/DAY-home.png",
+    "away": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/DAY-away.png"
+   }
   },
   "UPT": {
    "region": "Duquesne",
@@ -2298,7 +2306,11 @@
     "longitude": -79.996
    },
    "stadiumCapacity": 3500,
-   "conf": "A10"
+   "conf": "A10",
+   "jerseySkins": {
+    "home": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/UPT-home.png",
+    "away": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/UPT-away.png"
+   }
   },
   "BRX": {
    "region": "Fordham",
@@ -2318,7 +2330,11 @@
     "longitude": -73.866
    },
    "stadiumCapacity": 3200,
-   "conf": "A10"
+   "conf": "A10",
+   "jerseySkins": {
+    "home": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/BRX-home.png",
+    "away": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/BRX-away.png"
+   }
   },
   "FFX": {
    "region": "George Mason",
@@ -2338,7 +2354,11 @@
     "longitude": -77.306
    },
    "stadiumCapacity": 10000,
-   "conf": "A10"
+   "conf": "A10",
+   "jerseySkins": {
+    "home": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/FFX-home.png",
+    "away": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/FFX-away.png"
+   }
   },
   "FOG": {
    "region": "George Washington",
@@ -2358,7 +2378,11 @@
     "longitude": -77.036
    },
    "stadiumCapacity": 5000,
-   "conf": "A10"
+   "conf": "A10",
+   "jerseySkins": {
+    "home": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/FOG-home.png",
+    "away": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/FOG-away.png"
+   }
   },
   "OLN": {
    "region": "La Salle",
@@ -2418,7 +2442,11 @@
     "longitude": -71.523
    },
    "stadiumCapacity": 7657,
-   "conf": "A10"
+   "conf": "A10",
+   "jerseySkins": {
+    "home": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/KIN-home.png",
+    "away": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/KIN-away.png"
+   }
   },
   "RVC": {
    "region": "Richmond",
@@ -2458,7 +2486,11 @@
     "longitude": -78.475
    },
    "stadiumCapacity": 5480,
-   "conf": "A10"
+   "conf": "A10",
+   "jerseySkins": {
+    "home": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/OLE-home.png",
+    "away": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/OLE-away.png"
+   }
   },
   "CLH": {
    "region": "Saint Joseph's",
@@ -2505,6 +2537,10 @@
     "light": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/arenas/bowl-school-GWY-light.webp",
     "seat": "#1d4fb8",
     "seatDark": "#141518"
+   },
+   "jerseySkins": {
+    "home": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/GWY-home.png",
+    "away": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/GWY-away.png"
    }
   },
   "RIC": {
@@ -2525,7 +2561,11 @@
     "longitude": -77.46
    },
    "stadiumCapacity": 7637,
-   "conf": "A10"
+   "conf": "A10",
+   "jerseySkins": {
+    "home": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/RIC-home.png",
+    "away": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/RIC-away.png"
+   }
   },
   "COS": {
    "region": "Air Force",
