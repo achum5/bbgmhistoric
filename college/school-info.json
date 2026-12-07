@@ -916,7 +916,11 @@
     "longitude": -110.927
    },
    "stadiumCapacity": 14688,
-   "conf": "B12"
+   "conf": "B12",
+   "jerseySkins": {
+    "home": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/TUC-home.png",
+    "away": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/TUC-away.png"
+   }
   },
   "TEM": {
    "region": "Arizona State",
@@ -1044,7 +1048,11 @@
     "longitude": -95.363
    },
    "stadiumCapacity": 7100,
-   "conf": "B12"
+   "conf": "B12",
+   "jerseySkins": {
+    "home": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/HOU-home.png",
+    "away": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/HOU-away.png"
+   }
   },
   "AME": {
    "region": "Iowa State",
@@ -1064,7 +1072,11 @@
     "longitude": -93.62
    },
    "stadiumCapacity": 14267,
-   "conf": "B12"
+   "conf": "B12",
+   "jerseySkins": {
+    "home": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/AME-home.png",
+    "away": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/AME-away.png"
+   }
   },
   "LAW": {
    "region": "Kansas",
@@ -1084,7 +1096,11 @@
     "longitude": -95.235
    },
    "stadiumCapacity": 15300,
-   "conf": "B12"
+   "conf": "B12",
+   "jerseySkins": {
+    "home": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/LAW-home.png",
+    "away": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/LAW-away.png"
+   }
   },
   "MAN": {
    "region": "Kansas State",
@@ -1104,7 +1120,11 @@
     "longitude": -96.572
    },
    "stadiumCapacity": 11000,
-   "conf": "B12"
+   "conf": "B12",
+   "jerseySkins": {
+    "home": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/MAN-home.png",
+    "away": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/MAN-away.png"
+   }
   },
   "STW": {
    "region": "Oklahoma State",
@@ -1144,7 +1164,11 @@
     "longitude": -97.321
    },
    "stadiumCapacity": 8500,
-   "conf": "B12"
+   "conf": "B12",
+   "jerseySkins": {
+    "home": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/FTW-home.png",
+    "away": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/FTW-away.png"
+   }
   },
   "LUB": {
    "region": "Texas Tech",
@@ -1164,7 +1188,10 @@
     "longitude": -101.855
    },
    "stadiumCapacity": 15300,
-   "conf": "B12"
+   "conf": "B12",
+   "jerseySkins": {
+    "home": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/LUB-home.png"
+   }
   },
   "ORL": {
    "region": "UCF",
@@ -1208,7 +1235,11 @@
     "longitude": -111.891
    },
    "stadiumCapacity": 15000,
-   "conf": "B12"
+   "conf": "B12",
+   "jerseySkins": {
+    "home": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/SLC-home.png",
+    "away": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/SLC-away.png"
+   }
   },
   "MOR": {
    "region": "West Virginia",
@@ -1228,7 +1259,11 @@
     "longitude": -79.956
    },
    "stadiumCapacity": 14000,
-   "conf": "B12"
+   "conf": "B12",
+   "jerseySkins": {
+    "home": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/MOR-home.png",
+    "away": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/MOR-away.png"
+   }
   },
   "TUS": {
    "region": "Alabama",
