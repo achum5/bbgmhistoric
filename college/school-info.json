@@ -11889,5 +11889,6 @@
   "aa": {
    "name": "AP All-America"
   }
- }
+ },
+ "highSchools": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/high-schools.json"
 }
