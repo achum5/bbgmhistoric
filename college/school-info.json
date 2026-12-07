@@ -1670,7 +1670,11 @@
     "longitude": -86.158
    },
    "stadiumCapacity": 9100,
-   "conf": "BE"
+   "conf": "BE",
+   "jerseySkins": {
+    "home": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/IND-home.png",
+    "away": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/IND-away.png"
+   }
   },
   "STO": {
    "region": "UConn",
@@ -1690,7 +1694,11 @@
     "longitude": -72.249
    },
    "stadiumCapacity": 10167,
-   "conf": "BE"
+   "conf": "BE",
+   "jerseySkins": {
+    "home": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/STO-home.png",
+    "away": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/STO-away.png"
+   }
   },
   "OMA": {
    "region": "Creighton",
@@ -1710,7 +1718,11 @@
     "longitude": -95.94
    },
    "stadiumCapacity": 18320,
-   "conf": "BE"
+   "conf": "BE",
+   "jerseySkins": {
+    "home": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/OMA-home.png",
+    "away": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/OMA-away.png"
+   }
   },
   "CHI": {
    "region": "DePaul",
@@ -1730,7 +1742,11 @@
     "longitude": -87.65
    },
    "stadiumCapacity": 10387,
-   "conf": "BE"
+   "conf": "BE",
+   "jerseySkins": {
+    "home": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/CHI-home.png",
+    "away": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/CHI-away.png"
+   }
   },
   "WAS": {
    "region": "Georgetown",
@@ -1750,7 +1766,11 @@
     "longitude": -77.036
    },
    "stadiumCapacity": 20308,
-   "conf": "BE"
+   "conf": "BE",
+   "jerseySkins": {
+    "home": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/WAS-home.png",
+    "away": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/WAS-away.png"
+   }
   },
   "MIL": {
    "region": "Marquette",
@@ -1770,7 +1790,11 @@
     "longitude": -87.906
    },
    "stadiumCapacity": 17385,
-   "conf": "BE"
+   "conf": "BE",
+   "jerseySkins": {
+    "home": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/MIL-home.png",
+    "away": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/MIL-away.png"
+   }
   },
   "PRV": {
    "region": "Providence",
@@ -1790,7 +1814,11 @@
     "longitude": -71.413
    },
    "stadiumCapacity": 12400,
-   "conf": "BE"
+   "conf": "BE",
+   "jerseySkins": {
+    "home": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/PRV-home.png",
+    "away": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/PRV-away.png"
+   }
   },
   "QNS": {
    "region": "St. John's",
@@ -1810,7 +1838,11 @@
     "longitude": -73.837
    },
    "stadiumCapacity": 19812,
-   "conf": "BE"
+   "conf": "BE",
+   "jerseySkins": {
+    "home": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/QNS-home.png",
+    "away": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/QNS-away.png"
+   }
   },
   "SOR": {
    "region": "Seton Hall",
@@ -1830,7 +1862,11 @@
     "longitude": -74.172
    },
    "stadiumCapacity": 18711,
-   "conf": "BE"
+   "conf": "BE",
+   "jerseySkins": {
+    "home": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/SOR-home.png",
+    "away": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/SOR-away.png"
+   }
   },
   "MLN": {
    "region": "Villanova",
@@ -1850,7 +1886,11 @@
     "longitude": -75.349
    },
    "stadiumCapacity": 6500,
-   "conf": "BE"
+   "conf": "BE",
+   "jerseySkins": {
+    "home": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/MLN-home.png",
+    "away": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/MLN-away.png"
+   }
   },
   "QCY": {
    "region": "Xavier",
@@ -1870,7 +1910,11 @@
     "longitude": -84.514
    },
    "stadiumCapacity": 10250,
-   "conf": "BE"
+   "conf": "BE",
+   "jerseySkins": {
+    "home": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/QCY-home.png",
+    "away": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/QCY-away.png"
+   }
   },
   "CLT": {
    "region": "Charlotte",
