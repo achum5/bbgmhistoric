@@ -3419,7 +3419,11 @@
     "longitude": -80.194
    },
    "stadiumCapacity": 5000,
-   "conf": "CUSA"
+   "conf": "CUSA",
+   "jerseySkins": {
+    "home": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/SWT-home.png",
+    "away": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/SWT-away.png"
+   }
   },
   "ANS": {
    "region": "Jacksonville State",
@@ -3439,7 +3443,11 @@
     "longitude": -85.761
    },
    "stadiumCapacity": 3500,
-   "conf": "CUSA"
+   "conf": "CUSA",
+   "jerseySkins": {
+    "home": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/ANS-home.png",
+    "away": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/ANS-away.png"
+   }
   },
   "KEN": {
    "region": "Kennesaw State",
@@ -3459,7 +3467,11 @@
     "longitude": -84.615
    },
    "stadiumCapacity": 4600,
-   "conf": "CUSA"
+   "conf": "CUSA",
+   "jerseySkins": {
+    "home": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/KEN-home.png",
+    "away": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/KEN-away.png"
+   }
   },
   "LYN": {
    "region": "Liberty",
@@ -3479,7 +3491,11 @@
     "longitude": -79.142
    },
    "stadiumCapacity": 4000,
-   "conf": "CUSA"
+   "conf": "CUSA",
+   "jerseySkins": {
+    "home": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/LYN-home.png",
+    "away": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/LYN-away.png"
+   }
   },
   "RUS": {
    "region": "Louisiana Tech",
@@ -3519,7 +3535,11 @@
     "longitude": -86.39
    },
    "stadiumCapacity": 11520,
-   "conf": "CUSA"
+   "conf": "CUSA",
+   "jerseySkins": {
+    "home": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/MBO-home.png",
+    "away": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/MBO-away.png"
+   }
   },
   "LCR": {
    "region": "New Mexico State",
@@ -3546,6 +3566,10 @@
     "light": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/arenas/bowl-school-LCR-light.webp",
     "seat": "#6f2030",
     "trim": "#7a2433"
+   },
+   "jerseySkins": {
+    "home": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/LCR-home.png",
+    "away": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/LCR-away.png"
    }
   },
   "HVL": {
@@ -3566,7 +3590,11 @@
     "longitude": -95.551
    },
    "stadiumCapacity": 6100,
-   "conf": "CUSA"
+   "conf": "CUSA",
+   "jerseySkins": {
+    "home": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/HVL-home.png",
+    "away": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/HVL-away.png"
+   }
   },
   "ELP": {
    "region": "UTEP",
@@ -3610,7 +3638,11 @@
     "longitude": -86.444
    },
    "stadiumCapacity": 7326,
-   "conf": "CUSA"
+   "conf": "CUSA",
+   "jerseySkins": {
+    "home": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/BGR-home.png",
+    "away": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/BGR-away.png"
+   }
   },
   "NWK": {
    "region": "Delaware",
@@ -3630,7 +3662,11 @@
     "longitude": -75.75
    },
    "stadiumCapacity": 5000,
-   "conf": "CUSA"
+   "conf": "CUSA",
+   "jerseySkins": {
+    "home": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/NWK-home.png",
+    "away": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/NWK-away.png"
+   }
   },
   "SPR": {
    "region": "Missouri State",
@@ -3650,7 +3686,10 @@
     "longitude": -93.298
    },
    "stadiumCapacity": 11000,
-   "conf": "CUSA"
+   "conf": "CUSA",
+   "jerseySkins": {
+    "home": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/SPR-home.png"
+   }
   },
   "BOO": {
    "region": "Appalachian State",
