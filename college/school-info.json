@@ -461,7 +461,11 @@
     "longitude": -88.243
    },
    "stadiumCapacity": 15544,
-   "conf": "B1G"
+   "conf": "B1G",
+   "jerseySkins": {
+    "home": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/CHA-home.png",
+    "away": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/CHA-away.png"
+   }
   },
   "BLO": {
    "region": "Indiana",
@@ -485,6 +489,10 @@
    "court": {
     "floorImageURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/BLO.jpg",
     "floorLines": "picture"
+   },
+   "jerseySkins": {
+    "home": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/BLO-home.png",
+    "away": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/BLO-away.png"
    }
   },
   "IAC": {
@@ -529,7 +537,11 @@
     "longitude": -76.937
    },
    "stadiumCapacity": 17300,
-   "conf": "B1G"
+   "conf": "B1G",
+   "jerseySkins": {
+    "home": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/CPK-home.png",
+    "away": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/CPK-away.png"
+   }
   },
   "ANN": {
    "region": "Michigan",
@@ -549,7 +561,11 @@
     "longitude": -83.741
    },
    "stadiumCapacity": 12707,
-   "conf": "B1G"
+   "conf": "B1G",
+   "jerseySkins": {
+    "home": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/ANN-home.png",
+    "away": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/ANN-away.png"
+   }
   },
   "ELA": {
    "region": "Michigan State",
@@ -569,7 +585,11 @@
     "longitude": -84.484
    },
    "stadiumCapacity": 14797,
-   "conf": "B1G"
+   "conf": "B1G",
+   "jerseySkins": {
+    "home": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/ELA-home.png",
+    "away": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/ELA-away.png"
+   }
   },
   "MIN": {
    "region": "Minnesota",
@@ -589,7 +609,11 @@
     "longitude": -93.264
    },
    "stadiumCapacity": 14625,
-   "conf": "B1G"
+   "conf": "B1G",
+   "jerseySkins": {
+    "home": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/MIN-home.png",
+    "away": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/MIN-away.png"
+   }
   },
   "LIN": {
    "region": "Nebraska",
@@ -657,7 +681,11 @@
     "longitude": -82.999
    },
    "stadiumCapacity": 18809,
-   "conf": "B1G"
+   "conf": "B1G",
+   "jerseySkins": {
+    "home": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/COL-home.png",
+    "away": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/COL-away.png"
+   }
   },
   "EUG": {
    "region": "Oregon",
@@ -677,7 +705,11 @@
     "longitude": -123.087
    },
    "stadiumCapacity": 12369,
-   "conf": "B1G"
+   "conf": "B1G",
+   "jerseySkins": {
+    "home": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/EUG-home.png",
+    "away": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/EUG-away.png"
+   }
   },
   "STC": {
    "region": "Penn State",
@@ -758,7 +790,11 @@
     "longitude": -74.399
    },
    "stadiumCapacity": 8000,
-   "conf": "B1G"
+   "conf": "B1G",
+   "jerseySkins": {
+    "home": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/NBR-home.png",
+    "away": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/NBR-away.png"
+   }
   },
   "WWD": {
    "region": "UCLA",
@@ -802,7 +838,11 @@
     "longitude": -118.244
    },
    "stadiumCapacity": 10258,
-   "conf": "B1G"
+   "conf": "B1G",
+   "jerseySkins": {
+    "home": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/LA-home.png",
+    "away": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/LA-away.png"
+   }
   },
   "SEA": {
    "region": "Washington",
@@ -822,7 +862,11 @@
     "longitude": -122.332
    },
    "stadiumCapacity": 10000,
-   "conf": "B1G"
+   "conf": "B1G",
+   "jerseySkins": {
+    "home": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/SEA-home.png",
+    "away": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/SEA-away.png"
+   }
   },
   "MAD": {
    "region": "Wisconsin",
@@ -848,6 +892,10 @@
     "bin": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/arenas/bowl-school-MAD.bin",
     "light": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/arenas/bowl-school-MAD-light.webp",
     "seat": "#b5121b"
+   },
+   "jerseySkins": {
+    "home": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/MAD-home.png",
+    "away": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/MAD-away.png"
    }
   },
   "TUC": {
