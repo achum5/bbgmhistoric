@@ -1308,6 +1308,10 @@
    "court": {
     "floorImageURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/TUS.jpg",
     "floorLines": "picture"
+   },
+   "jerseySkins": {
+    "home": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/TUS-home.png",
+    "away": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/TUS-away.png"
    }
   },
   "FAY": {
@@ -1332,6 +1336,10 @@
    "court": {
     "floorImageURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/FAY.jpg",
     "floorLines": "picture"
+   },
+   "jerseySkins": {
+    "home": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/FAY-home.png",
+    "away": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/FAY-away.png"
    }
   },
   "AUB": {
@@ -1356,6 +1364,10 @@
    "court": {
     "floorImageURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/AUB.jpg",
     "floorLines": "picture"
+   },
+   "jerseySkins": {
+    "home": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/AUB-home.png",
+    "away": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/AUB-away.png"
    }
   },
   "GNV": {
@@ -1380,6 +1392,10 @@
    "court": {
     "floorImageURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/GNV.jpg",
     "floorLines": "picture"
+   },
+   "jerseySkins": {
+    "home": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/GNV-home.png",
+    "away": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/GNV-away.png"
    }
   },
   "ATH": {
@@ -1404,6 +1420,10 @@
    "court": {
     "floorImageURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/ATH.jpg",
     "floorLines": "picture"
+   },
+   "jerseySkins": {
+    "home": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/ATH-home.png",
+    "away": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/ATH-away.png"
    }
   },
   "LEX": {
@@ -1432,6 +1452,10 @@
    "court": {
     "floorImageURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/LEX.jpg",
     "floorLines": "picture"
+   },
+   "jerseySkins": {
+    "home": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/LEX-home.png",
+    "away": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/LEX-away.png"
    }
   },
   "BTR": {
@@ -1462,6 +1486,10 @@
    "court": {
     "floorImageURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/BTR.jpg",
     "floorLines": "picture"
+   },
+   "jerseySkins": {
+    "home": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/BTR-home.png",
+    "away": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/BTR-away.png"
    }
   },
   "STK": {
@@ -1486,6 +1514,10 @@
    "court": {
     "floorImageURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/STK.jpg",
     "floorLines": "picture"
+   },
+   "jerseySkins": {
+    "home": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/STK-home.png",
+    "away": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/STK-away.png"
    }
   },
   "CMO": {
@@ -1510,6 +1542,10 @@
    "court": {
     "floorImageURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/CMO.jpg",
     "floorLines": "picture"
+   },
+   "jerseySkins": {
+    "home": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/CMO-home.png",
+    "away": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/CMO-away.png"
    }
   },
   "NOR": {
@@ -1530,7 +1566,11 @@
     "longitude": -97.439
    },
    "stadiumCapacity": 11528,
-   "conf": "SEC"
+   "conf": "SEC",
+   "jerseySkins": {
+    "home": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/NOR-home.png",
+    "away": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/NOR-away.png"
+   }
   },
   "OXF": {
    "region": "Ole Miss",
@@ -1550,7 +1590,11 @@
     "longitude": -89.525
    },
    "stadiumCapacity": 9500,
-   "conf": "SEC"
+   "conf": "SEC",
+   "jerseySkins": {
+    "home": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/OXF-home.png",
+    "away": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/OXF-away.png"
+   }
   },
   "MDL": {
    "region": "South Carolina",
@@ -1570,7 +1614,11 @@
     "longitude": -81.035
    },
    "stadiumCapacity": 18000,
-   "conf": "SEC"
+   "conf": "SEC",
+   "jerseySkins": {
+    "home": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/MDL-home.png",
+    "away": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/MDL-away.png"
+   }
   },
   "KNX": {
    "region": "Tennessee",
@@ -1590,7 +1638,11 @@
     "longitude": -83.921
    },
    "stadiumCapacity": 21678,
-   "conf": "SEC"
+   "conf": "SEC",
+   "jerseySkins": {
+    "home": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/KNX-home.png",
+    "away": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/KNX-away.png"
+   }
   },
   "AUS": {
    "region": "Texas",
@@ -1610,7 +1662,11 @@
     "longitude": -97.743
    },
    "stadiumCapacity": 10763,
-   "conf": "SEC"
+   "conf": "SEC",
+   "jerseySkins": {
+    "home": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/AUS-home.png",
+    "away": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/AUS-away.png"
+   }
   },
   "CST": {
    "region": "Texas A&M",
@@ -1630,7 +1686,11 @@
     "longitude": -96.334
    },
    "stadiumCapacity": 12989,
-   "conf": "SEC"
+   "conf": "SEC",
+   "jerseySkins": {
+    "home": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/CST-home.png",
+    "away": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/CST-away.png"
+   }
   },
   "NSH": {
    "region": "Vanderbilt",
@@ -1650,7 +1710,11 @@
     "longitude": -86.784
    },
    "stadiumCapacity": 14316,
-   "conf": "SEC"
+   "conf": "SEC",
+   "jerseySkins": {
+    "home": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/NSH-home.png",
+    "away": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/NSH-away.png"
+   }
   },
   "IND": {
    "region": "Butler",
