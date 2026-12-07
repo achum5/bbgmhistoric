@@ -8510,7 +8510,29 @@
      "seats": 19077,
      "latitude": 35.2251,
      "longitude": -80.8392,
-     "kind": "arena"
+     "kind": "arena",
+     "court": {
+      "floorImageURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/neutral/acc-2026.jpg",
+      "floorLines": "picture",
+      "teamSlots": [
+       {
+        "bench": "left",
+        "x": 32.8,
+        "y": -2.55,
+        "w": 2.6,
+        "h": 1.9,
+        "ink": "#ffffff"
+       },
+       {
+        "bench": "right",
+        "x": 61.0,
+        "y": -2.5,
+        "w": 2.6,
+        "h": 1.9,
+        "ink": "#ffffff"
+       }
+      ]
+     }
     },
     "2027": {
      "city": "Greensboro",
@@ -8528,7 +8550,29 @@
      "seats": 19077,
      "latitude": 35.2251,
      "longitude": -80.8392,
-     "kind": "arena"
+     "kind": "arena",
+     "court": {
+      "floorImageURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/neutral/acc-2026.jpg",
+      "floorLines": "picture",
+      "teamSlots": [
+       {
+        "bench": "left",
+        "x": 32.8,
+        "y": -2.55,
+        "w": 2.6,
+        "h": 1.9,
+        "ink": "#ffffff"
+       },
+       {
+        "bench": "right",
+        "x": 61.0,
+        "y": -2.5,
+        "w": 2.6,
+        "h": 1.9,
+        "ink": "#ffffff"
+       }
+      ]
+     }
     },
     "2029": {
      "city": "Greensboro",

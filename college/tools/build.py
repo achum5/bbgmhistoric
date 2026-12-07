@@ -35,6 +35,14 @@ def site_of(i):
     if court:
         assert os.path.exists('college/courts/neutral/' + court), court
         e['court'] = {'floorImageURL': BASE + 'courts/neutral/' + court, 'floorLines': 'picture'}
+        # where the two teams' logos go on it (the real floor's, by each
+        # bench): courts/neutral/<floor>.json {"teamSlots": [...]}
+        side = 'college/courts/neutral/' + os.path.splitext(court)[0] + '.json'
+        if os.path.exists(side):
+            slots = json.load(open(side))['teamSlots']
+            for t in slots:
+                assert t['bench'] in ('left', 'right') and t['w'] > 0 and t['h'] > 0, t
+            e['court']['teamSlots'] = slots
     return e
 def png_size(f):
     with open(f, 'rb') as fh:
