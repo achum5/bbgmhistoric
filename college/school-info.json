@@ -1316,7 +1316,11 @@
     "longitude": -82.325
    },
    "stadiumCapacity": 10500,
-   "conf": "SEC"
+   "conf": "SEC",
+   "court": {
+    "floorImageURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/GNV.jpg",
+    "floorLines": "picture"
+   }
   },
   "ATH": {
    "region": "Georgia",
