@@ -166,23 +166,62 @@
   "seasons": {
    "2026": {
     "opening": [
-     "ud"
+     {
+      "id": "ud",
+      "court": "ncaa-2026-ud.jpg"
+     }
     ],
     "first": [
-     "keybank",
-     "bonsecours",
-     "paycom",
-     "moda",
-     "benchmark",
-     "xfinitymobile",
-     "viejas",
-     "enterprise"
+     {
+      "id": "keybank",
+      "court": "ncaa-2026-keybank.jpg"
+     },
+     {
+      "id": "bonsecours",
+      "court": "ncaa-2026-bonsecours.jpg"
+     },
+     {
+      "id": "paycom",
+      "court": "ncaa-2026-paycom.jpg"
+     },
+     {
+      "id": "moda",
+      "court": "ncaa-2026-moda.jpg"
+     },
+     {
+      "id": "benchmark",
+      "court": "ncaa-2026-benchmark.jpg"
+     },
+     {
+      "id": "xfinitymobile",
+      "court": "ncaa-2026-xfinitymobile.jpg"
+     },
+     {
+      "id": "viejas",
+      "court": "ncaa-2026-viejas.jpg"
+     },
+     {
+      "id": "enterprise",
+      "court": "ncaa-2026-enterprise.jpg"
+     }
     ],
     "regional": [
-     "capitalone",
-     "sap",
-     "toyota",
-     "unitedcenter"
+     {
+      "id": "capitalone",
+      "court": "ncaa-2026-capitalone.jpg"
+     },
+     {
+      "id": "sap",
+      "court": "ncaa-2026-sap.jpg"
+     },
+     {
+      "id": "toyota",
+      "court": "ncaa-2026-toyota.jpg"
+     },
+     {
+      "id": "unitedcenter",
+      "court": "ncaa-2026-unitedcenter.jpg"
+     }
     ],
     "final": {
      "id": "lucasoil",

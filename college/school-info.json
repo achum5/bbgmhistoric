@@ -9762,7 +9762,11 @@
        "seats": 13409,
        "latitude": 39.7404,
        "longitude": -84.1792,
-       "kind": "arena"
+       "kind": "arena",
+       "court": {
+        "floorImageURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/neutral/ncaa-2026-ud.jpg",
+        "floorLines": "picture"
+       }
       }
      ],
      "first": [
@@ -9773,7 +9777,11 @@
        "seats": 19070,
        "latitude": 42.875,
        "longitude": -78.8764,
-       "kind": "arena"
+       "kind": "arena",
+       "court": {
+        "floorImageURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/neutral/ncaa-2026-keybank.jpg",
+        "floorLines": "picture"
+       }
       },
       {
        "city": "Greenville",
@@ -9782,7 +9790,11 @@
        "seats": 15951,
        "latitude": 34.8526,
        "longitude": -82.394,
-       "kind": "arena"
+       "kind": "arena",
+       "court": {
+        "floorImageURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/neutral/ncaa-2026-bonsecours.jpg",
+        "floorLines": "picture"
+       }
       },
       {
        "city": "Oklahoma City",
@@ -9791,7 +9803,11 @@
        "seats": 18203,
        "latitude": 35.4634,
        "longitude": -97.5151,
-       "kind": "arena"
+       "kind": "arena",
+       "court": {
+        "floorImageURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/neutral/ncaa-2026-paycom.jpg",
+        "floorLines": "picture"
+       }
       },
       {
        "city": "Portland",
@@ -9800,7 +9816,11 @@
        "seats": 19393,
        "latitude": 45.5316,
        "longitude": -122.6668,
-       "kind": "arena"
+       "kind": "arena",
+       "court": {
+        "floorImageURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/neutral/ncaa-2026-moda.jpg",
+        "floorLines": "picture"
+       }
       },
       {
        "city": "Tampa",
@@ -9809,7 +9829,11 @@
        "seats": 19092,
        "latitude": 27.9427,
        "longitude": -82.4518,
-       "kind": "arena"
+       "kind": "arena",
+       "court": {
+        "floorImageURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/neutral/ncaa-2026-benchmark.jpg",
+        "floorLines": "picture"
+       }
       },
       {
        "city": "Philadelphia",
@@ -9818,7 +9842,11 @@
        "seats": 20478,
        "latitude": 39.9012,
        "longitude": -75.172,
-       "kind": "arena"
+       "kind": "arena",
+       "court": {
+        "floorImageURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/neutral/ncaa-2026-xfinitymobile.jpg",
+        "floorLines": "picture"
+       }
       },
       {
        "city": "San Diego",
@@ -9827,7 +9855,11 @@
        "seats": 12414,
        "latitude": 32.7731,
        "longitude": -117.0726,
-       "kind": "arena"
+       "kind": "arena",
+       "court": {
+        "floorImageURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/neutral/ncaa-2026-viejas.jpg",
+        "floorLines": "picture"
+       }
       },
       {
        "city": "St. Louis",
@@ -9836,7 +9868,11 @@
        "seats": 19000,
        "latitude": 38.6268,
        "longitude": -90.2026,
-       "kind": "arena"
+       "kind": "arena",
+       "court": {
+        "floorImageURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/neutral/ncaa-2026-enterprise.jpg",
+        "floorLines": "picture"
+       }
       }
      ],
      "regional": [
@@ -9847,7 +9883,11 @@
        "seats": 20356,
        "latitude": 38.8981,
        "longitude": -77.0209,
-       "kind": "arena"
+       "kind": "arena",
+       "court": {
+        "floorImageURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/neutral/ncaa-2026-capitalone.jpg",
+        "floorLines": "picture"
+       }
       },
       {
        "city": "San Jose",
@@ -9856,7 +9896,11 @@
        "seats": 17562,
        "latitude": 37.3328,
        "longitude": -121.9012,
-       "kind": "arena"
+       "kind": "arena",
+       "court": {
+        "floorImageURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/neutral/ncaa-2026-sap.jpg",
+        "floorLines": "picture"
+       }
       },
       {
        "city": "Houston",
@@ -9865,7 +9909,11 @@
        "seats": 18055,
        "latitude": 29.7508,
        "longitude": -95.3621,
-       "kind": "arena"
+       "kind": "arena",
+       "court": {
+        "floorImageURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/neutral/ncaa-2026-toyota.jpg",
+        "floorLines": "picture"
+       }
       },
       {
        "city": "Chicago",
@@ -9874,7 +9922,11 @@
        "seats": 20917,
        "latitude": 41.8807,
        "longitude": -87.6742,
-       "kind": "arena"
+       "kind": "arena",
+       "court": {
+        "floorImageURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/neutral/ncaa-2026-unitedcenter.jpg",
+        "floorLines": "picture"
+       }
       }
      ],
      "final": {
