@@ -223,7 +223,8 @@
    "stadiumCapacity": 19500,
    "conf": "ACC",
    "jerseySkins": {
-    "home": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/RAL-home.png"
+    "home": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/RAL-home.png",
+    "away": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/RAL-away.png"
    }
   },
   "CHH": {
