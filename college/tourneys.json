@@ -131,7 +131,10 @@
    "sites": [
     "gainbridge",
     "statefarm",
-    "msg",
+    {
+     "id": "msg",
+     "court": "champions-classic-2025-26.jpg"
+    },
     "unitedcenter"
    ]
   },
@@ -152,6 +155,46 @@
      ],
      [
       "CHH",
+      "COL"
+     ]
+    ],
+    "2027": [
+     [
+      "LAW",
+      "COL"
+     ],
+     [
+      "CHH",
+      "LEX"
+     ]
+    ],
+    "2028": [
+     [
+      "LEX",
+      "COL"
+     ],
+     [
+      "LAW",
+      "CHH"
+     ]
+    ],
+    "2029": [
+     [
+      "LEX",
+      "LAW"
+     ],
+     [
+      "CHH",
+      "COL"
+     ]
+    ],
+    "2030": [
+     [
+      "LEX",
+      "CHH"
+     ],
+     [
+      "LAW",
       "COL"
      ]
     ]
