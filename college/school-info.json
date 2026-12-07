@@ -1414,7 +1414,11 @@
     "longitude": -88.82
    },
    "stadiumCapacity": 10575,
-   "conf": "SEC"
+   "conf": "SEC",
+   "court": {
+    "floorImageURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/STK.jpg",
+    "floorLines": "picture"
+   }
   },
   "CMO": {
    "region": "Missouri",
