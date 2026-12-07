@@ -91,10 +91,12 @@ for v in rivs:
 import os
 shares = list(csv.DictReader(open('college/networks.csv')))
 nets = []
+used = set()
 for name in dict.fromkeys(r['network'] for r in shares):
     fn = 'college/networks/' + slug(name) + '.json'
     if not os.path.exists(fn):
         continue
+    used.add(fn)
     n = json.load(open(fn))
     assert n['network'] == name, fn
     carried = {r['conf']: float(r['share']) for r in shares if r['network'] == name and r['conf'] != '*'}
@@ -109,10 +111,13 @@ for name in dict.fromkeys(r['network'] for r in shares):
         for c in dict.fromkeys(r['conf'] for r in shares if r['conf'] != '*'):
             n.setdefault('confs', {}).setdefault(c, 0)
     nets.append(n)
+# And the ones only for the national tournaments (their files not named for
+# a network in networks.csv: mm-cbs.json, March Madness's CBS, beside
+# cbs.json, the season's).
 for fn in sorted(os.listdir('college/networks')):
-    if fn.endswith('.json'):
+    if fn.endswith('.json') and 'college/networks/' + fn not in used:
         n = json.load(open('college/networks/' + fn))
-        if n.get('tourneys') and n['network'] not in [x['network'] for x in nets]:
+        if n.get('tourneys'):
             nets.append(n)
 if nets: out['networks'] = nets
 # The real names and logos of the college pages, poll and national awards

@@ -7,3 +7,8 @@ with a ranked school over the conference's own channel), `tourneys`
 of their games, is in `../networks.csv` (`*` = every conference not listed).
 `tools/build.py` puts the networks that have a file here into
 `school-info.json` and `team-info.json`'s "college" as `networks`.
+
+`mm-<slug>.json` are March Madness's: the national tournament only (no
+row in `networks.csv`), 2025 on (`from`), one bar on all four networks with
+only the network's mark changed (`tools/networks/marchmadness.py`). A
+tournament game goes to one of them at random, the same one every time.
