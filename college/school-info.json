@@ -1244,7 +1244,11 @@
     "longitude": -85.481
    },
    "stadiumCapacity": 9121,
-   "conf": "SEC"
+   "conf": "SEC",
+   "court": {
+    "floorImageURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/AUB.jpg",
+    "floorLines": "picture"
+   }
   },
   "GNV": {
    "region": "Florida",
