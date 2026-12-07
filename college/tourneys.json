@@ -135,7 +135,10 @@
      "id": "msg",
      "court": "champions-classic-2025-26.jpg"
     },
-    "unitedcenter"
+    {
+     "id": "unitedcenter",
+     "court": "champions-classic-2026-27.jpg"
+    }
    ]
   },
   {
@@ -200,7 +203,10 @@
     ]
    },
    "sites": [
-    "statefarm",
+    {
+     "id": "statefarm",
+     "court": "cbs-sports-classic-2025-26.jpg"
+    },
     "msg"
    ]
   }

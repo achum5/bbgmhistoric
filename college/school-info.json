@@ -9708,7 +9708,11 @@
       "seats": 20917,
       "latitude": 41.8807,
       "longitude": -87.6742,
-      "kind": "arena"
+      "kind": "arena",
+      "court": {
+       "floorImageURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/neutral/champions-classic-2026-27.jpg",
+       "floorLines": "picture"
+      }
      }
     ]
    },
@@ -9781,7 +9785,11 @@
       "seats": 17044,
       "latitude": 33.7573,
       "longitude": -84.3963,
-      "kind": "arena"
+      "kind": "arena",
+      "court": {
+       "floorImageURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/neutral/cbs-sports-classic-2025-26.jpg",
+       "floorLines": "picture"
+      }
      },
      {
       "city": "New York",

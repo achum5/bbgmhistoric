@@ -134,6 +134,11 @@ def logo(x0, y0, x1, y1, px0=700, py0=30):
     global img
     img = K.paste_rgba(img, Image.fromarray(rgba, 'RGBA'), (fx0 + fx1) / 2, (fy0 + fy1) / 2, w_ft=fx1 - fx0)
 logo(772, 352, 1152, 734)
+# the half-court line is painted on over the logo too, thin and dark (as
+# played: ESPN Events' photo from the far end, and the design)
+ov = img.copy()
+K.line(ov, (47, 0), (47, 50), BLACK)
+img = cv2.addWeighted(ov, 0.65, img, 0.35, 0)
 cv2.imwrite(OUT.replace('.jpg', '-ss.png'), img)
 K.finish(img, OUT)
 print('wrote', OUT)
