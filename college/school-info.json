@@ -2965,7 +2965,11 @@
     "longitude": -122.13
    },
    "stadiumCapacity": 3500,
-   "conf": "WCC"
+   "conf": "WCC",
+   "jerseySkins": {
+    "home": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/MRG-home.png",
+    "away": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/MRG-away.png"
+   }
   },
   "GGT": {
    "region": "San Francisco",
@@ -2985,7 +2989,11 @@
     "longitude": -122.419
    },
    "stadiumCapacity": 3005,
-   "conf": "WCC"
+   "conf": "WCC",
+   "jerseySkins": {
+    "home": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/GGT-home.png",
+    "away": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/GGT-away.png"
+   }
   },
   "MIS": {
    "region": "Santa Clara",
@@ -3005,7 +3013,11 @@
     "longitude": -121.955
    },
    "stadiumCapacity": 4500,
-   "conf": "WCC"
+   "conf": "WCC",
+   "jerseySkins": {
+    "home": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/MIS-home.png",
+    "away": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/MIS-away.png"
+   }
   },
   "WCH": {
    "region": "Loyola Marymount",
@@ -3025,7 +3037,11 @@
     "longitude": -118.244
    },
    "stadiumCapacity": 3900,
-   "conf": "WCC"
+   "conf": "WCC",
+   "jerseySkins": {
+    "home": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/WCH-home.png",
+    "away": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/WCH-away.png"
+   }
   },
   "MAL": {
    "region": "Pepperdine",
@@ -3045,7 +3061,11 @@
     "longitude": -118.78
    },
    "stadiumCapacity": 3104,
-   "conf": "WCC"
+   "conf": "WCC",
+   "jerseySkins": {
+    "home": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/MAL-home.png",
+    "away": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/MAL-away.png"
+   }
   },
   "NPO": {
    "region": "Portland",
@@ -3065,7 +3085,11 @@
     "longitude": -122.676
    },
    "stadiumCapacity": 4852,
-   "conf": "WCC"
+   "conf": "WCC",
+   "jerseySkins": {
+    "home": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/NPO-home.png",
+    "away": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/NPO-away.png"
+   }
   },
   "STN": {
    "region": "Pacific",
@@ -3085,7 +3109,11 @@
     "longitude": -121.291
    },
    "stadiumCapacity": 6150,
-   "conf": "WCC"
+   "conf": "WCC",
+   "jerseySkins": {
+    "home": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/STN-home.png",
+    "away": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/STN-away.png"
+   }
   },
   "LVT": {
    "region": "San Diego",
@@ -3105,7 +3133,11 @@
     "longitude": -117.165
    },
    "stadiumCapacity": 5100,
-   "conf": "WCC"
+   "conf": "WCC",
+   "jerseySkins": {
+    "home": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/LVT-home.png",
+    "away": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/LVT-away.png"
+   }
   },
   "PUL": {
    "region": "Washington State",
@@ -3173,7 +3205,11 @@
     "longitude": -122.332
    },
    "stadiumCapacity": 999,
-   "conf": "WCC"
+   "conf": "WCC",
+   "jerseySkins": {
+    "home": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/CAP-home.png",
+    "away": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/CAP-away.png"
+   }
   },
   "MUS": {
    "region": "Belmont",
@@ -4924,7 +4960,11 @@
     "longitude": -104.985
    },
    "stadiumCapacity": 2500,
-   "conf": "WCC"
+   "conf": "WCC",
+   "jerseySkins": {
+    "home": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/DNV-home.png",
+    "away": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/DNV-away.png"
+   }
   },
   "KC": {
    "region": "Kansas City",
