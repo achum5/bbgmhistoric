@@ -940,7 +940,11 @@
     "longitude": -111.909
    },
    "stadiumCapacity": 14198,
-   "conf": "B12"
+   "conf": "B12",
+   "jerseySkins": {
+    "home": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/TEM-home.png",
+    "away": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/TEM-away.png"
+   }
   },
   "WAC": {
    "region": "Baylor",
@@ -964,6 +968,10 @@
    "court": {
     "floorImageURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/WAC.jpg",
     "floorLines": "picture"
+   },
+   "jerseySkins": {
+    "home": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/WAC-home.png",
+    "away": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/WAC-away.png"
    }
   },
   "PRO": {
@@ -984,7 +992,11 @@
     "longitude": -111.659
    },
    "stadiumCapacity": 19000,
-   "conf": "B12"
+   "conf": "B12",
+   "jerseySkins": {
+    "home": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/PRO-home.png",
+    "away": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/PRO-away.png"
+   }
   },
   "CIN": {
    "region": "Cincinnati",
@@ -1028,7 +1040,11 @@
     "longitude": -105.271
    },
    "stadiumCapacity": 11064,
-   "conf": "B12"
+   "conf": "B12",
+   "jerseySkins": {
+    "home": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/BOU-home.png",
+    "away": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/BOU-away.png"
+   }
   },
   "HOU": {
    "region": "Houston",
@@ -1144,7 +1160,11 @@
     "longitude": -97.058
    },
    "stadiumCapacity": 13611,
-   "conf": "B12"
+   "conf": "B12",
+   "jerseySkins": {
+    "home": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/STW-home.png",
+    "away": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/STW-away.png"
+   }
   },
   "FTW": {
    "region": "TCU",
@@ -1190,7 +1210,8 @@
    "stadiumCapacity": 15300,
    "conf": "B12",
    "jerseySkins": {
-    "home": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/LUB-home.png"
+    "home": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/LUB-home.png",
+    "away": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/LUB-away.png"
    }
   },
   "ORL": {
