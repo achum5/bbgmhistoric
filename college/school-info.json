@@ -4010,7 +4010,11 @@
     "longitude": -120.66
    },
    "stadiumCapacity": 3032,
-   "conf": "BW"
+   "conf": "BW",
+   "jerseySkins": {
+    "home": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/SLO-home.png",
+    "away": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/SLO-away.png"
+   }
   },
   "BAK": {
    "region": "Cal State Bakersfield",
@@ -4030,7 +4034,10 @@
     "longitude": -119.019
    },
    "stadiumCapacity": 3497,
-   "conf": "BW"
+   "conf": "BW",
+   "jerseySkins": {
+    "home": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/BAK-home.png"
+   }
   },
   "NRD": {
    "region": "Cal State Northridge",
@@ -4050,7 +4057,11 @@
     "longitude": -118.537
    },
    "stadiumCapacity": 2500,
-   "conf": "BW"
+   "conf": "BW",
+   "jerseySkins": {
+    "home": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/NRD-home.png",
+    "away": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/NRD-away.png"
+   }
   },
   "FUL": {
    "region": "Cal State Fullerton",
@@ -4070,7 +4081,11 @@
     "longitude": -117.925
    },
    "stadiumCapacity": 4000,
-   "conf": "BW"
+   "conf": "BW",
+   "jerseySkins": {
+    "home": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/FUL-home.png",
+    "away": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/FUL-away.png"
+   }
   },
   "HON": {
    "region": "Hawaii",
@@ -4114,7 +4129,11 @@
     "longitude": -118.189
    },
    "stadiumCapacity": 4000,
-   "conf": "BW"
+   "conf": "BW",
+   "jerseySkins": {
+    "home": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/LBC-home.png",
+    "away": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/LBC-away.png"
+   }
   },
   "DAV": {
    "region": "UC Davis",
@@ -4158,7 +4177,11 @@
     "longitude": -117.823
    },
    "stadiumCapacity": 4984,
-   "conf": "BW"
+   "conf": "BW",
+   "jerseySkins": {
+    "home": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/IRV-home.png",
+    "away": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/IRV-away.png"
+   }
   },
   "RIV": {
    "region": "UC Riverside",
@@ -4178,7 +4201,11 @@
     "longitude": -117.396
    },
    "stadiumCapacity": 3168,
-   "conf": "BW"
+   "conf": "BW",
+   "jerseySkins": {
+    "home": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/RIV-home.png",
+    "away": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/RIV-away.png"
+   }
   },
   "LAJ": {
    "region": "UC San Diego",
@@ -4198,7 +4225,11 @@
     "longitude": -117.274
    },
    "stadiumCapacity": 4200,
-   "conf": "BW"
+   "conf": "BW",
+   "jerseySkins": {
+    "home": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/LAJ-home.png",
+    "away": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/LAJ-away.png"
+   }
   },
   "SBA": {
    "region": "UC Santa Barbara",
@@ -4218,7 +4249,11 @@
     "longitude": -119.698
    },
    "stadiumCapacity": 5600,
-   "conf": "BW"
+   "conf": "BW",
+   "jerseySkins": {
+    "home": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/SBA-home.png",
+    "away": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/SBA-away.png"
+   }
   },
   "ABI": {
    "region": "Abilene Christian",
@@ -4258,7 +4293,11 @@
     "longitude": -117.396
    },
    "stadiumCapacity": 5050,
-   "conf": "BW"
+   "conf": "BW",
+   "jerseySkins": {
+    "home": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/IEM-home.png",
+    "away": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/IEM-away.png"
+   }
   },
   "CDC": {
    "region": "Southern Utah",
@@ -4358,7 +4397,11 @@
     "longitude": -111.695
    },
    "stadiumCapacity": 7500,
-   "conf": "BW"
+   "conf": "BW",
+   "jerseySkins": {
+    "home": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/ORE-home.png",
+    "away": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/ORE-away.png"
+   }
   },
   "CHN": {
    "region": "Eastern Washington",
@@ -4538,7 +4581,11 @@
     "longitude": -121.494
    },
    "stadiumCapacity": 3000,
-   "conf": "BW"
+   "conf": "BW",
+   "jerseySkins": {
+    "home": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/SAC-home.png",
+    "away": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/SAC-away.png"
+   }
   },
   "OGD": {
    "region": "Weber State",
