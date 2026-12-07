@@ -2402,7 +2402,11 @@
     "longitude": -75.164
    },
    "stadiumCapacity": 3000,
-   "conf": "A10"
+   "conf": "A10",
+   "jerseySkins": {
+    "home": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/OLN-home.png",
+    "away": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/OLN-away.png"
+   }
   },
   "RGP": {
    "region": "Loyola Chicago",
@@ -2422,7 +2426,11 @@
     "longitude": -87.65
    },
    "stadiumCapacity": 4486,
-   "conf": "A10"
+   "conf": "A10",
+   "jerseySkins": {
+    "home": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/RGP-home.png",
+    "away": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/RGP-away.png"
+   }
   },
   "KIN": {
    "region": "Rhode Island",
@@ -2466,7 +2474,11 @@
     "longitude": -77.46
    },
    "stadiumCapacity": 7201,
-   "conf": "A10"
+   "conf": "A10",
+   "jerseySkins": {
+    "home": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/RVC-home.png",
+    "away": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/RVC-away.png"
+   }
   },
   "OLE": {
    "region": "St. Bonaventure",
@@ -2510,7 +2522,11 @@
     "longitude": -75.164
    },
    "stadiumCapacity": 3800,
-   "conf": "A10"
+   "conf": "A10",
+   "jerseySkins": {
+    "home": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/CLH-home.png",
+    "away": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/CLH-away.png"
+   }
   },
   "GWY": {
    "region": "Saint Louis",
