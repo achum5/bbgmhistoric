@@ -8502,10 +8502,48 @@
    "abbrev": "ACC",
    "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/acc.png",
    "tourney": "ACC Tournament",
+   "tourneySites": {
+    "2026": {
+     "city": "Charlotte",
+     "state": "NC",
+     "arena": "Spectrum Center",
+     "seats": 19077,
+     "latitude": 35.2251,
+     "longitude": -80.8392,
+     "kind": "arena"
+    },
+    "2027": {
+     "city": "Greensboro",
+     "state": "NC",
+     "arena": "First Horizon Coliseum",
+     "seats": 21500,
+     "latitude": 36.0597,
+     "longitude": -79.8256,
+     "kind": "arena"
+    },
+    "2028": {
+     "city": "Charlotte",
+     "state": "NC",
+     "arena": "Spectrum Center",
+     "seats": 19077,
+     "latitude": 35.2251,
+     "longitude": -80.8392,
+     "kind": "arena"
+    },
+    "2029": {
+     "city": "Greensboro",
+     "state": "NC",
+     "arena": "First Horizon Coliseum",
+     "seats": 21500,
+     "latitude": 36.0597,
+     "longitude": -79.8256,
+     "kind": "arena"
+    }
+   },
    "tourneySite": {
     "city": "Greensboro",
     "state": "NC",
-    "arena": "Greensboro Coliseum",
+    "arena": "First Horizon Coliseum",
     "seats": 21500,
     "latitude": 36.0597,
     "longitude": -79.8256,
@@ -8517,6 +8555,35 @@
    "abbrev": "Big Ten",
    "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/big-ten.png",
    "tourney": "Big Ten Tournament",
+   "tourneySites": {
+    "2026": {
+     "city": "Chicago",
+     "state": "IL",
+     "arena": "United Center",
+     "seats": 20917,
+     "latitude": 41.8807,
+     "longitude": -87.6742,
+     "kind": "arena"
+    },
+    "2027": {
+     "city": "Indianapolis",
+     "state": "IN",
+     "arena": "Gainbridge Fieldhouse",
+     "seats": 17923,
+     "latitude": 39.764,
+     "longitude": -86.1555,
+     "kind": "arena"
+    },
+    "2028": {
+     "city": "Las Vegas",
+     "state": "NV",
+     "arena": "T-Mobile Arena",
+     "seats": 17500,
+     "latitude": 36.1028,
+     "longitude": -115.1784,
+     "kind": "arena"
+    }
+   },
    "tourneySite": {
     "city": "Indianapolis",
     "state": "IN",
@@ -8532,6 +8599,17 @@
    "abbrev": "Big 12",
    "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/big-12.png",
    "tourney": "Big 12 Tournament",
+   "tourneySites": {
+    "2026": {
+     "city": "Kansas City",
+     "state": "MO",
+     "arena": "T-Mobile Center",
+     "seats": 18972,
+     "latitude": 39.0974,
+     "longitude": -94.58,
+     "kind": "arena"
+    }
+   },
    "tourneySite": {
     "city": "Kansas City",
     "state": "MO",
@@ -8547,6 +8625,17 @@
    "abbrev": "SEC",
    "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/sec.png",
    "tourney": "SEC Tournament",
+   "tourneySites": {
+    "2026": {
+     "city": "Nashville",
+     "state": "TN",
+     "arena": "Bridgestone Arena",
+     "seats": 19395,
+     "latitude": 36.1592,
+     "longitude": -86.7785,
+     "kind": "arena"
+    }
+   },
    "tourneySite": {
     "city": "Nashville",
     "state": "TN",
@@ -8562,6 +8651,17 @@
    "abbrev": "Big East",
    "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/big-east.png",
    "tourney": "Big East Tournament",
+   "tourneySites": {
+    "2026": {
+     "city": "New York",
+     "state": "NY",
+     "arena": "Madison Square Garden",
+     "seats": 19812,
+     "latitude": 40.7505,
+     "longitude": -73.9934,
+     "kind": "arena"
+    }
+   },
    "tourneySite": {
     "city": "New York",
     "state": "NY",
