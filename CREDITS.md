@@ -54,7 +54,7 @@ the game's floors drawn from them, updated to today's floors and lines, are in c
 What each floor was drawn from (Jordi's drawing, the school's own floor render, TV and
 photos of today's floor) is in college/courts.csv. The Baylor bear head is from
 SportsLogos.net (sportslogos.net), the Lilly mark on Purdue's floor from Wikimedia Commons.
-Arkansas's hog on its floor is from SportsLogos.net; the SEC logos on SEC floors are the
+Arkansas's hog and LSU's tiger head on their floors are from SportsLogos.net; the SEC logos on SEC floors are the
 conference mark in college/conferences/sec.png.
 
 ## Courts: Jordi Kodrinsky, NBA court database (Flickr)

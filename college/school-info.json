@@ -1437,6 +1437,10 @@
     "bin": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/arenas/bowl-school-BTR.bin",
     "light": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/arenas/bowl-school-BTR-light.webp",
     "seat": "#46207f"
+   },
+   "court": {
+    "floorImageURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/BTR.jpg",
+    "floorLines": "picture"
    }
   },
   "STK": {
