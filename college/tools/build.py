@@ -26,15 +26,19 @@ for v in csv.DictReader(open('college/sites.csv')):
     SITES[v['id']] = e
 def site_of(i):
     # an id, or {"id": ..., "court": "<file in courts/neutral/>"}: the real
-    # floor there that season
-    court = None
+    # floor there that season (+ "court2": the floor for its second game day,
+    # when the floor changes between them - FIRST/SECOND ROUND)
+    court = court2 = None
     if isinstance(i, dict):
-        court = i.get('court'); i = i['id']
+        court = i.get('court'); court2 = i.get('court2'); i = i['id']
     assert i in SITES, i
     e = dict(SITES[i])
     if court:
         assert os.path.exists('college/courts/neutral/' + court), court
         e['court'] = {'floorImageURL': BASE + 'courts/neutral/' + court, 'floorLines': 'picture'}
+        if court2:
+            assert os.path.exists('college/courts/neutral/' + court2), court2
+            e['court']['secondDayFloorImageURL'] = BASE + 'courts/neutral/' + court2
         # where the two teams' logos go on it (the real floor's, by each
         # bench): courts/neutral/<floor>.json {"teamSlots": [...]}
         side = 'college/courts/neutral/' + os.path.splitext(court)[0] + '.json'

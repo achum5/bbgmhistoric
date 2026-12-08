@@ -11639,7 +11639,8 @@
        "kind": "arena",
        "court": {
         "floorImageURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/neutral/ncaa-2026-keybank.jpg",
-        "floorLines": "picture"
+        "floorLines": "picture",
+        "secondDayFloorImageURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/neutral/ncaa-2026-keybank-2.jpg"
        }
       },
       {
@@ -11652,7 +11653,8 @@
        "kind": "arena",
        "court": {
         "floorImageURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/neutral/ncaa-2026-bonsecours.jpg",
-        "floorLines": "picture"
+        "floorLines": "picture",
+        "secondDayFloorImageURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/neutral/ncaa-2026-bonsecours-2.jpg"
        }
       },
       {
@@ -11665,7 +11667,8 @@
        "kind": "arena",
        "court": {
         "floorImageURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/neutral/ncaa-2026-paycom.jpg",
-        "floorLines": "picture"
+        "floorLines": "picture",
+        "secondDayFloorImageURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/neutral/ncaa-2026-paycom-2.jpg"
        }
       },
       {
@@ -11678,7 +11681,8 @@
        "kind": "arena",
        "court": {
         "floorImageURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/neutral/ncaa-2026-moda.jpg",
-        "floorLines": "picture"
+        "floorLines": "picture",
+        "secondDayFloorImageURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/neutral/ncaa-2026-moda-2.jpg"
        }
       },
       {
@@ -11691,7 +11695,8 @@
        "kind": "arena",
        "court": {
         "floorImageURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/neutral/ncaa-2026-benchmark.jpg",
-        "floorLines": "picture"
+        "floorLines": "picture",
+        "secondDayFloorImageURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/neutral/ncaa-2026-benchmark-2.jpg"
        }
       },
       {
@@ -11704,7 +11709,8 @@
        "kind": "arena",
        "court": {
         "floorImageURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/neutral/ncaa-2026-xfinitymobile.jpg",
-        "floorLines": "picture"
+        "floorLines": "picture",
+        "secondDayFloorImageURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/neutral/ncaa-2026-xfinitymobile-2.jpg"
        }
       },
       {
@@ -11717,7 +11723,8 @@
        "kind": "arena",
        "court": {
         "floorImageURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/neutral/ncaa-2026-viejas.jpg",
-        "floorLines": "picture"
+        "floorLines": "picture",
+        "secondDayFloorImageURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/neutral/ncaa-2026-viejas-2.jpg"
        }
       },
       {
@@ -11730,7 +11737,8 @@
        "kind": "arena",
        "court": {
         "floorImageURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/neutral/ncaa-2026-enterprise.jpg",
-        "floorLines": "picture"
+        "floorLines": "picture",
+        "secondDayFloorImageURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/neutral/ncaa-2026-enterprise-2.jpg"
        }
       }
      ],
@@ -11745,7 +11753,8 @@
        "kind": "arena",
        "court": {
         "floorImageURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/neutral/ncaa-2026-capitalone.jpg",
-        "floorLines": "picture"
+        "floorLines": "picture",
+        "secondDayFloorImageURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/neutral/ncaa-2026-capitalone-2.jpg"
        }
       },
       {
@@ -11758,7 +11767,8 @@
        "kind": "arena",
        "court": {
         "floorImageURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/neutral/ncaa-2026-sap.jpg",
-        "floorLines": "picture"
+        "floorLines": "picture",
+        "secondDayFloorImageURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/neutral/ncaa-2026-sap-2.jpg"
        }
       },
       {
@@ -11771,7 +11781,8 @@
        "kind": "arena",
        "court": {
         "floorImageURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/neutral/ncaa-2026-toyota.jpg",
-        "floorLines": "picture"
+        "floorLines": "picture",
+        "secondDayFloorImageURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/neutral/ncaa-2026-toyota-2.jpg"
        }
       },
       {
@@ -11784,7 +11795,8 @@
        "kind": "arena",
        "court": {
         "floorImageURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/neutral/ncaa-2026-unitedcenter.jpg",
-        "floorLines": "picture"
+        "floorLines": "picture",
+        "secondDayFloorImageURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/neutral/ncaa-2026-unitedcenter-2.jpg"
        }
       }
      ],

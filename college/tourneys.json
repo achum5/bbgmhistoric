@@ -223,53 +223,65 @@
     "first": [
      {
       "id": "keybank",
-      "court": "ncaa-2026-keybank.jpg"
+      "court": "ncaa-2026-keybank.jpg",
+      "court2": "ncaa-2026-keybank-2.jpg"
      },
      {
       "id": "bonsecours",
-      "court": "ncaa-2026-bonsecours.jpg"
+      "court": "ncaa-2026-bonsecours.jpg",
+      "court2": "ncaa-2026-bonsecours-2.jpg"
      },
      {
       "id": "paycom",
-      "court": "ncaa-2026-paycom.jpg"
+      "court": "ncaa-2026-paycom.jpg",
+      "court2": "ncaa-2026-paycom-2.jpg"
      },
      {
       "id": "moda",
-      "court": "ncaa-2026-moda.jpg"
+      "court": "ncaa-2026-moda.jpg",
+      "court2": "ncaa-2026-moda-2.jpg"
      },
      {
       "id": "benchmark",
-      "court": "ncaa-2026-benchmark.jpg"
+      "court": "ncaa-2026-benchmark.jpg",
+      "court2": "ncaa-2026-benchmark-2.jpg"
      },
      {
       "id": "xfinitymobile",
-      "court": "ncaa-2026-xfinitymobile.jpg"
+      "court": "ncaa-2026-xfinitymobile.jpg",
+      "court2": "ncaa-2026-xfinitymobile-2.jpg"
      },
      {
       "id": "viejas",
-      "court": "ncaa-2026-viejas.jpg"
+      "court": "ncaa-2026-viejas.jpg",
+      "court2": "ncaa-2026-viejas-2.jpg"
      },
      {
       "id": "enterprise",
-      "court": "ncaa-2026-enterprise.jpg"
+      "court": "ncaa-2026-enterprise.jpg",
+      "court2": "ncaa-2026-enterprise-2.jpg"
      }
     ],
     "regional": [
      {
       "id": "capitalone",
-      "court": "ncaa-2026-capitalone.jpg"
+      "court": "ncaa-2026-capitalone.jpg",
+      "court2": "ncaa-2026-capitalone-2.jpg"
      },
      {
       "id": "sap",
-      "court": "ncaa-2026-sap.jpg"
+      "court": "ncaa-2026-sap.jpg",
+      "court2": "ncaa-2026-sap-2.jpg"
      },
      {
       "id": "toyota",
-      "court": "ncaa-2026-toyota.jpg"
+      "court": "ncaa-2026-toyota.jpg",
+      "court2": "ncaa-2026-toyota-2.jpg"
      },
      {
       "id": "unitedcenter",
-      "court": "ncaa-2026-unitedcenter.jpg"
+      "court": "ncaa-2026-unitedcenter.jpg",
+      "court2": "ncaa-2026-unitedcenter-2.jpg"
      }
     ],
     "final": {

@@ -2303,6 +2303,7 @@ Floors from 2021-22 (NBA LockerVision, main floor CT_1):
 - Schools, nicknames, 2026-27 conferences, arenas, NCAA history: Wikipedia, "List of NCAA Division I men's basketball programs" and "List of NCAA Division I basketball arenas" (CC BY-SA 4.0), December 2026.
 - ESPN team ids and abbreviations: ncaahoopR (lbenz730/ncaahoopR, `data/ids.rda`).
 - Logos: ESPN's team and conference logos (a.espncdn.com), copied for personal use.
+- 2026 NCAA Tournament site floors (`college/courts/neutral/ncaa-2026-*.jpg`, drawn by `college/tools/neutral-courts/ncaa26.py`): the NCAA's 2026 floor templates (first/second-round and regional), each site's colors from the 2026 broadcasts; host marks from the files above, the MAAC roundel from ESPN (a.espncdn.com) and the St. Joe's script from SportsLogos.net.
 
 # League logos
 
