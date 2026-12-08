@@ -8685,7 +8685,11 @@
      "seats": 19395,
      "latitude": 36.1592,
      "longitude": -86.7785,
-     "kind": "arena"
+     "kind": "arena",
+     "court": {
+      "floorImageURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/neutral/sec-2026.jpg",
+      "floorLines": "picture"
+     }
     }
    },
    "tourneySite": {
@@ -8695,7 +8699,11 @@
     "seats": 19395,
     "latitude": 36.1592,
     "longitude": -86.7785,
-    "kind": "arena"
+    "kind": "arena",
+    "court": {
+     "floorImageURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/neutral/sec-2026.jpg",
+     "floorLines": "picture"
+    }
    }
   },
   "BE": {
