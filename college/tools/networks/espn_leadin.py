@@ -179,7 +179,15 @@ def matchup(titled, glow, wash, mark, strip, team_colors):
 ST_W, ST_H = 2395, 422
 LEFTS = (568, 914, 1275, 1636, 1997)          # each man's words
 MIDS = (710.5, 1071.5, 1432.5, 1793.5, 2154.5)  # his column's middle (361 apart)
-HEAD = 382                                    # his picture, square: its top at 4
+# His picture, square, over his column: as ESPN frames theirs (Florida's and
+# Chicago State's), his head 8.4 of its radius across it (crown to chin ~140,
+# a face ~100 across) and where his jaw meets his neck halfway down, at 166
+# (his chin ~176, a little over the bar's top at 204); room over him for any
+# hair. Cut off at the panel's top: his neck and his jersey's top over the
+# bar's top strip, as theirs are.
+HEAD = 460
+HEAD_Y = -64
+HEAD_SPAN, HEAD_CHIN = 8.4, 0.5
 PANEL = 233                                   # the panel's top, that cuts him off
 
 def starters(glow, team_colors):
@@ -194,8 +202,9 @@ def starters(glow, team_colors):
     # Each man up from behind the panel.
     for i, m in enumerate(MIDS):
         t0 = 260 + i * 70
-        pieces.append(P("head", m - HEAD / 2, 4, HEAD, HEAD, slot=i, clip=f"inset(0 0 {4 + HEAD - PANEL}px 0)",
-                        **{"in": moves((0, {"y": 200}), (t0, {"y": 200, "ease": EASE}), (t0 + 380, {"y": 0}), inside=True)}))
+        pieces.append(P("head", m - HEAD / 2, HEAD_Y, HEAD, HEAD, slot=i, headSpan=HEAD_SPAN, headChin=HEAD_CHIN,
+                        clip=f"inset(0 0 {HEAD_Y + HEAD - PANEL}px 0)",
+                        **{"in": moves((0, {"y": 300}), (t0, {"y": 300, "ease": EASE}), (t0 + 380, {"y": 0}), inside=True)}))
     # The team's logo, and its name over STARTERS.
     pieces.append(P("logo", 22, 250, 176, 120, side="away",
                     **{"in": moves((0, {"opacity": 0, "scale": 0.7}), (180, {"opacity": 0, "scale": 0.7, "ease": "ease-out"}),
