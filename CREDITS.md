@@ -57,6 +57,20 @@ SportsLogos.net (sportslogos.net), the Lilly mark on Purdue's floor from Wikimed
 Arkansas's hog and LSU's tiger head on their floors are from SportsLogos.net; the SEC logos on SEC floors are the
 conference mark in college/conferences/sec.png.
 
+## College courts: fan concepts by Rygi13 (SportsLogos.net forum)
+
+Until a school's real floor is drawn, 46 schools play on fan-made floor designs by forum
+member Rygi13, from the SportsLogos.net thread "NCAA Basketball Court Redesigns"
+(2021-22): https://boards.sportslogos.net/topic/124780-ncaa-basketball-court-redesigns-colorado-added/
+The court template they are drawn on is credited in that thread to forum member Darth Brooks.
+They are concepts, not the schools' real floors. Each one's post is in college/courts.csv
+(source column); the 2027 Big Ten tournament floor (college/courts/neutral/b1g-2027.jpg) is
+Rygi13's Big Ten Tournament concept for Gainbridge Fieldhouse:
+https://boards.sportslogos.net/topic/124780-ncaa-basketball-court-redesigns-colorado-added/page/2/#comment-3239298
+Changed for the game: the painted lights and hoops taken out, the old 20'9" three-point arcs
+and restricted arcs redrawn to today's NCAA lines, the ends widened to the college frame,
+and the conference marks made slots that follow realignment.
+
 ## Courts: Jordi Kodrinsky, NBA court database (Flickr)
 
 Top-down drawings of NBA floors, season by season:

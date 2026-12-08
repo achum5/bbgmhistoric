@@ -178,6 +178,38 @@
    },
    "stadiumCapacity": 8600,
    "conf": "ACC",
+   "court": {
+    "floorImageURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/ATL-clean.jpg",
+    "floorLines": "picture",
+    "confSlots": [
+     {
+      "conf": "ACC",
+      "x": 16.55,
+      "y": 25.0,
+      "w": 10.4,
+      "h": 4.4,
+      "rot": -90,
+      "mark": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/conf-marks/ATL-1.png",
+      "ink": "#ac9565",
+      "markW": 10.6,
+      "markH": 3.7,
+      "logo": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/acc.png"
+     },
+     {
+      "conf": "ACC",
+      "x": 77.65,
+      "y": 25.0,
+      "w": 10.4,
+      "h": 4.4,
+      "rot": 90,
+      "mark": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/conf-marks/ATL-2.png",
+      "ink": "#ac9564",
+      "markW": 10.6,
+      "markH": 3.8,
+      "logo": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/acc.png"
+     }
+    ]
+   },
    "jerseySkins": {
     "home": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/ATL-home.png",
     "away": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/ATL-away.png"
@@ -226,6 +258,38 @@
    },
    "stadiumCapacity": 7972,
    "conf": "ACC",
+   "court": {
+    "floorImageURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/CGB-clean.jpg",
+    "floorLines": "picture",
+    "confSlots": [
+     {
+      "conf": "ACC",
+      "x": 16.55,
+      "y": 25.0,
+      "w": 10.4,
+      "h": 4.4,
+      "rot": -90,
+      "mark": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/conf-marks/CGB-1.png",
+      "ink": "#ebebea",
+      "markW": 10.6,
+      "markH": 3.8,
+      "logo": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/acc.png"
+     },
+     {
+      "conf": "ACC",
+      "x": 77.675,
+      "y": 25.0,
+      "w": 10.4,
+      "h": 4.4,
+      "rot": 90,
+      "mark": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/conf-marks/CGB-2.png",
+      "ink": "#ebebeb",
+      "markW": 10.6,
+      "markH": 3.75,
+      "logo": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/acc.png"
+     }
+    ]
+   },
    "jerseySkins": {
     "home": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/CGB-home.png",
     "away": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/CGB-away.png"
@@ -298,6 +362,38 @@
    },
    "stadiumCapacity": 9149,
    "conf": "ACC",
+   "court": {
+    "floorImageURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/SBN-clean.jpg",
+    "floorLines": "picture",
+    "confSlots": [
+     {
+      "conf": "ACC",
+      "x": 14.05,
+      "y": 25.125,
+      "w": 10.4,
+      "h": 7.0,
+      "rot": -90,
+      "mark": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/conf-marks/SBN-1.png",
+      "ink": "#0a1f3b",
+      "markW": 11.45,
+      "markH": 9.7,
+      "logo": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/acc.png"
+     },
+     {
+      "conf": "ACC",
+      "x": 80.0,
+      "y": 25.0,
+      "w": 10.4,
+      "h": 7.0,
+      "rot": 90,
+      "mark": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/conf-marks/SBN-2.png",
+      "ink": "#e0d9d1",
+      "markW": 11.5,
+      "markH": 9.6,
+      "logo": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/acc.png"
+     }
+    ]
+   },
    "jerseySkins": {
     "home": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/SBN-home.png",
     "away": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/SBN-away.png"
@@ -370,6 +466,38 @@
    },
    "stadiumCapacity": 7233,
    "conf": "ACC",
+   "court": {
+    "floorImageURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/PAL-clean.jpg",
+    "floorLines": "picture",
+    "confSlots": [
+     {
+      "conf": "PAC12",
+      "x": 11.875,
+      "y": 37.85,
+      "w": 6.27,
+      "h": 7.82,
+      "rot": 0,
+      "mark": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/conf-marks/PAL-1.png",
+      "ink": "#971f33",
+      "markW": 6.15,
+      "markH": 7.5,
+      "logo": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/pac-12.png"
+     },
+     {
+      "conf": "PAC12",
+      "x": 82.225,
+      "y": 13.125,
+      "w": 6.27,
+      "h": 7.76,
+      "rot": 0,
+      "mark": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/conf-marks/PAL-2.png",
+      "ink": "#971f33",
+      "markW": 6.15,
+      "markH": 7.45,
+      "logo": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/pac-12.png"
+     }
+    ]
+   },
    "jerseySkins": {
     "home": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/PAL-home.png",
     "away": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/PAL-away.png"
@@ -490,6 +618,38 @@
    },
    "stadiumCapacity": 15544,
    "conf": "B1G",
+   "court": {
+    "floorImageURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/CHA-clean.jpg",
+    "floorLines": "picture",
+    "confSlots": [
+     {
+      "conf": "B1G",
+      "x": 14.05,
+      "y": 25.0,
+      "w": 10.4,
+      "h": 7.0,
+      "rot": -90,
+      "mark": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/conf-marks/CHA-1.png",
+      "ink": "#132646",
+      "markW": 11.7,
+      "markH": 9.7,
+      "logo": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/big-ten.png"
+     },
+     {
+      "conf": "B1G",
+      "x": 79.95,
+      "y": 25.0,
+      "w": 10.4,
+      "h": 7.0,
+      "rot": 90,
+      "mark": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/conf-marks/CHA-2.png",
+      "ink": "#132646",
+      "markW": 11.7,
+      "markH": 9.7,
+      "logo": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/big-ten.png"
+     }
+    ]
+   },
    "jerseySkins": {
     "home": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/CHA-home.png",
     "away": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/CHA-away.png"
@@ -570,6 +730,38 @@
    },
    "stadiumCapacity": 15500,
    "conf": "B1G",
+   "court": {
+    "floorImageURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/IAC-clean.jpg",
+    "floorLines": "picture",
+    "confSlots": [
+     {
+      "conf": "B1G",
+      "x": 16.225,
+      "y": 25.325,
+      "w": 10.4,
+      "h": 4.4,
+      "rot": -90,
+      "mark": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/conf-marks/IAC-1.png",
+      "ink": "#000000",
+      "markW": 10.65,
+      "markH": 4.65,
+      "logo": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/big-ten.png"
+     },
+     {
+      "conf": "B1G",
+      "x": 77.775,
+      "y": 25.0,
+      "w": 10.4,
+      "h": 4.4,
+      "rot": 90,
+      "mark": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/conf-marks/IAC-2.png",
+      "ink": "#000000",
+      "markW": 10.7,
+      "markH": 4.65,
+      "logo": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/big-ten.png"
+     }
+    ]
+   },
    "jerseySkins": {
     "home": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/IAC-home.png",
     "away": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/IAC-away.png"
@@ -594,6 +786,38 @@
    },
    "stadiumCapacity": 17300,
    "conf": "B1G",
+   "court": {
+    "floorImageURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/CPK-clean.jpg",
+    "floorLines": "picture",
+    "confSlots": [
+     {
+      "conf": "B1G",
+      "x": 14.05,
+      "y": 25.0,
+      "w": 10.4,
+      "h": 7.0,
+      "rot": -90,
+      "mark": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/conf-marks/CPK-1.png",
+      "ink": "#e0cead",
+      "markW": 11.7,
+      "markH": 9.7,
+      "logo": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/big-ten.png"
+     },
+     {
+      "conf": "B1G",
+      "x": 79.95,
+      "y": 25.0,
+      "w": 10.4,
+      "h": 7.0,
+      "rot": 90,
+      "mark": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/conf-marks/CPK-2.png",
+      "ink": "#e1cfad",
+      "markW": 11.7,
+      "markH": 9.7,
+      "logo": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/big-ten.png"
+     }
+    ]
+   },
    "jerseySkins": {
     "home": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/CPK-home.png",
     "away": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/CPK-away.png"
@@ -618,6 +842,38 @@
    },
    "stadiumCapacity": 12707,
    "conf": "B1G",
+   "court": {
+    "floorImageURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/ANN-clean.jpg",
+    "floorLines": "picture",
+    "confSlots": [
+     {
+      "conf": "B1G",
+      "x": 16.2,
+      "y": 25.325,
+      "w": 10.4,
+      "h": 4.4,
+      "rot": -90,
+      "mark": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/conf-marks/ANN-1.png",
+      "ink": "#012547",
+      "markW": 10.65,
+      "markH": 4.7,
+      "logo": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/big-ten.png"
+     },
+     {
+      "conf": "B1G",
+      "x": 77.8,
+      "y": 25.0,
+      "w": 10.4,
+      "h": 4.4,
+      "rot": 90,
+      "mark": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/conf-marks/ANN-2.png",
+      "ink": "#012547",
+      "markW": 10.7,
+      "markH": 4.7,
+      "logo": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/big-ten.png"
+     }
+    ]
+   },
    "jerseySkins": {
     "home": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/ANN-home.png",
     "away": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/ANN-away.png"
@@ -642,6 +898,38 @@
    },
    "stadiumCapacity": 14797,
    "conf": "B1G",
+   "court": {
+    "floorImageURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/ELA-clean.jpg",
+    "floorLines": "picture",
+    "confSlots": [
+     {
+      "conf": "B1G",
+      "x": 14.05,
+      "y": 25.0,
+      "w": 10.4,
+      "h": 7.0,
+      "rot": -90,
+      "mark": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/conf-marks/ELA-1.png",
+      "ink": "#d4b585",
+      "markW": 11.7,
+      "markH": 9.7,
+      "logo": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/big-ten.png"
+     },
+     {
+      "conf": "B1G",
+      "x": 79.95,
+      "y": 25.0,
+      "w": 10.4,
+      "h": 7.0,
+      "rot": 90,
+      "mark": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/conf-marks/ELA-2.png",
+      "ink": "#d3b483",
+      "markW": 11.7,
+      "markH": 9.7,
+      "logo": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/big-ten.png"
+     }
+    ]
+   },
    "jerseySkins": {
     "home": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/ELA-home.png",
     "away": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/ELA-away.png"
@@ -666,6 +954,38 @@
    },
    "stadiumCapacity": 14625,
    "conf": "B1G",
+   "court": {
+    "floorImageURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/MIN-clean.jpg",
+    "floorLines": "picture",
+    "confSlots": [
+     {
+      "conf": "B1G",
+      "x": 16.225,
+      "y": 25.325,
+      "w": 10.4,
+      "h": 4.4,
+      "rot": -90,
+      "mark": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/conf-marks/MIN-1.png",
+      "ink": "#eaaa2c",
+      "markW": 10.65,
+      "markH": 4.65,
+      "logo": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/big-ten.png"
+     },
+     {
+      "conf": "B1G",
+      "x": 77.775,
+      "y": 25.0,
+      "w": 10.4,
+      "h": 4.4,
+      "rot": 90,
+      "mark": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/conf-marks/MIN-2.png",
+      "ink": "#eaaa2c",
+      "markW": 10.6,
+      "markH": 4.65,
+      "logo": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/big-ten.png"
+     }
+    ]
+   },
    "jerseySkins": {
     "home": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/MIN-home.png",
     "away": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/MIN-away.png"
@@ -690,6 +1010,38 @@
    },
    "stadiumCapacity": 15147,
    "conf": "B1G",
+   "court": {
+    "floorImageURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/LIN-clean.jpg",
+    "floorLines": "picture",
+    "confSlots": [
+     {
+      "conf": "B1G",
+      "x": 16.225,
+      "y": 25.325,
+      "w": 10.4,
+      "h": 4.4,
+      "rot": -90,
+      "mark": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/conf-marks/LIN-1.png",
+      "ink": "#ffffff",
+      "markW": 10.65,
+      "markH": 4.65,
+      "logo": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/big-ten.png"
+     },
+     {
+      "conf": "B1G",
+      "x": 77.775,
+      "y": 25.025,
+      "w": 10.4,
+      "h": 4.4,
+      "rot": 90,
+      "mark": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/conf-marks/LIN-2.png",
+      "ink": "#ffffff",
+      "markW": 10.65,
+      "markH": 4.65,
+      "logo": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/big-ten.png"
+     }
+    ]
+   },
    "jerseySkins": {
     "home": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/LIN-home.png",
     "away": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/LIN-away.png"
@@ -714,6 +1066,38 @@
    },
    "stadiumCapacity": 7039,
    "conf": "B1G",
+   "court": {
+    "floorImageURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/EVA-clean.jpg",
+    "floorLines": "picture",
+    "confSlots": [
+     {
+      "conf": "B1G",
+      "x": 16.15,
+      "y": 25.05,
+      "w": 10.4,
+      "h": 4.4,
+      "rot": -90,
+      "mark": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/conf-marks/EVA-1.png",
+      "ink": "#ebebeb",
+      "markW": 10.6,
+      "markH": 4.6,
+      "logo": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/big-ten.png"
+     },
+     {
+      "conf": "B1G",
+      "x": 77.9,
+      "y": 25.05,
+      "w": 10.4,
+      "h": 4.4,
+      "rot": 90,
+      "mark": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/conf-marks/EVA-2.png",
+      "ink": "#ebebeb",
+      "markW": 10.6,
+      "markH": 4.6,
+      "logo": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/big-ten.png"
+     }
+    ]
+   },
    "jerseySkins": {
     "home": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/EVA-home.png",
     "away": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/EVA-away.png"
@@ -738,6 +1122,38 @@
    },
    "stadiumCapacity": 18809,
    "conf": "B1G",
+   "court": {
+    "floorImageURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/COL-clean.jpg",
+    "floorLines": "picture",
+    "confSlots": [
+     {
+      "conf": "B1G",
+      "x": 16.2,
+      "y": 25.325,
+      "w": 10.4,
+      "h": 4.4,
+      "rot": -90,
+      "mark": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/conf-marks/COL-1.png",
+      "ink": "#ebebeb",
+      "markW": 10.75,
+      "markH": 4.8,
+      "logo": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/big-ten.png"
+     },
+     {
+      "conf": "B1G",
+      "x": 79.95,
+      "y": 25.0,
+      "w": 10.4,
+      "h": 7.0,
+      "rot": 90,
+      "mark": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/conf-marks/COL-2.png",
+      "ink": "#a90d35",
+      "markW": 11.7,
+      "markH": 9.7,
+      "logo": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/big-ten.png"
+     }
+    ]
+   },
    "jerseySkins": {
     "home": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/COL-home.png",
     "away": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/COL-away.png"
@@ -786,6 +1202,38 @@
    },
    "stadiumCapacity": 15261,
    "conf": "B1G",
+   "court": {
+    "floorImageURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/STC-clean.jpg",
+    "floorLines": "picture",
+    "confSlots": [
+     {
+      "conf": "B1G",
+      "x": 16.125,
+      "y": 25.05,
+      "w": 10.4,
+      "h": 4.4,
+      "rot": -90,
+      "mark": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/conf-marks/STC-1.png",
+      "ink": "#ebebeb",
+      "markW": 10.6,
+      "markH": 4.65,
+      "logo": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/big-ten.png"
+     },
+     {
+      "conf": "B1G",
+      "x": 77.9,
+      "y": 25.05,
+      "w": 10.4,
+      "h": 4.4,
+      "rot": 90,
+      "mark": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/conf-marks/STC-2.png",
+      "ink": "#ebebeb",
+      "markW": 10.6,
+      "markH": 4.6,
+      "logo": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/big-ten.png"
+     }
+    ]
+   },
    "jerseySkins": {
     "home": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/STC-home.png",
     "away": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/STC-away.png"
@@ -875,6 +1323,38 @@
    },
    "stadiumCapacity": 8000,
    "conf": "B1G",
+   "court": {
+    "floorImageURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/NBR-clean.jpg",
+    "floorLines": "picture",
+    "confSlots": [
+     {
+      "conf": "B1G",
+      "x": 14.05,
+      "y": 25.0,
+      "w": 10.4,
+      "h": 7.0,
+      "rot": -90,
+      "mark": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/conf-marks/NBR-1.png",
+      "ink": "#000000",
+      "markW": 11.7,
+      "markH": 9.7,
+      "logo": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/big-ten.png"
+     },
+     {
+      "conf": "B1G",
+      "x": 79.95,
+      "y": 25.0,
+      "w": 10.4,
+      "h": 7.0,
+      "rot": 90,
+      "mark": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/conf-marks/NBR-2.png",
+      "ink": "#000000",
+      "markW": 11.7,
+      "markH": 9.7,
+      "logo": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/big-ten.png"
+     }
+    ]
+   },
    "jerseySkins": {
     "home": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/NBR-home.png",
     "away": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/NBR-away.png"
@@ -899,6 +1379,38 @@
    },
    "stadiumCapacity": 13800,
    "conf": "B1G",
+   "court": {
+    "floorImageURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/WWD-clean.jpg",
+    "floorLines": "picture",
+    "confSlots": [
+     {
+      "conf": "B1G",
+      "x": 14.05,
+      "y": 25.175,
+      "w": 10.4,
+      "h": 7.0,
+      "rot": -90,
+      "mark": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/conf-marks/WWD-1.png",
+      "ink": "#0073b4",
+      "markW": 11.35,
+      "markH": 9.7,
+      "logo": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/big-ten.png"
+     },
+     {
+      "conf": "B1G",
+      "x": 79.95,
+      "y": 25.0,
+      "w": 10.4,
+      "h": 7.0,
+      "rot": 90,
+      "mark": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/conf-marks/WWD-2.png",
+      "ink": "#0073b4",
+      "markW": 11.6,
+      "markH": 9.7,
+      "logo": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/big-ten.png"
+     }
+    ]
+   },
    "jerseySkins": {
     "home": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/WWD-home.png",
     "away": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/WWD-away.png"
@@ -923,6 +1435,38 @@
    },
    "stadiumCapacity": 10258,
    "conf": "B1G",
+   "court": {
+    "floorImageURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/LA-clean.jpg",
+    "floorLines": "picture",
+    "confSlots": [
+     {
+      "conf": "B1G",
+      "x": 16.225,
+      "y": 25.125,
+      "w": 10.4,
+      "h": 4.4,
+      "rot": -90,
+      "mark": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/conf-marks/LA-1.png",
+      "ink": "#eab624",
+      "markW": 10.65,
+      "markH": 4.65,
+      "logo": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/big-ten.png"
+     },
+     {
+      "conf": "B1G",
+      "x": 77.775,
+      "y": 25.025,
+      "w": 10.4,
+      "h": 4.4,
+      "rot": 90,
+      "mark": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/conf-marks/LA-2.png",
+      "ink": "#eab624",
+      "markW": 10.65,
+      "markH": 4.65,
+      "logo": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/big-ten.png"
+     }
+    ]
+   },
    "jerseySkins": {
     "home": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/LA-home.png",
     "away": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/LA-away.png"
@@ -947,6 +1491,38 @@
    },
    "stadiumCapacity": 10000,
    "conf": "B1G",
+   "court": {
+    "floorImageURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/SEA-clean.jpg",
+    "floorLines": "picture",
+    "confSlots": [
+     {
+      "conf": "PAC12",
+      "x": 11.9,
+      "y": 37.875,
+      "w": 6.32,
+      "h": 7.88,
+      "rot": 0,
+      "mark": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/conf-marks/SEA-1.png",
+      "ink": "#2b0466",
+      "markW": 6.2,
+      "markH": 7.55,
+      "logo": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/pac-12.png"
+     },
+     {
+      "conf": "PAC12",
+      "x": 82.2,
+      "y": 13.125,
+      "w": 6.32,
+      "h": 7.88,
+      "rot": 0,
+      "mark": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/conf-marks/SEA-2.png",
+      "ink": "#2c0467",
+      "markW": 6.2,
+      "markH": 7.55,
+      "logo": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/pac-12.png"
+     }
+    ]
+   },
    "jerseySkins": {
     "home": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/SEA-home.png",
     "away": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/SEA-away.png"
@@ -976,6 +1552,38 @@
     "bin": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/arenas/bowl-school-MAD.bin",
     "light": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/arenas/bowl-school-MAD-light.webp",
     "seat": "#b5121b"
+   },
+   "court": {
+    "floorImageURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/MAD-clean.jpg",
+    "floorLines": "picture",
+    "confSlots": [
+     {
+      "conf": "B1G",
+      "x": 16.225,
+      "y": 25.325,
+      "w": 10.4,
+      "h": 4.4,
+      "rot": -90,
+      "mark": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/conf-marks/MAD-1.png",
+      "ink": "#ebebeb",
+      "markW": 10.65,
+      "markH": 4.65,
+      "logo": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/big-ten.png"
+     },
+     {
+      "conf": "B1G",
+      "x": 77.775,
+      "y": 25.025,
+      "w": 10.4,
+      "h": 4.4,
+      "rot": 90,
+      "mark": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/conf-marks/MAD-2.png",
+      "ink": "#ebebeb",
+      "markW": 10.65,
+      "markH": 4.65,
+      "logo": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/big-ten.png"
+     }
+    ]
    },
    "jerseySkins": {
     "home": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/MAD-home.png",
@@ -1025,6 +1633,38 @@
    },
    "stadiumCapacity": 14198,
    "conf": "B12",
+   "court": {
+    "floorImageURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/TEM-clean.jpg",
+    "floorLines": "picture",
+    "confSlots": [
+     {
+      "conf": "PAC12",
+      "x": 11.9,
+      "y": 37.875,
+      "w": 6.32,
+      "h": 7.88,
+      "rot": 0,
+      "mark": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/conf-marks/TEM-1.png",
+      "ink": "#e9bd2c",
+      "markW": 6.2,
+      "markH": 7.55,
+      "logo": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/pac-12.png"
+     },
+     {
+      "conf": "PAC12",
+      "x": 82.2,
+      "y": 13.125,
+      "w": 6.32,
+      "h": 7.88,
+      "rot": 0,
+      "mark": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/conf-marks/TEM-2.png",
+      "ink": "#eabd33",
+      "markW": 6.2,
+      "markH": 7.55,
+      "logo": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/pac-12.png"
+     }
+    ]
+   },
    "jerseySkins": {
     "home": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/TEM-home.png",
     "away": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/TEM-away.png"
@@ -1151,6 +1791,38 @@
    },
    "stadiumCapacity": 11064,
    "conf": "B12",
+   "court": {
+    "floorImageURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/BOU-clean.jpg",
+    "floorLines": "picture",
+    "confSlots": [
+     {
+      "conf": "PAC12",
+      "x": 11.9,
+      "y": 37.875,
+      "w": 6.32,
+      "h": 7.88,
+      "rot": 0,
+      "mark": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/conf-marks/BOU-1.png",
+      "ink": "#1c1c21",
+      "markW": 6.2,
+      "markH": 7.55,
+      "logo": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/pac-12.png"
+     },
+     {
+      "conf": "PAC12",
+      "x": 82.2,
+      "y": 13.125,
+      "w": 6.32,
+      "h": 7.88,
+      "rot": 0,
+      "mark": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/conf-marks/BOU-2.png",
+      "ink": "#1c1c21",
+      "markW": 6.2,
+      "markH": 7.55,
+      "logo": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/pac-12.png"
+     }
+    ]
+   },
    "jerseySkins": {
     "home": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/BOU-home.png",
     "away": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/BOU-away.png"
@@ -1223,6 +1895,38 @@
    },
    "stadiumCapacity": 15300,
    "conf": "B12",
+   "court": {
+    "floorImageURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/LAW-clean.jpg",
+    "floorLines": "picture",
+    "confSlots": [
+     {
+      "conf": "B12",
+      "x": 15.3,
+      "y": 25.15,
+      "w": 10.4,
+      "h": 5.9,
+      "rot": -90,
+      "mark": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/conf-marks/LAW-1.png",
+      "ink": "#ebebea",
+      "markW": 10.1,
+      "markH": 6.3,
+      "logo": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/big-12.png"
+     },
+     {
+      "conf": "B12",
+      "x": 79.125,
+      "y": 25.15,
+      "w": 10.4,
+      "h": 5.95,
+      "rot": 90,
+      "mark": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/conf-marks/LAW-2.png",
+      "ink": "#ebebeb",
+      "markW": 10.1,
+      "markH": 6.35,
+      "logo": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/big-12.png"
+     }
+    ]
+   },
    "jerseySkins": {
     "home": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/LAW-home.png",
     "away": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/LAW-away.png"
@@ -1247,6 +1951,38 @@
    },
    "stadiumCapacity": 11000,
    "conf": "B12",
+   "court": {
+    "floorImageURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/MAN-clean.jpg",
+    "floorLines": "picture",
+    "confSlots": [
+     {
+      "conf": "B12",
+      "x": 15.3,
+      "y": 25.15,
+      "w": 10.4,
+      "h": 5.9,
+      "rot": -90,
+      "mark": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/conf-marks/MAN-1.png",
+      "ink": "#ebebeb",
+      "markW": 10.1,
+      "markH": 6.3,
+      "logo": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/big-12.png"
+     },
+     {
+      "conf": "B12",
+      "x": 79.15,
+      "y": 25.15,
+      "w": 10.4,
+      "h": 5.9,
+      "rot": 90,
+      "mark": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/conf-marks/MAN-2.png",
+      "ink": "#ebebeb",
+      "markW": 10.1,
+      "markH": 6.3,
+      "logo": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/big-12.png"
+     }
+    ]
+   },
    "jerseySkins": {
     "home": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/MAN-home.png",
     "away": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/MAN-away.png"
@@ -1271,6 +2007,38 @@
    },
    "stadiumCapacity": 13611,
    "conf": "B12",
+   "court": {
+    "floorImageURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/STW-clean.jpg",
+    "floorLines": "picture",
+    "confSlots": [
+     {
+      "conf": "B12",
+      "x": 14.05,
+      "y": 25.0,
+      "w": 10.4,
+      "h": 7.0,
+      "rot": -90,
+      "mark": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/conf-marks/STW-1.png",
+      "ink": "#e84a00",
+      "markW": 11.7,
+      "markH": 9.7,
+      "logo": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/big-12.png"
+     },
+     {
+      "conf": "B12",
+      "x": 79.95,
+      "y": 25.0,
+      "w": 10.4,
+      "h": 7.0,
+      "rot": 90,
+      "mark": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/conf-marks/STW-2.png",
+      "ink": "#e84b00",
+      "markW": 11.7,
+      "markH": 9.7,
+      "logo": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/big-12.png"
+     }
+    ]
+   },
    "jerseySkins": {
     "home": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/STW-home.png",
     "away": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/STW-away.png"
@@ -1343,6 +2111,38 @@
    },
    "stadiumCapacity": 9432,
    "conf": "B12",
+   "court": {
+    "floorImageURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/ORL-clean.jpg",
+    "floorLines": "picture",
+    "confSlots": [
+     {
+      "conf": "B12",
+      "x": 15.2,
+      "y": 25.15,
+      "w": 10.4,
+      "h": 6.5,
+      "rot": -90,
+      "mark": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/conf-marks/ORL-1.png",
+      "ink": "#ebebeb",
+      "markW": 11.0,
+      "markH": 6.9,
+      "logo": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/big-12.png"
+     },
+     {
+      "conf": "B12",
+      "x": 78.95,
+      "y": 25.15,
+      "w": 10.4,
+      "h": 6.5,
+      "rot": 90,
+      "mark": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/conf-marks/ORL-2.png",
+      "ink": "#ebebeb",
+      "markW": 11.0,
+      "markH": 6.9,
+      "logo": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/big-12.png"
+     }
+    ]
+   },
    "jerseySkins": {
     "home": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/ORL-home.png",
     "away": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/ORL-away.png"
@@ -1953,6 +2753,38 @@
    },
    "stadiumCapacity": 9500,
    "conf": "SEC",
+   "court": {
+    "floorImageURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/OXF-clean.jpg",
+    "floorLines": "picture",
+    "confSlots": [
+     {
+      "conf": "SEC",
+      "x": 15.225,
+      "y": 25.075,
+      "w": 10.4,
+      "h": 6.95,
+      "rot": -90,
+      "mark": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/conf-marks/OXF-1.png",
+      "ink": "#ebebeb",
+      "markW": 7.05,
+      "markH": 7.35,
+      "logo": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/sec.png"
+     },
+     {
+      "conf": "SEC",
+      "x": 79.05,
+      "y": 25.075,
+      "w": 10.4,
+      "h": 7.0,
+      "rot": 90,
+      "mark": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/conf-marks/OXF-2.png",
+      "ink": "#ebebeb",
+      "markW": 7.05,
+      "markH": 7.4,
+      "logo": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/sec.png"
+     }
+    ]
+   },
    "jerseySkins": {
     "home": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/OXF-home.png",
     "away": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/OXF-away.png"
@@ -2073,6 +2905,38 @@
    },
    "stadiumCapacity": 14316,
    "conf": "SEC",
+   "court": {
+    "floorImageURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/NSH-clean.jpg",
+    "floorLines": "picture",
+    "confSlots": [
+     {
+      "conf": "SEC",
+      "x": 14.55,
+      "y": 25.075,
+      "w": 10.4,
+      "h": 6.9,
+      "rot": -90,
+      "mark": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/conf-marks/NSH-1.png",
+      "ink": "#ebebeb",
+      "markW": 6.95,
+      "markH": 7.3,
+      "logo": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/sec.png"
+     },
+     {
+      "conf": "SEC",
+      "x": 79.35,
+      "y": 25.075,
+      "w": 10.4,
+      "h": 6.9,
+      "rot": 90,
+      "mark": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/conf-marks/NSH-2.png",
+      "ink": "#ebebeb",
+      "markW": 6.95,
+      "markH": 7.3,
+      "logo": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/sec.png"
+     }
+    ]
+   },
    "jerseySkins": {
     "home": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/NSH-home.png",
     "away": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/NSH-away.png"
@@ -2097,6 +2961,38 @@
    },
    "stadiumCapacity": 9100,
    "conf": "BE",
+   "court": {
+    "floorImageURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/IND-clean.jpg",
+    "floorLines": "picture",
+    "confSlots": [
+     {
+      "conf": "BE",
+      "x": 14.725,
+      "y": 25.0,
+      "w": 10.4,
+      "h": 7.0,
+      "rot": -90,
+      "mark": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/conf-marks/IND-1.png",
+      "ink": "#dac39b",
+      "markW": 11.7,
+      "markH": 8.35,
+      "logo": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/big-east.png"
+     },
+     {
+      "conf": "BE",
+      "x": 79.95,
+      "y": 25.0,
+      "w": 10.4,
+      "h": 7.0,
+      "rot": 90,
+      "mark": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/conf-marks/IND-2.png",
+      "ink": "#dac39b",
+      "markW": 11.7,
+      "markH": 9.7,
+      "logo": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/big-east.png"
+     }
+    ]
+   },
    "jerseySkins": {
     "home": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/IND-home.png",
     "away": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/IND-away.png"
@@ -2169,6 +3065,38 @@
    },
    "stadiumCapacity": 10387,
    "conf": "BE",
+   "court": {
+    "floorImageURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/CHI-clean.jpg",
+    "floorLines": "picture",
+    "confSlots": [
+     {
+      "conf": "BE",
+      "x": 16.35,
+      "y": 24.925,
+      "w": 10.4,
+      "h": 4.6,
+      "rot": -90,
+      "mark": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/conf-marks/CHI-1.png",
+      "ink": "#ffffff",
+      "markW": 9.95,
+      "markH": 5.0,
+      "logo": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/big-east.png"
+     },
+     {
+      "conf": "BE",
+      "x": 77.875,
+      "y": 25.0,
+      "w": 10.4,
+      "h": 4.65,
+      "rot": 90,
+      "mark": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/conf-marks/CHI-2.png",
+      "ink": "#ffffff",
+      "markW": 10.0,
+      "markH": 5.05,
+      "logo": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/big-east.png"
+     }
+    ]
+   },
    "jerseySkins": {
     "home": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/CHI-home.png",
     "away": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/CHI-away.png"
@@ -2193,6 +3121,38 @@
    },
    "stadiumCapacity": 20308,
    "conf": "BE",
+   "court": {
+    "floorImageURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/WAS-clean.jpg",
+    "floorLines": "picture",
+    "confSlots": [
+     {
+      "conf": "BE",
+      "x": 14.525,
+      "y": 25.05,
+      "w": 10.4,
+      "h": 7.0,
+      "rot": -90,
+      "mark": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/conf-marks/WAS-1.png",
+      "ink": "#071543",
+      "markW": 11.6,
+      "markH": 8.75,
+      "logo": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/big-east.png"
+     },
+     {
+      "conf": "BE",
+      "x": 79.5,
+      "y": 25.0,
+      "w": 10.4,
+      "h": 7.0,
+      "rot": 90,
+      "mark": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/conf-marks/WAS-2.png",
+      "ink": "#071543",
+      "markW": 11.7,
+      "markH": 8.8,
+      "logo": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/big-east.png"
+     }
+    ]
+   },
    "jerseySkins": {
     "home": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/WAS-home.png",
     "away": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/WAS-away.png"
@@ -2217,6 +3177,38 @@
    },
    "stadiumCapacity": 17385,
    "conf": "BE",
+   "court": {
+    "floorImageURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/MIL-clean.jpg",
+    "floorLines": "picture",
+    "confSlots": [
+     {
+      "conf": "BE",
+      "x": 14.05,
+      "y": 25.0,
+      "w": 10.4,
+      "h": 7.0,
+      "rot": -90,
+      "mark": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/conf-marks/MIL-1.png",
+      "ink": "#e4ddc6",
+      "markW": 11.7,
+      "markH": 9.7,
+      "logo": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/big-east.png"
+     },
+     {
+      "conf": "BE",
+      "x": 79.95,
+      "y": 24.95,
+      "w": 10.4,
+      "h": 7.0,
+      "rot": 90,
+      "mark": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/conf-marks/MIL-2.png",
+      "ink": "#e4ddc6",
+      "markW": 11.6,
+      "markH": 9.7,
+      "logo": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/big-east.png"
+     }
+    ]
+   },
    "jerseySkins": {
     "home": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/MIL-home.png",
     "away": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/MIL-away.png"
@@ -2241,6 +3233,38 @@
    },
    "stadiumCapacity": 12400,
    "conf": "BE",
+   "court": {
+    "floorImageURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/PRV-clean.jpg",
+    "floorLines": "picture",
+    "confSlots": [
+     {
+      "conf": "BE",
+      "x": 16.35,
+      "y": 24.95,
+      "w": 10.4,
+      "h": 4.6,
+      "rot": -90,
+      "mark": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/conf-marks/PRV-1.png",
+      "ink": "#010100",
+      "markW": 9.9,
+      "markH": 5.0,
+      "logo": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/big-east.png"
+     },
+     {
+      "conf": "BE",
+      "x": 77.875,
+      "y": 25.0,
+      "w": 10.4,
+      "h": 4.65,
+      "rot": 90,
+      "mark": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/conf-marks/PRV-2.png",
+      "ink": "#010000",
+      "markW": 10.0,
+      "markH": 5.05,
+      "logo": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/big-east.png"
+     }
+    ]
+   },
    "jerseySkins": {
     "home": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/PRV-home.png",
     "away": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/PRV-away.png"
@@ -2289,6 +3313,38 @@
    },
    "stadiumCapacity": 18711,
    "conf": "BE",
+   "court": {
+    "floorImageURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/SOR-clean.jpg",
+    "floorLines": "picture",
+    "confSlots": [
+     {
+      "conf": "BE",
+      "x": 14.05,
+      "y": 25.075,
+      "w": 10.4,
+      "h": 7.0,
+      "rot": -90,
+      "mark": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/conf-marks/SOR-1.png",
+      "ink": "#e4e4e2",
+      "markW": 11.55,
+      "markH": 9.7,
+      "logo": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/big-east.png"
+     },
+     {
+      "conf": "BE",
+      "x": 79.95,
+      "y": 24.975,
+      "w": 10.4,
+      "h": 7.0,
+      "rot": 90,
+      "mark": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/conf-marks/SOR-2.png",
+      "ink": "#e2e2e0",
+      "markW": 11.65,
+      "markH": 9.7,
+      "logo": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/big-east.png"
+     }
+    ]
+   },
    "jerseySkins": {
     "home": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/SOR-home.png",
     "away": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/SOR-away.png"
@@ -2313,6 +3369,38 @@
    },
    "stadiumCapacity": 6500,
    "conf": "BE",
+   "court": {
+    "floorImageURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/MLN-clean.jpg",
+    "floorLines": "picture",
+    "confSlots": [
+     {
+      "conf": "BE",
+      "x": 14.05,
+      "y": 25.0,
+      "w": 10.4,
+      "h": 7.0,
+      "rot": -90,
+      "mark": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/conf-marks/MLN-1.png",
+      "ink": "#ddc59d",
+      "markW": 11.7,
+      "markH": 9.7,
+      "logo": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/big-east.png"
+     },
+     {
+      "conf": "BE",
+      "x": 79.95,
+      "y": 25.0,
+      "w": 10.4,
+      "h": 7.0,
+      "rot": 90,
+      "mark": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/conf-marks/MLN-2.png",
+      "ink": "#dec59d",
+      "markW": 11.7,
+      "markH": 9.7,
+      "logo": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/big-east.png"
+     }
+    ]
+   },
    "jerseySkins": {
     "home": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/MLN-home.png",
     "away": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/MLN-away.png"
@@ -2529,6 +3617,38 @@
    },
    "stadiumCapacity": 10206,
    "conf": "AAC",
+   "court": {
+    "floorImageURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/NPH-clean.jpg",
+    "floorLines": "picture",
+    "confSlots": [
+     {
+      "conf": "AAC",
+      "x": 7.725,
+      "y": 39.5,
+      "w": 7.3,
+      "h": 7.94,
+      "rot": 0,
+      "mark": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/conf-marks/NPH-1.png",
+      "ink": "#051d3c",
+      "markW": 7.05,
+      "markH": 7.6,
+      "logo": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/american.png"
+     },
+     {
+      "conf": "AAC",
+      "x": 86.225,
+      "y": 11.475,
+      "w": 7.3,
+      "h": 7.88,
+      "rot": 0,
+      "mark": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/conf-marks/NPH-2.png",
+      "ink": "#091d3d",
+      "markW": 7.05,
+      "markH": 7.55,
+      "logo": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/american.png"
+     }
+    ]
+   },
    "jerseySkins": {
     "home": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/NPH-home.png",
     "away": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/NPH-away.png"
@@ -2649,6 +3769,38 @@
    },
    "stadiumCapacity": 10506,
    "conf": "AAC",
+   "court": {
+    "floorImageURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/WIC-clean.jpg",
+    "floorLines": "picture",
+    "confSlots": [
+     {
+      "conf": "AAC",
+      "x": 7.725,
+      "y": 39.525,
+      "w": 7.07,
+      "h": 7.65,
+      "rot": 0,
+      "mark": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/conf-marks/WIC-1.png",
+      "ink": "#020100",
+      "markW": 6.85,
+      "markH": 7.35,
+      "logo": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/american.png"
+     },
+     {
+      "conf": "AAC",
+      "x": 86.225,
+      "y": 11.45,
+      "w": 7.07,
+      "h": 7.7,
+      "rot": 0,
+      "mark": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/conf-marks/WIC-2.png",
+      "ink": "#050300",
+      "markW": 6.85,
+      "markH": 7.4,
+      "logo": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/american.png"
+     }
+    ]
+   },
    "jerseySkins": {
     "home": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/WIC-home.png",
     "away": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/WIC-away.png"
@@ -2673,6 +3825,38 @@
    },
    "stadiumCapacity": 5223,
    "conf": "A10",
+   "court": {
+    "floorImageURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/LKN-clean.jpg",
+    "floorLines": "picture",
+    "confSlots": [
+     {
+      "conf": "A10",
+      "x": 16.775,
+      "y": 24.975,
+      "w": 10.4,
+      "h": 4.4,
+      "rot": -90,
+      "mark": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/conf-marks/LKN-1.png",
+      "ink": "#ebebeb",
+      "markW": 10.95,
+      "markH": 3.25,
+      "logo": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/a-10.png"
+     },
+     {
+      "conf": "A10",
+      "x": 77.575,
+      "y": 25.025,
+      "w": 10.4,
+      "h": 4.4,
+      "rot": 90,
+      "mark": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/conf-marks/LKN-2.png",
+      "ink": "#ebebeb",
+      "markW": 10.95,
+      "markH": 3.25,
+      "logo": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/a-10.png"
+     }
+    ]
+   },
    "jerseySkins": {
     "home": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/LKN-home.png",
     "away": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/LKN-away.png"
@@ -2793,6 +3977,38 @@
    },
    "stadiumCapacity": 5000,
    "conf": "A10",
+   "court": {
+    "floorImageURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/FOG-clean.jpg",
+    "floorLines": "picture",
+    "confSlots": [
+     {
+      "conf": "A10",
+      "x": 17.05,
+      "y": 25.2,
+      "w": 10.4,
+      "h": 4.4,
+      "rot": -90,
+      "mark": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/conf-marks/FOG-1.png",
+      "ink": "#06123a",
+      "markW": 11.3,
+      "markH": 3.7,
+      "logo": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/a-10.png"
+     },
+     {
+      "conf": "A10",
+      "x": 77.75,
+      "y": 24.95,
+      "w": 10.4,
+      "h": 4.9,
+      "rot": 90,
+      "mark": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/conf-marks/FOG-2.png",
+      "ink": "#06123a",
+      "markW": 11.6,
+      "markH": 5.3,
+      "logo": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/a-10.png"
+     }
+    ]
+   },
    "jerseySkins": {
     "home": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/FOG-home.png",
     "away": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/FOG-away.png"
@@ -2889,6 +4105,38 @@
    },
    "stadiumCapacity": 7201,
    "conf": "A10",
+   "court": {
+    "floorImageURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/RVC-clean.jpg",
+    "floorLines": "picture",
+    "confSlots": [
+     {
+      "conf": "A10",
+      "x": 14.05,
+      "y": 25.0,
+      "w": 10.4,
+      "h": 7.0,
+      "rot": -90,
+      "mark": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/conf-marks/RVC-1.png",
+      "ink": "#f9f2e0",
+      "markW": 11.7,
+      "markH": 9.7,
+      "logo": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/a-10.png"
+     },
+     {
+      "conf": "A10",
+      "x": 79.95,
+      "y": 25.0,
+      "w": 10.4,
+      "h": 7.0,
+      "rot": 90,
+      "mark": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/conf-marks/RVC-2.png",
+      "ink": "#0b2241",
+      "markW": 11.7,
+      "markH": 9.7,
+      "logo": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/a-10.png"
+     }
+    ]
+   },
    "jerseySkins": {
     "home": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/RVC-home.png",
     "away": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/RVC-away.png"
@@ -3016,6 +4264,38 @@
    },
    "stadiumCapacity": 5508,
    "conf": "MWC",
+   "court": {
+    "floorImageURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/COS-clean.jpg",
+    "floorLines": "picture",
+    "confSlots": [
+     {
+      "conf": "MWC",
+      "x": 32.6,
+      "y": 40.975,
+      "w": 8.4,
+      "h": 8.91,
+      "rot": 0,
+      "mark": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/conf-marks/COS-1.png",
+      "ink": "#ebebeb",
+      "markW": 8.0,
+      "markH": 8.45,
+      "logo": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/mw.png"
+     },
+     {
+      "conf": "MWC",
+      "x": 61.55,
+      "y": 9.1,
+      "w": 8.4,
+      "h": 8.85,
+      "rot": 0,
+      "mark": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/conf-marks/COS-2.png",
+      "ink": "#ebebeb",
+      "markW": 8.0,
+      "markH": 8.4,
+      "logo": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/mw.png"
+     }
+    ]
+   },
    "jerseySkins": {
     "home": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/COS-home.png",
     "away": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/COS-away.png"
@@ -3328,6 +4608,38 @@
    },
    "stadiumCapacity": 3500,
    "conf": "WCC",
+   "court": {
+    "floorImageURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/MRG-clean.jpg",
+    "floorLines": "picture",
+    "confSlots": [
+     {
+      "conf": "WCC",
+      "x": 16.45,
+      "y": 25.075,
+      "w": 10.4,
+      "h": 4.4,
+      "rot": -90,
+      "mark": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/conf-marks/MRG-1.png",
+      "ink": "#ebebeb",
+      "markW": 9.85,
+      "markH": 4.0,
+      "logo": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/wcc.png"
+     },
+     {
+      "conf": "WCC",
+      "x": 77.6,
+      "y": 25.075,
+      "w": 10.4,
+      "h": 4.4,
+      "rot": 90,
+      "mark": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/conf-marks/MRG-2.png",
+      "ink": "#ebebeb",
+      "markW": 9.85,
+      "markH": 4.0,
+      "logo": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/wcc.png"
+     }
+    ]
+   },
    "jerseySkins": {
     "home": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/MRG-home.png",
     "away": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/MRG-away.png"
@@ -3717,7 +5029,39 @@
     "longitude": -88.315
    },
    "stadiumCapacity": 8602,
-   "conf": "MVC"
+   "conf": "MVC",
+   "court": {
+    "floorImageURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/MUR-clean.jpg",
+    "floorLines": "picture",
+    "confSlots": [
+     {
+      "conf": "MVC",
+      "x": 14.05,
+      "y": 25.0,
+      "w": 10.4,
+      "h": 7.0,
+      "rot": -90,
+      "mark": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/conf-marks/MUR-1.png",
+      "ink": "#ffda72",
+      "markW": 11.7,
+      "markH": 9.7,
+      "logo": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/mvc.png"
+     },
+     {
+      "conf": "MVC",
+      "x": 79.95,
+      "y": 25.0,
+      "w": 10.4,
+      "h": 7.0,
+      "rot": 90,
+      "mark": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/conf-marks/MUR-2.png",
+      "ink": "#ffda72",
+      "markW": 11.7,
+      "markH": 9.7,
+      "logo": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/mvc.png"
+     }
+    ]
+   }
   },
   "CDF": {
    "region": "Northern Iowa",
@@ -3777,7 +5121,39 @@
     "longitude": -87.65
    },
    "stadiumCapacity": 6958,
-   "conf": "MVC"
+   "conf": "MVC",
+   "court": {
+    "floorImageURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/PLS-clean.jpg",
+    "floorLines": "picture",
+    "confSlots": [
+     {
+      "conf": "HOR",
+      "x": 16.425,
+      "y": 25.0,
+      "w": 10.4,
+      "h": 4.4,
+      "rot": -90,
+      "mark": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/conf-marks/PLS-1.png",
+      "ink": "#fce7ea",
+      "markW": 10.3,
+      "markH": 4.75,
+      "logo": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/horizon.png"
+     },
+     {
+      "conf": "HOR",
+      "x": 77.975,
+      "y": 25.0,
+      "w": 10.4,
+      "h": 4.4,
+      "rot": 90,
+      "mark": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/conf-marks/PLS-2.png",
+      "ink": "#fce7ea",
+      "markW": 10.3,
+      "markH": 4.75,
+      "logo": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/horizon.png"
+     }
+    ]
+   }
   },
   "POR": {
    "region": "Valparaiso",
@@ -5589,7 +6965,39 @@
     "longitude": -88.07
    },
    "stadiumCapacity": 9729,
-   "conf": "HOR"
+   "conf": "HOR",
+   "court": {
+    "floorImageURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/GB-clean.jpg",
+    "floorLines": "picture",
+    "confSlots": [
+     {
+      "conf": "HOR",
+      "x": 16.425,
+      "y": 24.975,
+      "w": 10.4,
+      "h": 4.4,
+      "rot": -90,
+      "mark": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/conf-marks/GB-1.png",
+      "ink": "#eaeceb",
+      "markW": 10.25,
+      "markH": 4.75,
+      "logo": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/horizon.png"
+     },
+     {
+      "conf": "HOR",
+      "x": 77.95,
+      "y": 25.0,
+      "w": 10.4,
+      "h": 4.4,
+      "rot": 90,
+      "mark": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/conf-marks/GB-2.png",
+      "ink": "#eaebeb",
+      "markW": 10.3,
+      "markH": 4.7,
+      "logo": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/horizon.png"
+     }
+    ]
+   }
   },
   "IDY": {
    "region": "IU Indy",
@@ -5629,7 +7037,39 @@
     "longitude": -87.906
    },
    "stadiumCapacity": 10783,
-   "conf": "HOR"
+   "conf": "HOR",
+   "court": {
+    "floorImageURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/ESD-clean.jpg",
+    "floorLines": "picture",
+    "confSlots": [
+     {
+      "conf": "HOR",
+      "x": 16.425,
+      "y": 24.975,
+      "w": 10.4,
+      "h": 4.4,
+      "rot": -90,
+      "mark": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/conf-marks/ESD-1.png",
+      "ink": "#020202",
+      "markW": 10.25,
+      "markH": 4.75,
+      "logo": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/horizon.png"
+     },
+     {
+      "conf": "HOR",
+      "x": 77.975,
+      "y": 24.975,
+      "w": 10.4,
+      "h": 4.4,
+      "rot": 90,
+      "mark": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/conf-marks/ESD-2.png",
+      "ink": "#020202",
+      "markW": 10.35,
+      "markH": 4.75,
+      "logo": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/horizon.png"
+     }
+    ]
+   }
   },
   "HLH": {
    "region": "Northern Kentucky",
@@ -7109,7 +8549,39 @@
     "longitude": -71.413
    },
    "stadiumCapacity": 2800,
-   "conf": "IVY"
+   "conf": "IVY",
+   "court": {
+    "floorImageURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/CHL-clean.jpg",
+    "floorLines": "picture",
+    "confSlots": [
+     {
+      "conf": "IVY",
+      "x": 14.05,
+      "y": 25.0,
+      "w": 10.4,
+      "h": 7.0,
+      "rot": -90,
+      "mark": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/conf-marks/CHL-1.png",
+      "ink": "#dac39c",
+      "markW": 11.7,
+      "markH": 9.7,
+      "logo": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/ivy.png"
+     },
+     {
+      "conf": "IVY",
+      "x": 79.95,
+      "y": 25.0,
+      "w": 10.4,
+      "h": 7.0,
+      "rot": 90,
+      "mark": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/conf-marks/CHL-2.png",
+      "ink": "#4b3226",
+      "markW": 11.7,
+      "markH": 9.7,
+      "logo": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/ivy.png"
+     }
+    ]
+   }
   },
   "MSD": {
    "region": "Columbia",
@@ -8616,7 +10088,11 @@
      "seats": 17923,
      "latitude": 39.764,
      "longitude": -86.1555,
-     "kind": "arena"
+     "kind": "arena",
+     "court": {
+      "floorImageURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/neutral/b1g-2027.jpg",
+      "floorLines": "picture"
+     }
     },
     "2028": {
      "city": "Las Vegas",
@@ -8635,7 +10111,11 @@
     "seats": 17923,
     "latitude": 39.764,
     "longitude": -86.1555,
-    "kind": "arena"
+    "kind": "arena",
+    "court": {
+     "floorImageURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/neutral/b1g-2027.jpg",
+     "floorLines": "picture"
+    }
    }
   },
   "B12": {
