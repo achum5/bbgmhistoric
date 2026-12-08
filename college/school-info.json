@@ -5626,7 +5626,8 @@
    "stadiumCapacity": 11000,
    "conf": "CUSA",
    "jerseySkins": {
-    "home": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/SPR-home.png"
+    "home": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/SPR-home.png",
+    "away": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/SPR-away.png"
    }
   },
   "BOO": {
@@ -6269,7 +6270,8 @@
    "stadiumCapacity": 3497,
    "conf": "BW",
    "jerseySkins": {
-    "home": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/BAK-home.png"
+    "home": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/BAK-home.png",
+    "away": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/BAK-away.png"
    }
   },
   "NRD": {
@@ -6664,7 +6666,8 @@
    "stadiumCapacity": 6000,
    "conf": "BSKY",
    "jerseySkins": {
-    "home": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/CHN-home.png"
+    "home": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/CHN-home.png",
+    "away": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/CHN-away.png"
    }
   },
   "MOS": {
