@@ -228,8 +228,6 @@ for b in csv.DictReader(open('college/brands.csv')):
         e['imgURL'] = BASE + 'brands/' + b['logo']
     if e: brands[b['key']] = e
 if brands: out['brands'] = brands
-# Every US high school, for recruits (tools/high_schools.py builds it).
-if os.path.exists('college/high-schools.json'): out['highSchools'] = BASE + 'high-schools.json'
 json.dump(out, open('college/school-info.json', 'w'), indent=1, ensure_ascii=False)
 # The same, as "college" in team-info.json: one Team Info link for the pro
 # teams and the schools (Global Settings > Team Info).
