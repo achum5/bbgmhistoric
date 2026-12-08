@@ -6,6 +6,7 @@
 # -> espn-base.webp, espn-glow.webp; espn_colors.py -> ../../networks/
 # espn-colors.csv); the lettering, logos, timeouts and possession on top.
 import base64, csv, json, os, sys
+from espn_leadin import lead_in
 HERE = os.path.dirname(os.path.abspath(__file__))
 OUT = sys.argv[1] if len(sys.argv) > 1 and not sys.argv[1].startswith('--') else os.path.join(HERE, '..', '..', 'networks', 'espn.json')
 # Pictures and fonts as links to their copies in networks/art/ (written in
@@ -104,6 +105,9 @@ net = {
     "top": True,
     "tourneys": ["second"],
     "scoreBug": bug,
+    # Its lead-in bars (espn_leadin.py): its strip the building, a dash,
+    # the town.
+    "leadIn": lead_in(data, "espn-li-mark.png", "{arena} -|{city}, {state}", bug["teamColors"]),
 }
 json.dump(net, open(OUT, 'w'), separators=(',', ':'))
 print(OUT, os.path.getsize(OUT))

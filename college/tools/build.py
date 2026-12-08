@@ -114,6 +114,20 @@ for r in rows:
         'location': {'city': r['city'], 'latitude': float(r['latitude']), 'longitude': float(r['longitude'])},
         'stadiumCapacity': int(r['capacity']), 'conf': r['conf'],
     }
+# Each school's home floor as broadcasts name it, and its town (a network's
+# lead-in writes them, School.venue): its building's name in schools.csv
+# without a "The" before it (unless all that's left is one plain word, or
+# two), what follows " at " or ", Home of", "and" as "&"; the town where
+# broadcasts put it, not the place the map does.
+VENUE_CITY = {'OXF': 'Oxford', 'DAL': 'Dallas', 'LV': 'Las Vegas', 'GB': 'Green Bay'}
+def venue_name(a):
+    a = re.split(r' at |, Home of', a)[0]
+    if a.startswith('The ') and a[4:] not in ('Coliseum', 'Field House', 'Pavilion', 'Arena'):
+        a = a[4:]
+    return a.replace(' and ', ' & ')
+for r in rows:
+    if r['arena']:
+        out['schools'][r['key']]['venue'] = {'name': venue_name(r['arena']), 'city': VENUE_CITY.get(r['key'], r['city']), 'state': r['state']}
 # Each school's own building (the game's SchoolArena): one of the game's
 # college buildings by key, and its branded copy's bake (arenas/), its seat
 # colors (and its benches', where it has them).

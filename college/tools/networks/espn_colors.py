@@ -19,6 +19,10 @@ def shows(h, colorful):
     c = rgb(h)
     return (c is not None and max(lit(c)) >= 90 and min(c) < 230
             and (not colorful or max(c) - min(c) >= 0.3 * max(c)))
+# As ESPN's own channels show them where that's not its list's color: Ole
+# Miss red on SEC Network, not ESPN's navy; Chicago State's own green, not
+# ESPN's 006700 (Alex's frames, 12-08).
+SEEN = {'MISS': 'cf142b', 'CHST': '006a4e'}
 rows = []
 for s in csv.DictReader(open('college/schools.csv')):
     t = teams.get(s['espn_id'], {})
@@ -26,6 +30,7 @@ for s in csv.DictReader(open('college/schools.csv')):
     # (a color before a gray: Eastern Illinois blue, not ESPN's gray)
     pick = espn if shows(espn, False) else next(
         (h for colorful in (True, False) for h in (alt, s['color1'], s['color2'], s['color3']) if shows(h, colorful)), 'a3a19e')
+    pick = SEEN.get(s['abbrev'], pick)
     rows.append({'key': s['key'], 'abbrev': s['abbrev'], 'espn': espn, 'espn_alt': alt, 'bug': '#' + pick.lstrip('#').lower()})
 with open('college/networks/espn-colors.csv', 'w', newline='') as fh:
     w = csv.DictWriter(fh, fieldnames=list(rows[0]))
