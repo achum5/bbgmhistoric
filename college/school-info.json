@@ -11958,7 +11958,7 @@
  },
  "conferences": {
   "ACC": {
-   "name": "Atlantic Coast",
+   "name": "ACC",
    "abbrev": "ACC",
    "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/acc.png",
    "tourney": "ACC Tournament",
@@ -12145,7 +12145,7 @@
    }
   },
   "SEC": {
-   "name": "Southeastern",
+   "name": "SEC",
    "abbrev": "SEC",
    "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/sec.png",
    "tourney": "SEC Tournament",
@@ -12241,7 +12241,7 @@
    }
   },
   "A10": {
-   "name": "Atlantic 10",
+   "name": "A-10",
    "abbrev": "A-10",
    "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/a-10.png",
    "tourney": "Atlantic 10 Tournament",
@@ -12271,7 +12271,7 @@
    }
   },
   "WCC": {
-   "name": "West Coast",
+   "name": "WCC",
    "abbrev": "WCC",
    "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/wcc.png",
    "tourney": "WCC Tournament",
@@ -12286,7 +12286,7 @@
    }
   },
   "MVC": {
-   "name": "Missouri Valley",
+   "name": "MVC",
    "abbrev": "MVC",
    "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/mvc.png",
    "tourney": "MVC Tournament",
@@ -12301,7 +12301,7 @@
    }
   },
   "CUSA": {
-   "name": "Conference USA",
+   "name": "C-USA",
    "abbrev": "CUSA",
    "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/cusa.png",
    "tourney": "Conference USA Tournament",
@@ -12331,7 +12331,7 @@
    }
   },
   "MAC": {
-   "name": "Mid-American",
+   "name": "MAC",
    "abbrev": "MAC",
    "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/mac.png",
    "tourney": "MAC Tournament",
@@ -12361,7 +12361,7 @@
    }
   },
   "WAC": {
-   "name": "United Athletic",
+   "name": "UAC",
    "abbrev": "UAC",
    "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/uac.png",
    "tourney": "UAC Tournament",
@@ -12433,13 +12433,13 @@
    "tourney": "Southland Tournament"
   },
   "SWAC": {
-   "name": "Southwestern Athletic",
+   "name": "SWAC",
    "abbrev": "SWAC",
    "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/swac.png",
    "tourney": "SWAC Tournament"
   },
   "MEAC": {
-   "name": "Mid-Eastern Athletic",
+   "name": "MEAC",
    "abbrev": "MEAC",
    "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/meac.png",
    "tourney": "MEAC Tournament",
@@ -12454,7 +12454,7 @@
    }
   },
   "CAA": {
-   "name": "Coastal Athletic",
+   "name": "CAA",
    "abbrev": "CAA",
    "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/caa.png",
    "tourney": "CAA Tournament",
@@ -12505,13 +12505,13 @@
    }
   },
   "NEC": {
-   "name": "Northeast",
+   "name": "NEC",
    "abbrev": "NEC",
    "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/nec.png",
    "tourney": "NEC Tournament"
   },
   "OVC": {
-   "name": "Ohio Valley",
+   "name": "OVC",
    "abbrev": "OVC",
    "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/ovc.png",
    "tourney": "OVC Tournament",
@@ -12526,7 +12526,7 @@
    }
   },
   "SOCON": {
-   "name": "Southern",
+   "name": "SoCon",
    "abbrev": "SoCon",
    "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/socon.png",
    "tourney": "SoCon Tournament"
