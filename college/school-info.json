@@ -10359,6 +10359,19 @@
    "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/big-east.png",
    "tourney": "Big East Tournament",
    "tourneySites": {
+    "2022": {
+     "city": "New York",
+     "state": "NY",
+     "arena": "Madison Square Garden",
+     "seats": 19812,
+     "latitude": 40.7505,
+     "longitude": -73.9934,
+     "kind": "arena",
+     "court": {
+      "floorImageURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/neutral/be-2022.jpg",
+      "floorLines": "picture"
+     }
+    },
     "2026": {
      "city": "New York",
      "state": "NY",
@@ -10366,7 +10379,11 @@
      "seats": 19812,
      "latitude": 40.7505,
      "longitude": -73.9934,
-     "kind": "arena"
+     "kind": "arena",
+     "court": {
+      "floorImageURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/neutral/be-2022.jpg",
+      "floorLines": "picture"
+     }
     }
    },
    "tourneySite": {
@@ -10376,7 +10393,11 @@
     "seats": 19812,
     "latitude": 40.7505,
     "longitude": -73.9934,
-    "kind": "arena"
+    "kind": "arena",
+    "court": {
+     "floorImageURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/neutral/be-2022.jpg",
+     "floorLines": "picture"
+    }
    }
   },
   "AAC": {
