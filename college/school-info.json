@@ -1675,28 +1675,28 @@
     "confSlots": [
      {
       "conf": "B1G",
-      "x": 16.225,
-      "y": 25.125,
+      "x": 15.5,
+      "y": 25,
       "w": 10.4,
-      "h": 4.4,
+      "h": 4.77,
       "rot": -90,
       "mark": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/conf-marks/LA-1.png",
-      "ink": "#eab624",
-      "markW": 10.65,
-      "markH": 4.65,
+      "ink": "#fac414",
+      "markW": 10.0,
+      "markH": 4.175,
       "logo": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/big-ten.png"
      },
      {
       "conf": "B1G",
-      "x": 77.775,
-      "y": 25.025,
+      "x": 78.5,
+      "y": 25,
       "w": 10.4,
-      "h": 4.4,
+      "h": 4.77,
       "rot": 90,
       "mark": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/conf-marks/LA-2.png",
-      "ink": "#eab624",
-      "markW": 10.65,
-      "markH": 4.65,
+      "ink": "#fac414",
+      "markW": 10.0,
+      "markH": 4.175,
       "logo": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/big-ten.png"
      }
     ]
