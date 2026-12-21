@@ -10006,6 +10006,10 @@
     "name": "Bender Arena",
     "city": "Washington",
     "state": "DC"
+   },
+   "jerseySkins": {
+    "home": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/TEN-home.png",
+    "away": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/TEN-away.png"
    }
   },
   "WPT": {
@@ -10031,6 +10035,10 @@
     "name": "Christl Arena",
     "city": "West Point",
     "state": "NY"
+   },
+   "jerseySkins": {
+    "home": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/WPT-home.png",
+    "away": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/WPT-away.png"
    }
   },
   "CMW": {
@@ -10056,6 +10064,10 @@
     "name": "Case Gym",
     "city": "Boston",
     "state": "MA"
+   },
+   "jerseySkins": {
+    "home": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/CMW-home.png",
+    "away": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/CMW-away.png"
    }
   },
   "LEW": {
@@ -10081,6 +10093,10 @@
     "name": "Sojka Pavilion",
     "city": "Lewisburg",
     "state": "PA"
+   },
+   "jerseySkins": {
+    "home": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/LEW-home.png",
+    "away": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/LEW-away.png"
    }
   },
   "HML": {
@@ -10106,6 +10122,10 @@
     "name": "Cotterell Court",
     "city": "Hamilton",
     "state": "NY"
+   },
+   "jerseySkins": {
+    "home": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/HML-home.png",
+    "away": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/HML-away.png"
    }
   },
   "WOR": {
@@ -10131,6 +10151,10 @@
     "name": "Hart Center",
     "city": "Worcester",
     "state": "MA"
+   },
+   "jerseySkins": {
+    "home": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/WOR-home.png",
+    "away": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/WOR-away.png"
    }
   },
   "EAS": {
@@ -10156,6 +10180,10 @@
     "name": "Kirby Sports Center",
     "city": "Easton",
     "state": "PA"
+   },
+   "jerseySkins": {
+    "home": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/EAS-home.png",
+    "away": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/EAS-away.png"
    }
   },
   "BET": {
@@ -10181,6 +10209,10 @@
     "name": "Stabler Arena",
     "city": "Bethlehem",
     "state": "PA"
+   },
+   "jerseySkins": {
+    "home": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/BET-home.png",
+    "away": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/BET-away.png"
    }
   },
   "EVG": {
@@ -10206,6 +10238,10 @@
     "name": "Reitz Arena",
     "city": "Baltimore",
     "state": "MD"
+   },
+   "jerseySkins": {
+    "home": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/EVG-home.png",
+    "away": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/EVG-away.png"
    }
   },
   "ANP": {
@@ -10231,6 +10267,10 @@
     "name": "Alumni Hall",
     "city": "Annapolis",
     "state": "MD"
+   },
+   "jerseySkins": {
+    "home": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/ANP-home.png",
+    "away": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/ANP-away.png"
    }
   },
   "CHL": {
