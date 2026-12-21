@@ -11785,6 +11785,10 @@
     "name": "SEFCU Arena",
     "city": "Albany",
     "state": "NY"
+   },
+   "jerseySkins": {
+    "home": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/ALB-home.png",
+    "away": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/ALB-away.png"
    }
   },
   "VES": {
@@ -11810,6 +11814,10 @@
     "name": "Binghamton University Events Center",
     "city": "Vestal",
     "state": "NY"
+   },
+   "jerseySkins": {
+    "home": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/VES-home.png",
+    "away": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/VES-away.png"
    }
   },
   "SMI": {
@@ -11835,6 +11843,10 @@
     "name": "Chace Athletic Center",
     "city": "Smithfield",
     "state": "RI"
+   },
+   "jerseySkins": {
+    "home": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/SMI-home.png",
+    "away": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/SMI-away.png"
    }
   },
   "ORO": {
@@ -11860,6 +11872,10 @@
     "name": "Memorial Gymnasium",
     "city": "Bangor",
     "state": "ME"
+   },
+   "jerseySkins": {
+    "home": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/ORO-home.png",
+    "away": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/ORO-away.png"
    }
   },
   "SCT": {
@@ -11885,6 +11901,10 @@
     "name": "Lundholm Gym",
     "city": "Durham",
     "state": "NH"
+   },
+   "jerseySkins": {
+    "home": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/SCT-home.png",
+    "away": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/SCT-away.png"
    }
   },
   "BRC": {
@@ -11910,6 +11930,10 @@
     "name": "Wellness & Events Center",
     "city": "Newark",
     "state": "NJ"
+   },
+   "jerseySkins": {
+    "home": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/BRC-home.png",
+    "away": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/BRC-away.png"
    }
   },
   "CTV": {
@@ -11935,6 +11959,10 @@
     "name": "Chesapeake Employers Insurance Arena",
     "city": "Catonsville",
     "state": "MD"
+   },
+   "jerseySkins": {
+    "home": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/CTV-home.png",
+    "away": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/CTV-away.png"
    }
   },
   "LWL": {
@@ -11960,6 +11988,10 @@
     "name": "Tsongas Center",
     "city": "Lowell",
     "state": "MA"
+   },
+   "jerseySkins": {
+    "home": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/LWL-home.png",
+    "away": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/LWL-away.png"
    }
   },
   "BUR": {
@@ -11985,6 +12017,10 @@
     "name": "Patrick Gym",
     "city": "Burlington",
     "state": "VT"
+   },
+   "jerseySkins": {
+    "home": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/BUR-home.png",
+    "away": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/BUR-away.png"
    }
   }
  },
