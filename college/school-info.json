@@ -12347,6 +12347,10 @@
     "name": "Eblen Center",
     "city": "Cookeville",
     "state": "TN"
+   },
+   "jerseySkins": {
+    "home": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/COO-home.png",
+    "away": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/COO-away.png"
    }
   },
   "MRT": {
@@ -12422,6 +12426,10 @@
     "name": "McKenzie Arena",
     "city": "Chattanooga",
     "state": "TN"
+   },
+   "jerseySkins": {
+    "home": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/CHT-home.png",
+    "away": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/CHT-away.png"
    }
   },
   "JCI": {
@@ -12447,6 +12455,10 @@
     "name": "Freedom Hall Civic Center",
     "city": "Johnson City",
     "state": "TN"
+   },
+   "jerseySkins": {
+    "home": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/JCI-home.png",
+    "away": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/JCI-away.png"
    }
   },
   "PMT": {
@@ -12472,6 +12484,10 @@
     "name": "Timmons Arena",
     "city": "Greenville",
     "state": "SC"
+   },
+   "jerseySkins": {
+    "home": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/PMT-home.png",
+    "away": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/PMT-away.png"
    }
   },
   "MCN": {
@@ -12497,6 +12513,10 @@
     "name": "Hawkins Arena",
     "city": "Macon",
     "state": "GA"
+   },
+   "jerseySkins": {
+    "home": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/MCN-home.png",
+    "away": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/MCN-away.png"
    }
   },
   "HWD": {
@@ -12522,6 +12542,10 @@
     "name": "Pete Hanna Center",
     "city": "Homewood",
     "state": "AL"
+   },
+   "jerseySkins": {
+    "home": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/HWD-home.png",
+    "away": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/HWD-away.png"
    }
   },
   "LOW": {
@@ -12547,6 +12571,10 @@
     "name": "McAlister Field House",
     "city": "Charleston",
     "state": "SC"
+   },
+   "jerseySkins": {
+    "home": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/LOW-home.png",
+    "away": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/LOW-away.png"
    }
   },
   "GTC": {
@@ -12572,6 +12600,10 @@
     "name": "Greensboro Coliseum",
     "city": "Greensboro",
     "state": "NC"
+   },
+   "jerseySkins": {
+    "home": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/GTC-home.png",
+    "away": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/GTC-away.png"
    }
   },
   "SHE": {
@@ -12597,6 +12629,10 @@
     "name": "Cameron Hall",
     "city": "Lexington",
     "state": "VA"
+   },
+   "jerseySkins": {
+    "home": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/SHE-home.png",
+    "away": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/SHE-away.png"
    }
   },
   "CUL": {
@@ -12622,6 +12658,10 @@
     "name": "Ramsey Center",
     "city": "Cullowhee",
     "state": "NC"
+   },
+   "jerseySkins": {
+    "home": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/CUL-home.png",
+    "away": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/CUL-away.png"
    }
   },
   "SPB": {
@@ -12647,6 +12687,10 @@
     "name": "Jerry Richardson Indoor Stadium",
     "city": "Spartanburg",
     "state": "SC"
+   },
+   "jerseySkins": {
+    "home": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/SPB-home.png",
+    "away": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/SPB-away.png"
    }
   },
   "NCH": {
