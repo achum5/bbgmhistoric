@@ -30,28 +30,28 @@
     "confSlots": [
      {
       "conf": "ACC",
-      "x": 15.4,
+      "x": 16.4,
       "y": 25,
-      "w": 10.2,
+      "w": 10.4,
       "h": 4.4,
-      "rot": 90,
+      "rot": -90,
       "mark": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/conf-marks/CHE-1.png",
       "ink": "#f6f6f6",
-      "markW": 9.6,
-      "markH": 3.225,
+      "markW": 10.6,
+      "markH": 3.525,
       "logo": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/acc.png"
      },
      {
       "conf": "ACC",
-      "x": 78.6,
+      "x": 77.6,
       "y": 25,
-      "w": 10.2,
+      "w": 10.4,
       "h": 4.4,
-      "rot": -90,
+      "rot": 90,
       "mark": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/conf-marks/CHE-2.png",
       "ink": "#f6f6f6",
-      "markW": 9.6,
-      "markH": 3.225,
+      "markW": 10.6,
+      "markH": 3.525,
       "logo": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/acc.png"
      }
     ]
@@ -120,28 +120,28 @@
     "confSlots": [
      {
       "conf": "ACC",
-      "x": 15.3,
+      "x": 16.5,
       "y": 25,
-      "w": 10.2,
+      "w": 10.4,
       "h": 4.4,
       "rot": -90,
       "mark": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/conf-marks/CLM-1.png",
       "ink": "#f6f6f6",
-      "markW": 9.6,
-      "markH": 3.225,
+      "markW": 10.6,
+      "markH": 3.525,
       "logo": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/acc.png"
      },
      {
       "conf": "ACC",
-      "x": 78.7,
+      "x": 77.5,
       "y": 25,
-      "w": 10.2,
+      "w": 10.4,
       "h": 4.4,
       "rot": 90,
       "mark": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/conf-marks/CLM-2.png",
       "ink": "#f6f6f6",
-      "markW": 9.6,
-      "markH": 3.225,
+      "markW": 10.6,
+      "markH": 3.525,
       "logo": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/acc.png"
      }
     ]
@@ -249,28 +249,28 @@
     "confSlots": [
      {
       "conf": "ACC",
-      "x": 15.4,
+      "x": 16.4,
       "y": 25,
-      "w": 9.7,
+      "w": 10.4,
       "h": 4.4,
-      "rot": 90,
+      "rot": -90,
       "mark": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/conf-marks/TAL-1.png",
       "ink": "#781830",
-      "markW": 9.1,
-      "markH": 3.15,
+      "markW": 10.2,
+      "markH": 3.475,
       "logo": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/acc.png"
      },
      {
       "conf": "ACC",
-      "x": 78.6,
+      "x": 77.6,
       "y": 25,
-      "w": 9.7,
+      "w": 10.4,
       "h": 4.4,
       "rot": 90,
       "mark": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/conf-marks/TAL-2.png",
       "ink": "#781830",
-      "markW": 9.1,
-      "markH": 3.15,
+      "markW": 10.2,
+      "markH": 3.475,
       "logo": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/acc.png"
      }
     ]
@@ -310,11 +310,11 @@
     "confSlots": [
      {
       "conf": "ACC",
-      "x": 15.6,
+      "x": 16.7,
       "y": 25,
       "w": 10.4,
       "h": 4.4,
-      "rot": 90,
+      "rot": -90,
       "mark": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/conf-marks/ATL-1.png",
       "ink": "#082c54",
       "markW": 10.2,
@@ -323,11 +323,11 @@
      },
      {
       "conf": "ACC",
-      "x": 78.4,
+      "x": 77.3,
       "y": 25,
       "w": 10.4,
       "h": 4.4,
-      "rot": -90,
+      "rot": 90,
       "mark": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/conf-marks/ATL-2.png",
       "ink": "#082c54",
       "markW": 10.2,
@@ -432,28 +432,28 @@
     "confSlots": [
      {
       "conf": "ACC",
-      "x": 15.4,
+      "x": 16.5,
       "y": 25,
-      "w": 10.2,
+      "w": 10.4,
       "h": 4.4,
       "rot": -90,
       "mark": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/conf-marks/CGB-1.png",
       "ink": "#005032",
-      "markW": 9.6,
-      "markH": 3.225,
+      "markW": 10.6,
+      "markH": 3.525,
       "logo": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/acc.png"
      },
      {
       "conf": "ACC",
-      "x": 78.6,
+      "x": 77.5,
       "y": 25,
-      "w": 10.2,
+      "w": 10.4,
       "h": 4.4,
-      "rot": -90,
+      "rot": 90,
       "mark": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/conf-marks/CGB-2.png",
       "ink": "#005032",
-      "markW": 9.6,
-      "markH": 3.225,
+      "markW": 10.6,
+      "markH": 3.525,
       "logo": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/acc.png"
      }
     ]
@@ -493,28 +493,28 @@
     "confSlots": [
      {
       "conf": "ACC",
-      "x": 15.0,
+      "x": 16.3,
       "y": 25,
-      "w": 9.2,
+      "w": 10.4,
       "h": 4.4,
       "rot": -90,
       "mark": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/conf-marks/RAL-1.png",
       "ink": "#cc101a",
-      "markW": 8.6,
-      "markH": 2.925,
+      "markW": 10.4,
+      "markH": 3.45,
       "logo": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/acc.png"
      },
      {
       "conf": "ACC",
-      "x": 79.0,
+      "x": 77.7,
       "y": 25,
-      "w": 9.2,
+      "w": 10.4,
       "h": 4.4,
       "rot": 90,
       "mark": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/conf-marks/RAL-2.png",
       "ink": "#cc101a",
-      "markW": 8.6,
-      "markH": 2.925,
+      "markW": 10.4,
+      "markH": 3.45,
       "logo": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/acc.png"
      }
     ]
@@ -554,28 +554,28 @@
     "confSlots": [
      {
       "conf": "ACC",
-      "x": 15.6,
+      "x": 16.3,
       "y": 25,
       "w": 10.4,
       "h": 4.4,
       "rot": -90,
       "mark": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/conf-marks/CHH-1.png",
       "ink": "#f6f6f6",
-      "markW": 10.6,
-      "markH": 3.525,
+      "markW": 11.0,
+      "markH": 3.625,
       "logo": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/acc.png"
      },
      {
       "conf": "ACC",
-      "x": 78.4,
+      "x": 77.7,
       "y": 25,
       "w": 10.4,
       "h": 4.4,
       "rot": 90,
       "mark": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/conf-marks/CHH-2.png",
       "ink": "#f6f6f6",
-      "markW": 10.6,
-      "markH": 3.525,
+      "markW": 11.0,
+      "markH": 3.625,
       "logo": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/acc.png"
      }
     ]
@@ -615,28 +615,28 @@
     "confSlots": [
      {
       "conf": "ACC",
-      "x": 15.4,
+      "x": 16.4,
       "y": 25,
-      "w": 10.2,
+      "w": 10.4,
       "h": 4.4,
-      "rot": 90,
+      "rot": -90,
       "mark": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/conf-marks/SBN-1.png",
       "ink": "#f6f6f6",
-      "markW": 9.6,
-      "markH": 3.225,
+      "markW": 10.6,
+      "markH": 3.525,
       "logo": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/acc.png"
      },
      {
       "conf": "ACC",
-      "x": 78.6,
+      "x": 77.6,
       "y": 25,
-      "w": 10.2,
+      "w": 10.4,
       "h": 4.4,
-      "rot": -90,
+      "rot": 90,
       "mark": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/conf-marks/SBN-2.png",
       "ink": "#f6f6f6",
-      "markW": 9.6,
-      "markH": 3.225,
+      "markW": 10.6,
+      "markH": 3.525,
       "logo": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/acc.png"
      }
     ]
@@ -676,28 +676,28 @@
     "confSlots": [
      {
       "conf": "ACC",
-      "x": 15.4,
+      "x": 16.2,
       "y": 25,
-      "w": 9.7,
+      "w": 10.4,
       "h": 4.4,
       "rot": -90,
       "mark": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/conf-marks/PIT-1.png",
-      "ink": "#ffb81c",
-      "markW": 9.1,
-      "markH": 3.075,
+      "ink": "#fccd28",
+      "markW": 9.9,
+      "markH": 3.3,
       "logo": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/acc.png"
      },
      {
       "conf": "ACC",
-      "x": 78.6,
+      "x": 77.8,
       "y": 25,
-      "w": 9.7,
+      "w": 10.4,
       "h": 4.4,
-      "rot": -90,
+      "rot": 90,
       "mark": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/conf-marks/PIT-2.png",
-      "ink": "#ffb81c",
-      "markW": 9.1,
-      "markH": 3.075,
+      "ink": "#fccd28",
+      "markW": 9.9,
+      "markH": 3.3,
       "logo": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/acc.png"
      }
     ]
@@ -730,6 +730,38 @@
     "name": "Moody Coliseum",
     "city": "Dallas",
     "state": "TX"
+   },
+   "court": {
+    "floorImageURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/DAL-clean.jpg",
+    "floorLines": "picture",
+    "confSlots": [
+     {
+      "conf": "ACC",
+      "x": 16.3,
+      "y": 25,
+      "w": 10.4,
+      "h": 4.4,
+      "rot": -90,
+      "mark": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/conf-marks/DAL-1.png",
+      "ink": "#002866",
+      "markW": 10.0,
+      "markH": 3.35,
+      "logo": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/acc.png"
+     },
+     {
+      "conf": "ACC",
+      "x": 77.7,
+      "y": 25,
+      "w": 10.4,
+      "h": 4.4,
+      "rot": 90,
+      "mark": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/conf-marks/DAL-2.png",
+      "ink": "#002866",
+      "markW": 10.0,
+      "markH": 3.35,
+      "logo": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/acc.png"
+     }
+    ]
    },
    "jerseySkins": {
     "home": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/DAL-home.png",
@@ -827,28 +859,28 @@
     "confSlots": [
      {
       "conf": "ACC",
-      "x": 15.4,
+      "x": 16.4,
       "y": 25,
-      "w": 10.2,
+      "w": 10.4,
       "h": 4.4,
-      "rot": 90,
+      "rot": -90,
       "mark": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/conf-marks/SYR-1.png",
       "ink": "#f6f6f6",
-      "markW": 9.6,
-      "markH": 3.225,
+      "markW": 10.6,
+      "markH": 3.525,
       "logo": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/acc.png"
      },
      {
       "conf": "ACC",
-      "x": 78.6,
+      "x": 77.6,
       "y": 25,
-      "w": 10.2,
+      "w": 10.4,
       "h": 4.4,
-      "rot": -90,
+      "rot": 90,
       "mark": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/conf-marks/SYR-2.png",
       "ink": "#f6f6f6",
-      "markW": 9.6,
-      "markH": 3.225,
+      "markW": 10.6,
+      "markH": 3.525,
       "logo": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/acc.png"
      }
     ]
@@ -888,28 +920,28 @@
     "confSlots": [
      {
       "conf": "ACC",
-      "x": 15.2,
+      "x": 16.3,
       "y": 25,
-      "w": 10.2,
+      "w": 10.4,
       "h": 4.4,
       "rot": -90,
       "mark": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/conf-marks/CVL-1.png",
       "ink": "#f6f6f6",
-      "markW": 9.6,
-      "markH": 3.225,
+      "markW": 10.6,
+      "markH": 3.525,
       "logo": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/acc.png"
      },
      {
       "conf": "ACC",
-      "x": 78.8,
+      "x": 77.7,
       "y": 25,
-      "w": 10.2,
+      "w": 10.4,
       "h": 4.4,
       "rot": 90,
       "mark": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/conf-marks/CVL-2.png",
       "ink": "#f6f6f6",
-      "markW": 9.6,
-      "markH": 3.225,
+      "markW": 10.6,
+      "markH": 3.525,
       "logo": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/acc.png"
      }
     ]
@@ -949,28 +981,28 @@
     "confSlots": [
      {
       "conf": "ACC",
-      "x": 15.4,
+      "x": 16.3,
       "y": 25,
-      "w": 10.2,
+      "w": 10.4,
       "h": 4.4,
       "rot": -90,
       "mark": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/conf-marks/BLA-1.png",
       "ink": "#f6f6f6",
-      "markW": 9.6,
-      "markH": 3.225,
+      "markW": 10.6,
+      "markH": 3.525,
       "logo": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/acc.png"
      },
      {
       "conf": "ACC",
-      "x": 78.6,
+      "x": 77.7,
       "y": 25,
-      "w": 10.2,
+      "w": 10.4,
       "h": 4.4,
       "rot": 90,
       "mark": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/conf-marks/BLA-2.png",
       "ink": "#f6f6f6",
-      "markW": 9.6,
-      "markH": 3.225,
+      "markW": 10.6,
+      "markH": 3.525,
       "logo": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/acc.png"
      }
     ]
@@ -1010,28 +1042,28 @@
     "confSlots": [
      {
       "conf": "ACC",
-      "x": 15.2,
+      "x": 16.3,
       "y": 25,
-      "w": 9.7,
+      "w": 10.4,
       "h": 4.4,
       "rot": -90,
       "mark": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/conf-marks/WIN-1.png",
       "ink": "#f6f6f6",
-      "markW": 9.1,
-      "markH": 3.075,
+      "markW": 10.2,
+      "markH": 3.4,
       "logo": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/acc.png"
      },
      {
       "conf": "ACC",
-      "x": 78.8,
+      "x": 77.7,
       "y": 25,
-      "w": 9.7,
+      "w": 10.4,
       "h": 4.4,
       "rot": 90,
       "mark": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/conf-marks/WIN-2.png",
       "ink": "#f6f6f6",
-      "markW": 9.1,
-      "markH": 3.075,
+      "markW": 10.2,
+      "markH": 3.4,
       "logo": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/acc.png"
      }
     ]
