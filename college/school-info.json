@@ -7240,6 +7240,10 @@
     "name": "James A. Rhodes Arena",
     "city": "Akron",
     "state": "OH"
+   },
+   "jerseySkins": {
+    "home": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/AKR-home.png",
+    "away": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/AKR-away.png"
    }
   },
   "MUN": {
@@ -7265,6 +7269,10 @@
     "name": "John E. Worthen Arena",
     "city": "Muncie",
     "state": "IN"
+   },
+   "jerseySkins": {
+    "home": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/MUN-home.png",
+    "away": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/MUN-away.png"
    }
   },
   "WDC": {
@@ -7290,6 +7298,10 @@
     "name": "Stroh Center",
     "city": "Bowling Green",
     "state": "OH"
+   },
+   "jerseySkins": {
+    "home": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/WDC-home.png",
+    "away": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/WDC-away.png"
    }
   },
   "BUF": {
@@ -7315,6 +7327,10 @@
     "name": "Alumni Arena",
     "city": "Amherst",
     "state": "NY"
+   },
+   "jerseySkins": {
+    "home": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/BUF-home.png",
+    "away": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/BUF-away.png"
    }
   },
   "MTP": {
@@ -7340,6 +7356,10 @@
     "name": "McGuirk Arena",
     "city": "Mount Pleasant",
     "state": "MI"
+   },
+   "jerseySkins": {
+    "home": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/MTP-home.png",
+    "away": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/MTP-away.png"
    }
   },
   "YPS": {
@@ -7365,6 +7385,10 @@
     "name": "Convocation Center",
     "city": "Ypsilanti",
     "state": "MI"
+   },
+   "jerseySkins": {
+    "home": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/YPS-home.png",
+    "away": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/YPS-away.png"
    }
   },
   "KNT": {
@@ -7390,6 +7414,10 @@
     "name": "Memorial Athletic & Convocation Center",
     "city": "Kent",
     "state": "OH"
+   },
+   "jerseySkins": {
+    "home": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/KNT-home.png",
+    "away": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/KNT-away.png"
    }
   },
   "OXO": {
@@ -7415,6 +7443,10 @@
     "name": "Millett Hall",
     "city": "Oxford",
     "state": "OH"
+   },
+   "jerseySkins": {
+    "home": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/OXO-home.png",
+    "away": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/OXO-away.png"
    }
   },
   "DKB": {
@@ -7469,6 +7501,10 @@
     "name": "Convocation Center",
     "city": "Athens",
     "state": "OH"
+   },
+   "jerseySkins": {
+    "home": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/HOC-home.png",
+    "away": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/HOC-away.png"
    }
   },
   "TOL": {
@@ -7494,6 +7530,10 @@
     "name": "Savage Arena",
     "city": "Toledo",
     "state": "OH"
+   },
+   "jerseySkins": {
+    "home": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/TOL-home.png",
+    "away": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/TOL-away.png"
    }
   },
   "KAL": {
@@ -7519,6 +7559,10 @@
     "name": "University Arena",
     "city": "Kalamazoo",
     "state": "MI"
+   },
+   "jerseySkins": {
+    "home": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/KAL-home.png",
+    "away": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/KAL-away.png"
    }
   },
   "AMH": {
@@ -7544,6 +7588,10 @@
     "name": "Mullins Center",
     "city": "Amherst",
     "state": "MA"
+   },
+   "jerseySkins": {
+    "home": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/AMH-home.png",
+    "away": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/AMH-away.png"
    }
   },
   "SLO": {
