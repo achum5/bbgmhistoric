@@ -11060,6 +11060,10 @@
     "name": "Koessler Athletic Center",
     "city": "Buffalo",
     "state": "NY"
+   },
+   "jerseySkins": {
+    "home": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/MST-home.png",
+    "away": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/MST-away.png"
    }
   },
   "GLD": {
@@ -11085,6 +11089,10 @@
     "name": "Webster Bank Arena",
     "city": "Fairfield",
     "state": "CT"
+   },
+   "jerseySkins": {
+    "home": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/GLD-home.png",
+    "away": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/GLD-away.png"
    }
   },
   "NRO": {
@@ -11110,6 +11118,10 @@
     "name": "Hynes Athletic Center",
     "city": "New Rochelle",
     "state": "NY"
+   },
+   "jerseySkins": {
+    "home": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/NRO-home.png",
+    "away": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/NRO-away.png"
    }
   },
   "RDL": {
@@ -11135,6 +11147,10 @@
     "name": "Draddy Gymnasium",
     "city": "Riverdale",
     "state": "NY"
+   },
+   "jerseySkins": {
+    "home": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/RDL-home.png",
+    "away": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/RDL-away.png"
    }
   },
   "POU": {
@@ -11160,6 +11176,10 @@
     "name": "McCann Field House",
     "city": "Poughkeepsie",
     "state": "NY"
+   },
+   "jerseySkins": {
+    "home": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/POU-home.png",
+    "away": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/POU-away.png"
    }
   },
   "NAN": {
@@ -11214,6 +11234,10 @@
     "name": "Knott Arena",
     "city": "Emmitsburg",
     "state": "MD"
+   },
+   "jerseySkins": {
+    "home": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/EMM-home.png",
+    "away": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/EMM-away.png"
    }
   },
   "LWS": {
@@ -11239,6 +11263,10 @@
     "name": "Gallagher Center",
     "city": "Lewiston",
     "state": "NY"
+   },
+   "jerseySkins": {
+    "home": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/LWS-home.png",
+    "away": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/LWS-away.png"
    }
   },
   "HMD": {
@@ -11264,6 +11292,10 @@
     "name": "TD Bank Sports Center",
     "city": "Hamden",
     "state": "CT"
+   },
+   "jerseySkins": {
+    "home": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/HMD-home.png",
+    "away": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/HMD-away.png"
    }
   },
   "LVL": {
@@ -11289,6 +11321,10 @@
     "name": "Alumni Gymnasium",
     "city": "Lawrenceville",
     "state": "NJ"
+   },
+   "jerseySkins": {
+    "home": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/LVL-home.png",
+    "away": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/LVL-away.png"
    }
   },
   "BRI": {
@@ -11314,6 +11350,10 @@
     "name": "William H. Pitt Center",
     "city": "Fairfield",
     "state": "CT"
+   },
+   "jerseySkins": {
+    "home": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/BRI-home.png",
+    "away": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/BRI-away.png"
    }
   },
   "JCY": {
@@ -11339,6 +11379,10 @@
     "name": "Run Baby Run Arena",
     "city": "Jersey City",
     "state": "NJ"
+   },
+   "jerseySkins": {
+    "home": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/JCY-home.png",
+    "away": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/JCY-away.png"
    }
   },
   "LDV": {
@@ -11364,6 +11408,10 @@
     "name": "MVP Arena",
     "city": "Albany",
     "state": "NY"
+   },
+   "jerseySkins": {
+    "home": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/LDV-home.png",
+    "away": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/LDV-away.png"
    }
   },
   "NBT": {
