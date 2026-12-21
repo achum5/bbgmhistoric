@@ -629,6 +629,38 @@
     "city": "Syracuse",
     "state": "NY"
    },
+   "court": {
+    "floorImageURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/SYR-clean.jpg",
+    "floorLines": "picture",
+    "confSlots": [
+     {
+      "conf": "ACC",
+      "x": 15.4,
+      "y": 25,
+      "w": 10.2,
+      "h": 4.4,
+      "rot": 90,
+      "mark": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/conf-marks/SYR-1.png",
+      "ink": "#f6f6f6",
+      "markW": 9.6,
+      "markH": 3.225,
+      "logo": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/acc.png"
+     },
+     {
+      "conf": "ACC",
+      "x": 78.6,
+      "y": 25,
+      "w": 10.2,
+      "h": 4.4,
+      "rot": -90,
+      "mark": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/conf-marks/SYR-2.png",
+      "ink": "#f6f6f6",
+      "markW": 9.6,
+      "markH": 3.225,
+      "logo": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/acc.png"
+     }
+    ]
+   },
    "jerseySkins": {
     "home": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/SYR-home.png",
     "away": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/SYR-away.png"
