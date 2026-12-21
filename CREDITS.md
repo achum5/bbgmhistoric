@@ -57,11 +57,11 @@ SportsLogos.net (sportslogos.net), the Lilly mark on Purdue's floor from Wikimed
 Arkansas's hog and LSU's tiger head on their floors are from SportsLogos.net; the SEC logos on SEC floors are the
 conference mark in college/conferences/sec.png.
 Big Ten floors drawn from Alex's pictures and game photos (2026-12-21 on): Nebraska's basketball Herbie Husker is
-from SportsLogos.net, the fnbo, Mediacom, State Farm and xfinity marks from Wikimedia Commons; the B1G marks are college/conferences/big-ten.png.
+from SportsLogos.net, the fnbo, Mediacom, State Farm and xfinity marks from Wikimedia Commons, Washington's Alaska wordmark from worldvectorlogo.com; the B1G marks are college/conferences/big-ten.png.
 
 ## College courts: fan concepts by Rygi13 (SportsLogos.net forum)
 
-Until a school's real floor is drawn, 46 schools play on fan-made floor designs by forum
+Until a school's real floor is drawn, 30 schools play on fan-made floor designs by forum
 member Rygi13, from the SportsLogos.net thread "NCAA Basketball Court Redesigns"
 (2021-22): https://boards.sportslogos.net/topic/124780-ncaa-basketball-court-redesigns-colorado-added/
 The court template they are drawn on is credited in that thread to forum member Darth Brooks.

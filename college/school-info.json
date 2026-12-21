@@ -1735,30 +1735,30 @@
     "floorLines": "picture",
     "confSlots": [
      {
-      "conf": "PAC12",
-      "x": 11.9,
-      "y": 37.875,
-      "w": 6.32,
-      "h": 7.88,
-      "rot": 0,
+      "conf": "B1G",
+      "x": 16.6,
+      "y": 25,
+      "w": 10.4,
+      "h": 4.77,
+      "rot": -90,
       "mark": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/conf-marks/SEA-1.png",
-      "ink": "#2b0466",
-      "markW": 6.2,
-      "markH": 7.55,
-      "logo": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/pac-12.png"
+      "ink": "#f6f6f6",
+      "markW": 10.0,
+      "markH": 4.175,
+      "logo": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/big-ten.png"
      },
      {
-      "conf": "PAC12",
-      "x": 82.2,
-      "y": 13.125,
-      "w": 6.32,
-      "h": 7.88,
-      "rot": 0,
+      "conf": "B1G",
+      "x": 77.4,
+      "y": 25,
+      "w": 10.4,
+      "h": 4.77,
+      "rot": 90,
       "mark": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/conf-marks/SEA-2.png",
-      "ink": "#2c0467",
-      "markW": 6.2,
-      "markH": 7.55,
-      "logo": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/pac-12.png"
+      "ink": "#f6f6f6",
+      "markW": 10.0,
+      "markH": 4.175,
+      "logo": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/big-ten.png"
      }
     ]
    },
@@ -1803,28 +1803,28 @@
     "confSlots": [
      {
       "conf": "B1G",
-      "x": 16.225,
-      "y": 25.325,
+      "x": 15.7,
+      "y": 25,
       "w": 10.4,
-      "h": 4.4,
+      "h": 5.0,
       "rot": -90,
       "mark": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/conf-marks/MAD-1.png",
-      "ink": "#ebebeb",
-      "markW": 10.65,
-      "markH": 4.65,
+      "ink": "#f6f6f6",
+      "markW": 10.6,
+      "markH": 4.4,
       "logo": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/big-ten.png"
      },
      {
       "conf": "B1G",
-      "x": 77.775,
-      "y": 25.025,
+      "x": 78.3,
+      "y": 25,
       "w": 10.4,
-      "h": 4.4,
+      "h": 5.0,
       "rot": 90,
       "mark": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/conf-marks/MAD-2.png",
-      "ink": "#ebebeb",
-      "markW": 10.65,
-      "markH": 4.65,
+      "ink": "#f6f6f6",
+      "markW": 10.6,
+      "markH": 4.4,
       "logo": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/big-ten.png"
      }
     ]
