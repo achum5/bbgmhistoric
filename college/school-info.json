@@ -1355,6 +1355,38 @@
     "city": "Eugene",
     "state": "OR"
    },
+   "court": {
+    "floorImageURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/EUG-clean.jpg",
+    "floorLines": "picture",
+    "confSlots": [
+     {
+      "conf": "B1G",
+      "x": 14.8,
+      "y": 25,
+      "w": 10.4,
+      "h": 4.85,
+      "rot": -90,
+      "mark": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/conf-marks/EUG-1.png",
+      "ink": "#288a08",
+      "markW": 10.2,
+      "markH": 4.25,
+      "logo": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/big-ten.png"
+     },
+     {
+      "conf": "B1G",
+      "x": 79.2,
+      "y": 25,
+      "w": 10.4,
+      "h": 4.85,
+      "rot": 90,
+      "mark": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/conf-marks/EUG-2.png",
+      "ink": "#288a08",
+      "markW": 10.2,
+      "markH": 4.25,
+      "logo": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/big-ten.png"
+     }
+    ]
+   },
    "jerseySkins": {
     "home": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/EUG-home.png",
     "away": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/EUG-away.png"
