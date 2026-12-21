@@ -7088,6 +7088,10 @@
     "name": "Convocation Center",
     "city": "DeKalb",
     "state": "IL"
+   },
+   "jerseySkins": {
+    "home": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/DKB-home.png",
+    "away": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/DKB-away.png"
    }
   },
   "HOC": {
@@ -8242,6 +8246,10 @@
     "name": "Wolstein Center",
     "city": "Cleveland",
     "state": "OH"
+   },
+   "jerseySkins": {
+    "home": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/CLE-home.png",
+    "away": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/CLE-away.png"
    }
   },
   "DET": {
@@ -8267,6 +8275,10 @@
     "name": "Calihan Hall",
     "city": "Detroit",
     "state": "MI"
+   },
+   "jerseySkins": {
+    "home": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/DET-home.png",
+    "away": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/DET-away.png"
    }
   },
   "GB": {
@@ -8324,6 +8336,10 @@
       "logo": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/horizon.png"
      }
     ]
+   },
+   "jerseySkins": {
+    "home": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/GB-home.png",
+    "away": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/GB-away.png"
    }
   },
   "IDY": {
@@ -8349,6 +8365,10 @@
     "name": "James T. Morris Arena",
     "city": "Indianapolis",
     "state": "IN"
+   },
+   "jerseySkins": {
+    "home": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/IDY-home.png",
+    "away": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/IDY-away.png"
    }
   },
   "ESD": {
@@ -8406,6 +8426,10 @@
       "logo": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/horizon.png"
      }
     ]
+   },
+   "jerseySkins": {
+    "home": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/ESD-home.png",
+    "away": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/ESD-away.png"
    }
   },
   "HLH": {
@@ -8431,6 +8455,10 @@
     "name": "Truist Arena",
     "city": "Highland Heights",
     "state": "KY"
+   },
+   "jerseySkins": {
+    "home": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/HLH-home.png",
+    "away": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/HLH-away.png"
    }
   },
   "ROC": {
@@ -8456,6 +8484,10 @@
     "name": "OU Credit Union O'rena",
     "city": "Rochester",
     "state": "MI"
+   },
+   "jerseySkins": {
+    "home": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/ROC-home.png",
+    "away": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/ROC-away.png"
    }
   },
   "FWA": {
@@ -8481,6 +8513,10 @@
     "name": "Hilliard Gates Sports Center",
     "city": "Fort Wayne",
     "state": "IN"
+   },
+   "jerseySkins": {
+    "home": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/FWA-home.png",
+    "away": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/FWA-away.png"
    }
   },
   "MOO": {
@@ -8506,6 +8542,10 @@
     "name": "UPMC Events Center",
     "city": "Moon Township",
     "state": "PA"
+   },
+   "jerseySkins": {
+    "home": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/MOO-home.png",
+    "away": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/MOO-away.png"
    }
   },
   "FRB": {
@@ -8531,6 +8571,10 @@
     "name": "Nutter Center",
     "city": "Fairborn",
     "state": "OH"
+   },
+   "jerseySkins": {
+    "home": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/FRB-home.png",
+    "away": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/FRB-away.png"
    }
   },
   "YOU": {
@@ -8556,6 +8600,10 @@
     "name": "Beeghly Center",
     "city": "Youngstown",
     "state": "OH"
+   },
+   "jerseySkins": {
+    "home": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/YOU-home.png",
+    "away": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/YOU-away.png"
    }
   },
   "CLV": {
