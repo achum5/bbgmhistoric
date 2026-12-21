@@ -57,7 +57,7 @@ SportsLogos.net (sportslogos.net), the Lilly mark on Purdue's floor from Wikimed
 Arkansas's hog and LSU's tiger head on their floors are from SportsLogos.net; the SEC logos on SEC floors are the
 conference mark in college/conferences/sec.png.
 Big Ten floors drawn from Alex's pictures and game photos (2026-12-21 on): Nebraska's basketball Herbie Husker is
-from SportsLogos.net, the fnbo and Mediacom marks from Wikimedia Commons; the B1G marks are college/conferences/big-ten.png.
+from SportsLogos.net, the fnbo, Mediacom and State Farm marks from Wikimedia Commons; the B1G marks are college/conferences/big-ten.png.
 
 ## College courts: fan concepts by Rygi13 (SportsLogos.net forum)
 
