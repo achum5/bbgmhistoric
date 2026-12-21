@@ -214,28 +214,28 @@
     "confSlots": [
      {
       "conf": "ACC",
-      "x": 16.55,
-      "y": 25.0,
-      "w": 10.4,
+      "x": 16.6,
+      "y": 25,
+      "w": 9.8,
       "h": 4.4,
-      "rot": -90,
+      "rot": 90,
       "mark": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/conf-marks/ATL-1.png",
-      "ink": "#ac9565",
-      "markW": 10.6,
-      "markH": 3.7,
+      "ink": "#f6f6f6",
+      "markW": 9.2,
+      "markH": 3.1,
       "logo": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/acc.png"
      },
      {
       "conf": "ACC",
-      "x": 77.65,
-      "y": 25.0,
-      "w": 10.4,
+      "x": 77.4,
+      "y": 25,
+      "w": 9.8,
       "h": 4.4,
-      "rot": 90,
+      "rot": -90,
       "mark": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/conf-marks/ATL-2.png",
-      "ink": "#ac9564",
-      "markW": 10.6,
-      "markH": 3.8,
+      "ink": "#f6f6f6",
+      "markW": 9.2,
+      "markH": 3.1,
       "logo": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/acc.png"
      }
     ]
