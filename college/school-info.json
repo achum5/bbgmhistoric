@@ -1422,28 +1422,28 @@
     "confSlots": [
      {
       "conf": "B1G",
-      "x": 16.125,
-      "y": 25.05,
-      "w": 10.4,
-      "h": 4.4,
+      "x": 15.8,
+      "y": 25,
+      "w": 9.8,
+      "h": 4.47,
       "rot": -90,
       "mark": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/conf-marks/STC-1.png",
-      "ink": "#ebebeb",
-      "markW": 10.6,
-      "markH": 4.65,
+      "ink": "#f6f6f6",
+      "markW": 9.2,
+      "markH": 3.875,
       "logo": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/big-ten.png"
      },
      {
       "conf": "B1G",
-      "x": 77.9,
-      "y": 25.05,
-      "w": 10.4,
-      "h": 4.4,
+      "x": 78.2,
+      "y": 25,
+      "w": 9.8,
+      "h": 4.47,
       "rot": 90,
       "mark": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/conf-marks/STC-2.png",
-      "ink": "#ebebeb",
-      "markW": 10.6,
-      "markH": 4.6,
+      "ink": "#f6f6f6",
+      "markW": 9.2,
+      "markH": 3.875,
       "logo": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/big-ten.png"
      }
     ]
