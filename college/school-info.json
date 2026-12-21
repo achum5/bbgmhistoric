@@ -9761,6 +9761,10 @@
     "name": "John W. Pope Jr. Convocation Center",
     "city": "Buies Creek",
     "state": "NC"
+   },
+   "jerseySkins": {
+    "home": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/BUI-home.png",
+    "away": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/BUI-away.png"
    }
   },
   "CHS": {
@@ -9786,6 +9790,10 @@
     "name": "TD Arena",
     "city": "Charleston",
     "state": "SC"
+   },
+   "jerseySkins": {
+    "home": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/CHS-home.png",
+    "away": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/CHS-away.png"
    }
   },
   "PHI": {
@@ -9811,6 +9819,10 @@
     "name": "Daskalakis Athletic Center",
     "city": "Philadelphia",
     "state": "PA"
+   },
+   "jerseySkins": {
+    "home": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/PHI-home.png",
+    "away": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/PHI-away.png"
    }
   },
   "ALA": {
@@ -9836,6 +9848,10 @@
     "name": "Schar Center",
     "city": "Elon",
     "state": "NC"
+   },
+   "jerseySkins": {
+    "home": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/ALA-home.png",
+    "away": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/ALA-away.png"
    }
   },
   "HPT": {
@@ -9861,6 +9877,10 @@
     "name": "Hampton Convocation Center",
     "city": "Hampton",
     "state": "VA"
+   },
+   "jerseySkins": {
+    "home": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/HPT-home.png",
+    "away": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/HPT-away.png"
    }
   },
   "HEM": {
@@ -9886,6 +9906,10 @@
     "name": "Hofstra Arena",
     "city": "Hempstead",
     "state": "NY"
+   },
+   "jerseySkins": {
+    "home": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/HEM-home.png",
+    "away": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/HEM-away.png"
    }
   },
   "WLB": {
@@ -9911,6 +9935,10 @@
     "name": "OceanFirst Bank Center",
     "city": "West Long Branch",
     "state": "NJ"
+   },
+   "jerseySkins": {
+    "home": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/WLB-home.png",
+    "away": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/WLB-away.png"
    }
   },
   "GSO": {
@@ -9936,6 +9964,10 @@
     "name": "Corbett Sports Center",
     "city": "Greensboro",
     "state": "NC"
+   },
+   "jerseySkins": {
+    "home": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/GSO-home.png",
+    "away": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/GSO-away.png"
    }
   },
   "BOS": {
@@ -9961,6 +9993,10 @@
     "name": "Matthews Arena",
     "city": "Boston",
     "state": "MA"
+   },
+   "jerseySkins": {
+    "home": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/BOS-home.png",
+    "away": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/BOS-away.png"
    }
   },
   "SUF": {
@@ -9986,6 +10022,10 @@
     "name": "Island Federal Credit Union Arena",
     "city": "Stony Brook",
     "state": "NY"
+   },
+   "jerseySkins": {
+    "home": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/SUF-home.png",
+    "away": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/SUF-away.png"
    }
   },
   "TOW": {
@@ -10011,6 +10051,10 @@
     "name": "SECU Arena",
     "city": "Towson",
     "state": "MD"
+   },
+   "jerseySkins": {
+    "home": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/TOW-home.png",
+    "away": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/TOW-away.png"
    }
   },
   "WIL": {
@@ -10036,6 +10080,10 @@
     "name": "Trask Coliseum",
     "city": "Wilmington",
     "state": "NC"
+   },
+   "jerseySkins": {
+    "home": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/WIL-home.png",
+    "away": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/WIL-away.png"
    }
   },
   "WMB": {
@@ -10061,6 +10109,10 @@
     "name": "Kaplan Arena",
     "city": "Williamsburg",
     "state": "VA"
+   },
+   "jerseySkins": {
+    "home": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/WMB-home.png",
+    "away": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/WMB-away.png"
    }
   },
   "TEN": {
