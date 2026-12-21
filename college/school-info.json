@@ -6582,6 +6582,10 @@
     "name": "Curb Event Center",
     "city": "Nashville",
     "state": "TN"
+   },
+   "jerseySkins": {
+    "home": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/MUS-home.png",
+    "away": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/MUS-away.png"
    }
   },
   "PEO": {
@@ -6607,6 +6611,10 @@
     "name": "Carver Arena",
     "city": "Peoria",
     "state": "IL"
+   },
+   "jerseySkins": {
+    "home": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/PEO-home.png",
+    "away": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/PEO-away.png"
    }
   },
   "DSM": {
@@ -6632,6 +6640,10 @@
     "name": "Knapp Center",
     "city": "Des Moines",
     "state": "IA"
+   },
+   "jerseySkins": {
+    "home": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/DSM-home.png",
+    "away": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/DSM-away.png"
    }
   },
   "EVV": {
@@ -6657,6 +6669,10 @@
     "name": "Ford Center",
     "city": "Evansville",
     "state": "IN"
+   },
+   "jerseySkins": {
+    "home": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/EVV-home.png",
+    "away": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/EVV-away.png"
    }
   },
   "NML": {
@@ -6688,6 +6704,10 @@
     "bin": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/arenas/bowl-school-NML.bin",
     "light": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/arenas/bowl-school-NML-light.webp",
     "seat": "#8e1a22"
+   },
+   "jerseySkins": {
+    "home": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/NML-home.png",
+    "away": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/NML-away.png"
    }
   },
   "TRH": {
@@ -6713,6 +6733,10 @@
     "name": "Hulman Center",
     "city": "Terre Haute",
     "state": "IN"
+   },
+   "jerseySkins": {
+    "home": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/TRH-home.png",
+    "away": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/TRH-away.png"
    }
   },
   "MUR": {
@@ -6770,6 +6794,10 @@
       "logo": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/mvc.png"
      }
     ]
+   },
+   "jerseySkins": {
+    "home": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/MUR-home.png",
+    "away": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/MUR-away.png"
    }
   },
   "CDF": {
@@ -6795,6 +6823,10 @@
     "name": "McLeod Center",
     "city": "Cedar Falls",
     "state": "IA"
+   },
+   "jerseySkins": {
+    "home": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/CDF-home.png",
+    "away": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/CDF-away.png"
    }
   },
   "CBD": {
@@ -6820,6 +6852,10 @@
     "name": "Banterra Center",
     "city": "Carbondale",
     "state": "IL"
+   },
+   "jerseySkins": {
+    "home": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/CBD-home.png",
+    "away": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/CBD-away.png"
    }
   },
   "PLS": {
@@ -6877,6 +6913,10 @@
       "logo": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/horizon.png"
      }
     ]
+   },
+   "jerseySkins": {
+    "home": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/PLS-home.png",
+    "away": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/PLS-away.png"
    }
   },
   "POR": {
@@ -6902,6 +6942,10 @@
     "name": "Athletics–Recreation Center",
     "city": "Valparaiso",
     "state": "IN"
+   },
+   "jerseySkins": {
+    "home": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/POR-home.png",
+    "away": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/POR-away.png"
    }
   },
   "SWT": {
