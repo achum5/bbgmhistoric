@@ -85,6 +85,38 @@
     "city": "Berkeley",
     "state": "CA"
    },
+   "court": {
+    "floorImageURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/BRK-clean.jpg",
+    "floorLines": "picture",
+    "confSlots": [
+     {
+      "conf": "ACC",
+      "x": 16.3,
+      "y": 25,
+      "w": 10.4,
+      "h": 4.4,
+      "rot": -90,
+      "mark": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/conf-marks/BRK-1.png",
+      "ink": "#10285c",
+      "markW": 10.6,
+      "markH": 3.525,
+      "logo": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/acc.png"
+     },
+     {
+      "conf": "ACC",
+      "x": 77.7,
+      "y": 25,
+      "w": 10.4,
+      "h": 4.4,
+      "rot": 90,
+      "mark": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/conf-marks/BRK-2.png",
+      "ink": "#10285c",
+      "markW": 10.6,
+      "markH": 3.525,
+      "logo": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/acc.png"
+     }
+    ]
+   },
    "jerseySkins": {
     "home": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/BRK-home.png",
     "away": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/BRK-away.png"
@@ -797,30 +829,30 @@
     "floorLines": "picture",
     "confSlots": [
      {
-      "conf": "PAC12",
-      "x": 11.875,
-      "y": 37.85,
-      "w": 6.27,
-      "h": 7.82,
-      "rot": 0,
+      "conf": "ACC",
+      "x": 16.3,
+      "y": 25,
+      "w": 10.4,
+      "h": 4.4,
+      "rot": -90,
       "mark": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/conf-marks/PAL-1.png",
-      "ink": "#971f33",
-      "markW": 6.15,
-      "markH": 7.5,
-      "logo": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/pac-12.png"
+      "ink": "#941426",
+      "markW": 10.4,
+      "markH": 3.45,
+      "logo": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/acc.png"
      },
      {
-      "conf": "PAC12",
-      "x": 82.225,
-      "y": 13.125,
-      "w": 6.27,
-      "h": 7.76,
-      "rot": 0,
+      "conf": "ACC",
+      "x": 77.7,
+      "y": 25,
+      "w": 10.4,
+      "h": 4.4,
+      "rot": 90,
       "mark": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/conf-marks/PAL-2.png",
-      "ink": "#971f33",
-      "markW": 6.15,
-      "markH": 7.45,
-      "logo": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/pac-12.png"
+      "ink": "#941426",
+      "markW": 10.4,
+      "markH": 3.45,
+      "logo": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/acc.png"
      }
     ]
    },
