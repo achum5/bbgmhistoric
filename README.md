@@ -9,6 +9,7 @@ https://raw.githubusercontent.com/achum5/bbgmhistoric/main/team-info.json
 - `looks/<team>/jerseys/<season>-home.png`, `<season>-away.png`: 3D jersey skins
 - `looks/<team>/courts/<season>.jpg`: whole floors
 - `bugs/`: score bug fonts and pictures (today's team bugs and the national networks by era, under `national`)
+- `looks/signs/<arena>.png`: an arena's name as its own signs have it (light, on nothing), linked by its `venue`'s `sign`
 - `trophy` (first in team-info.json): the finals trophy at center court, written in as a picture
 - `logos/ibb/<id>/<name>`: copies of the logos in `team-info.json` hosted on ImgBB (`https://i.ibb.co/<id>/<name>`). ImgBB often sends its CORS header twice, which browsers refuse, so the game's 3D pictures load these copies instead
 - `allStar` (after `ball` in team-info.json): the All-Star game's look every season, `looks/allstar/jerseys/home.png` (the home side), `away.png` and `looks/allstar/courts/court.jpg` (the 2026 floor with its city, year and sponsor marks taken off)
