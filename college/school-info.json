@@ -8910,6 +8910,36 @@
     "city": "Ruston",
     "state": "LA"
    },
+   "court": {
+    "floorImageURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/RUS-clean.jpg",
+    "floorLines": "picture",
+    "confSlots": [
+     {
+      "conf": "SBC",
+      "x": 15.4,
+      "y": 25.0,
+      "w": 9.41,
+      "h": 5.2,
+      "rot": -90,
+      "mark": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/conf-marks/RUS-1.png",
+      "markW": 8.8,
+      "markH": 4.6,
+      "logo": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/sun-belt.png"
+     },
+     {
+      "conf": "SBC",
+      "x": 78.6,
+      "y": 25.0,
+      "w": 9.41,
+      "h": 5.2,
+      "rot": 90,
+      "mark": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/conf-marks/RUS-2.png",
+      "markW": 8.8,
+      "markH": 4.6,
+      "logo": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/sun-belt.png"
+     }
+    ]
+   },
    "jerseySkins": {
     "home": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/RUS-home.png",
     "away": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/RUS-away.png"
@@ -9373,6 +9403,36 @@
     "city": "Boone",
     "state": "NC"
    },
+   "court": {
+    "floorImageURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/BOO-clean.jpg",
+    "floorLines": "picture",
+    "confSlots": [
+     {
+      "conf": "SBC",
+      "x": 15.2,
+      "y": 25.0,
+      "w": 9.41,
+      "h": 5.2,
+      "rot": -90,
+      "mark": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/conf-marks/BOO-1.png",
+      "markW": 8.8,
+      "markH": 4.6,
+      "logo": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/sun-belt.png"
+     },
+     {
+      "conf": "SBC",
+      "x": 78.8,
+      "y": 25.0,
+      "w": 9.41,
+      "h": 5.2,
+      "rot": 90,
+      "mark": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/conf-marks/BOO-2.png",
+      "markW": 8.8,
+      "markH": 4.6,
+      "logo": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/sun-belt.png"
+     }
+    ]
+   },
    "jerseySkins": {
     "home": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/BOO-home.png",
     "away": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/BOO-away.png"
@@ -9401,6 +9461,36 @@
     "name": "Convocation Center",
     "city": "Jonesboro",
     "state": "AR"
+   },
+   "court": {
+    "floorImageURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/JON-clean.jpg",
+    "floorLines": "picture",
+    "confSlots": [
+     {
+      "conf": "SBC",
+      "x": 15.05,
+      "y": 25.0,
+      "w": 9.2,
+      "h": 5.1,
+      "rot": -90,
+      "mark": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/conf-marks/JON-1.png",
+      "markW": 8.6,
+      "markH": 4.5,
+      "logo": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/sun-belt.png"
+     },
+     {
+      "conf": "SBC",
+      "x": 78.95,
+      "y": 25.0,
+      "w": 9.2,
+      "h": 5.1,
+      "rot": 90,
+      "mark": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/conf-marks/JON-2.png",
+      "markW": 8.6,
+      "markH": 4.5,
+      "logo": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/sun-belt.png"
+     }
+    ]
    },
    "jerseySkins": {
     "home": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/JON-home.png",
@@ -9431,6 +9521,38 @@
     "city": "Conway",
     "state": "SC"
    },
+   "court": {
+    "floorImageURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/MYR-clean.jpg",
+    "floorLines": "picture",
+    "confSlots": [
+     {
+      "conf": "SBC",
+      "x": 16.0,
+      "y": 25.0,
+      "w": 7.67,
+      "h": 4.4,
+      "rot": -90,
+      "mark": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/conf-marks/MYR-1.png",
+      "ink": "#128a80",
+      "markW": 7.075,
+      "markH": 3.6,
+      "logo": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/sun-belt.png"
+     },
+     {
+      "conf": "SBC",
+      "x": 78.0,
+      "y": 25.0,
+      "w": 7.67,
+      "h": 4.4,
+      "rot": 90,
+      "mark": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/conf-marks/MYR-2.png",
+      "ink": "#128a80",
+      "markW": 7.075,
+      "markH": 3.6,
+      "logo": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/sun-belt.png"
+     }
+    ]
+   },
    "jerseySkins": {
     "home": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/MYR-home.png",
     "away": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/MYR-away.png"
@@ -9459,6 +9581,36 @@
     "name": "Hanner Fieldhouse",
     "city": "Statesboro",
     "state": "GA"
+   },
+   "court": {
+    "floorImageURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/SBO-clean.jpg",
+    "floorLines": "picture",
+    "confSlots": [
+     {
+      "conf": "SBC",
+      "x": 14.75,
+      "y": 25.0,
+      "w": 10.4,
+      "h": 5.7,
+      "rot": -90,
+      "mark": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/conf-marks/SBO-1.png",
+      "markW": 9.825,
+      "markH": 5.1,
+      "logo": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/sun-belt.png"
+     },
+     {
+      "conf": "SBC",
+      "x": 79.25,
+      "y": 25.0,
+      "w": 10.4,
+      "h": 5.7,
+      "rot": 90,
+      "mark": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/conf-marks/SBO-2.png",
+      "markW": 9.825,
+      "markH": 5.1,
+      "logo": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/sun-belt.png"
+     }
+    ]
    },
    "jerseySkins": {
     "home": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/SBO-home.png",
@@ -9489,6 +9641,36 @@
     "city": "Atlanta",
     "state": "GA"
    },
+   "court": {
+    "floorImageURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/FIV-clean.jpg",
+    "floorLines": "picture",
+    "confSlots": [
+     {
+      "conf": "SBC",
+      "x": 15.1,
+      "y": 25.0,
+      "w": 8.99,
+      "h": 5.0,
+      "rot": 90,
+      "mark": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/conf-marks/FIV-1.png",
+      "markW": 8.4,
+      "markH": 4.4,
+      "logo": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/sun-belt.png"
+     },
+     {
+      "conf": "SBC",
+      "x": 78.9,
+      "y": 25.0,
+      "w": 8.99,
+      "h": 5.0,
+      "rot": -90,
+      "mark": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/conf-marks/FIV-2.png",
+      "markW": 8.4,
+      "markH": 4.4,
+      "logo": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/sun-belt.png"
+     }
+    ]
+   },
    "jerseySkins": {
     "home": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/FIV-home.png",
     "away": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/FIV-away.png"
@@ -9517,6 +9699,36 @@
     "name": "Atlantic Union Bank Center",
     "city": "Harrisonburg",
     "state": "VA"
+   },
+   "court": {
+    "floorImageURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/HAR-clean.jpg",
+    "floorLines": "picture",
+    "confSlots": [
+     {
+      "conf": "SBC",
+      "x": 15.35,
+      "y": 25.0,
+      "w": 9.2,
+      "h": 5.1,
+      "rot": -90,
+      "mark": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/conf-marks/HAR-1.png",
+      "markW": 8.6,
+      "markH": 4.5,
+      "logo": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/sun-belt.png"
+     },
+     {
+      "conf": "SBC",
+      "x": 78.65,
+      "y": 25.0,
+      "w": 9.2,
+      "h": 5.1,
+      "rot": 90,
+      "mark": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/conf-marks/HAR-2.png",
+      "markW": 8.6,
+      "markH": 4.5,
+      "logo": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/sun-belt.png"
+     }
+    ]
    },
    "jerseySkins": {
     "home": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/HAR-home.png",
@@ -9547,6 +9759,36 @@
     "city": "Lafayette",
     "state": "LA"
    },
+   "court": {
+    "floorImageURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/LAF-clean.jpg",
+    "floorLines": "picture",
+    "confSlots": [
+     {
+      "conf": "SBC",
+      "x": 14.95,
+      "y": 25.0,
+      "w": 9.2,
+      "h": 5.1,
+      "rot": -90,
+      "mark": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/conf-marks/LAF-1.png",
+      "markW": 8.6,
+      "markH": 4.5,
+      "logo": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/sun-belt.png"
+     },
+     {
+      "conf": "SBC",
+      "x": 79.05,
+      "y": 25.0,
+      "w": 9.2,
+      "h": 5.1,
+      "rot": 90,
+      "mark": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/conf-marks/LAF-2.png",
+      "markW": 8.6,
+      "markH": 4.5,
+      "logo": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/sun-belt.png"
+     }
+    ]
+   },
    "jerseySkins": {
     "home": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/LAF-home.png",
     "away": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/LAF-away.png"
@@ -9575,6 +9817,36 @@
     "name": "Fant–Ewing Coliseum",
     "city": "Monroe",
     "state": "LA"
+   },
+   "court": {
+    "floorImageURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/MON-clean.jpg",
+    "floorLines": "picture",
+    "confSlots": [
+     {
+      "conf": "SBC",
+      "x": 15.0,
+      "y": 25.0,
+      "w": 9.41,
+      "h": 5.2,
+      "rot": -90,
+      "mark": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/conf-marks/MON-1.png",
+      "markW": 8.8,
+      "markH": 4.6,
+      "logo": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/sun-belt.png"
+     },
+     {
+      "conf": "SBC",
+      "x": 79.0,
+      "y": 25.0,
+      "w": 9.41,
+      "h": 5.2,
+      "rot": 90,
+      "mark": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/conf-marks/MON-2.png",
+      "markW": 8.8,
+      "markH": 4.6,
+      "logo": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/sun-belt.png"
+     }
+    ]
    },
    "jerseySkins": {
     "home": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/MON-home.png",
@@ -9605,6 +9877,36 @@
     "city": "Huntington",
     "state": "WV"
    },
+   "court": {
+    "floorImageURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/HNT-clean.jpg",
+    "floorLines": "picture",
+    "confSlots": [
+     {
+      "conf": "SBC",
+      "x": 15.3,
+      "y": 25.0,
+      "w": 8.99,
+      "h": 5.0,
+      "rot": -90,
+      "mark": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/conf-marks/HNT-1.png",
+      "markW": 8.4,
+      "markH": 4.4,
+      "logo": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/sun-belt.png"
+     },
+     {
+      "conf": "SBC",
+      "x": 78.7,
+      "y": 25.0,
+      "w": 8.99,
+      "h": 5.0,
+      "rot": 90,
+      "mark": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/conf-marks/HNT-2.png",
+      "markW": 8.4,
+      "markH": 4.4,
+      "logo": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/sun-belt.png"
+     }
+    ]
+   },
    "jerseySkins": {
     "home": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/HNT-home.png",
     "away": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/HNT-away.png"
@@ -9633,6 +9935,36 @@
     "name": "Chartway Arena",
     "city": "Norfolk",
     "state": "VA"
+   },
+   "court": {
+    "floorImageURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/NFK-clean.jpg",
+    "floorLines": "picture",
+    "confSlots": [
+     {
+      "conf": "SBC",
+      "x": 16.1,
+      "y": 25.0,
+      "w": 7.35,
+      "h": 4.4,
+      "rot": -90,
+      "mark": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/conf-marks/NFK-1.png",
+      "markW": 6.75,
+      "markH": 3.6,
+      "logo": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/sun-belt.png"
+     },
+     {
+      "conf": "SBC",
+      "x": 77.9,
+      "y": 25.0,
+      "w": 7.35,
+      "h": 4.4,
+      "rot": 90,
+      "mark": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/conf-marks/NFK-2.png",
+      "markW": 6.75,
+      "markH": 3.6,
+      "logo": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/sun-belt.png"
+     }
+    ]
    },
    "jerseySkins": {
     "home": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/NFK-home.png",
@@ -9663,6 +9995,36 @@
     "city": "Mobile",
     "state": "AL"
    },
+   "court": {
+    "floorImageURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/MOB-clean.jpg",
+    "floorLines": "picture",
+    "confSlots": [
+     {
+      "conf": "SBC",
+      "x": 16.1,
+      "y": 25.0,
+      "w": 8.58,
+      "h": 4.8,
+      "rot": -90,
+      "mark": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/conf-marks/MOB-1.png",
+      "markW": 7.975,
+      "markH": 4.2,
+      "logo": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/sun-belt.png"
+     },
+     {
+      "conf": "SBC",
+      "x": 77.9,
+      "y": 25.0,
+      "w": 8.58,
+      "h": 4.8,
+      "rot": 90,
+      "mark": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/conf-marks/MOB-2.png",
+      "markW": 7.975,
+      "markH": 4.2,
+      "logo": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/sun-belt.png"
+     }
+    ]
+   },
    "jerseySkins": {
     "home": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/MOB-home.png",
     "away": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/MOB-away.png"
@@ -9691,6 +10053,36 @@
     "name": "Reed Green Coliseum",
     "city": "Hattiesburg",
     "state": "MS"
+   },
+   "court": {
+    "floorImageURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/HAT-clean.jpg",
+    "floorLines": "picture",
+    "confSlots": [
+     {
+      "conf": "SBC",
+      "x": 15.1,
+      "y": 25.0,
+      "w": 8.58,
+      "h": 4.8,
+      "rot": -90,
+      "mark": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/conf-marks/HAT-1.png",
+      "markW": 7.975,
+      "markH": 4.2,
+      "logo": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/sun-belt.png"
+     },
+     {
+      "conf": "SBC",
+      "x": 78.9,
+      "y": 25.0,
+      "w": 8.58,
+      "h": 4.8,
+      "rot": 90,
+      "mark": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/conf-marks/HAT-2.png",
+      "markW": 7.975,
+      "markH": 4.2,
+      "logo": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/sun-belt.png"
+     }
+    ]
    },
    "jerseySkins": {
     "home": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/HAT-home.png",
@@ -9781,6 +10173,36 @@
     "name": "Trojan Arena",
     "city": "Troy",
     "state": "AL"
+   },
+   "court": {
+    "floorImageURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/WIR-clean.jpg",
+    "floorLines": "picture",
+    "confSlots": [
+     {
+      "conf": "SBC",
+      "x": 15.95,
+      "y": 25.0,
+      "w": 7.56,
+      "h": 4.4,
+      "rot": -90,
+      "mark": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/conf-marks/WIR-1.png",
+      "markW": 6.95,
+      "markH": 3.7,
+      "logo": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/sun-belt.png"
+     },
+     {
+      "conf": "SBC",
+      "x": 78.05,
+      "y": 25.0,
+      "w": 7.56,
+      "h": 4.4,
+      "rot": 90,
+      "mark": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/conf-marks/WIR-2.png",
+      "markW": 6.95,
+      "markH": 3.7,
+      "logo": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/sun-belt.png"
+     }
+    ]
    },
    "jerseySkins": {
     "home": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/WIR-home.png",
