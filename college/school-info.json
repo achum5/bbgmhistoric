@@ -25671,7 +25671,11 @@
      "seats": 3000,
      "latitude": 18.3418,
      "longitude": -64.9714,
-     "kind": "gym"
+     "kind": "gym",
+     "court": {
+      "floorImageURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/neutral/paradise-jam-2026.jpg",
+      "floorLines": "picture"
+     }
     }
    },
    {
