@@ -25152,7 +25152,11 @@
      "seats": 3000,
      "latitude": 25.0717,
      "longitude": -77.4053,
-     "kind": "ballroom"
+     "kind": "ballroom",
+     "court": {
+      "floorImageURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/neutral/baha-mar-2026.jpg",
+      "floorLines": "picture"
+     }
     }
    },
    {
@@ -25168,7 +25172,7 @@
      "longitude": -117.1876,
      "kind": "gym",
      "court": {
-      "floorImageURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/LVT.jpg",
+      "floorImageURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/neutral/rady-childrens-invitational-2026.jpg",
       "floorLines": "picture"
      }
     }
@@ -25184,7 +25188,11 @@
      "seats": 11000,
      "latitude": 33.803,
      "longitude": -116.3866,
-     "kind": "arena"
+     "kind": "arena",
+     "court": {
+      "floorImageURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/neutral/acrisure-series-2026.jpg",
+      "floorLines": "picture"
+     }
     }
    },
    {
@@ -25194,13 +25202,13 @@
     "site": {
      "city": "Fort Myers",
      "state": "FL",
-     "arena": "Alico Arena",
-     "seats": 4633,
-     "latitude": 26.4636,
-     "longitude": -81.7727,
-     "kind": "gym",
+     "arena": "Suncoast Credit Union Arena",
+     "seats": 3300,
+     "latitude": 26.553,
+     "longitude": -81.887,
+     "kind": "arena",
      "court": {
-      "floorImageURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/FMY.jpg",
+      "floorImageURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/neutral/fort-myers-tip-off-2026.jpg",
       "floorLines": "picture"
      }
     }
@@ -25216,7 +25224,11 @@
      "seats": 5000,
      "latitude": 28.3374,
      "longitude": -81.5554,
-     "kind": "gym"
+     "kind": "gym",
+     "court": {
+      "floorImageURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/neutral/espn-events-invitational-2026.jpg",
+      "floorLines": "picture"
+     }
     }
    },
    {
@@ -25290,7 +25302,11 @@
      "seats": 1500,
      "latitude": 20.6696,
      "longitude": -87.0331,
-     "kind": "ballroom"
+     "kind": "ballroom",
+     "court": {
+      "floorImageURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/neutral/cancun-challenge-2026.jpg",
+      "floorLines": "picture"
+     }
     }
    },
    {
@@ -25317,7 +25333,11 @@
      "seats": 9000,
      "latitude": 29.2279,
      "longitude": -81.007,
-     "kind": "arena"
+     "kind": "arena",
+     "court": {
+      "floorImageURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/neutral/sunshine-slam-2026.jpg",
+      "floorLines": "picture"
+     }
     }
    },
    {
