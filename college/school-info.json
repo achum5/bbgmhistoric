@@ -13714,6 +13714,10 @@
       "logo": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/ivy.png"
      }
     ]
+   },
+   "jerseySkins": {
+    "home": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/CHL-home.png",
+    "away": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/CHL-away.png"
    }
   },
   "MSD": {
@@ -13739,6 +13743,10 @@
     "name": "Levien Gymnasium",
     "city": "New York",
     "state": "NY"
+   },
+   "jerseySkins": {
+    "home": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/MSD-home.png",
+    "away": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/MSD-away.png"
    }
   },
   "ITH": {
@@ -13764,6 +13772,10 @@
     "name": "Newman Arena",
     "city": "Ithaca",
     "state": "NY"
+   },
+   "jerseySkins": {
+    "home": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/ITH-home.png",
+    "away": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/ITH-away.png"
    }
   },
   "HAN": {
@@ -13789,6 +13801,10 @@
     "name": "Leede Arena",
     "city": "Hanover",
     "state": "NH"
+   },
+   "jerseySkins": {
+    "home": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/HAN-home.png",
+    "away": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/HAN-away.png"
    }
   },
   "CAM": {
@@ -13814,6 +13830,10 @@
     "name": "Lavietes Pavilion",
     "city": "Allston",
     "state": "MA"
+   },
+   "jerseySkins": {
+    "home": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/CAM-home.png",
+    "away": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/CAM-away.png"
    }
   },
   "UCY": {
@@ -13839,6 +13859,10 @@
     "name": "Palestra",
     "city": "Philadelphia",
     "state": "PA"
+   },
+   "jerseySkins": {
+    "home": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/UCY-home.png",
+    "away": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/UCY-away.png"
    }
   },
   "NAS": {
@@ -13864,6 +13888,10 @@
     "name": "Jadwin Gymnasium",
     "city": "Princeton",
     "state": "NJ"
+   },
+   "jerseySkins": {
+    "home": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/NAS-home.png",
+    "away": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/NAS-away.png"
    }
   },
   "NHV": {
@@ -13889,6 +13917,10 @@
     "name": "John J. Lee Amphitheater",
     "city": "New Haven",
     "state": "CT"
+   },
+   "jerseySkins": {
+    "home": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/NHV-home.png",
+    "away": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/NHV-away.png"
    }
   },
   "MST": {
