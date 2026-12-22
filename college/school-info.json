@@ -22951,6 +22951,21 @@
    "abbrev": "Metro",
    "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/metro.png",
    "tourney": "Metro Tournament",
+   "tourneySites": {
+    "2026": {
+     "city": "Atlantic City",
+     "state": "NJ",
+     "arena": "Boardwalk Hall",
+     "seats": 10500,
+     "latitude": 39.3567,
+     "longitude": -74.4387,
+     "kind": "arena",
+     "court": {
+      "floorImageURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/neutral/maac-2026.jpg",
+      "floorLines": "picture"
+     }
+    }
+   },
    "tourneySite": {
     "city": "Atlantic City",
     "state": "NJ",
@@ -22958,7 +22973,11 @@
     "seats": 10500,
     "latitude": 39.3567,
     "longitude": -74.4387,
-    "kind": "arena"
+    "kind": "arena",
+    "court": {
+     "floorImageURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/neutral/maac-2026.jpg",
+     "floorLines": "picture"
+    }
    }
   },
   "NEC": {
