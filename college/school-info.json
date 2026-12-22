@@ -22409,6 +22409,21 @@
    "abbrev": "American",
    "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/american.png",
    "tourney": "American Tournament",
+   "tourneySites": {
+    "2026": {
+     "city": "Birmingham",
+     "state": "AL",
+     "arena": "Legacy Arena at the BJCC",
+     "seats": 17000,
+     "latitude": 33.5225,
+     "longitude": -86.809,
+     "kind": "arena",
+     "court": {
+      "floorImageURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/neutral/aac-2026.jpg",
+      "floorLines": "picture"
+     }
+    }
+   },
    "tourneySite": {
     "city": "Tampa",
     "state": "FL",
