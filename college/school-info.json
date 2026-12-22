@@ -6588,6 +6588,38 @@
     "city": "Boise",
     "state": "ID"
    },
+   "court": {
+    "floorImageURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/BOI-clean.jpg",
+    "floorLines": "picture",
+    "confSlots": [
+     {
+      "conf": "PAC12",
+      "x": 15.65,
+      "y": 25,
+      "w": 4.55,
+      "h": 5.5,
+      "rot": 90,
+      "mark": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/conf-marks/BOI-1.png",
+      "ink": "#0838a0",
+      "markW": 3.95,
+      "markH": 4.9,
+      "logo": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/pac-12.png"
+     },
+     {
+      "conf": "PAC12",
+      "x": 78.35,
+      "y": 25,
+      "w": 4.55,
+      "h": 5.5,
+      "rot": -90,
+      "mark": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/conf-marks/BOI-2.png",
+      "ink": "#0838a0",
+      "markW": 3.95,
+      "markH": 4.9,
+      "logo": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/pac-12.png"
+     }
+    ]
+   },
    "jerseySkins": {
     "home": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/BOI-home.png",
     "away": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/BOI-away.png"
@@ -6617,6 +6649,38 @@
     "city": "Fort Collins",
     "state": "CO"
    },
+   "court": {
+    "floorImageURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/FTC-clean.jpg",
+    "floorLines": "picture",
+    "confSlots": [
+     {
+      "conf": "PAC12",
+      "x": 14.4,
+      "y": 25,
+      "w": 5.09,
+      "h": 6.2,
+      "rot": 90,
+      "mark": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/conf-marks/FTC-1.png",
+      "ink": "#186e40",
+      "markW": 4.5,
+      "markH": 5.6,
+      "logo": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/pac-12.png"
+     },
+     {
+      "conf": "PAC12",
+      "x": 79.6,
+      "y": 25,
+      "w": 5.09,
+      "h": 6.2,
+      "rot": -90,
+      "mark": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/conf-marks/FTC-2.png",
+      "ink": "#186e40",
+      "markW": 4.5,
+      "markH": 5.6,
+      "logo": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/pac-12.png"
+     }
+    ]
+   },
    "jerseySkins": {
     "home": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/FTC-home.png",
     "away": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/FTC-away.png"
@@ -6645,6 +6709,38 @@
     "name": "Save Mart Center",
     "city": "Fresno",
     "state": "CA"
+   },
+   "court": {
+    "floorImageURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/FRE-clean.jpg",
+    "floorLines": "picture",
+    "confSlots": [
+     {
+      "conf": "PAC12",
+      "x": 16.25,
+      "y": 25,
+      "w": 4.39,
+      "h": 5.3,
+      "rot": 90,
+      "mark": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/conf-marks/FRE-1.png",
+      "ink": "#b81a3e",
+      "markW": 3.8,
+      "markH": 4.7,
+      "logo": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/pac-12.png"
+     },
+     {
+      "conf": "PAC12",
+      "x": 77.75,
+      "y": 25,
+      "w": 4.39,
+      "h": 5.3,
+      "rot": -90,
+      "mark": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/conf-marks/FRE-2.png",
+      "ink": "#b81a3e",
+      "markW": 3.8,
+      "markH": 4.7,
+      "logo": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/pac-12.png"
+     }
+    ]
    },
    "jerseySkins": {
     "home": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/FRE-home.png",
@@ -6858,6 +6954,38 @@
     "city": "San Diego",
     "state": "CA"
    },
+   "court": {
+    "floorImageURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/SD-clean.jpg",
+    "floorLines": "picture",
+    "confSlots": [
+     {
+      "conf": "PAC12",
+      "x": 16.65,
+      "y": 25,
+      "w": 4.55,
+      "h": 5.5,
+      "rot": 90,
+      "mark": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/conf-marks/SD-1.png",
+      "ink": "#f6f6f6",
+      "markW": 3.95,
+      "markH": 4.9,
+      "logo": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/pac-12.png"
+     },
+     {
+      "conf": "PAC12",
+      "x": 77.35,
+      "y": 25,
+      "w": 4.55,
+      "h": 5.5,
+      "rot": -90,
+      "mark": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/conf-marks/SD-2.png",
+      "ink": "#f6f6f6",
+      "markW": 3.95,
+      "markH": 4.9,
+      "logo": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/pac-12.png"
+     }
+    ]
+   },
    "jerseySkins": {
     "home": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/SD-home.png",
     "away": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/SD-away.png"
@@ -7009,6 +7137,38 @@
     "city": "Logan",
     "state": "UT"
    },
+   "court": {
+    "floorImageURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/LOG-clean.jpg",
+    "floorLines": "picture",
+    "confSlots": [
+     {
+      "conf": "PAC12",
+      "x": 16.2,
+      "y": 25,
+      "w": 4.47,
+      "h": 5.4,
+      "rot": 90,
+      "mark": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/conf-marks/LOG-1.png",
+      "ink": "#f6f6f6",
+      "markW": 3.875,
+      "markH": 4.8,
+      "logo": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/pac-12.png"
+     },
+     {
+      "conf": "PAC12",
+      "x": 77.8,
+      "y": 25,
+      "w": 4.47,
+      "h": 5.4,
+      "rot": -90,
+      "mark": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/conf-marks/LOG-2.png",
+      "ink": "#f6f6f6",
+      "markW": 3.875,
+      "markH": 4.8,
+      "logo": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/pac-12.png"
+     }
+    ]
+   },
    "jerseySkins": {
     "home": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/LOG-home.png",
     "away": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/LOG-away.png"
@@ -7098,6 +7258,38 @@
     "name": "McCarthey Athletic Center",
     "city": "Spokane",
     "state": "WA"
+   },
+   "court": {
+    "floorImageURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/SPO-clean.jpg",
+    "floorLines": "picture",
+    "confSlots": [
+     {
+      "conf": "PAC12",
+      "x": 14.5,
+      "y": 25,
+      "w": 6.03,
+      "h": 7.4,
+      "rot": -90,
+      "mark": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/conf-marks/SPO-1.png",
+      "ink": "#f6f6f6",
+      "markW": 5.425,
+      "markH": 6.8,
+      "logo": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/pac-12.png"
+     },
+     {
+      "conf": "PAC12",
+      "x": 79.5,
+      "y": 25,
+      "w": 6.03,
+      "h": 7.4,
+      "rot": 90,
+      "mark": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/conf-marks/SPO-2.png",
+      "ink": "#f6f6f6",
+      "markW": 5.425,
+      "markH": 6.8,
+      "logo": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/pac-12.png"
+     }
+    ]
    },
    "jerseySkins": {
     "home": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/SPO-home.png",
@@ -7616,6 +7808,38 @@
     "city": "Pullman",
     "state": "WA"
    },
+   "court": {
+    "floorImageURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/PUL-clean.jpg",
+    "floorLines": "picture",
+    "confSlots": [
+     {
+      "conf": "PAC12",
+      "x": 11.05,
+      "y": 37.5,
+      "w": 6.66,
+      "h": 8.2,
+      "rot": 0,
+      "mark": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/conf-marks/PUL-1.png",
+      "ink": "#f6f6f6",
+      "markW": 6.05,
+      "markH": 7.6,
+      "logo": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/pac-12.png"
+     },
+     {
+      "conf": "PAC12",
+      "x": 83.15,
+      "y": 12.5,
+      "w": 6.66,
+      "h": 8.2,
+      "rot": 0,
+      "mark": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/conf-marks/PUL-2.png",
+      "ink": "#f6f6f6",
+      "markW": 6.05,
+      "markH": 7.6,
+      "logo": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/pac-12.png"
+     }
+    ]
+   },
    "jerseySkins": {
     "home": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/PUL-home.png",
     "away": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/PUL-away.png"
@@ -7644,6 +7868,38 @@
     "name": "Gill Coliseum",
     "city": "Corvallis",
     "state": "OR"
+   },
+   "court": {
+    "floorImageURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/CRV-clean.jpg",
+    "floorLines": "picture",
+    "confSlots": [
+     {
+      "conf": "PAC12",
+      "x": 11.15,
+      "y": 11.1,
+      "w": 6.2,
+      "h": 7.6,
+      "rot": 0,
+      "mark": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/conf-marks/CRV-1.png",
+      "ink": "#141822",
+      "markW": 5.6,
+      "markH": 7.0,
+      "logo": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/pac-12.png"
+     },
+     {
+      "conf": "PAC12",
+      "x": 83.2,
+      "y": 38.6,
+      "w": 6.2,
+      "h": 7.6,
+      "rot": 0,
+      "mark": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/conf-marks/CRV-2.png",
+      "ink": "#141822",
+      "markW": 5.6,
+      "markH": 7.0,
+      "logo": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/pac-12.png"
+     }
+    ]
    },
    "jerseySkins": {
     "home": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/CRV-home.png",
@@ -9146,6 +9402,38 @@
     "name": "Strahan Coliseum",
     "city": "San Marcos",
     "state": "TX"
+   },
+   "court": {
+    "floorImageURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/SMC-clean.jpg",
+    "floorLines": "picture",
+    "confSlots": [
+     {
+      "conf": "PAC12",
+      "x": 15.85,
+      "y": 25,
+      "w": 4.08,
+      "h": 4.9,
+      "rot": 90,
+      "mark": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/conf-marks/SMC-1.png",
+      "ink": "#f6f6f6",
+      "markW": 3.475,
+      "markH": 4.3,
+      "logo": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/pac-12.png"
+     },
+     {
+      "conf": "PAC12",
+      "x": 78.15,
+      "y": 25,
+      "w": 4.08,
+      "h": 4.9,
+      "rot": -90,
+      "mark": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/conf-marks/SMC-2.png",
+      "ink": "#f6f6f6",
+      "markW": 3.475,
+      "markH": 4.3,
+      "logo": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/pac-12.png"
+     }
+    ]
    },
    "jerseySkins": {
     "home": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/SMC-home.png",
