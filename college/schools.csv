@@ -218,7 +218,7 @@ BRO,Brookings Jackrabbits,South Dakota State,Jackrabbits,SDST,SUM,SD,Brookings,4
 STP,St. Paul Tommies,St. Thomas,Tommies,STMN,SUM,MN,St. Paul,44.944,-93.093,Lee and Penny Anderson Arena,5000,#500778,#97999b,#ffffff,2900,0,0,0,,University of St. Thomas
 CLE,Cleveland Vikings,Cleveland State,Vikings,CLEV,HOR,OH,Cleveland,41.499,-81.695,Wolstein Center,13610,#006a4d,#ffffff,#000000,325,3,0,0,,Cleveland State University
 DET,Detroit Titans,Detroit Mercy,Titans,DETM,HOR,MI,Detroit,42.331,-83.046,Calihan Hall,7917,#a5093e,#002d72,#ffffff,2174,6,0,0,,University of Detroit Mercy
-GB,Green Bay Phoenix,Green Bay,Phoenix,GP,HOR,WI,Ashwaubenon,44.482,-88.07,Resch Center,9729,#006f44,#ffffff,#000000,2739,5,0,0,,University of Wisconsin–Green Bay
+GB,Green Bay Phoenix,Green Bay,Phoenix,GP,HOR,WI,Ashwaubenon,44.482,-88.07,Kress Center,4018,#006f44,#ffffff,#000000,2739,5,0,0,,University of Wisconsin–Green Bay
 IDY,Indy Jaguars,IU Indy,Jaguars,IUPU,HOR,IN,Indianapolis,39.768,-86.158,James T. Morris Arena,4500,#990000,#ffd700,#ffffff,85,1,0,0,,Indiana University Indianapolis
 ESD,East Side Panthers,Milwaukee,Panthers,MILW,HOR,WI,Milwaukee,43.039,-87.906,UW–Milwaukee Panther Arena,10783,#000000,#ffbd00,#ffffff,270,4,0,0,,University of Wisconsin-Milwaukee
 HLH,Highland Heights Norse,Northern Kentucky,Norse,NKU,HOR,KY,Highland Heights,39.033,-84.452,Truist Arena,9400,#ffc72c,#000000,#ffffff,94,3,0,0,,Northern Kentucky University
@@ -226,7 +226,7 @@ ROC,Rochester Golden Grizzlies,Oakland,Golden Grizzlies,OAK,HOR,MI,Rochester,42.
 FWA,Fort Wayne Mastodons,Purdue Fort Wayne,Mastodons,PFW,HOR,IN,Fort Wayne,41.131,-85.129,Hilliard Gates Sports Center,2300,#000000,#cfb991,#ffffff,2870,0,0,0,,Purdue University Fort Wayne
 MOO,Moon Colonials,Robert Morris,Colonials,RMU,HOR,PA,Moon Township,40.509,-80.239,UPMC Events Center,4000,#14234b,#a6192e,#ffffff,2523,9,0,0,,Robert Morris University
 FRB,Fairborn Raiders,Wright State,Raiders,WRST,HOR,OH,Fairborn,39.821,-84.019,Nutter Center,9500,#046a38,#cba052,#ffffff,2750,5,0,0,,Wright State University
-YOU,Youngstown Penguins,Youngstown State,Penguins,YSU,HOR,OH,Youngstown,41.1,-80.65,Beeghly Center,6300,#e31837,#ffffff,#000000,2754,0,0,0,,Youngstown State University
+YOU,Youngstown Penguins,Youngstown State,Penguins,YSU,HOR,OH,Youngstown,41.1,-80.65,Zidian Family Arena at Beeghly Center,4633,#e31837,#ffffff,#000000,2754,0,0,0,,Youngstown State University
 CLV,Clarksville Governors,Austin Peay,Governors,APSU,WAC,TN,Clarksville,36.53,-87.359,F&M Bank Arena,5500,#c41e3a,#ffffff,#000000,2046,7,0,0,,Austin Peay State University
 HGL,Highlands Knights,Bellarmine,Knights,BELL,ASUN,KY,Louisville,38.254,-85.759,Knights Hall,2196,#a6192e,#a2aaad,#ffffff,91,0,0,0,,Bellarmine University
 CNW,Conway Bears,Central Arkansas,Bears,CARK,WAC,AR,Conway,35.089,-92.442,Farris Center,6000,#4f2d7f,#a7a8aa,#ffffff,2110,0,0,0,,University of Central Arkansas

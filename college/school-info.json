@@ -10705,6 +10705,38 @@
     "city": "DeKalb",
     "state": "IL"
    },
+   "court": {
+    "floorImageURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/DKB-clean.jpg",
+    "floorLines": "picture",
+    "confSlots": [
+     {
+      "conf": "HOR",
+      "x": 14.9,
+      "y": 25.0,
+      "w": 10.4,
+      "h": 6.2,
+      "rot": -90,
+      "mark": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/conf-marks/DKB-1.png",
+      "ink": "#1a1a1e",
+      "markW": 10.4,
+      "markH": 5.6,
+      "logo": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/horizon.png"
+     },
+     {
+      "conf": "HOR",
+      "x": 79.1,
+      "y": 25.0,
+      "w": 10.4,
+      "h": 6.2,
+      "rot": 90,
+      "mark": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/conf-marks/DKB-2.png",
+      "ink": "#c41e28",
+      "markW": 10.4,
+      "markH": 5.6,
+      "logo": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/horizon.png"
+     }
+    ]
+   },
    "jerseySkins": {
     "home": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/DKB-home.png",
     "away": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/DKB-away.png"
@@ -12527,6 +12559,38 @@
     "city": "Cleveland",
     "state": "OH"
    },
+   "court": {
+    "floorImageURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/CLE-clean.jpg",
+    "floorLines": "picture",
+    "confSlots": [
+     {
+      "conf": "HOR",
+      "x": 15.3,
+      "y": 25.0,
+      "w": 10.4,
+      "h": 6.4,
+      "rot": -90,
+      "mark": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/conf-marks/CLE-1.png",
+      "ink": "#f8f8f6",
+      "markW": 10.625,
+      "markH": 5.8,
+      "logo": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/horizon.png"
+     },
+     {
+      "conf": "HOR",
+      "x": 78.7,
+      "y": 25.0,
+      "w": 10.4,
+      "h": 6.4,
+      "rot": 90,
+      "mark": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/conf-marks/CLE-2.png",
+      "ink": "#f8f8f6",
+      "markW": 10.625,
+      "markH": 5.8,
+      "logo": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/horizon.png"
+     }
+    ]
+   },
    "jerseySkins": {
     "home": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/CLE-home.png",
     "away": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/CLE-away.png"
@@ -12556,6 +12620,36 @@
     "city": "Detroit",
     "state": "MI"
    },
+   "court": {
+    "floorImageURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/DET-clean.jpg",
+    "floorLines": "picture",
+    "confSlots": [
+     {
+      "conf": "HOR",
+      "x": 16.2,
+      "y": 25.0,
+      "w": 10.4,
+      "h": 6.0,
+      "rot": -90,
+      "mark": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/conf-marks/DET-1.png",
+      "markW": 9.85,
+      "markH": 5.4,
+      "logo": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/horizon.png"
+     },
+     {
+      "conf": "HOR",
+      "x": 77.8,
+      "y": 25.0,
+      "w": 10.4,
+      "h": 6.0,
+      "rot": 90,
+      "mark": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/conf-marks/DET-2.png",
+      "markW": 9.85,
+      "markH": 5.4,
+      "logo": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/horizon.png"
+     }
+    ]
+   },
    "jerseySkins": {
     "home": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/DET-home.png",
     "away": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/DET-away.png"
@@ -12578,10 +12672,10 @@
     "latitude": 44.482,
     "longitude": -88.07
    },
-   "stadiumCapacity": 9729,
+   "stadiumCapacity": 4018,
    "conf": "HOR",
    "venue": {
-    "name": "Resch Center",
+    "name": "Kress Center",
     "city": "Green Bay",
     "state": "WI"
    },
@@ -12591,28 +12685,28 @@
     "confSlots": [
      {
       "conf": "HOR",
-      "x": 16.425,
-      "y": 24.975,
-      "w": 10.4,
-      "h": 4.4,
+      "x": 16.375,
+      "y": 25.0,
+      "w": 10.34,
+      "h": 5.95,
       "rot": -90,
       "mark": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/conf-marks/GB-1.png",
-      "ink": "#eaeceb",
-      "markW": 10.25,
-      "markH": 4.75,
+      "ink": "#ece2ba",
+      "markW": 9.75,
+      "markH": 5.35,
       "logo": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/horizon.png"
      },
      {
       "conf": "HOR",
-      "x": 77.95,
+      "x": 77.625,
       "y": 25.0,
-      "w": 10.4,
-      "h": 4.4,
+      "w": 10.34,
+      "h": 5.95,
       "rot": 90,
       "mark": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/conf-marks/GB-2.png",
-      "ink": "#eaebeb",
-      "markW": 10.3,
-      "markH": 4.7,
+      "ink": "#ece2ba",
+      "markW": 9.75,
+      "markH": 5.35,
       "logo": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/horizon.png"
      }
     ]
@@ -12645,6 +12739,38 @@
     "name": "James T. Morris Arena",
     "city": "Indianapolis",
     "state": "IN"
+   },
+   "court": {
+    "floorImageURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/IDY-clean.jpg",
+    "floorLines": "picture",
+    "confSlots": [
+     {
+      "conf": "HOR",
+      "x": 14.35,
+      "y": 25.0,
+      "w": 9.88,
+      "h": 5.7,
+      "rot": -90,
+      "mark": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/conf-marks/IDY-1.png",
+      "ink": "#8e1c34",
+      "markW": 9.275,
+      "markH": 5.1,
+      "logo": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/horizon.png"
+     },
+     {
+      "conf": "HOR",
+      "x": 79.65,
+      "y": 25.0,
+      "w": 9.88,
+      "h": 5.7,
+      "rot": 90,
+      "mark": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/conf-marks/IDY-2.png",
+      "ink": "#8e1c34",
+      "markW": 9.275,
+      "markH": 5.1,
+      "logo": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/horizon.png"
+     }
+    ]
    },
    "jerseySkins": {
     "home": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/IDY-home.png",
@@ -12681,28 +12807,26 @@
     "confSlots": [
      {
       "conf": "HOR",
-      "x": 16.425,
-      "y": 24.975,
-      "w": 10.4,
-      "h": 4.4,
+      "x": 15.35,
+      "y": 25.0,
+      "w": 10.27,
+      "h": 5.9,
       "rot": -90,
       "mark": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/conf-marks/ESD-1.png",
-      "ink": "#020202",
-      "markW": 10.25,
-      "markH": 4.75,
+      "markW": 9.675,
+      "markH": 5.3,
       "logo": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/horizon.png"
      },
      {
       "conf": "HOR",
-      "x": 77.975,
-      "y": 24.975,
-      "w": 10.4,
-      "h": 4.4,
+      "x": 78.65,
+      "y": 25.0,
+      "w": 10.27,
+      "h": 5.9,
       "rot": 90,
       "mark": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/conf-marks/ESD-2.png",
-      "ink": "#020202",
-      "markW": 10.35,
-      "markH": 4.75,
+      "markW": 9.675,
+      "markH": 5.3,
       "logo": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/horizon.png"
      }
     ]
@@ -12736,6 +12860,38 @@
     "city": "Highland Heights",
     "state": "KY"
    },
+   "court": {
+    "floorImageURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/HLH-clean.jpg",
+    "floorLines": "picture",
+    "confSlots": [
+     {
+      "conf": "HOR",
+      "x": 15.65,
+      "y": 25.0,
+      "w": 10.25,
+      "h": 5.9,
+      "rot": -90,
+      "mark": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/conf-marks/HLH-1.png",
+      "ink": "#f8f6ec",
+      "markW": 9.65,
+      "markH": 5.3,
+      "logo": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/horizon.png"
+     },
+     {
+      "conf": "HOR",
+      "x": 78.35,
+      "y": 25.0,
+      "w": 10.25,
+      "h": 5.9,
+      "rot": 90,
+      "mark": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/conf-marks/HLH-2.png",
+      "ink": "#f8f6ec",
+      "markW": 9.65,
+      "markH": 5.3,
+      "logo": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/horizon.png"
+     }
+    ]
+   },
    "jerseySkins": {
     "home": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/HLH-home.png",
     "away": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/HLH-away.png"
@@ -12764,6 +12920,38 @@
     "name": "OU Credit Union O'rena",
     "city": "Rochester",
     "state": "MI"
+   },
+   "court": {
+    "floorImageURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/ROC-clean.jpg",
+    "floorLines": "picture",
+    "confSlots": [
+     {
+      "conf": "HOR",
+      "x": 15.0,
+      "y": 25.0,
+      "w": 10.4,
+      "h": 6.2,
+      "rot": -90,
+      "mark": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/conf-marks/ROC-1.png",
+      "ink": "#f6f2e8",
+      "markW": 10.25,
+      "markH": 5.6,
+      "logo": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/horizon.png"
+     },
+     {
+      "conf": "HOR",
+      "x": 79.0,
+      "y": 25.0,
+      "w": 10.4,
+      "h": 6.2,
+      "rot": 90,
+      "mark": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/conf-marks/ROC-2.png",
+      "ink": "#f6f2e8",
+      "markW": 10.25,
+      "markH": 5.6,
+      "logo": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/horizon.png"
+     }
+    ]
    },
    "jerseySkins": {
     "home": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/ROC-home.png",
@@ -12794,6 +12982,38 @@
     "city": "Fort Wayne",
     "state": "IN"
    },
+   "court": {
+    "floorImageURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/FWA-clean.jpg",
+    "floorLines": "picture",
+    "confSlots": [
+     {
+      "conf": "HOR",
+      "x": 13.6,
+      "y": 25.0,
+      "w": 10.06,
+      "h": 5.8,
+      "rot": -90,
+      "mark": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/conf-marks/FWA-1.png",
+      "ink": "#1c1c1e",
+      "markW": 9.45,
+      "markH": 5.2,
+      "logo": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/horizon.png"
+     },
+     {
+      "conf": "HOR",
+      "x": 80.4,
+      "y": 25.0,
+      "w": 10.06,
+      "h": 5.8,
+      "rot": 90,
+      "mark": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/conf-marks/FWA-2.png",
+      "ink": "#1c1c1e",
+      "markW": 9.45,
+      "markH": 5.2,
+      "logo": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/horizon.png"
+     }
+    ]
+   },
    "jerseySkins": {
     "home": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/FWA-home.png",
     "away": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/FWA-away.png"
@@ -12822,6 +13042,36 @@
     "name": "UPMC Events Center",
     "city": "Moon Township",
     "state": "PA"
+   },
+   "court": {
+    "floorImageURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/MOO-clean.jpg",
+    "floorLines": "picture",
+    "confSlots": [
+     {
+      "conf": "HOR",
+      "x": 15.6,
+      "y": 25.0,
+      "w": 10.06,
+      "h": 5.8,
+      "rot": -90,
+      "mark": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/conf-marks/MOO-1.png",
+      "markW": 9.45,
+      "markH": 5.2,
+      "logo": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/horizon.png"
+     },
+     {
+      "conf": "HOR",
+      "x": 78.4,
+      "y": 25.0,
+      "w": 10.06,
+      "h": 5.8,
+      "rot": 90,
+      "mark": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/conf-marks/MOO-2.png",
+      "markW": 9.45,
+      "markH": 5.2,
+      "logo": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/horizon.png"
+     }
+    ]
    },
    "jerseySkins": {
     "home": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/MOO-home.png",
@@ -12852,6 +13102,38 @@
     "city": "Fairborn",
     "state": "OH"
    },
+   "court": {
+    "floorImageURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/FRB-clean.jpg",
+    "floorLines": "picture",
+    "confSlots": [
+     {
+      "conf": "HOR",
+      "x": 15.45,
+      "y": 25.0,
+      "w": 10.27,
+      "h": 5.9,
+      "rot": -90,
+      "mark": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/conf-marks/FRB-1.png",
+      "ink": "#f6f4f0",
+      "markW": 9.675,
+      "markH": 5.3,
+      "logo": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/horizon.png"
+     },
+     {
+      "conf": "HOR",
+      "x": 78.55,
+      "y": 25.0,
+      "w": 10.27,
+      "h": 5.9,
+      "rot": 90,
+      "mark": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/conf-marks/FRB-2.png",
+      "ink": "#f6f4f0",
+      "markW": 9.675,
+      "markH": 5.3,
+      "logo": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/horizon.png"
+     }
+    ]
+   },
    "jerseySkins": {
     "home": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/FRB-home.png",
     "away": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/FRB-away.png"
@@ -12874,12 +13156,44 @@
     "latitude": 41.1,
     "longitude": -80.65
    },
-   "stadiumCapacity": 6300,
+   "stadiumCapacity": 4633,
    "conf": "HOR",
    "venue": {
-    "name": "Beeghly Center",
+    "name": "Zidian Family Arena",
     "city": "Youngstown",
     "state": "OH"
+   },
+   "court": {
+    "floorImageURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/YOU-clean.jpg",
+    "floorLines": "picture",
+    "confSlots": [
+     {
+      "conf": "HOR",
+      "x": 14.825,
+      "y": 25.0,
+      "w": 10.4,
+      "h": 6.25,
+      "rot": -90,
+      "mark": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/conf-marks/YOU-1.png",
+      "ink": "#f8f6f4",
+      "markW": 10.35,
+      "markH": 5.65,
+      "logo": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/horizon.png"
+     },
+     {
+      "conf": "HOR",
+      "x": 79.175,
+      "y": 25.0,
+      "w": 10.4,
+      "h": 6.25,
+      "rot": 90,
+      "mark": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/conf-marks/YOU-2.png",
+      "ink": "#f8f6f4",
+      "markW": 10.35,
+      "markH": 5.65,
+      "logo": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/horizon.png"
+     }
+    ]
    },
    "jerseySkins": {
     "home": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/YOU-home.png",

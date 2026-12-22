@@ -44,9 +44,9 @@ PRV,Providence,"Real floor (Amica Mutual Pavilion, Dave Gavitt Court): measured 
 LAW,Kansas,"Real floor (Allen Fieldhouse, James Naismith Court): measured from ESPN, FOX, FS1 and CBS Sports Network frames of 2026-27 and 2025-26 home games there, with the 2026-27 Big 12 lane mark"
 PAL,Stanford,"Real floor, 2026-27 (Maples Pavilion, Tara VanDerveer Court): measured from ACC Network frames of 2026-27 home games"
 PLS,UIC,Real floor (Credit Union 1 Arena): measured from TV frames of 2025-26 and 2026-27 home games; the Flames script is traced.
-ESD,Milwaukee,"Fan concept by Rygi13 (SportsLogos.net forum ""NCAA Basketball Court Redesigns"", posted 2022-01-14, https://boards.sportslogos.net/topic/124780-ncaa-basketball-court-redesigns-colorado-added/page/4/#comment-3243904; court template credited to Darth Brooks), not the real floor: its painted lights and hoops taken out, the old 20'9"" arcs and restricted arcs redrawn to NCAA lines"
+ESD,Milwaukee,Real floor (UW-Milwaukee Panther Arena): measured from TV frames of 2024-25 to 2026-27 home games; end lettering's font approximate
 MIL,Marquette,"Real floor (Fiserv Forum, Al McGuire Court): measured from TV frames of 2025-26 and 2026-27 home games there, with the Big East mark"
-GB,Green Bay,"Fan concept by Rygi13 (SportsLogos.net forum ""NCAA Basketball Court Redesigns"", posted 2022-01-29, https://boards.sportslogos.net/topic/124780-ncaa-basketball-court-redesigns-colorado-added/page/4/#comment-3247713; court template credited to Darth Brooks), not the real floor: its painted lights and hoops taken out, the old 20'9"" arcs and restricted arcs redrawn to NCAA lines"
+GB,Green Bay,"Real floor (Kress Center, Carol's Court): measured from TV frames of 2025-26 and 2026-27 home games; Capital mark approximate"
 NSH,Vanderbilt,"Alex's aerial photo + vucommodores.com 2026 photos: Ingram Court at Memorial Gymnasium - maple, black lines, the big black V outlined in white at center, SEC logos in the lanes, black bands with VANDERBILT table side and COMMODORES bench side, Ingram Court at Memorial Gymnasium on the wood; end-band lettering not seen; NCAA lines"
 SOR,Seton Hall,"Real floor (Prudential Center): measured from TV frames of 2025-26 and 2026-27 home games there, with the Big East mark"
 ORL,UCF,"Real floor (Addition Financial Arena): measured from ESPN, FOX, FS1 and CBS Sports Network frames of 2026-27 and 2025-26 home games there, with the 2026-27 Big 12 lane mark"
@@ -209,3 +209,13 @@ SBA,UC Santa Barbara,Real floor (The Thunderdome): measured from TV frames and p
 IEM,California Baptist,Real floor (Fowler Events Center): measured from TV frames of 2025-26 and 2026-27 home games
 ORE,Utah Valley,Real floor (UCCU Center): measured from TV frames of 2025-26 and 2026-27 home games
 SAC,Sacramento State,"Real floor (Hornet Pavilion, Sky River Casino Court): measured from two photos of the whole floor and TV frames of 2025-26 home games; Big West marks in place of the Big Sky's"
+DKB,Northern Illinois,Real floor (Convocation Center): measured from the school's photos of the new floor of October 2023 and game photos and stills of fall 2026
+CLE,Cleveland State,Real floor (Wolstein Center): measured from TV frames of 2024-25 and 2025-26 home games and the school's photos of fall 2026; ends past the lanes approximate
+DET,Detroit Mercy,"Real floor (Calihan Hall, Dick Vitale Court): measured from TV frames of 2024-25 and 2025-26 home games; signature approximate"
+IDY,IU Indy,"Real floor (James T. Morris Arena, the new floor of 2026): measured from TV frames of 2026-27 home games; right end after the left"
+HLH,Northern Kentucky,"Real floor (Truist Arena, John L. Griffin Court): measured from TV frames of 2023-24 to 2025-26 home games"
+ROC,Oakland,"Real floor (OU Credit Union O'rena, the blacktop): measured from a photo of the whole floor, TV frames and photos of fall 2026"
+FWA,Purdue Fort Wayne,"Real floor (Gates Sports Center, Arnie Ball Court): measured from TV frames of 2025-26 and 2026-27 home games; signature and Lutheran Health Network mark approximate"
+MOO,Robert Morris,Real floor (UPMC Events Center): measured from TV frames of 2023-24 to 2025-26 home games
+FRB,Wright State,"Real floor (Nutter Center, the new floor of November 2026): measured from TV frames of 2026-27 home games; left end after the right, two small sponsor marks left out"
+YOU,Youngstown State,"Real floor (Zidian Family Arena at Beeghly Center, Rosselli Court): measured from TV frames of 2024-25 and 2025-26 home games and the school's court drawing"
