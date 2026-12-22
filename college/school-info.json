@@ -16102,6 +16102,38 @@
     "city": "Baltimore",
     "state": "MD"
    },
+   "court": {
+    "floorImageURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/WBA-clean.jpg",
+    "floorLines": "picture",
+    "confSlots": [
+     {
+      "conf": "MEAC",
+      "x": 21.95,
+      "y": 4.35,
+      "w": 9.1,
+      "h": 5.1,
+      "rot": 0,
+      "mark": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/conf-marks/WBA-1.png",
+      "ink": "#0e185c",
+      "markW": 8.5,
+      "markH": 4.5,
+      "logo": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/meac.png"
+     },
+     {
+      "conf": "MEAC",
+      "x": 72.05,
+      "y": 45.65,
+      "w": 9.1,
+      "h": 5.1,
+      "rot": 0,
+      "mark": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/conf-marks/WBA-2.png",
+      "ink": "#0e185c",
+      "markW": 8.5,
+      "markH": 4.5,
+      "logo": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/meac.png"
+     }
+    ]
+   },
    "jerseySkins": {
     "home": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/WBA-home.png",
     "away": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/WBA-away.png"
@@ -16130,6 +16162,38 @@
     "name": "Memorial Hall",
     "city": "Dover",
     "state": "DE"
+   },
+   "court": {
+    "floorImageURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/DOV-clean.jpg",
+    "floorLines": "picture",
+    "confSlots": [
+     {
+      "conf": "MEAC",
+      "x": 14.45,
+      "y": 24.3,
+      "w": 10.4,
+      "h": 4.4,
+      "rot": -90,
+      "mark": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/conf-marks/DOV-1.png",
+      "ink": "#84b8e8",
+      "markW": 10.575,
+      "markH": 3.3,
+      "logo": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/meac.png"
+     },
+     {
+      "conf": "MEAC",
+      "x": 79.55,
+      "y": 25.7,
+      "w": 10.4,
+      "h": 4.4,
+      "rot": 90,
+      "mark": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/conf-marks/DOV-2.png",
+      "ink": "#84b8e8",
+      "markW": 10.575,
+      "markH": 3.3,
+      "logo": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/meac.png"
+     }
+    ]
    },
    "jerseySkins": {
     "home": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/DOV-home.png",
@@ -16160,6 +16224,38 @@
     "city": "Washington",
     "state": "DC"
    },
+   "court": {
+    "floorImageURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/LDP-clean.jpg",
+    "floorLines": "picture",
+    "confSlots": [
+     {
+      "conf": "MEAC",
+      "x": 81.3,
+      "y": -1.575,
+      "w": 6.8,
+      "h": 4.4,
+      "rot": 0,
+      "mark": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/conf-marks/LDP-1.png",
+      "ink": "#f6f6f6",
+      "markW": 6.2,
+      "markH": 2.65,
+      "logo": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/meac.png"
+     },
+     {
+      "conf": "MEAC",
+      "x": 12.7,
+      "y": 51.575,
+      "w": 6.8,
+      "h": 4.4,
+      "rot": 0,
+      "mark": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/conf-marks/LDP-2.png",
+      "ink": "#f6f6f6",
+      "markW": 6.2,
+      "markH": 2.65,
+      "logo": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/meac.png"
+     }
+    ]
+   },
    "jerseySkins": {
     "home": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/LDP-home.png",
     "away": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/LDP-away.png"
@@ -16188,6 +16284,38 @@
     "name": "Hytche Athletic Center",
     "city": "Princess Anne",
     "state": "MD"
+   },
+   "court": {
+    "floorImageURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/PRA-clean.jpg",
+    "floorLines": "picture",
+    "confSlots": [
+     {
+      "conf": "MEAC",
+      "x": 15.3,
+      "y": 25.0,
+      "w": 10.4,
+      "h": 4.4,
+      "rot": -90,
+      "mark": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/conf-marks/PRA-1.png",
+      "ink": "#701a36",
+      "markW": 10.2,
+      "markH": 3.2,
+      "logo": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/meac.png"
+     },
+     {
+      "conf": "MEAC",
+      "x": 78.7,
+      "y": 25.0,
+      "w": 10.4,
+      "h": 4.4,
+      "rot": 90,
+      "mark": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/conf-marks/PRA-2.png",
+      "ink": "#701a36",
+      "markW": 10.2,
+      "markH": 3.2,
+      "logo": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/meac.png"
+     }
+    ]
    },
    "jerseySkins": {
     "home": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/PRA-home.png",
@@ -16218,6 +16346,38 @@
     "city": "Baltimore",
     "state": "MD"
    },
+   "court": {
+    "floorImageURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/BAL-clean.jpg",
+    "floorLines": "picture",
+    "confSlots": [
+     {
+      "conf": "MEAC",
+      "x": 66.0,
+      "y": 44.55,
+      "w": 10.2,
+      "h": 4.7,
+      "rot": 0,
+      "mark": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/conf-marks/BAL-1.png",
+      "ink": "#18327c",
+      "markW": 9.6,
+      "markH": 4.1,
+      "logo": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/meac.png"
+     },
+     {
+      "conf": "MEAC",
+      "x": 28.0,
+      "y": 5.45,
+      "w": 10.2,
+      "h": 4.7,
+      "rot": 0,
+      "mark": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/conf-marks/BAL-2.png",
+      "ink": "#18327c",
+      "markW": 9.6,
+      "markH": 4.1,
+      "logo": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/meac.png"
+     }
+    ]
+   },
    "jerseySkins": {
     "home": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/BAL-home.png",
     "away": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/BAL-away.png"
@@ -16246,6 +16406,38 @@
     "name": "Joseph G. Echols Memorial Hall",
     "city": "Norfolk",
     "state": "VA"
+   },
+   "court": {
+    "floorImageURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/TID-clean.jpg",
+    "floorLines": "picture",
+    "confSlots": [
+     {
+      "conf": "MEAC",
+      "x": 12.6,
+      "y": 25.3,
+      "w": 10.06,
+      "h": 4.4,
+      "rot": -90,
+      "mark": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/conf-marks/TID-1.png",
+      "ink": "#f6f6f6",
+      "markW": 9.45,
+      "markH": 3.0,
+      "logo": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/meac.png"
+     },
+     {
+      "conf": "MEAC",
+      "x": 81.4,
+      "y": 24.7,
+      "w": 10.06,
+      "h": 4.4,
+      "rot": 90,
+      "mark": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/conf-marks/TID-2.png",
+      "ink": "#f6f6f6",
+      "markW": 9.45,
+      "markH": 3.0,
+      "logo": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/meac.png"
+     }
+    ]
    },
    "jerseySkins": {
     "home": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/TID-home.png",
@@ -16276,6 +16468,38 @@
     "city": "Durham",
     "state": "NC"
    },
+   "court": {
+    "floorImageURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/BUL-clean.jpg",
+    "floorLines": "picture",
+    "confSlots": [
+     {
+      "conf": "MEAC",
+      "x": 73.05,
+      "y": 4.45,
+      "w": 7.9,
+      "h": 4.4,
+      "rot": 0,
+      "mark": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/conf-marks/BUL-1.png",
+      "ink": "#70162c",
+      "markW": 7.3,
+      "markH": 2.7,
+      "logo": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/meac.png"
+     },
+     {
+      "conf": "MEAC",
+      "x": 20.95,
+      "y": 45.55,
+      "w": 7.9,
+      "h": 4.4,
+      "rot": 0,
+      "mark": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/conf-marks/BUL-2.png",
+      "ink": "#70162c",
+      "markW": 7.3,
+      "markH": 2.7,
+      "logo": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/meac.png"
+     }
+    ]
+   },
    "jerseySkins": {
     "home": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/BUL-home.png",
     "away": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/BUL-away.png"
@@ -16304,6 +16528,38 @@
     "name": "SHM Memorial Center",
     "city": "Orangeburg",
     "state": "SC"
+   },
+   "court": {
+    "floorImageURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/ORG-clean.jpg",
+    "floorLines": "picture",
+    "confSlots": [
+     {
+      "conf": "MEAC",
+      "x": 15.35,
+      "y": 24.9,
+      "w": 10.4,
+      "h": 4.4,
+      "rot": -90,
+      "mark": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/conf-marks/ORG-1.png",
+      "ink": "#f6f6f6",
+      "markW": 12.05,
+      "markH": 3.7,
+      "logo": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/meac.png"
+     },
+     {
+      "conf": "MEAC",
+      "x": 78.65,
+      "y": 25.1,
+      "w": 10.4,
+      "h": 4.4,
+      "rot": 90,
+      "mark": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/conf-marks/ORG-2.png",
+      "ink": "#f6f6f6",
+      "markW": 12.05,
+      "markH": 3.7,
+      "logo": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/meac.png"
+     }
+    ]
    },
    "jerseySkins": {
     "home": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/ORG-home.png",
