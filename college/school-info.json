@@ -22673,6 +22673,21 @@
    "abbrev": "Big Sky",
    "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/big-sky.png",
    "tourney": "Big Sky Tournament",
+   "tourneySites": {
+    "2026": {
+     "city": "Boise",
+     "state": "ID",
+     "arena": "Idaho Central Arena",
+     "seats": 5732,
+     "latitude": 43.6141,
+     "longitude": -116.205,
+     "kind": "arena",
+     "court": {
+      "floorImageURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/neutral/bsky-2026.jpg",
+      "floorLines": "picture"
+     }
+    }
+   },
    "tourneySite": {
     "city": "Boise",
     "state": "ID",
@@ -22680,7 +22695,11 @@
     "seats": 5732,
     "latitude": 43.6141,
     "longitude": -116.205,
-    "kind": "arena"
+    "kind": "arena",
+    "court": {
+     "floorImageURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/neutral/bsky-2026.jpg",
+     "floorLines": "picture"
+    }
    }
   },
   "SUM": {
