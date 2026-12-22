@@ -9420,6 +9420,10 @@
     "name": "Moody Coliseum",
     "city": "Abilene",
     "state": "TX"
+   },
+   "jerseySkins": {
+    "home": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/ABI-home.png",
+    "away": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/ABI-away.png"
    }
   },
   "IEM": {
@@ -9503,6 +9507,10 @@
     "name": "EECU Center",
     "city": "Stephenville",
     "state": "TX"
+   },
+   "jerseySkins": {
+    "home": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/STV-home.png",
+    "away": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/STV-away.png"
    }
   },
   "ARL": {
@@ -9528,6 +9536,10 @@
     "name": "College Park Center",
     "city": "Arlington",
     "state": "TX"
+   },
+   "jerseySkins": {
+    "home": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/ARL-home.png",
+    "away": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/ARL-away.png"
    }
   },
   "STG": {
@@ -10513,6 +10525,10 @@
     "name": "F&M Bank Arena",
     "city": "Clarksville",
     "state": "TN"
+   },
+   "jerseySkins": {
+    "home": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/CLV-home.png",
+    "away": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/CLV-away.png"
    }
   },
   "HGL": {
@@ -10563,6 +10579,10 @@
     "name": "Farris Center",
     "city": "Conway",
     "state": "AR"
+   },
+   "jerseySkins": {
+    "home": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/CNW-home.png",
+    "away": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/CNW-away.png"
    }
   },
   "BLG": {
@@ -10588,6 +10608,10 @@
     "name": "Baptist Health Arena",
     "city": "Richmond",
     "state": "KY"
+   },
+   "jerseySkins": {
+    "home": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/BLG-home.png",
+    "away": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/BLG-away.png"
    }
   },
   "FMY": {
@@ -10688,6 +10712,10 @@
     "name": "Flowers Hall",
     "city": "Florence",
     "state": "AL"
+   },
+   "jerseySkins": {
+    "home": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/FLO-home.png",
+    "away": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/FLO-away.png"
    }
   },
   "FCO": {
@@ -10788,6 +10816,10 @@
     "name": "The Coliseum",
     "city": "Carrollton",
     "state": "GA"
+   },
+   "jerseySkins": {
+    "home": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/CAR-home.png",
+    "away": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/CAR-away.png"
    }
   },
   "SHP": {
@@ -13285,6 +13317,10 @@
     "name": "Jack Stephens Center",
     "city": "Little Rock",
     "state": "AR"
+   },
+   "jerseySkins": {
+    "home": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/LR-home.png",
+    "away": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/LR-away.png"
    }
   },
   "MHD": {
