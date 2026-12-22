@@ -25422,7 +25422,11 @@
      "seats": 20478,
      "latitude": 39.9012,
      "longitude": -75.172,
-     "kind": "arena"
+     "kind": "arena",
+     "court": {
+      "floorImageURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/neutral/big-5-classic-2026.jpg",
+      "floorLines": "picture"
+     }
     }
    },
    {
