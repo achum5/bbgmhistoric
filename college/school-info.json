@@ -19574,6 +19574,38 @@
     "city": "North Charleston",
     "state": "SC"
    },
+   "court": {
+    "floorImageURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/NCH-clean.jpg",
+    "floorLines": "picture",
+    "confSlots": [
+     {
+      "conf": "BSO",
+      "x": 15.1,
+      "y": 25.45,
+      "w": 10.4,
+      "h": 4.4,
+      "rot": -90,
+      "mark": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/conf-marks/NCH-1.png",
+      "ink": "#0e284a",
+      "markW": 11.3,
+      "markH": 3.1,
+      "logo": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/big-south.png"
+     },
+     {
+      "conf": "BSO",
+      "x": 78.9,
+      "y": 24.55,
+      "w": 10.4,
+      "h": 4.4,
+      "rot": 90,
+      "mark": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/conf-marks/NCH-2.png",
+      "ink": "#0e284a",
+      "markW": 11.3,
+      "markH": 3.1,
+      "logo": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/big-south.png"
+     }
+    ]
+   },
    "jerseySkins": {
     "home": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/NCH-home.png",
     "away": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/NCH-away.png"
@@ -19602,6 +19634,38 @@
     "name": "Paul Porter Arena",
     "city": "Boiling Springs",
     "state": "NC"
+   },
+   "court": {
+    "floorImageURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/BSP-clean.jpg",
+    "floorLines": "picture",
+    "confSlots": [
+     {
+      "conf": "BSO",
+      "x": 15.45,
+      "y": 24.9,
+      "w": 10.4,
+      "h": 4.4,
+      "rot": -90,
+      "mark": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/conf-marks/BSP-1.png",
+      "ink": "#f6f6f6",
+      "markW": 11.4,
+      "markH": 3.225,
+      "logo": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/big-south.png"
+     },
+     {
+      "conf": "BSO",
+      "x": 78.55,
+      "y": 25.1,
+      "w": 10.4,
+      "h": 4.4,
+      "rot": 90,
+      "mark": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/conf-marks/BSP-2.png",
+      "ink": "#f6f6f6",
+      "markW": 11.4,
+      "markH": 3.225,
+      "logo": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/big-south.png"
+     }
+    ]
    },
    "jerseySkins": {
     "home": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/BSP-home.png",
@@ -19632,6 +19696,38 @@
     "city": "High Point",
     "state": "NC"
    },
+   "court": {
+    "floorImageURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/HPU-clean.jpg",
+    "floorLines": "picture",
+    "confSlots": [
+     {
+      "conf": "BSO",
+      "x": 16.3,
+      "y": 24.8,
+      "w": 10.4,
+      "h": 4.4,
+      "rot": -90,
+      "mark": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/conf-marks/HPU-1.png",
+      "ink": "#f6f6f6",
+      "markW": 11.225,
+      "markH": 3.325,
+      "logo": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/big-south.png"
+     },
+     {
+      "conf": "BSO",
+      "x": 77.7,
+      "y": 25.2,
+      "w": 10.4,
+      "h": 4.4,
+      "rot": 90,
+      "mark": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/conf-marks/HPU-2.png",
+      "ink": "#f6f6f6",
+      "markW": 11.225,
+      "markH": 3.325,
+      "logo": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/big-south.png"
+     }
+    ]
+   },
    "jerseySkins": {
     "home": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/HPU-home.png",
     "away": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/HPU-away.png"
@@ -19660,6 +19756,38 @@
     "name": "Joan Perry Brock Center",
     "city": "Farmville",
     "state": "VA"
+   },
+   "court": {
+    "floorImageURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/FRM-clean.jpg",
+    "floorLines": "picture",
+    "confSlots": [
+     {
+      "conf": "BSO",
+      "x": 16.15,
+      "y": 24.75,
+      "w": 10.4,
+      "h": 4.4,
+      "rot": -90,
+      "mark": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/conf-marks/FRM-1.png",
+      "ink": "#f6f6f6",
+      "markW": 10.725,
+      "markH": 3.225,
+      "logo": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/big-south.png"
+     },
+     {
+      "conf": "BSO",
+      "x": 77.85,
+      "y": 25.25,
+      "w": 10.4,
+      "h": 4.4,
+      "rot": 90,
+      "mark": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/conf-marks/FRM-2.png",
+      "ink": "#f6f6f6",
+      "markW": 10.725,
+      "markH": 3.225,
+      "logo": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/big-south.png"
+     }
+    ]
    },
    "jerseySkins": {
     "home": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/FRM-home.png",
@@ -19690,6 +19818,38 @@
     "city": "Clinton",
     "state": "SC"
    },
+   "court": {
+    "floorImageURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/CLI-clean.jpg",
+    "floorLines": "picture",
+    "confSlots": [
+     {
+      "conf": "BSO",
+      "x": 14.85,
+      "y": 24.9,
+      "w": 10.4,
+      "h": 4.4,
+      "rot": -90,
+      "mark": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/conf-marks/CLI-1.png",
+      "ink": "#28568e",
+      "markW": 10.825,
+      "markH": 3.225,
+      "logo": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/big-south.png"
+     },
+     {
+      "conf": "BSO",
+      "x": 79.15,
+      "y": 25.1,
+      "w": 10.4,
+      "h": 4.4,
+      "rot": 90,
+      "mark": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/conf-marks/CLI-2.png",
+      "ink": "#28568e",
+      "markW": 10.825,
+      "markH": 3.225,
+      "logo": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/big-south.png"
+     }
+    ]
+   },
    "jerseySkins": {
     "home": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/CLI-home.png",
     "away": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/CLI-away.png"
@@ -19718,6 +19878,38 @@
     "name": "Dedmon Center",
     "city": "Radford",
     "state": "VA"
+   },
+   "court": {
+    "floorImageURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/NRV-clean.jpg",
+    "floorLines": "picture",
+    "confSlots": [
+     {
+      "conf": "BSO",
+      "x": 15.95,
+      "y": 24.9,
+      "w": 10.4,
+      "h": 4.4,
+      "rot": -90,
+      "mark": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/conf-marks/NRV-1.png",
+      "ink": "#ba222c",
+      "markW": 10.4,
+      "markH": 3.0,
+      "logo": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/big-south.png"
+     },
+     {
+      "conf": "BSO",
+      "x": 78.05,
+      "y": 25.1,
+      "w": 10.4,
+      "h": 4.4,
+      "rot": 90,
+      "mark": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/conf-marks/NRV-2.png",
+      "ink": "#ba222c",
+      "markW": 10.4,
+      "markH": 3.0,
+      "logo": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/big-south.png"
+     }
+    ]
    },
    "jerseySkins": {
     "home": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/NRV-home.png",
@@ -19748,6 +19940,38 @@
     "city": "Asheville",
     "state": "NC"
    },
+   "court": {
+    "floorImageURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/ASH-clean.jpg",
+    "floorLines": "picture",
+    "confSlots": [
+     {
+      "conf": "BSO",
+      "x": 16.55,
+      "y": 24.95,
+      "w": 10.4,
+      "h": 4.4,
+      "rot": -90,
+      "mark": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/conf-marks/ASH-1.png",
+      "ink": "#f6f6f6",
+      "markW": 10.525,
+      "markH": 3.225,
+      "logo": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/big-south.png"
+     },
+     {
+      "conf": "BSO",
+      "x": 77.45,
+      "y": 25.05,
+      "w": 10.4,
+      "h": 4.4,
+      "rot": 90,
+      "mark": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/conf-marks/ASH-2.png",
+      "ink": "#f6f6f6",
+      "markW": 10.525,
+      "markH": 3.225,
+      "logo": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/big-south.png"
+     }
+    ]
+   },
    "jerseySkins": {
     "home": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/ASH-home.png",
     "away": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/ASH-away.png"
@@ -19777,6 +20001,38 @@
     "city": "Spartanburg",
     "state": "SC"
    },
+   "court": {
+    "floorImageURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/VLF-clean.jpg",
+    "floorLines": "picture",
+    "confSlots": [
+     {
+      "conf": "BSO",
+      "x": 14.9,
+      "y": 25.25,
+      "w": 10.4,
+      "h": 4.4,
+      "rot": -90,
+      "mark": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/conf-marks/VLF-1.png",
+      "ink": "#f6f6f6",
+      "markW": 10.4,
+      "markH": 2.875,
+      "logo": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/big-south.png"
+     },
+     {
+      "conf": "BSO",
+      "x": 79.1,
+      "y": 24.75,
+      "w": 10.4,
+      "h": 4.4,
+      "rot": 90,
+      "mark": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/conf-marks/VLF-2.png",
+      "ink": "#f6f6f6",
+      "markW": 10.4,
+      "markH": 2.875,
+      "logo": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/big-south.png"
+     }
+    ]
+   },
    "jerseySkins": {
     "home": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/VLF-home.png",
     "away": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/VLF-away.png"
@@ -19805,6 +20061,38 @@
     "name": "Winthrop Coliseum",
     "city": "Rock Hill",
     "state": "SC"
+   },
+   "court": {
+    "floorImageURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/RHL-clean.jpg",
+    "floorLines": "picture",
+    "confSlots": [
+     {
+      "conf": "BSO",
+      "x": 16.2,
+      "y": 25.05,
+      "w": 10.4,
+      "h": 4.4,
+      "rot": -90,
+      "mark": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/conf-marks/RHL-1.png",
+      "ink": "#601c2c",
+      "markW": 10.7,
+      "markH": 3.325,
+      "logo": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/big-south.png"
+     },
+     {
+      "conf": "BSO",
+      "x": 77.8,
+      "y": 24.95,
+      "w": 10.4,
+      "h": 4.4,
+      "rot": 90,
+      "mark": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/conf-marks/RHL-2.png",
+      "ink": "#601c2c",
+      "markW": 10.7,
+      "markH": 3.325,
+      "logo": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/big-south.png"
+     }
+    ]
    },
    "jerseySkins": {
     "home": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/RHL-home.png",
