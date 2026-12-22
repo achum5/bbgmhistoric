@@ -10873,6 +10873,10 @@
     "name": "Alabama A&M Events Center",
     "city": "Normal",
     "state": "AL"
+   },
+   "jerseySkins": {
+    "home": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/MDC-home.png",
+    "away": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/MDC-away.png"
    }
   },
   "MGY": {
@@ -10898,6 +10902,10 @@
     "name": "Dunn–Oliver Acadome",
     "city": "Montgomery",
     "state": "AL"
+   },
+   "jerseySkins": {
+    "home": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/MGY-home.png",
+    "away": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/MGY-away.png"
    }
   },
   "LOR": {
@@ -10923,6 +10931,10 @@
     "name": "Davey Whitney Complex",
     "city": "Lorman",
     "state": "MS"
+   },
+   "jerseySkins": {
+    "home": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/LOR-home.png",
+    "away": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/LOR-away.png"
    }
   },
   "PBF": {
@@ -10948,6 +10960,10 @@
     "name": "K. L. Johnson Complex",
     "city": "Pine Bluff",
     "state": "AR"
+   },
+   "jerseySkins": {
+    "home": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/PBF-home.png",
+    "away": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/PBF-away.png"
    }
   },
   "DYB": {
@@ -10973,6 +10989,10 @@
     "name": "Moore Gymnasium",
     "city": "Daytona Beach",
     "state": "FL"
+   },
+   "jerseySkins": {
+    "home": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/DYB-home.png",
+    "away": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/DYB-away.png"
    }
   },
   "TLR": {
@@ -10998,6 +11018,10 @@
     "name": "Lawson Multipurpose Center",
     "city": "Tallahassee",
     "state": "FL"
+   },
+   "jerseySkins": {
+    "home": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/TLR-home.png",
+    "away": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/TLR-away.png"
    }
   },
   "LPH": {
@@ -11023,6 +11047,10 @@
     "name": "Fredrick C. Hobdy Assembly Center",
     "city": "Grambling",
     "state": "LA"
+   },
+   "jerseySkins": {
+    "home": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/LPH-home.png",
+    "away": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/LPH-away.png"
    }
   },
   "JAC": {
@@ -11048,6 +11076,10 @@
     "name": "Williams Assembly Center",
     "city": "Jackson",
     "state": "MS"
+   },
+   "jerseySkins": {
+    "home": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/JAC-home.png",
+    "away": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/JAC-away.png"
    }
   },
   "ITB": {
@@ -11073,6 +11105,10 @@
     "name": "Harrison HPER Complex",
     "city": "Itta Bena",
     "state": "MS"
+   },
+   "jerseySkins": {
+    "home": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/ITB-home.png",
+    "away": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/ITB-away.png"
    }
   },
   "WLR": {
@@ -11098,6 +11134,10 @@
     "name": "William Nicks Building",
     "city": "Prairie View",
     "state": "TX"
+   },
+   "jerseySkins": {
+    "home": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/WLR-home.png",
+    "away": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/WLR-away.png"
    }
   },
   "SCO": {
@@ -11123,6 +11163,10 @@
     "name": "F. G. Clark Center",
     "city": "Baton Rouge",
     "state": "LA"
+   },
+   "jerseySkins": {
+    "home": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/SCO-home.png",
+    "away": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/SCO-away.png"
    }
   },
   "TWD": {
@@ -11148,6 +11192,10 @@
     "name": "Health & Physical Education Arena",
     "city": "Houston",
     "state": "TX"
+   },
+   "jerseySkins": {
+    "home": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/TWD-home.png",
+    "away": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/TWD-away.png"
    }
   },
   "WBA": {
