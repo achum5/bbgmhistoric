@@ -18575,6 +18575,38 @@
     "city": "New Britain",
     "state": "CT"
    },
+   "court": {
+    "floorImageURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/NBT-clean.jpg",
+    "floorLines": "picture",
+    "confSlots": [
+     {
+      "conf": "NEC",
+      "x": 14.7,
+      "y": 25.0,
+      "w": 9.53,
+      "h": 5.8,
+      "rot": -90,
+      "mark": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/conf-marks/NBT-1.png",
+      "ink": "#1e2e64",
+      "markW": 8.925,
+      "markH": 5.2,
+      "logo": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/nec.png"
+     },
+     {
+      "conf": "NEC",
+      "x": 79.3,
+      "y": 25.0,
+      "w": 9.53,
+      "h": 5.8,
+      "rot": 90,
+      "mark": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/conf-marks/NBT-2.png",
+      "ink": "#1e2e64",
+      "markW": 8.925,
+      "markH": 5.2,
+      "logo": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/nec.png"
+     }
+    ]
+   },
    "jerseySkins": {
     "home": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/NBT-home.png",
     "away": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/NBT-away.png"
@@ -18604,6 +18636,38 @@
     "city": "Chicago",
     "state": "IL"
    },
+   "court": {
+    "floorImageURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/SSD-clean.jpg",
+    "floorLines": "picture",
+    "confSlots": [
+     {
+      "conf": "NEC",
+      "x": 15.5,
+      "y": 25.0,
+      "w": 8.81,
+      "h": 5.4,
+      "rot": -90,
+      "mark": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/conf-marks/SSD-1.png",
+      "ink": "#0e6448",
+      "markW": 8.2,
+      "markH": 4.8,
+      "logo": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/nec.png"
+     },
+     {
+      "conf": "NEC",
+      "x": 78.5,
+      "y": 25.0,
+      "w": 8.81,
+      "h": 5.4,
+      "rot": 90,
+      "mark": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/conf-marks/SSD-2.png",
+      "ink": "#0e6448",
+      "markW": 8.2,
+      "markH": 4.8,
+      "logo": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/nec.png"
+     }
+    ]
+   },
    "jerseySkins": {
     "home": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/SSD-home.png",
     "away": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/SSD-away.png"
@@ -18629,9 +18693,41 @@
    "stadiumCapacity": 1862,
    "conf": "NEC",
    "venue": {
-    "name": "Rothman Center",
+    "name": "Bogota Savings Bank Center",
     "city": "Hackensack",
     "state": "NJ"
+   },
+   "court": {
+    "floorImageURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/TEA-clean.jpg",
+    "floorLines": "picture",
+    "confSlots": [
+     {
+      "conf": "NEC",
+      "x": 14.9,
+      "y": 25.0,
+      "w": 8.81,
+      "h": 5.4,
+      "rot": -90,
+      "mark": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/conf-marks/TEA-1.png",
+      "ink": "#5c2230",
+      "markW": 8.2,
+      "markH": 4.8,
+      "logo": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/nec.png"
+     },
+     {
+      "conf": "NEC",
+      "x": 79.1,
+      "y": 25.0,
+      "w": 8.81,
+      "h": 5.4,
+      "rot": 90,
+      "mark": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/conf-marks/TEA-2.png",
+      "ink": "#5c2230",
+      "markW": 8.2,
+      "markH": 4.8,
+      "logo": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/nec.png"
+     }
+    ]
    },
    "jerseySkins": {
     "home": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/TEA-home.png",
@@ -18662,6 +18758,38 @@
     "city": "DeWitt",
     "state": "NY"
    },
+   "court": {
+    "floorImageURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/DEW-clean.jpg",
+    "floorLines": "picture",
+    "confSlots": [
+     {
+      "conf": "NEC",
+      "x": 15.0,
+      "y": 25.0,
+      "w": 8.45,
+      "h": 5.2,
+      "rot": -90,
+      "mark": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/conf-marks/DEW-1.png",
+      "ink": "#24624c",
+      "markW": 7.85,
+      "markH": 4.6,
+      "logo": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/nec.png"
+     },
+     {
+      "conf": "NEC",
+      "x": 79.0,
+      "y": 25.0,
+      "w": 8.45,
+      "h": 5.2,
+      "rot": 90,
+      "mark": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/conf-marks/DEW-2.png",
+      "ink": "#24624c",
+      "markW": 7.85,
+      "markH": 4.6,
+      "logo": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/nec.png"
+     }
+    ]
+   },
    "jerseySkins": {
     "home": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/DEW-home.png",
     "away": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/DEW-away.png"
@@ -18687,9 +18815,41 @@
    "stadiumCapacity": 2500,
    "conf": "NEC",
    "venue": {
-    "name": "Steinberg Wellness Center",
+    "name": "Brooklyn Athletic Center",
     "city": "Brooklyn",
     "state": "NY"
+   },
+   "court": {
+    "floorImageURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/BKN-clean.jpg",
+    "floorLines": "picture",
+    "confSlots": [
+     {
+      "conf": "NEC",
+      "x": 13.4,
+      "y": 25.0,
+      "w": 7.72,
+      "h": 4.8,
+      "rot": -90,
+      "mark": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/conf-marks/BKN-1.png",
+      "ink": "#f6bc46",
+      "markW": 7.125,
+      "markH": 4.2,
+      "logo": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/nec.png"
+     },
+     {
+      "conf": "NEC",
+      "x": 80.6,
+      "y": 25.0,
+      "w": 7.72,
+      "h": 4.8,
+      "rot": 90,
+      "mark": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/conf-marks/BKN-2.png",
+      "ink": "#f6bc46",
+      "markW": 7.125,
+      "markH": 4.2,
+      "logo": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/nec.png"
+     }
+    ]
    },
    "jerseySkins": {
     "home": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/BKN-home.png",
@@ -18720,6 +18880,38 @@
     "city": "Erie",
     "state": "PA"
    },
+   "court": {
+    "floorImageURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/ERI-clean.jpg",
+    "floorLines": "picture",
+    "confSlots": [
+     {
+      "conf": "NEC",
+      "x": 14.95,
+      "y": 25.0,
+      "w": 7.9,
+      "h": 4.9,
+      "rot": -90,
+      "mark": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/conf-marks/ERI-1.png",
+      "ink": "#1c504a",
+      "markW": 7.3,
+      "markH": 4.3,
+      "logo": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/nec.png"
+     },
+     {
+      "conf": "NEC",
+      "x": 79.05,
+      "y": 25.0,
+      "w": 7.9,
+      "h": 4.9,
+      "rot": 90,
+      "mark": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/conf-marks/ERI-2.png",
+      "ink": "#1c504a",
+      "markW": 7.3,
+      "markH": 4.3,
+      "logo": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/nec.png"
+     }
+    ]
+   },
    "jerseySkins": {
     "home": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/ERI-home.png",
     "away": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/ERI-away.png"
@@ -18748,6 +18940,38 @@
     "name": "Jeffrey P. Hazell Athletics Center",
     "city": "West Haven",
     "state": "CT"
+   },
+   "court": {
+    "floorImageURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/WHV-clean.jpg",
+    "floorLines": "picture",
+    "confSlots": [
+     {
+      "conf": "NEC",
+      "x": 14.5,
+      "y": 25.0,
+      "w": 9.78,
+      "h": 5.8,
+      "rot": -90,
+      "mark": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/conf-marks/WHV-1.png",
+      "ink": "#f4be36",
+      "markW": 9.175,
+      "markH": 5.2,
+      "logo": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/nec.png"
+     },
+     {
+      "conf": "NEC",
+      "x": 79.5,
+      "y": 25.0,
+      "w": 9.78,
+      "h": 5.8,
+      "rot": 90,
+      "mark": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/conf-marks/WHV-2.png",
+      "ink": "#f4be36",
+      "markW": 9.175,
+      "markH": 5.2,
+      "logo": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/nec.png"
+     }
+    ]
    },
    "jerseySkins": {
     "home": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/WHV-home.png",
@@ -18811,6 +19035,38 @@
     "city": "Easton",
     "state": "MA"
    },
+   "court": {
+    "floorImageURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/BKT-clean.jpg",
+    "floorLines": "picture",
+    "confSlots": [
+     {
+      "conf": "NEC",
+      "x": 14.6,
+      "y": 25.0,
+      "w": 9.17,
+      "h": 5.6,
+      "rot": -90,
+      "mark": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/conf-marks/BKT-1.png",
+      "ink": "#3e2e54",
+      "markW": 8.575,
+      "markH": 5.0,
+      "logo": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/nec.png"
+     },
+     {
+      "conf": "NEC",
+      "x": 79.4,
+      "y": 25.0,
+      "w": 9.17,
+      "h": 5.6,
+      "rot": 90,
+      "mark": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/conf-marks/BKT-2.png",
+      "ink": "#3e2e54",
+      "markW": 8.575,
+      "markH": 5.0,
+      "logo": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/nec.png"
+     }
+    ]
+   },
    "jerseySkins": {
     "home": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/BKT-home.png",
     "away": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/BKT-away.png"
@@ -18839,6 +19095,38 @@
     "name": "Spiro Sports Center",
     "city": "Staten Island",
     "state": "NY"
+   },
+   "court": {
+    "floorImageURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/SIS-clean.jpg",
+    "floorLines": "picture",
+    "confSlots": [
+     {
+      "conf": "NEC",
+      "x": 14.6,
+      "y": 25.0,
+      "w": 8.45,
+      "h": 5.2,
+      "rot": -90,
+      "mark": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/conf-marks/SIS-1.png",
+      "ink": "#0e4238",
+      "markW": 7.85,
+      "markH": 4.6,
+      "logo": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/nec.png"
+     },
+     {
+      "conf": "NEC",
+      "x": 79.4,
+      "y": 25.0,
+      "w": 8.45,
+      "h": 5.2,
+      "rot": 90,
+      "mark": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/conf-marks/SIS-2.png",
+      "ink": "#0e4238",
+      "markW": 7.85,
+      "markH": 4.6,
+      "logo": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/nec.png"
+     }
+    ]
    },
    "jerseySkins": {
     "home": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/SIS-home.png",
