@@ -11450,6 +11450,10 @@
     "name": "Knights Hall",
     "city": "Louisville",
     "state": "KY"
+   },
+   "jerseySkins": {
+    "home": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/HGL-home.png",
+    "away": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/HGL-away.png"
    }
   },
   "CNW": {
@@ -11533,6 +11537,10 @@
     "name": "Alico Arena",
     "city": "Fort Myers",
     "state": "FL"
+   },
+   "jerseySkins": {
+    "home": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/FMY-home.png",
+    "away": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/FMY-away.png"
    }
   },
   "JAX": {
@@ -11558,6 +11566,10 @@
     "name": "Swisher Gymnasium",
     "city": "Jacksonville",
     "state": "FL"
+   },
+   "jerseySkins": {
+    "home": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/JAX-home.png",
+    "away": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/JAX-away.png"
    }
   },
   "GRH": {
@@ -11583,6 +11595,10 @@
     "name": "Allen Arena",
     "city": "Nashville",
     "state": "TN"
+   },
+   "jerseySkins": {
+    "home": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/GRH-home.png",
+    "away": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/GRH-away.png"
    }
   },
   "FLO": {
@@ -11637,6 +11653,10 @@
     "name": "UNF Arena",
     "city": "Jacksonville",
     "state": "FL"
+   },
+   "jerseySkins": {
+    "home": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/FCO-home.png",
+    "away": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/FCO-away.png"
    }
   },
   "MYP": {
@@ -11662,6 +11682,10 @@
     "name": "Curry Arena",
     "city": "Charlotte",
     "state": "NC"
+   },
+   "jerseySkins": {
+    "home": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/MYP-home.png",
+    "away": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/MYP-away.png"
    }
   },
   "DEL": {
@@ -11687,6 +11711,10 @@
     "name": "Edmunds Center",
     "city": "DeLand",
     "state": "FL"
+   },
+   "jerseySkins": {
+    "home": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/DEL-home.png",
+    "away": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/DEL-away.png"
    }
   },
   "CAR": {
@@ -14116,6 +14144,10 @@
     "name": "UWF Field House",
     "city": "Pensacola",
     "state": "FL"
+   },
+   "jerseySkins": {
+    "home": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/LRT-home.png",
+    "away": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/LRT-away.png"
    }
   },
   "BKT": {
