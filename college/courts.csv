@@ -31,7 +31,7 @@ NPH,Temple,"Real floor (the Liacouras Center): measured from TV frames of 2026-2
 ATL,Georgia Tech,"Georgia Tech's 2026 center-court photo and game photos (ramblinwreck.com) + ACC Network frames of 2026-27 home games: pale maple, navy lines, gold GT with navy keyline, navy ACC in bare lanes, navy GEORGIA TECH ends and McCAMISH PAVILION far band, wood past the near sideline; NCAA lines"
 CGB,Miami,"Real floor, 2026-27 (Watsco Center): drawn from ACC Network and ESPN frames of 2026-27 home games"
 WIC,Wichita State,"Real floor (Charles Koch Arena): measured from TV frames of 2026-27 home games, with the American mark"
-CHL,Brown,"Fan concept by Rygi13 (SportsLogos.net forum ""NCAA Basketball Court Redesigns"", posted 2021-12-27, https://boards.sportslogos.net/topic/124780-ncaa-basketball-court-redesigns-colorado-added/page/2/#comment-3240401; court template credited to Darth Brooks), not the real floor: its painted lights and hoops taken out, the old 20'9"" arcs and restricted arcs redrawn to NCAA lines"
+CHL,Brown,Real floor (Pizzitola Sports Center): measured from TV frames of 2024-25 to 2026-27 home games; BayCoast Bank lettering approximate
 LKN,Davidson,"Real floor (Belk Arena, McKillop Court): measured from TV frames of 2025-26 and 2026-27 home games, with the A10 mark; DC and lettering from Davidson's own art"
 SEA,Washington,"Alex's 12-08 photos of the Big Ten-era Hec Edmundson Pavilion floor (game view flattened by the lane corners, three apex and half court; wide view): natural maple, purple frame, WASHINGTON HUSKIES ends in gold, purple lanes with white B1G and white restricted arcs, the purple W (School Info logo, white keyline), Alaska marks by the sidelines (lettering set in type)"
 CHI,DePaul,"Real floor (Wintrust Arena): measured from TV frames of 2025-26 and 2026-27 home games there, with the Big East mark"
@@ -44,9 +44,9 @@ PRV,Providence,"Real floor (Amica Mutual Pavilion, Dave Gavitt Court): measured 
 LAW,Kansas,"Real floor (Allen Fieldhouse, James Naismith Court): measured from ESPN, FOX, FS1 and CBS Sports Network frames of 2026-27 and 2025-26 home games there, with the 2026-27 Big 12 lane mark"
 PAL,Stanford,"Real floor, 2026-27 (Maples Pavilion, Tara VanDerveer Court): measured from ACC Network frames of 2026-27 home games"
 PLS,UIC,Real floor (Credit Union 1 Arena): measured from TV frames of 2025-26 and 2026-27 home games; the Flames script is traced.
-ESD,Milwaukee,"Fan concept by Rygi13 (SportsLogos.net forum ""NCAA Basketball Court Redesigns"", posted 2022-01-14, https://boards.sportslogos.net/topic/124780-ncaa-basketball-court-redesigns-colorado-added/page/4/#comment-3243904; court template credited to Darth Brooks), not the real floor: its painted lights and hoops taken out, the old 20'9"" arcs and restricted arcs redrawn to NCAA lines"
+ESD,Milwaukee,Real floor (UW-Milwaukee Panther Arena): measured from TV frames of 2024-25 to 2026-27 home games; end lettering's font approximate
 MIL,Marquette,"Real floor (Fiserv Forum, Al McGuire Court): measured from TV frames of 2025-26 and 2026-27 home games there, with the Big East mark"
-GB,Green Bay,"Fan concept by Rygi13 (SportsLogos.net forum ""NCAA Basketball Court Redesigns"", posted 2022-01-29, https://boards.sportslogos.net/topic/124780-ncaa-basketball-court-redesigns-colorado-added/page/4/#comment-3247713; court template credited to Darth Brooks), not the real floor: its painted lights and hoops taken out, the old 20'9"" arcs and restricted arcs redrawn to NCAA lines"
+GB,Green Bay,"Real floor (Kress Center, Carol's Court): measured from TV frames of 2025-26 and 2026-27 home games; Capital mark approximate"
 NSH,Vanderbilt,"Alex's aerial photo + vucommodores.com 2026 photos: Ingram Court at Memorial Gymnasium - maple, black lines, the big black V outlined in white at center, SEC logos in the lanes, black bands with VANDERBILT table side and COMMODORES bench side, Ingram Court at Memorial Gymnasium on the wood; end-band lettering not seen; NCAA lines"
 SOR,Seton Hall,"Real floor (Prudential Center): measured from TV frames of 2025-26 and 2026-27 home games there, with the Big East mark"
 ORL,UCF,"Real floor (Addition Financial Arena): measured from ESPN, FOX, FS1 and CBS Sports Network frames of 2026-27 and 2025-26 home games there, with the 2026-27 Big 12 lane mark"
@@ -209,3 +209,111 @@ SBA,UC Santa Barbara,Real floor (The Thunderdome): measured from TV frames and p
 IEM,California Baptist,Real floor (Fowler Events Center): measured from TV frames of 2025-26 and 2026-27 home games
 ORE,Utah Valley,Real floor (UCCU Center): measured from TV frames of 2025-26 and 2026-27 home games
 SAC,Sacramento State,"Real floor (Hornet Pavilion, Sky River Casino Court): measured from two photos of the whole floor and TV frames of 2025-26 home games; Big West marks in place of the Big Sky's"
+DKB,Northern Illinois,Real floor (Convocation Center): measured from the school's photos of the new floor of October 2023 and game photos and stills of fall 2026
+CLE,Cleveland State,Real floor (Wolstein Center): measured from TV frames of 2024-25 and 2025-26 home games and the school's photos of fall 2026; ends past the lanes approximate
+DET,Detroit Mercy,"Real floor (Calihan Hall, Dick Vitale Court): measured from TV frames of 2024-25 and 2025-26 home games; signature approximate"
+IDY,IU Indy,"Real floor (James T. Morris Arena, the new floor of 2026): measured from TV frames of 2026-27 home games; right end after the left"
+HLH,Northern Kentucky,"Real floor (Truist Arena, John L. Griffin Court): measured from TV frames of 2023-24 to 2025-26 home games"
+ROC,Oakland,"Real floor (OU Credit Union O'rena, the blacktop): measured from a photo of the whole floor, TV frames and photos of fall 2026"
+FWA,Purdue Fort Wayne,"Real floor (Gates Sports Center, Arnie Ball Court): measured from TV frames of 2025-26 and 2026-27 home games; signature and Lutheran Health Network mark approximate"
+MOO,Robert Morris,Real floor (UPMC Events Center): measured from TV frames of 2023-24 to 2025-26 home games
+FRB,Wright State,"Real floor (Nutter Center, the new floor of November 2026): measured from TV frames of 2026-27 home games; left end after the right, two small sponsor marks left out"
+YOU,Youngstown State,"Real floor (Zidian Family Arena at Beeghly Center, Rosselli Court): measured from TV frames of 2024-25 and 2025-26 home games and the school's court drawing"
+MSD,Columbia,"Real floor (Levien Gymnasium, Jonathan D. Schiller Court): measured from TV frames of 2025-26 and 2026-27 home games; #ROARLIONROAR's place on the far left approximate"
+ITH,Cornell,Real floor (Newman Arena): measured from TV frames of 2025-26 and 2026-27 home games
+HAN,Dartmouth,Real floor (Leede Arena): measured from TV frames of 2025-26 and 2026-27 home games; right end's word after the left
+CAM,Harvard,"Real floor (Lavietes Pavilion, Thomas G. Stemberg '71 Court): measured from an overhead TV frame and TV frames of 2025-26 and 2026-27 home games; court name's font approximate"
+UCY,Penn,"Real floor (the Palestra, the new floor of 2026-27): measured from TV frames of 2026-27 home games; near band and the lane mark's small names approximate"
+NAS,Princeton,"Real floor (Jadwin Gymnasium, Peter Carril Court): measured from TV frames of 2025-26 and 2026-27 home games; signature taken off the floor"
+NHV,Yale,Real floor (John J. Lee Amphitheater): measured from TV frames of 2023 to 2026-27 home games; the lane's bulldog traced by hand
+CHT,Chattanooga,Real floor (McKenzie Arena): measured from TV frames of 2023 to 2026-27 home games; near band approximate
+JCI,East Tennessee State,"Real floor (Freedom Hall): right half measured from a TV frame of 2024-25, center from a 2026-27 photo; left end and near band after the right half"
+PMT,Furman,"Real floor (Timmons Arena, Ravenel Curry Court, 2025): one half measured from a video frame of a home game; the FURMAN end is a guess, a small sponsor mark by the half line left out"
+MCN,Mercer,Real floor (Hawkins Arena): measured from TV frames of 2021 to 2025-26 home games; Ford script and the left end's lettering approximate
+HWD,Samford,"Real floor (Pete Hanna Center, the new floor of 2026-27): left half measured from TV frames of a 2026-27 home game; right end after the left, bulldog placed from its left foot"
+COO,Tennessee Tech,"Real floor (Hooper Eblen Center, the new floor of 2026-27): measured from video frames of 2026-27 home games; center state's exact size, near band and end-lettering font approximate"
+LOW,The Citadel,Real floor (McAlister Field House): measured from TV frames of 2024-25 and 2026-27 home games and a photo of the empty floor
+GTC,UNC Greensboro,"Real floor (Bodford Arena, Lynne Agee Court): measured from a 2026-27 video frame and a 2023-24 TV frame; center G only partly seen, right end after the left, signature font approximate"
+SHE,VMI,"Real floor (Cameron Hall, Costen Court): measured from a photo of the whole empty floor; far-left words and barracks drawing approximate"
+CUL,Western Carolina,"Real floor (Ramsey Center, Ingles Court): measured from TV frames of 2023-24 to 2026-27 home games"
+SPB,Wofford,"Real floor (Jerry Richardson Indoor Stadium): layout measured from TV frames of 2017 to 2020 home games, gold lanes from photos of 2026-27; signature font approximate"
+KC,Kansas City,"Real floor (Municipal Auditorium, 2026-27): measured from video frames of an October 2026 game; skyline from a close photo of the same art on the 2019 floor, its first 15 feet drawn from the video; Summit marks from later photos, near band approximate"
+GFK,North Dakota,"Real floor (Betty Engelstad Sioux Center): measured from TV frames of 2023-24 to 2026-27 home games; hawk by the right end after the left, lettering fonts approximate"
+FAR,North Dakota State,Real floor (Scheels Center): measured from TV frames of 2025-26 home games; near band approximate
+ELK,Omaha,"Real floor (Baxter Arena): measured from TV frames of 2024-25 to 2026-27 home games; skyline traced from them, a white word on the near band left out"
+STU,Oral Roberts,"Real floor (Mabee Center, 2025): left half measured from TV frames of 2025-26 and 2026-27 and an October 2026 photo; the ORAL ROBERTS end is a guess and the far right marks are not seen"
+STP,St. Thomas,"Real floor (Lee and Penny Anderson Arena, 2025): measured from a TV frame of 2025-26 and photos of December 2026; shield's full size from its two seen edges, small words on the near band left out"
+VER,South Dakota,"Real floor (Sanford Coyote Sports Center, Abbott Court): measured from TV frames of 2025-26 and 2026-27 home games; two letters of the signature joined by hand"
+BRO,South Dakota State,Real floor (First Bank & Trust Arena): measured from TV frames of 2024-25 to 2026-27 home games; near band approximate
+TEN,American,"Real floor (Bender Arena, Stafford 'Pop' Cassell Court): measured from TV frames of a November 2026 home game; near band approximate"
+WPT,Army,Real floor (Christl Arena): measured from photos of the floor and TV frames of 2025-26 home games; lettering fonts approximate
+CMW,Boston University,"Real floor (Case Gym): measured from TV frames of February 2026 home games, the center from an earlier one; BOSTON on the left end is a guess (only UNIVERSITY is seen), near band approximate"
+LEW,Bucknell,Real floor (Sojka Pavilion): measured from the 2022 reveal photo and TV frames of 2025-26 home games; the herd is lifted from the photo
+HML,Colgate,"Real floor (Cotterell Court): measured from TV frames of 2025-26 and 2026-27 home games; size of the center C from its right tip, near band approximate"
+WOR,Holy Cross,"Real floor (Hart Center, Bob Cousy '50 Court): measured from a 2024 photo and TV frames of 2025-26 home games; middle of the signature approximate"
+EAS,Lafayette,"Real floor (Kirby Sports Center, 2025): measured from TV frames of 2025-26 and 2026-27 home games; leopard print of the border and the faint lane marks approximate"
+BET,Lehigh,"Real floor (Stabler Arena): measured from TV frames of 2025-26 and 2026-27 home games; a small unreadable sponsor by the left end left out, near band approximate"
+EVG,Loyola Maryland,"Real floor (Reitz Arena, Forbes Court): measured from a 2020 photo of the floor and TV frames of 2025-26 and 2026-27 home games; Maryland from a public map outline"
+ANP,Navy,"Real floor (Alumni Hall, Dave Smalley Court): pieced together from TV frames of 2025-26 and 2026-27 home games and a November 2026 photo; the left end and the near-side motto are half turns of the sides seen"
+CHN,Eastern Washington,Real floor (Reese Court): measured from TV frames of 2025-26 home games; near band approximate
+MOS,Idaho,"Real floor (Idaho Central Credit Union Arena, Bud Ford Court): measured from TV frames of 2025-26 home games; lettering fonts approximate"
+POC,Idaho State,Real floor (Reed Gym): measured from TV frames of 2025-26 home games from both sides; the right end is a half turn of the left one
+MSL,Montana,"Real floor (Dahlberg Arena, Robin Selvig Court): measured from TV frames of 2025-26 home games; the signature is lifted from a frame"
+BOZ,Montana State,"Real floor (Worthington Arena): measured from TV frames of 2025-26 home games; the left end is a half turn of the right one, middle of the Bobcat approximate"
+FLG,Northern Arizona,"Real floor (Walkup Skydome, Findlay Toyota Court): measured from TV frames of 2025-26 home games from both sides"
+GRE,Northern Colorado,Real floor (Bank of Colorado Arena): measured from TV frames of 2025-26 and December 2026 home games; the car dealer's oval approximate
+PDX,Portland State,"Real floor (Viking Pavilion, Stoller Court): measured from TV frames of 2025-26 home games, the center from an earlier season; script font approximate"
+CDC,Southern Utah,"Real floor (America First Event Center): measured from a TV frame and sideline shots of December 2026 home games, the school's 2018 court drawing and arena photos; SOUTHERN UTAH on the right end is from the drawing"
+STG,Utah Tech,"Real floor (Burns Arena): measured from TV frames of 2025-26 home games, the Big Sky marks from a fall 2026 volleyball stream; whether the lanes have a new league mark is not seen yet"
+OGD,Weber State,"Real floor (Dee Events Center, 2024): measured from the school's photo of the new court and TV frames of 2025-26 and December 2026 home games"
+MST,Canisius,Real floor (Koessler Athletic Center): measured from TV frames of 2025-26 home games; the new league mark's color approximate
+GLD,Fairfield,"Real floor (Leo D. Mahoney Arena, George R. Bisacca Court): measured from the school's whole-floor photo and December 2026 photos; signature font approximate"
+NRO,Iona,Real floor (Hynes Athletics Center): measured from TV frames of 2025-26 and December 2026 home games; near half of the center crest and near band approximate
+RDL,Manhattan,"Real floor (Draddy Gymnasium, 2025): measured from the school's photos of 2025-26 and 2026-27 home games; skyline redrawn, end lettering approximate"
+POU,Marist,"Real floor (McCann Arena, 2025): measured from TV frames of 2025-26 home games; size of the center fox and near band approximate; whether the lanes have a league mark is not seen yet"
+NAN,Merrimack,"Real floor (Lawler Arena): measured from TV frames and photos of 2025-26 home games; right end is a half turn of the left one, the new league mark approximate"
+EMM,Mount St. Mary's,"Real floor (Knott Arena, Jim Phelan Court): measured from the school's photos and TV frames of 2025-26 and December 2026 home games; signature font approximate"
+LWS,Niagara,"Real floor (Gallagher Center, Frank and Barbara Layden Court): measured from TV frames and photos of 2025-26 and 2026-27 home games; signatures approximate"
+HMD,Quinnipiac,"Real floor (M&T Bank Arena, Murray Lender Court): measured from TV frames of November 2026 home games"
+LVL,Rider,Real floor (Alumni Gymnasium): measured from the school's film of the empty floor and TV frames of 2025-26 and 2026-27 home games; border corners approximate
+BRI,Sacred Heart,"Real floor (William H. Pitt Center, Dave Bike Court): measured from a whole-floor photo of the 2024 floor; the new league mark and the signature's exact wording approximate"
+JCY,Saint Peter's,"Real floor (Run Baby Run Arena): measured from the school's photos; the right end is a half turn of the left one, far side not seen"
+LDV,Siena,Real floor (MVP Arena): measured from TV frames of 2025-26 and December 2026 home games; sponsor lettering approximate
+HGL,Bellarmine,"Real floor (Knights Hall, new in August 2026): measured from the school's photos of the new floor; right end is a half turn of the left one, far-band lettering size approximate"
+FMY,Florida Gulf Coast,"Real floor (Alico Arena, 2025): measured from the school's whole-floor photos, turned to the TV side; palm fronds in the border and the NCH mark approximate"
+JAX,Jacksonville,"Real floor (Swisher Gymnasium, Billie Nimnicht Court): measured from video and photos of fall 2026; right end, second court mark and near band approximate"
+GRH,Lipscomb,"Real floor (Allen Arena, Don Meyer Court): measured from TV frames of December 2026 home games"
+FCO,North Florida,"Real floor (UNF Arena, CSI Companies Court, 2022): measured from the school's whole-floor photo"
+MYP,Queens,"Real floor (Curry Arena, Dale Layer Court): measured from the school's whole-floor photo"
+DEL,Stetson,"Real floor (Insight Credit Union Arena at the Edmunds Center, Glenn Wilkes Court): measured from photos and TV frames of 2026-27 home games; near band and small lettering approximate"
+LRT,West Florida,"Real floor (UWF Field House): measured from the school's whole-floor photos; lettering font approximate, no league mark seen"
+SHP,Houston Christian,"Real floor (Sharp Gymnasium, 2023): measured from the school's photo of the new floor; left end is a half turn of the right one"
+ALH,Incarnate Word,Real floor (McDermott Convocation Center): measured from the school's floor photo and 2026 frames; outer skyline buildings and end lettering approximate
+BMT,Lamar,Real floor (Neches Arena at the Montagne Center): measured from TV frames of 2025-27 home games; near side approximate
+LCH,McNeese,"Real floor (Townsley Law Arena, Joe Dumars Court, 2026-27 look): measured from TV frames; left end is a half turn of the right one, near band approximate"
+LKF,New Orleans,"Real floor (Lakefront Arena, purple and gold look of 2026-27): right side measured from a TV frame of December 2026; center logo, left end and near band not seen yet, approximate"
+THI,Nicholls,"Real floor (Stopher Gymnasium, Broussard Court): measured from photos and TV frames of 2025-27 home games; small lettering approximate"
+NAT,Northwestern State,"Real floor (Prather Coliseum, Mike McConathy Court): measured from a wide photo and TV frames; signature font and near band approximate"
+HAM,Southeastern Louisiana,Real floor (University Center): measured from whole-floor frames and the school's photos; sponsor lettering approximate
+NAC,Stephen F. Austin,"Real floor (William R. Johnson Coliseum, Lowery Court): measured from TV frames of 2025-27 home games; the stained pine trees and near-side text approximate"
+CC,Texas A&M–Corpus Christi,"Real floor (Hilliard Center): right side measured from TV frames of 2025-26 home games; size of the center logo, left end and far-band address approximate"
+EDI,UT Rio Grande Valley,"Real floor (UTRGV Fieldhouse, Sam Williams Court): measured from the school's court film and TV frames of 2025-27 home games; right end is a half turn of the left one, signature font approximate"
+COM,East Texas A&M,Real floor (The Field House): measured from TV frames of December 2026 home games; right end approximate
+NCH,Charleston Southern,"Real floor (CSU Field House): measured from TV frames of 2025-27 home games; right end is a half turn of the left one, near band approximate"
+BSP,Gardner–Webb,"Real floor (Paul Porter Arena, Eddie Holbrook Court, 2025): measured from the school's full-floor photo; practice lines left out, small band logo approximate"
+HPU,High Point,"Real floor (Qubein Center, Tubby and Donna Smith Court): measured from TV frames of 2025-26 home games; near band and signature lettering approximate"
+FRM,Longwood,Real floor (Joan Perry Brock Center): right half measured from TV frames of 2025-27 home games; left end is a half turn of the right one
+CLI,Presbyterian,"Real floor (Templeton Center, Gregg L. Nibert Court): measured from TV frames of 2025-27 home games; near band approximate"
+NRV,Radford,"Real floor (Dedmon Center): measured from TV frames and film of autumn 2026; near band not seen, approximate"
+ASH,UNC Asheville,Real floor (Kimmel Arena): measured from TV frames of a January 2026 home game; mountain outline behind the score graphic and near band approximate
+VLF,USC Upstate,"Real floor (Eddie and Ann Payne Arena, G. B. Hodge Center, 2025): measured from the architect's photos; left end lettering placed from a game photo"
+RHL,Winthrop,Real floor (Winthrop Coliseum): measured from TV frames of 2025-26 matches and full views of both ends; near band approximate
+ABI,Abilene Christian,"Real floor (Moody Coliseum, Wessel Court): left half measured from TV frames of 2025-26 home games; right end is a half turn of the left one"
+STV,Tarleton State,"Real floor (EECU Center, Summy Court): measured from TV frames of 2025-26 home games; near band and the new league mark placed by judgment"
+ARL,UT Arlington,"Real floor (College Park Center, Petsche Court): measured from TV frames of 2025-27 home games; near-left sponsor seal placed as the turned copy, far-band sponsor words left out"
+CLV,Austin Peay,"Real floor (F&M Bank Arena, Gary Mathews Court): measured from TV frames of 2025-27 home games; signature lettering and near band approximate"
+CNW,Central Arkansas,"Real floor (Farris Center): left half measured from TV frames of 2025-27 home games; right end is a half turn of the left one, most of the Scottie Pippen signature approximate"
+BLG,Eastern Kentucky,"Real floor (Baptist Health Arena, Paul McBrayer Court): measured from TV frames of 2025-27 home games and school photos; signature lettering approximate"
+FLO,North Alabama,"Real floor (CB&S Bank Arena, Gary Elliott Court): measured from TV frames of 2025-27 home games; first name in the signature and near band approximate"
+CAR,West Georgia,"Real floor (The Coliseum): drawn from school photos of 2025-27, no clear TV view; regulation lines, places and shapes of the marks approximate, both ends a guess"
+LR,Little Rock,"Real floor (Jack Stephens Center, Joe Foley Court): measured from a TV frame of a 2026-27 home game and a school photo; left end is a half turn of the right one"

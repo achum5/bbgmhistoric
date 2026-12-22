@@ -199,26 +199,26 @@ STG,St. George Trailblazers,Utah Tech,Trailblazers,UTU,BSKY,UT,St. George,37.104
 ORE,Orem Wolverines,Utah Valley,Wolverines,UVU,BW,UT,Orem,40.297,-111.695,UCCU Center,7500,#275d38,#ffffff,#000000,3084,0,0,0,,Utah Valley University
 CHN,Cheney Eagles,Eastern Washington,Eagles,EWU,BSKY,WA,Cheney,47.487,-117.576,Reese Court,6000,#a10022,#000000,#ffffff,331,3,0,0,,Eastern Washington University
 MOS,Moscow Vandals,Idaho,Vandals,IDHO,BSKY,ID,Moscow,46.732,-117.0,Idaho Central Credit Union Arena,4200,#000000,#b3a369,#ffffff,70,5,0,0,,University of Idaho
-POC,Pocatello Bengals,Idaho State,Bengals,IDST,BSKY,ID,Pocatello,42.871,-112.445,Holt Arena,3214,#f47920,#000000,#ffffff,304,10,0,0,,Idaho State University
+POC,Pocatello Bengals,Idaho State,Bengals,IDST,BSKY,ID,Pocatello,42.871,-112.445,Reed Gym,3214,#f47920,#000000,#ffffff,304,10,0,0,,Idaho State University
 MSL,Missoula Grizzlies,Montana,Grizzlies,MT,BSKY,MT,Missoula,46.872,-113.994,Dahlberg Arena,7321,#70003c,#999999,#ffffff,149,13,0,0,,University of Montana
 BOZ,Bozeman Bobcats,Montana State,Bobcats,MTST,BSKY,MT,Bozeman,45.68,-111.039,Worthington Arena,7250,#003875,#b9975b,#ffffff,147,6,0,0,,Montana State University
 FLG,Flagstaff Lumberjacks,Northern Arizona,Lumberjacks,NAU,BSKY,AZ,Flagstaff,35.198,-111.651,Walkup Skydome,11230,#003466,#ffd200,#ffffff,2464,2,0,0,,Northern Arizona University
-GRE,Greeley Bears,Northern Colorado,Bears,UNCO,BSKY,CO,Greeley,40.423,-104.709,Butler–Hancock Sports Pavilion,2992,#013c65,#f6b000,#ffffff,2458,1,0,0,,University of Northern Colorado
+GRE,Greeley Bears,Northern Colorado,Bears,UNCO,BSKY,CO,Greeley,40.423,-104.709,Bank of Colorado Arena,2992,#013c65,#f6b000,#ffffff,2458,1,0,0,,University of Northern Colorado
 PDX,Portland Vikings,Portland State,Vikings,PRST,BSKY,OR,Portland,45.523,-122.676,Viking Pavilion,3094,#154734,#ffffff,#000000,2502,2,0,0,,Portland State University
 SAC,Sacramento Hornets,Sacramento State,Hornets,SAC,BW,CA,Sacramento,38.582,-121.494,Hornet Pavilion,3000,#043927,#c4b581,#ffffff,16,0,0,0,,"California State University, Sacramento"
 OGD,Ogden Wildcats,Weber State,Wildcats,WEB,BSKY,UT,Ogden,41.223,-111.974,Dee Events Center,11592,#492365,#ffffff,#000000,2692,15,0,0,,Weber State University
 DNV,Denver Pioneers,Denver,Pioneers,DEN,WCC,CO,Denver,39.739,-104.985,Magness Arena,2500,#8b2332,#8b6f4e,#ffffff,2172,0,0,0,,University of Denver
-KC,Kansas City Roos,Kansas City,Roos,UMKC,SUM,MO,Kansas City,39.1,-94.579,Swinney Recreation Center,1500,#0062a8,#ffc82e,#ffffff,140,0,0,0,,University of Missouri–Kansas City
+KC,Kansas City Roos,Kansas City,Roos,UMKC,SUM,MO,Kansas City,39.1,-94.579,Municipal Auditorium,7300,#0062a8,#ffc82e,#ffffff,140,0,0,0,,University of Missouri–Kansas City
 GFK,Grand Forks Fighting Hawks,North Dakota,Fighting Hawks,UND,SUM,ND,Grand Forks,47.925,-97.033,Betty Engelstad Sioux Center,3300,#009a44,#000000,#ffffff,155,1,0,0,,University of North Dakota
-FAR,Fargo Bison,North Dakota State,Bison,NDSU,SUM,ND,Fargo,46.877,-96.79,Bison Sports Arena,5460,#0a5640,#ffc72a,#ffffff,2449,5,0,0,,North Dakota State University
+FAR,Fargo Bison,North Dakota State,Bison,NDSU,SUM,ND,Fargo,46.877,-96.79,Scheels Center,5460,#0a5640,#ffc72a,#ffffff,2449,5,0,0,,North Dakota State University
 ELK,Elkhorn Mavericks,Omaha,Mavericks,OMA,SUM,NE,Omaha,41.256,-95.94,Baxter Arena,7898,#d71920,#000000,#ffffff,2437,1,0,0,,University of Nebraska Omaha
 STU,South Tulsa Golden Eagles,Oral Roberts,Golden Eagles,ORU,SUM,OK,Tulsa,36.154,-95.993,Mabee Center,10154,#002f5f,#c5b783,#ffffff,198,7,0,0,,Oral Roberts University
 VER,Vermillion Coyotes,South Dakota,Coyotes,SD,SUM,SD,Vermillion,42.779,-96.929,Sanford Coyote Sports Center,6000,#ad0000,#ffffff,#000000,233,0,0,0,,University of South Dakota
-BRO,Brookings Jackrabbits,South Dakota State,Jackrabbits,SDST,SUM,SD,Brookings,44.311,-96.798,Frost Arena,6500,#0033a0,#ffd100,#ffffff,2571,7,0,0,,South Dakota State University
+BRO,Brookings Jackrabbits,South Dakota State,Jackrabbits,SDST,SUM,SD,Brookings,44.311,-96.798,First Bank & Trust Arena,5000,#0033a0,#ffd100,#ffffff,2571,7,0,0,,South Dakota State University
 STP,St. Paul Tommies,St. Thomas,Tommies,STMN,SUM,MN,St. Paul,44.944,-93.093,Lee and Penny Anderson Arena,5000,#500778,#97999b,#ffffff,2900,0,0,0,,University of St. Thomas
 CLE,Cleveland Vikings,Cleveland State,Vikings,CLEV,HOR,OH,Cleveland,41.499,-81.695,Wolstein Center,13610,#006a4d,#ffffff,#000000,325,3,0,0,,Cleveland State University
 DET,Detroit Titans,Detroit Mercy,Titans,DETM,HOR,MI,Detroit,42.331,-83.046,Calihan Hall,7917,#a5093e,#002d72,#ffffff,2174,6,0,0,,University of Detroit Mercy
-GB,Green Bay Phoenix,Green Bay,Phoenix,GP,HOR,WI,Ashwaubenon,44.482,-88.07,Resch Center,9729,#006f44,#ffffff,#000000,2739,5,0,0,,University of Wisconsin–Green Bay
+GB,Green Bay Phoenix,Green Bay,Phoenix,GP,HOR,WI,Ashwaubenon,44.482,-88.07,Kress Center,4018,#006f44,#ffffff,#000000,2739,5,0,0,,University of Wisconsin–Green Bay
 IDY,Indy Jaguars,IU Indy,Jaguars,IUPU,HOR,IN,Indianapolis,39.768,-86.158,James T. Morris Arena,4500,#990000,#ffd700,#ffffff,85,1,0,0,,Indiana University Indianapolis
 ESD,East Side Panthers,Milwaukee,Panthers,MILW,HOR,WI,Milwaukee,43.039,-87.906,UW–Milwaukee Panther Arena,10783,#000000,#ffbd00,#ffffff,270,4,0,0,,University of Wisconsin-Milwaukee
 HLH,Highland Heights Norse,Northern Kentucky,Norse,NKU,HOR,KY,Highland Heights,39.033,-84.452,Truist Arena,9400,#ffc72c,#000000,#ffffff,94,3,0,0,,Northern Kentucky University
@@ -226,7 +226,7 @@ ROC,Rochester Golden Grizzlies,Oakland,Golden Grizzlies,OAK,HOR,MI,Rochester,42.
 FWA,Fort Wayne Mastodons,Purdue Fort Wayne,Mastodons,PFW,HOR,IN,Fort Wayne,41.131,-85.129,Hilliard Gates Sports Center,2300,#000000,#cfb991,#ffffff,2870,0,0,0,,Purdue University Fort Wayne
 MOO,Moon Colonials,Robert Morris,Colonials,RMU,HOR,PA,Moon Township,40.509,-80.239,UPMC Events Center,4000,#14234b,#a6192e,#ffffff,2523,9,0,0,,Robert Morris University
 FRB,Fairborn Raiders,Wright State,Raiders,WRST,HOR,OH,Fairborn,39.821,-84.019,Nutter Center,9500,#046a38,#cba052,#ffffff,2750,5,0,0,,Wright State University
-YOU,Youngstown Penguins,Youngstown State,Penguins,YSU,HOR,OH,Youngstown,41.1,-80.65,Beeghly Center,6300,#e31837,#ffffff,#000000,2754,0,0,0,,Youngstown State University
+YOU,Youngstown Penguins,Youngstown State,Penguins,YSU,HOR,OH,Youngstown,41.1,-80.65,Zidian Family Arena at Beeghly Center,4633,#e31837,#ffffff,#000000,2754,0,0,0,,Youngstown State University
 CLV,Clarksville Governors,Austin Peay,Governors,APSU,WAC,TN,Clarksville,36.53,-87.359,F&M Bank Arena,5500,#c41e3a,#ffffff,#000000,2046,7,0,0,,Austin Peay State University
 HGL,Highlands Knights,Bellarmine,Knights,BELL,ASUN,KY,Louisville,38.254,-85.759,Knights Hall,2196,#a6192e,#a2aaad,#ffffff,91,0,0,0,,Bellarmine University
 CNW,Conway Bears,Central Arkansas,Bears,CARK,WAC,AR,Conway,35.089,-92.442,Farris Center,6000,#4f2d7f,#a7a8aa,#ffffff,2110,0,0,0,,University of Central Arkansas
@@ -234,21 +234,21 @@ BLG,Bluegrass Colonels,Eastern Kentucky,Colonels,EKU,WAC,KY,Richmond,37.748,-84.
 FMY,Fort Myers Eagles,Florida Gulf Coast,Eagles,FGCU,ASUN,FL,Fort Myers,26.622,-81.841,Alico Arena,4633,#00285e,#00843d,#ffffff,526,3,0,0,,Florida Gulf Coast University
 JAX,Jacksonville Dolphins,Jacksonville,Dolphins,JAX,ASUN,FL,Jacksonville,30.332,-81.656,Swisher Gymnasium,1360,#005a3c,#ffffff,#000000,294,5,1,0,,Jacksonville University
 GRH,Green Hills Bisons,Lipscomb,Bisons,LIP,ASUN,TN,Nashville,36.166,-86.784,Allen Arena,5028,#331e54,#f4aa00,#ffffff,288,2,0,0,,Lipscomb University
-FLO,Florence Lions,North Alabama,Lions,UNA,WAC,AL,Florence,34.8,-87.677,Flowers Hall,4000,#46166b,#dba70b,#ffffff,2453,0,0,0,,University of North Alabama
+FLO,Florence Lions,North Alabama,Lions,UNA,WAC,AL,Florence,34.8,-87.677,CB&S Bank Arena,4000,#46166b,#dba70b,#ffffff,2453,0,0,0,,University of North Alabama
 FCO,First Coast Ospreys,North Florida,Ospreys,UNF,ASUN,FL,Jacksonville,30.332,-81.656,UNF Arena,5800,#002856,#6e7f80,#ffffff,2454,1,0,0,,University of North Florida
 MYP,Myers Park Royals,Queens,Royals,QUOC,ASUN,NC,Charlotte,35.227,-80.843,Curry Arena,2500,#002855,#b3a369,#ffffff,2511,1,0,0,,Queens University of Charlotte
-DEL,DeLand Hatters,Stetson,Hatters,STET,ASUN,FL,DeLand,29.028,-81.303,Edmunds Center,5000,#006747,#ffffff,#000000,56,1,0,0,,Stetson University
+DEL,DeLand Hatters,Stetson,Hatters,STET,ASUN,FL,DeLand,29.028,-81.303,Insight Credit Union Arena,5000,#006747,#ffffff,#000000,56,1,0,0,,Stetson University
 CAR,Carrollton Wolves,West Georgia,Wolves,WGA,WAC,GA,Carrollton,33.58,-85.077,The Coliseum,5953,#0656a5,#c8102e,#ffffff,2698,0,0,0,,University of West Georgia
 SHP,Sharpstown Huskies,Houston Christian,Huskies,HCU,SLC,TX,Houston,29.763,-95.363,Sharp Gymnasium,1000,#00205b,#f47321,#ffffff,2277,1,0,0,,Houston Christian University
 ALH,Alamo Heights Cardinals,Incarnate Word,Cardinals,UIW,SLC,TX,San Antonio,29.424,-98.494,McDermott Convocation Center,2000,#cb333b,#000000,#ffffff,2916,0,0,0,,University of the Incarnate Word
-BMT,Beaumont Cardinals,Lamar,Cardinals,LAM,SLC,TX,Beaumont,30.086,-94.102,Montagne Center,10080,#e31837,#ffffff,#000000,2320,6,0,0,,Lamar University
-LCH,Lake Charles Cowboys,McNeese,Cowboys,MCN,SLC,LA,Lake Charles,30.213,-93.204,The Legacy Center,4242,#00529b,#ffd204,#ffffff,2377,5,0,0,,McNeese State University
+BMT,Beaumont Cardinals,Lamar,Cardinals,LAM,SLC,TX,Beaumont,30.086,-94.102,Neches Arena at the Montagne Center,10080,#e31837,#ffffff,#000000,2320,6,0,0,,Lamar University
+LCH,Lake Charles Cowboys,McNeese,Cowboys,MCN,SLC,LA,Lake Charles,30.213,-93.204,Townsley Law Arena,4242,#00529b,#ffd204,#ffffff,2377,5,0,0,,McNeese State University
 LKF,Lakefront Privateers,New Orleans,Privateers,UNO,SLC,LA,New Orleans,29.955,-90.075,Lakefront Arena,8933,#003593,#8a8d8f,#ffffff,2443,5,0,0,,LSU New Orleans
 THI,Thibodaux Colonels,Nicholls,Colonels,NICH,SLC,LA,Thibodaux,29.796,-90.823,Stopher Gymnasium,3800,#c41230,#a6a8ab,#ffffff,2447,2,0,0,,Nicholls State University
 NAT,Natchitoches Demons,Northwestern State,Demons,NWST,SLC,LA,Natchitoches,31.761,-93.086,Prather Coliseum,3900,#492f92,#f47d30,#ffffff,2466,3,0,0,,Northwestern State University
 HAM,Hammond Lions,Southeastern Louisiana,Lions,SELA,SLC,LA,Hammond,30.505,-90.463,University Center,7500,#006341,#eaaa00,#ffffff,2545,1,0,0,,Southeastern Louisiana University
 NAC,Nacogdoches Lumberjacks,Stephen F. Austin,Lumberjacks,SFA,SLC,TX,Nacogdoches,31.604,-94.656,William R. Johnson Coliseum,7203,#5f259f,#ffffff,#000000,2617,5,0,0,,Stephen F. Austin State University
-CC,Corpus Christi Islanders,Texas A&M–Corpus Christi,Islanders,AMCC,SLC,TX,Corpus Christi,27.801,-97.396,American Bank Center,8000,#0067c5,#007f3e,#ffffff,357,3,0,0,,Texas A&M University-Corpus Christi
+CC,Corpus Christi Islanders,Texas A&M–Corpus Christi,Islanders,AMCC,SLC,TX,Corpus Christi,27.801,-97.396,Hilliard Center,8000,#0067c5,#007f3e,#ffffff,357,3,0,0,,Texas A&M University-Corpus Christi
 EDI,Edinburg Vaqueros,UT Rio Grande Valley,Vaqueros,RGV,SLC,TX,Edinburg,26.302,-98.163,UTRGV Fieldhouse,2500,#f05023,#646469,#ffffff,292,0,0,0,,University of Texas Rio Grande Valley
 COM,Commerce Lions,East Texas A&M,Lions,ETAM,SLC,TX,Commerce,33.247,-95.9,The Field House,3055,#002d72,#ffc72c,#ffffff,2837,0,0,0,,East Texas A&M University
 MDC,Madison County Bulldogs,Alabama A&M,Bulldogs,AAMU,SWAC,AL,Normal,34.789,-86.572,Alabama A&M Events Center,6000,#660000,#ffffff,#000000,2010,1,0,0,,Alabama Agricultural and Mechanical University
@@ -303,14 +303,14 @@ UCY,University City Quakers,Penn,Quakers,PENN,IVY,PA,Philadelphia,39.952,-75.164
 NAS,Nassau Tigers,Princeton,Tigers,PRIN,IVY,NJ,Princeton,40.349,-74.659,Jadwin Gymnasium,6854,#e77500,#000000,#ffffff,163,26,1,0,,Princeton University
 NHV,New Haven Bulldogs,Yale,Bulldogs,YALE,IVY,CT,New Haven,41.308,-72.928,John J. Lee Amphitheater,2532,#00356b,#ffffff,#000000,43,8,0,0,,Yale University
 MST,Main Street Golden Griffins,Canisius,Golden Griffins,CAN,MAAC,NY,Buffalo,42.886,-78.878,Koessler Athletic Center,2196,#0e2756,#ffc72c,#ffffff,2099,4,0,0,,Canisius University
-GLD,Gold Coast Stags,Fairfield,Stags,FAIR,MAAC,CT,Fairfield,41.141,-73.264,Webster Bank Arena,3500,#c8102e,#000000,#ffffff,2217,6,0,0,,Fairfield University
+GLD,Gold Coast Stags,Fairfield,Stags,FAIR,MAAC,CT,Fairfield,41.141,-73.264,Leo D. Mahoney Arena,3500,#c8102e,#000000,#ffffff,2217,6,0,0,,Fairfield University
 NRO,New Rochelle Gaels,Iona,Gaels,IONA,MAAC,NY,New Rochelle,40.911,-73.782,Hynes Athletic Center,2578,#6f2c3f,#fdb913,#ffffff,314,16,0,0,,Iona University
 RDL,Riverdale Jaspers,Manhattan,Jaspers,MAN,MAAC,NY,Riverdale,40.901,-73.906,Draddy Gymnasium,2345,#00703c,#ffffff,#000000,2363,8,0,0,,Manhattan University
-POU,Poughkeepsie Red Foxes,Marist,Red Foxes,MRST,MAAC,NY,Poughkeepsie,41.7,-73.921,McCann Field House,3200,#c8102e,#ffffff,#000000,2368,2,0,0,,Marist University
-NAN,North Andover Warriors,Merrimack,Warriors,MRMK,MAAC,MA,North Andover,42.699,-71.135,Hammel Court,1200,#003768,#f2a900,#ffffff,2771,0,0,0,,Merrimack College
+POU,Poughkeepsie Red Foxes,Marist,Red Foxes,MRST,MAAC,NY,Poughkeepsie,41.7,-73.921,McCann Arena,3200,#c8102e,#ffffff,#000000,2368,2,0,0,,Marist University
+NAN,North Andover Warriors,Merrimack,Warriors,MRMK,MAAC,MA,North Andover,42.699,-71.135,Lawler Arena,2549,#003768,#f2a900,#ffffff,2771,0,0,0,,Merrimack College
 EMM,Emmitsburg Mountaineers,Mount St. Mary's,Mountaineers,MSM,MAAC,MD,Emmitsburg,39.705,-77.327,Knott Arena,3500,#005596,#ffffff,#000000,116,7,0,0,,Mount St. Mary's University
 LWS,Lewiston Purple Eagles,Niagara,Purple Eagles,NIA,MAAC,NY,Lewiston,43.173,-79.036,Gallagher Center,2400,#582c83,#ffffff,#000000,315,3,0,0,,Niagara University
-HMD,Hamden Bobcats,Quinnipiac,Bobcats,QUIN,MAAC,CT,Hamden,41.396,-72.897,TD Bank Sports Center,3570,#0a2240,#ffb81c,#ffffff,2514,0,0,0,,Quinnipiac University
+HMD,Hamden Bobcats,Quinnipiac,Bobcats,QUIN,MAAC,CT,Hamden,41.396,-72.897,M&T Bank Arena,3570,#0a2240,#ffb81c,#ffffff,2514,0,0,0,,Quinnipiac University
 LVL,Lawrenceville Broncs,Rider,Broncs,RID,MAAC,NJ,Lawrenceville,40.297,-74.73,Alumni Gymnasium,1650,#9d2235,#a2aaad,#ffffff,2520,3,0,0,,Rider University
 BRI,Bridgeport Pioneers,Sacred Heart,Pioneers,SHU,MAAC,CT,Fairfield,41.141,-73.264,William H. Pitt Center,2062,#ce1141,#9ea2a2,#ffffff,2529,0,0,0,,Sacred Heart University
 JCY,Jersey City Peacocks,Saint Peter's,Peacocks,SPU,MAAC,NJ,Jersey City,40.728,-74.078,Run Baby Run Arena,3200,#003a70,#ffffff,#000000,2612,5,0,0,,Saint Peter's University
@@ -342,7 +342,7 @@ PMT,Paris Mountain Paladins,Furman,Paladins,FUR,SOCON,SC,Greenville,34.853,-82.3
 MCN,Macon Bears,Mercer,Bears,MER,SOCON,GA,Macon,32.841,-83.632,Hawkins Arena,3500,#f76800,#000000,#ffffff,2382,3,0,0,,Mercer University
 HWD,Homewood Bulldogs,Samford,Bulldogs,SAM,SOCON,AL,Homewood,33.472,-86.801,Pete Hanna Center,4974,#002855,#c8102e,#ffffff,2535,3,0,0,,Samford University
 LOW,Lowcountry Bulldogs,The Citadel,Bulldogs,CIT,SOCON,SC,Charleston,32.776,-79.933,McAlister Field House,6000,#3975b7,#ffffff,#000000,2643,0,0,0,,The Citadel
-GTC,Gate City Spartans,UNC Greensboro,Spartans,UNCG,SOCON,NC,Greensboro,36.073,-79.792,Greensboro Coliseum,7613,#0f2044,#ffb71b,#ffffff,2430,4,0,0,,University of North Carolina at Greensboro
+GTC,Gate City Spartans,UNC Greensboro,Spartans,UNCG,SOCON,NC,Greensboro,36.073,-79.792,Bodford Arena,1800,#0f2044,#ffb71b,#ffffff,2430,4,0,0,,University of North Carolina at Greensboro
 SHE,Shenandoah Keydets,VMI,Keydets,VMI,SOCON,VA,Lexington,37.784,-79.443,Cameron Hall,5029,#c41e3a,#ffd100,#ffffff,2678,3,0,0,,Virginia Military Institute
 CUL,Cullowhee Catamounts,Western Carolina,Catamounts,WCU,SOCON,NC,Cullowhee,35.314,-83.177,Ramsey Center,7826,#592c88,#c1a875,#ffffff,2717,1,0,0,,Western Carolina University
 SPB,Spartanburg Terriers,Wofford,Terriers,WOF,SOCON,SC,Spartanburg,34.95,-81.932,Jerry Richardson Indoor Stadium,3400,#000000,#886e4c,#ffffff,2747,6,0,0,,Wofford College

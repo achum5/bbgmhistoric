@@ -61,12 +61,12 @@ from SportsLogos.net, the fnbo, Mediacom, State Farm and xfinity marks from Wiki
 
 ## College courts: fan concepts by Rygi13 (SportsLogos.net forum)
 
-Until a school's real floor is drawn, 3 schools play on fan-made floor designs by forum
-member Rygi13, from the SportsLogos.net thread "NCAA Basketball Court Redesigns"
-(2021-22): https://boards.sportslogos.net/topic/124780-ncaa-basketball-court-redesigns-colorado-added/
+Every school drawn so far plays on its real floor, measured from photos and TV frames (sources in
+college/courts.csv). Fan-made designs by forum member Rygi13, from the SportsLogos.net thread
+"NCAA Basketball Court Redesigns" (2021-22), were used until then:
+https://boards.sportslogos.net/topic/124780-ncaa-basketball-court-redesigns-colorado-added/
 The court template they are drawn on is credited in that thread to forum member Darth Brooks.
-They are concepts, not the schools' real floors. Each one's post is in college/courts.csv
-(source column); the 2027 Big Ten tournament floor (college/courts/neutral/b1g-2027.jpg) is
+One is still in use: the 2027 Big Ten tournament floor (college/courts/neutral/b1g-2027.jpg) is
 Rygi13's Big Ten Tournament concept for Gainbridge Fieldhouse:
 https://boards.sportslogos.net/topic/124780-ncaa-basketball-court-redesigns-colorado-added/page/2/#comment-3239298
 Changed for the game: the painted lights and hoops taken out, the old 20'9" three-point arcs
