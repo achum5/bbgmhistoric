@@ -22877,6 +22877,21 @@
    "abbrev": "SoCon",
    "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/socon.png",
    "tourney": "SoCon Tournament",
+   "tourneySites": {
+    "2026": {
+     "city": "Asheville",
+     "state": "NC",
+     "arena": "Harrah's Cherokee Center",
+     "seats": 6300,
+     "latitude": 35.5967,
+     "longitude": -82.5542,
+     "kind": "arena",
+     "court": {
+      "floorImageURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/neutral/socon-2026.jpg",
+      "floorLines": "picture"
+     }
+    }
+   },
    "tourneySite": {
     "city": "Asheville",
     "state": "NC",
@@ -22884,7 +22899,11 @@
     "seats": 6300,
     "latitude": 35.5967,
     "longitude": -82.5542,
-    "kind": "arena"
+    "kind": "arena",
+    "court": {
+     "floorImageURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/neutral/socon-2026.jpg",
+     "floorLines": "picture"
+    }
    }
   },
   "BSO": {
@@ -22892,6 +22911,21 @@
    "abbrev": "Big South",
    "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/big-south.png",
    "tourney": "Big South Tournament",
+   "tourneySites": {
+    "2026": {
+     "city": "Johnson City",
+     "state": "TN",
+     "arena": "Freedom Hall Civic Center",
+     "seats": 6000,
+     "latitude": 36.3332,
+     "longitude": -82.3746,
+     "kind": "arena",
+     "court": {
+      "floorImageURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/neutral/bso-2026.jpg",
+      "floorLines": "picture"
+     }
+    }
+   },
    "tourneySite": {
     "city": "Johnson City",
     "state": "TN",
@@ -22899,7 +22933,11 @@
     "seats": 6000,
     "latitude": 36.3332,
     "longitude": -82.3746,
-    "kind": "arena"
+    "kind": "arena",
+    "court": {
+     "floorImageURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/neutral/bso-2026.jpg",
+     "floorLines": "picture"
+    }
    }
   },
   "AE": {
