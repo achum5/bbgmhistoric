@@ -11677,6 +11677,38 @@
     "city": "Abilene",
     "state": "TX"
    },
+   "court": {
+    "floorImageURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/ABI-clean.jpg",
+    "floorLines": "picture",
+    "confSlots": [
+     {
+      "conf": "WAC",
+      "x": 13.9,
+      "y": 25.0,
+      "w": 5.75,
+      "h": 6.2,
+      "rot": -90,
+      "mark": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/conf-marks/ABI-1.png",
+      "ink": "#f6f6f6",
+      "markW": 5.15,
+      "markH": 5.6,
+      "logo": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/uac.png"
+     },
+     {
+      "conf": "WAC",
+      "x": 80.1,
+      "y": 25.0,
+      "w": 5.75,
+      "h": 6.2,
+      "rot": 90,
+      "mark": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/conf-marks/ABI-2.png",
+      "ink": "#f6f6f6",
+      "markW": 5.15,
+      "markH": 5.6,
+      "logo": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/uac.png"
+     }
+    ]
+   },
    "jerseySkins": {
     "home": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/ABI-home.png",
     "away": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/ABI-away.png"
@@ -11826,6 +11858,38 @@
     "city": "Stephenville",
     "state": "TX"
    },
+   "court": {
+    "floorImageURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/STV-clean.jpg",
+    "floorLines": "picture",
+    "confSlots": [
+     {
+      "conf": "WAC",
+      "x": 13.9,
+      "y": 25.0,
+      "w": 5.75,
+      "h": 6.2,
+      "rot": -90,
+      "mark": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/conf-marks/STV-1.png",
+      "ink": "#462662",
+      "markW": 5.15,
+      "markH": 5.6,
+      "logo": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/uac.png"
+     },
+     {
+      "conf": "WAC",
+      "x": 80.1,
+      "y": 25.0,
+      "w": 5.75,
+      "h": 6.2,
+      "rot": 90,
+      "mark": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/conf-marks/STV-2.png",
+      "ink": "#462662",
+      "markW": 5.15,
+      "markH": 5.6,
+      "logo": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/uac.png"
+     }
+    ]
+   },
    "jerseySkins": {
     "home": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/STV-home.png",
     "away": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/STV-away.png"
@@ -11854,6 +11918,38 @@
     "name": "College Park Center",
     "city": "Arlington",
     "state": "TX"
+   },
+   "court": {
+    "floorImageURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/ARL-clean.jpg",
+    "floorLines": "picture",
+    "confSlots": [
+     {
+      "conf": "WAC",
+      "x": 14.5,
+      "y": 25.0,
+      "w": 5.75,
+      "h": 6.2,
+      "rot": -90,
+      "mark": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/conf-marks/ARL-1.png",
+      "ink": "#f6f6f6",
+      "markW": 5.15,
+      "markH": 5.6,
+      "logo": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/uac.png"
+     },
+     {
+      "conf": "WAC",
+      "x": 79.5,
+      "y": 25.0,
+      "w": 5.75,
+      "h": 6.2,
+      "rot": 90,
+      "mark": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/conf-marks/ARL-2.png",
+      "ink": "#f6f6f6",
+      "markW": 5.15,
+      "markH": 5.6,
+      "logo": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/uac.png"
+     }
+    ]
    },
    "jerseySkins": {
     "home": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/ARL-home.png",
@@ -13810,6 +13906,38 @@
     "city": "Clarksville",
     "state": "TN"
    },
+   "court": {
+    "floorImageURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/CLV-clean.jpg",
+    "floorLines": "picture",
+    "confSlots": [
+     {
+      "conf": "WAC",
+      "x": 14.5,
+      "y": 25.0,
+      "w": 5.57,
+      "h": 6.0,
+      "rot": -90,
+      "mark": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/conf-marks/CLV-1.png",
+      "ink": "#f6f6f6",
+      "markW": 4.975,
+      "markH": 5.4,
+      "logo": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/uac.png"
+     },
+     {
+      "conf": "WAC",
+      "x": 79.5,
+      "y": 25.0,
+      "w": 5.57,
+      "h": 6.0,
+      "rot": 90,
+      "mark": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/conf-marks/CLV-2.png",
+      "ink": "#f6f6f6",
+      "markW": 4.975,
+      "markH": 5.4,
+      "logo": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/uac.png"
+     }
+    ]
+   },
    "jerseySkins": {
     "home": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/CLV-home.png",
     "away": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/CLV-away.png"
@@ -13900,6 +14028,38 @@
     "city": "Conway",
     "state": "AR"
    },
+   "court": {
+    "floorImageURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/CNW-clean.jpg",
+    "floorLines": "picture",
+    "confSlots": [
+     {
+      "conf": "WAC",
+      "x": 13.0,
+      "y": 25.0,
+      "w": 5.75,
+      "h": 6.2,
+      "rot": -90,
+      "mark": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/conf-marks/CNW-1.png",
+      "ink": "#f6f6f6",
+      "markW": 5.15,
+      "markH": 5.6,
+      "logo": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/uac.png"
+     },
+     {
+      "conf": "WAC",
+      "x": 81.0,
+      "y": 25.0,
+      "w": 5.75,
+      "h": 6.2,
+      "rot": 90,
+      "mark": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/conf-marks/CNW-2.png",
+      "ink": "#f6f6f6",
+      "markW": 5.15,
+      "markH": 5.6,
+      "logo": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/uac.png"
+     }
+    ]
+   },
    "jerseySkins": {
     "home": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/CNW-home.png",
     "away": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/CNW-away.png"
@@ -13928,6 +14088,38 @@
     "name": "Baptist Health Arena",
     "city": "Richmond",
     "state": "KY"
+   },
+   "court": {
+    "floorImageURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/BLG-clean.jpg",
+    "floorLines": "picture",
+    "confSlots": [
+     {
+      "conf": "WAC",
+      "x": 14.5,
+      "y": 25.05,
+      "w": 5.75,
+      "h": 6.2,
+      "rot": -90,
+      "mark": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/conf-marks/BLG-1.png",
+      "ink": "#f6f6f6",
+      "markW": 5.15,
+      "markH": 5.6,
+      "logo": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/uac.png"
+     },
+     {
+      "conf": "WAC",
+      "x": 79.5,
+      "y": 24.95,
+      "w": 5.75,
+      "h": 6.2,
+      "rot": 90,
+      "mark": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/conf-marks/BLG-2.png",
+      "ink": "#f6f6f6",
+      "markW": 5.15,
+      "markH": 5.6,
+      "logo": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/uac.png"
+     }
+    ]
    },
    "jerseySkins": {
     "home": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/BLG-home.png",
@@ -14137,9 +14329,41 @@
    "stadiumCapacity": 4000,
    "conf": "WAC",
    "venue": {
-    "name": "Flowers Hall",
+    "name": "CB&S Bank Arena",
     "city": "Florence",
     "state": "AL"
+   },
+   "court": {
+    "floorImageURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/FLO-clean.jpg",
+    "floorLines": "picture",
+    "confSlots": [
+     {
+      "conf": "WAC",
+      "x": 13.9,
+      "y": 25.0,
+      "w": 5.75,
+      "h": 6.2,
+      "rot": -90,
+      "mark": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/conf-marks/FLO-1.png",
+      "ink": "#462270",
+      "markW": 5.15,
+      "markH": 5.6,
+      "logo": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/uac.png"
+     },
+     {
+      "conf": "WAC",
+      "x": 80.1,
+      "y": 25.0,
+      "w": 5.75,
+      "h": 6.2,
+      "rot": 90,
+      "mark": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/conf-marks/FLO-2.png",
+      "ink": "#462270",
+      "markW": 5.15,
+      "markH": 5.6,
+      "logo": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/uac.png"
+     }
+    ]
    },
    "jerseySkins": {
     "home": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/FLO-home.png",
@@ -14352,6 +14576,38 @@
     "name": "The Coliseum",
     "city": "Carrollton",
     "state": "GA"
+   },
+   "court": {
+    "floorImageURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/CAR-clean.jpg",
+    "floorLines": "picture",
+    "confSlots": [
+     {
+      "conf": "WAC",
+      "x": 13.9,
+      "y": 25.0,
+      "w": 5.75,
+      "h": 6.2,
+      "rot": -90,
+      "mark": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/conf-marks/CAR-1.png",
+      "ink": "#f6f6f6",
+      "markW": 5.15,
+      "markH": 5.6,
+      "logo": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/uac.png"
+     },
+     {
+      "conf": "WAC",
+      "x": 80.1,
+      "y": 25.0,
+      "w": 5.75,
+      "h": 6.2,
+      "rot": 90,
+      "mark": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/conf-marks/CAR-2.png",
+      "ink": "#f6f6f6",
+      "markW": 5.15,
+      "markH": 5.6,
+      "logo": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/uac.png"
+     }
+    ]
    },
    "jerseySkins": {
     "home": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/CAR-home.png",
@@ -18670,6 +18926,38 @@
     "name": "Jack Stephens Center",
     "city": "Little Rock",
     "state": "AR"
+   },
+   "court": {
+    "floorImageURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/LR-clean.jpg",
+    "floorLines": "picture",
+    "confSlots": [
+     {
+      "conf": "WAC",
+      "x": 14.95,
+      "y": 25.0,
+      "w": 5.66,
+      "h": 6.1,
+      "rot": -90,
+      "mark": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/conf-marks/LR-1.png",
+      "ink": "#f6f6f6",
+      "markW": 5.05,
+      "markH": 5.5,
+      "logo": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/uac.png"
+     },
+     {
+      "conf": "WAC",
+      "x": 79.05,
+      "y": 25.0,
+      "w": 5.66,
+      "h": 6.1,
+      "rot": 90,
+      "mark": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/conf-marks/LR-2.png",
+      "ink": "#f6f6f6",
+      "markW": 5.05,
+      "markH": 5.5,
+      "logo": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/uac.png"
+     }
+    ]
    },
    "jerseySkins": {
     "home": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/LR-home.png",
