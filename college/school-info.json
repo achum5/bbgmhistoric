@@ -22733,6 +22733,21 @@
    "abbrev": "Southland",
    "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/southland.png",
    "tourney": "Southland Tournament",
+   "tourneySites": {
+    "2026": {
+     "city": "Lake Charles",
+     "state": "LA",
+     "arena": "Townsley Law Arena",
+     "seats": 4242,
+     "latitude": 30.1786,
+     "longitude": -93.2147,
+     "kind": "arena",
+     "court": {
+      "floorImageURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/neutral/slc-2026.jpg",
+      "floorLines": "picture"
+     }
+    }
+   },
    "tourneySite": {
     "city": "Lake Charles",
     "state": "LA",
@@ -22742,7 +22757,7 @@
     "longitude": -93.2147,
     "kind": "arena",
     "court": {
-     "floorImageURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/LCH.jpg",
+     "floorImageURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/neutral/slc-2026.jpg",
      "floorLines": "picture"
     }
    }
