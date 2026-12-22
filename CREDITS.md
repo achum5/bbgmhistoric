@@ -2367,3 +2367,12 @@ files on Wikipedia/Wikimedia Commons ("National Basketball Association logo.svg"
 `looks/signs/`: TD Garden's and Rocket Arena's from the arenas' own sites (tdgarden.com, rocketarena.com),
 Spectrum Center's from Wikimedia Commons (Spectrum_Center_logo.svg), each in the colors and layout of the
 sign in the building as game photos show it.
+
+# Arena ads
+
+`ads/`: the sponsors on the boards of each team's arena ("arenaAds" on the 2026-27 courts and
+the national networks). Which sponsor is on which board, and in what colors, was read off
+2026-27 broadcast stills. The marks are drawn from Wikipedia/Wikimedia Commons files and the
+simple-icons and @thesvg/icons packages; a sponsor with no mark there is its name in plain
+letters. Brooklyn and Detroit have none listed: nothing on their boards could be read. The
+marks belong to their owners.
