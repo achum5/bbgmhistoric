@@ -11767,6 +11767,36 @@
     "city": "Cedar City",
     "state": "UT"
    },
+   "court": {
+    "floorImageURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/CDC-clean.jpg",
+    "floorLines": "picture",
+    "confSlots": [
+     {
+      "conf": "BSKY",
+      "x": 14.75,
+      "y": 25.0,
+      "w": 9.47,
+      "h": 7.5,
+      "rot": -90,
+      "mark": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/conf-marks/CDC-1.png",
+      "markW": 8.875,
+      "markH": 6.9,
+      "logo": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/big-sky.png"
+     },
+     {
+      "conf": "BSKY",
+      "x": 79.25,
+      "y": 25.0,
+      "w": 9.47,
+      "h": 7.5,
+      "rot": 90,
+      "mark": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/conf-marks/CDC-2.png",
+      "markW": 8.875,
+      "markH": 6.9,
+      "logo": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/big-sky.png"
+     }
+    ]
+   },
    "jerseySkins": {
     "home": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/CDC-home.png",
     "away": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/CDC-away.png"
@@ -11853,6 +11883,36 @@
     "name": "Burns Arena",
     "city": "St. George",
     "state": "UT"
+   },
+   "court": {
+    "floorImageURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/STG-clean.jpg",
+    "floorLines": "picture",
+    "confSlots": [
+     {
+      "conf": "BSKY",
+      "x": 31.7,
+      "y": 43.95,
+      "w": 9.6,
+      "h": 7.1,
+      "rot": 0,
+      "mark": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/conf-marks/STG-1.png",
+      "markW": 9.0,
+      "markH": 6.5,
+      "logo": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/big-sky.png"
+     },
+     {
+      "conf": "BSKY",
+      "x": 62.4,
+      "y": 6.65,
+      "w": 9.6,
+      "h": 7.1,
+      "rot": 0,
+      "mark": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/conf-marks/STG-2.png",
+      "markW": 9.0,
+      "markH": 6.5,
+      "logo": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/big-sky.png"
+     }
+    ]
    },
    "jerseySkins": {
     "home": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/STG-home.png",
@@ -11944,6 +12004,36 @@
     "city": "Cheney",
     "state": "WA"
    },
+   "court": {
+    "floorImageURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/CHN-clean.jpg",
+    "floorLines": "picture",
+    "confSlots": [
+     {
+      "conf": "BSKY",
+      "x": 14.0,
+      "y": 25.0,
+      "w": 7.76,
+      "h": 6.2,
+      "rot": -90,
+      "mark": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/conf-marks/CHN-1.png",
+      "markW": 7.15,
+      "markH": 5.6,
+      "logo": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/big-sky.png"
+     },
+     {
+      "conf": "BSKY",
+      "x": 80.0,
+      "y": 25.0,
+      "w": 7.76,
+      "h": 6.2,
+      "rot": 90,
+      "mark": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/conf-marks/CHN-2.png",
+      "markW": 7.15,
+      "markH": 5.6,
+      "logo": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/big-sky.png"
+     }
+    ]
+   },
    "jerseySkins": {
     "home": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/CHN-home.png",
     "away": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/CHN-away.png"
@@ -11973,6 +12063,36 @@
     "city": "Moscow",
     "state": "ID"
    },
+   "court": {
+    "floorImageURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/MOS-clean.jpg",
+    "floorLines": "picture",
+    "confSlots": [
+     {
+      "conf": "BSKY",
+      "x": 14.9,
+      "y": 25.0,
+      "w": 9.07,
+      "h": 7.2,
+      "rot": -90,
+      "mark": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/conf-marks/MOS-1.png",
+      "markW": 8.475,
+      "markH": 6.6,
+      "logo": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/big-sky.png"
+     },
+     {
+      "conf": "BSKY",
+      "x": 79.1,
+      "y": 25.0,
+      "w": 9.07,
+      "h": 7.2,
+      "rot": 90,
+      "mark": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/conf-marks/MOS-2.png",
+      "markW": 8.475,
+      "markH": 6.6,
+      "logo": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/big-sky.png"
+     }
+    ]
+   },
    "jerseySkins": {
     "home": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/MOS-home.png",
     "away": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/MOS-away.png"
@@ -11998,9 +12118,39 @@
    "stadiumCapacity": 3214,
    "conf": "BSKY",
    "venue": {
-    "name": "Holt Arena",
+    "name": "Reed Gym",
     "city": "Pocatello",
     "state": "ID"
+   },
+   "court": {
+    "floorImageURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/POC-clean.jpg",
+    "floorLines": "picture",
+    "confSlots": [
+     {
+      "conf": "BSKY",
+      "x": 11.55,
+      "y": 10.2,
+      "w": 7.5,
+      "h": 5.8,
+      "rot": 0,
+      "mark": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/conf-marks/POC-1.png",
+      "markW": 6.9,
+      "markH": 5.2,
+      "logo": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/big-sky.png"
+     },
+     {
+      "conf": "BSKY",
+      "x": 82.45,
+      "y": 39.8,
+      "w": 7.5,
+      "h": 5.8,
+      "rot": 0,
+      "mark": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/conf-marks/POC-2.png",
+      "markW": 6.9,
+      "markH": 5.2,
+      "logo": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/big-sky.png"
+     }
+    ]
    },
    "jerseySkins": {
     "home": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/POC-home.png",
@@ -12031,6 +12181,36 @@
     "city": "Missoula",
     "state": "MT"
    },
+   "court": {
+    "floorImageURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/MSL-clean.jpg",
+    "floorLines": "picture",
+    "confSlots": [
+     {
+      "conf": "BSKY",
+      "x": 15.25,
+      "y": 25.0,
+      "w": 7.37,
+      "h": 5.9,
+      "rot": -90,
+      "mark": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/conf-marks/MSL-1.png",
+      "markW": 6.775,
+      "markH": 5.3,
+      "logo": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/big-sky.png"
+     },
+     {
+      "conf": "BSKY",
+      "x": 78.75,
+      "y": 25.0,
+      "w": 7.37,
+      "h": 5.9,
+      "rot": 90,
+      "mark": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/conf-marks/MSL-2.png",
+      "markW": 6.775,
+      "markH": 5.3,
+      "logo": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/big-sky.png"
+     }
+    ]
+   },
    "jerseySkins": {
     "home": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/MSL-home.png",
     "away": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/MSL-away.png"
@@ -12059,6 +12239,36 @@
     "name": "Worthington Arena",
     "city": "Bozeman",
     "state": "MT"
+   },
+   "court": {
+    "floorImageURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/BOZ-clean.jpg",
+    "floorLines": "picture",
+    "confSlots": [
+     {
+      "conf": "BSKY",
+      "x": 15.4,
+      "y": 25.0,
+      "w": 9.34,
+      "h": 7.4,
+      "rot": -90,
+      "mark": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/conf-marks/BOZ-1.png",
+      "markW": 8.725,
+      "markH": 6.8,
+      "logo": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/big-sky.png"
+     },
+     {
+      "conf": "BSKY",
+      "x": 78.6,
+      "y": 25.0,
+      "w": 9.34,
+      "h": 7.4,
+      "rot": 90,
+      "mark": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/conf-marks/BOZ-2.png",
+      "markW": 8.725,
+      "markH": 6.8,
+      "logo": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/big-sky.png"
+     }
+    ]
    },
    "jerseySkins": {
     "home": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/BOZ-home.png",
@@ -12089,6 +12299,36 @@
     "city": "Flagstaff",
     "state": "AZ"
    },
+   "court": {
+    "floorImageURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/FLG-clean.jpg",
+    "floorLines": "picture",
+    "confSlots": [
+     {
+      "conf": "BSKY",
+      "x": 34.4,
+      "y": 8.05,
+      "w": 10.4,
+      "h": 6.9,
+      "rot": 0,
+      "mark": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/conf-marks/FLG-1.png",
+      "markW": 9.8,
+      "markH": 6.3,
+      "logo": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/big-sky.png"
+     },
+     {
+      "conf": "BSKY",
+      "x": 59.6,
+      "y": 41.95,
+      "w": 10.4,
+      "h": 6.9,
+      "rot": 0,
+      "mark": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/conf-marks/FLG-2.png",
+      "markW": 9.8,
+      "markH": 6.3,
+      "logo": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/big-sky.png"
+     }
+    ]
+   },
    "jerseySkins": {
     "home": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/FLG-home.png",
     "away": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/FLG-away.png"
@@ -12114,9 +12354,39 @@
    "stadiumCapacity": 2992,
    "conf": "BSKY",
    "venue": {
-    "name": "Butler–Hancock Sports Pavilion",
+    "name": "Bank of Colorado Arena",
     "city": "Greeley",
     "state": "CO"
+   },
+   "court": {
+    "floorImageURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/GRE-clean.jpg",
+    "floorLines": "picture",
+    "confSlots": [
+     {
+      "conf": "BSKY",
+      "x": 27.95,
+      "y": 45.9,
+      "w": 9.5,
+      "h": 6.8,
+      "rot": 0,
+      "mark": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/conf-marks/GRE-1.png",
+      "markW": 8.9,
+      "markH": 6.2,
+      "logo": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/big-sky.png"
+     },
+     {
+      "conf": "BSKY",
+      "x": 65.85,
+      "y": 5.6,
+      "w": 9.5,
+      "h": 6.8,
+      "rot": 0,
+      "mark": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/conf-marks/GRE-2.png",
+      "markW": 8.9,
+      "markH": 6.2,
+      "logo": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/big-sky.png"
+     }
+    ]
    },
    "jerseySkins": {
     "home": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/GRE-home.png",
@@ -12146,6 +12416,36 @@
     "name": "Viking Pavilion",
     "city": "Portland",
     "state": "OR"
+   },
+   "court": {
+    "floorImageURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/PDX-clean.jpg",
+    "floorLines": "picture",
+    "confSlots": [
+     {
+      "conf": "BSKY",
+      "x": 13.85,
+      "y": 25.0,
+      "w": 9.47,
+      "h": 7.5,
+      "rot": -90,
+      "mark": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/conf-marks/PDX-1.png",
+      "markW": 8.875,
+      "markH": 6.9,
+      "logo": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/big-sky.png"
+     },
+     {
+      "conf": "BSKY",
+      "x": 80.15,
+      "y": 25.0,
+      "w": 9.47,
+      "h": 7.5,
+      "rot": 90,
+      "mark": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/conf-marks/PDX-2.png",
+      "markW": 8.875,
+      "markH": 6.9,
+      "logo": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/big-sky.png"
+     }
+    ]
    },
    "jerseySkins": {
     "home": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/PDX-home.png",
@@ -12236,6 +12536,36 @@
     "name": "Dee Events Center",
     "city": "Ogden",
     "state": "UT"
+   },
+   "court": {
+    "floorImageURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/OGD-clean.jpg",
+    "floorLines": "picture",
+    "confSlots": [
+     {
+      "conf": "BSKY",
+      "x": 35.0,
+      "y": 43.55,
+      "w": 8.8,
+      "h": 6.9,
+      "rot": 0,
+      "mark": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/conf-marks/OGD-1.png",
+      "markW": 8.2,
+      "markH": 6.3,
+      "logo": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/big-sky.png"
+     },
+     {
+      "conf": "BSKY",
+      "x": 59.8,
+      "y": 7.95,
+      "w": 8.8,
+      "h": 6.9,
+      "rot": 0,
+      "mark": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/conf-marks/OGD-2.png",
+      "markW": 8.2,
+      "markH": 6.3,
+      "logo": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/big-sky.png"
+     }
+    ]
    },
    "jerseySkins": {
     "home": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/OGD-home.png",
