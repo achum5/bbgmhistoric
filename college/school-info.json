@@ -12783,6 +12783,10 @@
     "name": "Physical Education Complex",
     "city": "Baltimore",
     "state": "MD"
+   },
+   "jerseySkins": {
+    "home": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/WBA-home.png",
+    "away": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/WBA-away.png"
    }
   },
   "DOV": {
@@ -12808,6 +12812,10 @@
     "name": "Memorial Hall",
     "city": "Dover",
     "state": "DE"
+   },
+   "jerseySkins": {
+    "home": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/DOV-home.png",
+    "away": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/DOV-away.png"
    }
   },
   "LDP": {
@@ -12833,6 +12841,10 @@
     "name": "Burr Gymnasium",
     "city": "Washington",
     "state": "DC"
+   },
+   "jerseySkins": {
+    "home": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/LDP-home.png",
+    "away": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/LDP-away.png"
    }
   },
   "PRA": {
@@ -12858,6 +12870,10 @@
     "name": "Hytche Athletic Center",
     "city": "Princess Anne",
     "state": "MD"
+   },
+   "jerseySkins": {
+    "home": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/PRA-home.png",
+    "away": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/PRA-away.png"
    }
   },
   "BAL": {
@@ -12883,6 +12899,10 @@
     "name": "Talmadge L. Hill Field House",
     "city": "Baltimore",
     "state": "MD"
+   },
+   "jerseySkins": {
+    "home": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/BAL-home.png",
+    "away": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/BAL-away.png"
    }
   },
   "TID": {
@@ -12908,6 +12928,10 @@
     "name": "Joseph G. Echols Memorial Hall",
     "city": "Norfolk",
     "state": "VA"
+   },
+   "jerseySkins": {
+    "home": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/TID-home.png",
+    "away": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/TID-away.png"
    }
   },
   "BUL": {
@@ -12933,6 +12957,10 @@
     "name": "McLendon–McDougald Gymnasium",
     "city": "Durham",
     "state": "NC"
+   },
+   "jerseySkins": {
+    "home": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/BUL-home.png",
+    "away": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/BUL-away.png"
    }
   },
   "ORG": {
@@ -12958,6 +12986,10 @@
     "name": "SHM Memorial Center",
     "city": "Orangeburg",
     "state": "SC"
+   },
+   "jerseySkins": {
+    "home": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/ORG-home.png",
+    "away": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/ORG-away.png"
    }
   },
   "BUI": {
