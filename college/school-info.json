@@ -22794,6 +22794,21 @@
    "abbrev": "Horizon",
    "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/horizon.png",
    "tourney": "Horizon League Tournament",
+   "tourneySites": {
+    "2026": {
+     "city": "Indianapolis",
+     "state": "IN",
+     "arena": "Corteva Coliseum",
+     "seats": 6500,
+     "latitude": 39.827,
+     "longitude": -86.135,
+     "kind": "arena",
+     "court": {
+      "floorImageURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/neutral/hor-2026.jpg",
+      "floorLines": "picture"
+     }
+    }
+   },
    "tourneySite": {
     "city": "Noblesville",
     "state": "IN",
