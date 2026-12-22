@@ -241,14 +241,14 @@ DEL,DeLand Hatters,Stetson,Hatters,STET,ASUN,FL,DeLand,29.028,-81.303,Insight Cr
 CAR,Carrollton Wolves,West Georgia,Wolves,WGA,WAC,GA,Carrollton,33.58,-85.077,The Coliseum,5953,#0656a5,#c8102e,#ffffff,2698,0,0,0,,University of West Georgia
 SHP,Sharpstown Huskies,Houston Christian,Huskies,HCU,SLC,TX,Houston,29.763,-95.363,Sharp Gymnasium,1000,#00205b,#f47321,#ffffff,2277,1,0,0,,Houston Christian University
 ALH,Alamo Heights Cardinals,Incarnate Word,Cardinals,UIW,SLC,TX,San Antonio,29.424,-98.494,McDermott Convocation Center,2000,#cb333b,#000000,#ffffff,2916,0,0,0,,University of the Incarnate Word
-BMT,Beaumont Cardinals,Lamar,Cardinals,LAM,SLC,TX,Beaumont,30.086,-94.102,Montagne Center,10080,#e31837,#ffffff,#000000,2320,6,0,0,,Lamar University
-LCH,Lake Charles Cowboys,McNeese,Cowboys,MCN,SLC,LA,Lake Charles,30.213,-93.204,The Legacy Center,4242,#00529b,#ffd204,#ffffff,2377,5,0,0,,McNeese State University
+BMT,Beaumont Cardinals,Lamar,Cardinals,LAM,SLC,TX,Beaumont,30.086,-94.102,Neches Arena at the Montagne Center,10080,#e31837,#ffffff,#000000,2320,6,0,0,,Lamar University
+LCH,Lake Charles Cowboys,McNeese,Cowboys,MCN,SLC,LA,Lake Charles,30.213,-93.204,Townsley Law Arena,4242,#00529b,#ffd204,#ffffff,2377,5,0,0,,McNeese State University
 LKF,Lakefront Privateers,New Orleans,Privateers,UNO,SLC,LA,New Orleans,29.955,-90.075,Lakefront Arena,8933,#003593,#8a8d8f,#ffffff,2443,5,0,0,,LSU New Orleans
 THI,Thibodaux Colonels,Nicholls,Colonels,NICH,SLC,LA,Thibodaux,29.796,-90.823,Stopher Gymnasium,3800,#c41230,#a6a8ab,#ffffff,2447,2,0,0,,Nicholls State University
 NAT,Natchitoches Demons,Northwestern State,Demons,NWST,SLC,LA,Natchitoches,31.761,-93.086,Prather Coliseum,3900,#492f92,#f47d30,#ffffff,2466,3,0,0,,Northwestern State University
 HAM,Hammond Lions,Southeastern Louisiana,Lions,SELA,SLC,LA,Hammond,30.505,-90.463,University Center,7500,#006341,#eaaa00,#ffffff,2545,1,0,0,,Southeastern Louisiana University
 NAC,Nacogdoches Lumberjacks,Stephen F. Austin,Lumberjacks,SFA,SLC,TX,Nacogdoches,31.604,-94.656,William R. Johnson Coliseum,7203,#5f259f,#ffffff,#000000,2617,5,0,0,,Stephen F. Austin State University
-CC,Corpus Christi Islanders,Texas A&M–Corpus Christi,Islanders,AMCC,SLC,TX,Corpus Christi,27.801,-97.396,American Bank Center,8000,#0067c5,#007f3e,#ffffff,357,3,0,0,,Texas A&M University-Corpus Christi
+CC,Corpus Christi Islanders,Texas A&M–Corpus Christi,Islanders,AMCC,SLC,TX,Corpus Christi,27.801,-97.396,Hilliard Center,8000,#0067c5,#007f3e,#ffffff,357,3,0,0,,Texas A&M University-Corpus Christi
 EDI,Edinburg Vaqueros,UT Rio Grande Valley,Vaqueros,RGV,SLC,TX,Edinburg,26.302,-98.163,UTRGV Fieldhouse,2500,#f05023,#646469,#ffffff,292,0,0,0,,University of Texas Rio Grande Valley
 COM,Commerce Lions,East Texas A&M,Lions,ETAM,SLC,TX,Commerce,33.247,-95.9,The Field House,3055,#002d72,#ffc72c,#ffffff,2837,0,0,0,,East Texas A&M University
 MDC,Madison County Bulldogs,Alabama A&M,Bulldogs,AAMU,SWAC,AL,Normal,34.789,-86.572,Alabama A&M Events Center,6000,#660000,#ffffff,#000000,2010,1,0,0,,Alabama Agricultural and Mechanical University

@@ -14382,6 +14382,38 @@
     "city": "Houston",
     "state": "TX"
    },
+   "court": {
+    "floorImageURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/SHP-clean.jpg",
+    "floorLines": "picture",
+    "confSlots": [
+     {
+      "conf": "SLC",
+      "x": 14.75,
+      "y": 24.95,
+      "w": 10.4,
+      "h": 4.5,
+      "rot": -90,
+      "mark": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/conf-marks/SHP-1.png",
+      "ink": "#002e76",
+      "markW": 10.5,
+      "markH": 3.9,
+      "logo": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/southland.png"
+     },
+     {
+      "conf": "SLC",
+      "x": 79.25,
+      "y": 25.05,
+      "w": 10.4,
+      "h": 4.5,
+      "rot": 90,
+      "mark": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/conf-marks/SHP-2.png",
+      "ink": "#002e76",
+      "markW": 10.5,
+      "markH": 3.9,
+      "logo": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/southland.png"
+     }
+    ]
+   },
    "jerseySkins": {
     "home": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/SHP-home.png",
     "away": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/SHP-away.png"
@@ -14411,6 +14443,38 @@
     "city": "San Antonio",
     "state": "TX"
    },
+   "court": {
+    "floorImageURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/ALH-clean.jpg",
+    "floorLines": "picture",
+    "confSlots": [
+     {
+      "conf": "SLC",
+      "x": 15.4,
+      "y": 25.0,
+      "w": 9.22,
+      "h": 4.4,
+      "rot": -90,
+      "mark": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/conf-marks/ALH-1.png",
+      "ink": "#f6f6f6",
+      "markW": 8.625,
+      "markH": 3.0,
+      "logo": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/southland.png"
+     },
+     {
+      "conf": "SLC",
+      "x": 78.6,
+      "y": 25.0,
+      "w": 9.22,
+      "h": 4.4,
+      "rot": 90,
+      "mark": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/conf-marks/ALH-2.png",
+      "ink": "#f6f6f6",
+      "markW": 8.625,
+      "markH": 3.0,
+      "logo": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/southland.png"
+     }
+    ]
+   },
    "jerseySkins": {
     "home": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/ALH-home.png",
     "away": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/ALH-away.png"
@@ -14436,9 +14500,41 @@
    "stadiumCapacity": 10080,
    "conf": "SLC",
    "venue": {
-    "name": "Montagne Center",
+    "name": "Neches Arena",
     "city": "Beaumont",
     "state": "TX"
+   },
+   "court": {
+    "floorImageURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/BMT-clean.jpg",
+    "floorLines": "picture",
+    "confSlots": [
+     {
+      "conf": "SLC",
+      "x": 16.25,
+      "y": 25.05,
+      "w": 9.72,
+      "h": 4.4,
+      "rot": -90,
+      "mark": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/conf-marks/BMT-1.png",
+      "ink": "#f6f6f6",
+      "markW": 9.125,
+      "markH": 3.1,
+      "logo": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/southland.png"
+     },
+     {
+      "conf": "SLC",
+      "x": 77.75,
+      "y": 24.95,
+      "w": 9.72,
+      "h": 4.4,
+      "rot": 90,
+      "mark": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/conf-marks/BMT-2.png",
+      "ink": "#f6f6f6",
+      "markW": 9.125,
+      "markH": 3.1,
+      "logo": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/southland.png"
+     }
+    ]
    },
    "jerseySkins": {
     "home": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/BMT-home.png",
@@ -14465,9 +14561,41 @@
    "stadiumCapacity": 4242,
    "conf": "SLC",
    "venue": {
-    "name": "Legacy Center",
+    "name": "Townsley Law Arena",
     "city": "Lake Charles",
     "state": "LA"
+   },
+   "court": {
+    "floorImageURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/LCH-clean.jpg",
+    "floorLines": "picture",
+    "confSlots": [
+     {
+      "conf": "SLC",
+      "x": 14.5,
+      "y": 24.65,
+      "w": 10.32,
+      "h": 4.4,
+      "rot": -90,
+      "mark": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/conf-marks/LCH-1.png",
+      "ink": "#fac814",
+      "markW": 9.725,
+      "markH": 3.8,
+      "logo": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/southland.png"
+     },
+     {
+      "conf": "SLC",
+      "x": 79.5,
+      "y": 25.35,
+      "w": 10.32,
+      "h": 4.4,
+      "rot": 90,
+      "mark": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/conf-marks/LCH-2.png",
+      "ink": "#fac814",
+      "markW": 9.725,
+      "markH": 3.8,
+      "logo": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/southland.png"
+     }
+    ]
    },
    "jerseySkins": {
     "home": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/LCH-home.png",
@@ -14498,6 +14626,38 @@
     "city": "New Orleans",
     "state": "LA"
    },
+   "court": {
+    "floorImageURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/LKF-clean.jpg",
+    "floorLines": "picture",
+    "confSlots": [
+     {
+      "conf": "SLC",
+      "x": 15.6,
+      "y": 24.6,
+      "w": 10.4,
+      "h": 4.4,
+      "rot": -90,
+      "mark": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/conf-marks/LKF-1.png",
+      "ink": "#f6f6f6",
+      "markW": 10.6,
+      "markH": 3.8,
+      "logo": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/southland.png"
+     },
+     {
+      "conf": "SLC",
+      "x": 78.4,
+      "y": 25.4,
+      "w": 10.4,
+      "h": 4.4,
+      "rot": 90,
+      "mark": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/conf-marks/LKF-2.png",
+      "ink": "#f6f6f6",
+      "markW": 10.6,
+      "markH": 3.8,
+      "logo": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/southland.png"
+     }
+    ]
+   },
    "jerseySkins": {
     "home": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/LKF-home.png",
     "away": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/LKF-away.png"
@@ -14526,6 +14686,38 @@
     "name": "Stopher Gymnasium",
     "city": "Thibodaux",
     "state": "LA"
+   },
+   "court": {
+    "floorImageURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/THI-clean.jpg",
+    "floorLines": "picture",
+    "confSlots": [
+     {
+      "conf": "SLC",
+      "x": 16.35,
+      "y": 24.5,
+      "w": 9.82,
+      "h": 4.4,
+      "rot": -90,
+      "mark": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/conf-marks/THI-1.png",
+      "ink": "#f6f6f6",
+      "markW": 9.225,
+      "markH": 3.3,
+      "logo": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/southland.png"
+     },
+     {
+      "conf": "SLC",
+      "x": 77.65,
+      "y": 25.5,
+      "w": 9.82,
+      "h": 4.4,
+      "rot": 90,
+      "mark": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/conf-marks/THI-2.png",
+      "ink": "#f6f6f6",
+      "markW": 9.225,
+      "markH": 3.3,
+      "logo": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/southland.png"
+     }
+    ]
    },
    "jerseySkins": {
     "home": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/THI-home.png",
@@ -14556,6 +14748,38 @@
     "city": "Natchitoches",
     "state": "LA"
    },
+   "court": {
+    "floorImageURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/NAT-clean.jpg",
+    "floorLines": "picture",
+    "confSlots": [
+     {
+      "conf": "SLC",
+      "x": 14.75,
+      "y": 24.7,
+      "w": 10.4,
+      "h": 4.4,
+      "rot": -90,
+      "mark": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/conf-marks/NAT-1.png",
+      "ink": "#f6f6f6",
+      "markW": 10.625,
+      "markH": 3.7,
+      "logo": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/southland.png"
+     },
+     {
+      "conf": "SLC",
+      "x": 79.25,
+      "y": 25.3,
+      "w": 10.4,
+      "h": 4.4,
+      "rot": 90,
+      "mark": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/conf-marks/NAT-2.png",
+      "ink": "#f6f6f6",
+      "markW": 10.625,
+      "markH": 3.7,
+      "logo": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/southland.png"
+     }
+    ]
+   },
    "jerseySkins": {
     "home": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/NAT-home.png",
     "away": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/NAT-away.png"
@@ -14584,6 +14808,38 @@
     "name": "University Center",
     "city": "Hammond",
     "state": "LA"
+   },
+   "court": {
+    "floorImageURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/HAM-clean.jpg",
+    "floorLines": "picture",
+    "confSlots": [
+     {
+      "conf": "SLC",
+      "x": 13.8,
+      "y": 24.6,
+      "w": 10.4,
+      "h": 4.4,
+      "rot": -90,
+      "mark": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/conf-marks/HAM-1.png",
+      "ink": "#f6f6f6",
+      "markW": 10.425,
+      "markH": 3.8,
+      "logo": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/southland.png"
+     },
+     {
+      "conf": "SLC",
+      "x": 80.2,
+      "y": 25.4,
+      "w": 10.4,
+      "h": 4.4,
+      "rot": 90,
+      "mark": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/conf-marks/HAM-2.png",
+      "ink": "#f6f6f6",
+      "markW": 10.425,
+      "markH": 3.8,
+      "logo": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/southland.png"
+     }
+    ]
    },
    "jerseySkins": {
     "home": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/HAM-home.png",
@@ -14614,6 +14870,38 @@
     "city": "Nacogdoches",
     "state": "TX"
    },
+   "court": {
+    "floorImageURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/NAC-clean.jpg",
+    "floorLines": "picture",
+    "confSlots": [
+     {
+      "conf": "SLC",
+      "x": 16.5,
+      "y": 24.5,
+      "w": 10.4,
+      "h": 4.6,
+      "rot": -90,
+      "mark": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/conf-marks/NAC-1.png",
+      "ink": "#f6f6f6",
+      "markW": 10.8,
+      "markH": 4.0,
+      "logo": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/southland.png"
+     },
+     {
+      "conf": "SLC",
+      "x": 77.5,
+      "y": 25.5,
+      "w": 10.4,
+      "h": 4.6,
+      "rot": 90,
+      "mark": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/conf-marks/NAC-2.png",
+      "ink": "#f6f6f6",
+      "markW": 10.8,
+      "markH": 4.0,
+      "logo": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/southland.png"
+     }
+    ]
+   },
    "jerseySkins": {
     "home": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/NAC-home.png",
     "away": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/NAC-away.png"
@@ -14639,9 +14927,41 @@
    "stadiumCapacity": 8000,
    "conf": "SLC",
    "venue": {
-    "name": "American Bank Center",
+    "name": "Hilliard Center",
     "city": "Corpus Christi",
     "state": "TX"
+   },
+   "court": {
+    "floorImageURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/CC-clean.jpg",
+    "floorLines": "picture",
+    "confSlots": [
+     {
+      "conf": "SLC",
+      "x": 14.25,
+      "y": 25.0,
+      "w": 10.01,
+      "h": 4.4,
+      "rot": -90,
+      "mark": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/conf-marks/CC-1.png",
+      "ink": "#f6f6f6",
+      "markW": 9.4,
+      "markH": 3.5,
+      "logo": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/southland.png"
+     },
+     {
+      "conf": "SLC",
+      "x": 79.75,
+      "y": 25.0,
+      "w": 10.01,
+      "h": 4.4,
+      "rot": 90,
+      "mark": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/conf-marks/CC-2.png",
+      "ink": "#f6f6f6",
+      "markW": 9.4,
+      "markH": 3.5,
+      "logo": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/southland.png"
+     }
+    ]
    },
    "jerseySkins": {
     "home": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/CC-home.png",
@@ -14672,6 +14992,38 @@
     "city": "Edinburg",
     "state": "TX"
    },
+   "court": {
+    "floorImageURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/EDI-clean.jpg",
+    "floorLines": "picture",
+    "confSlots": [
+     {
+      "conf": "SLC",
+      "x": 14.9,
+      "y": 24.9,
+      "w": 10.21,
+      "h": 4.4,
+      "rot": -90,
+      "mark": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/conf-marks/EDI-1.png",
+      "ink": "#f6f6f6",
+      "markW": 9.6,
+      "markH": 3.4,
+      "logo": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/southland.png"
+     },
+     {
+      "conf": "SLC",
+      "x": 79.1,
+      "y": 25.1,
+      "w": 10.21,
+      "h": 4.4,
+      "rot": 90,
+      "mark": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/conf-marks/EDI-2.png",
+      "ink": "#f6f6f6",
+      "markW": 9.6,
+      "markH": 3.4,
+      "logo": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/southland.png"
+     }
+    ]
+   },
    "jerseySkins": {
     "home": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/EDI-home.png",
     "away": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/EDI-away.png"
@@ -14700,6 +15052,38 @@
     "name": "The Field House",
     "city": "Commerce",
     "state": "TX"
+   },
+   "court": {
+    "floorImageURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/COM-clean.jpg",
+    "floorLines": "picture",
+    "confSlots": [
+     {
+      "conf": "SLC",
+      "x": 15.0,
+      "y": 24.8,
+      "w": 10.4,
+      "h": 4.4,
+      "rot": -90,
+      "mark": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/conf-marks/COM-1.png",
+      "ink": "#f6f6f6",
+      "markW": 10.625,
+      "markH": 3.8,
+      "logo": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/southland.png"
+     },
+     {
+      "conf": "SLC",
+      "x": 79.0,
+      "y": 25.2,
+      "w": 10.4,
+      "h": 4.4,
+      "rot": 90,
+      "mark": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/conf-marks/COM-2.png",
+      "ink": "#f6f6f6",
+      "markW": 10.625,
+      "markH": 3.8,
+      "logo": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/southland.png"
+     }
+    ]
    },
    "jerseySkins": {
     "home": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/COM-home.png",
