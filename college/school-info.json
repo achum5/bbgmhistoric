@@ -25818,7 +25818,11 @@
      "seats": 6000,
      "latitude": 43.4917,
      "longitude": -112.0339,
-     "kind": "gym"
+     "kind": "gym",
+     "court": {
+      "floorImageURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/neutral/snake-river-invitational-2026.jpg",
+      "floorLines": "picture"
+     }
     }
    },
    {
