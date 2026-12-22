@@ -25654,7 +25654,11 @@
      "seats": 4500,
      "latitude": 33.152,
      "longitude": -96.8278,
-     "kind": "gym"
+     "kind": "gym",
+     "court": {
+      "floorImageURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/neutral/texas-legends-classic-2026.jpg",
+      "floorLines": "picture"
+     }
     }
    },
    {
