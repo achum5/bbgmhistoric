@@ -22428,6 +22428,21 @@
    "abbrev": "A-10",
    "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/a-10.png",
    "tourney": "Atlantic 10 Tournament",
+   "tourneySites": {
+    "2026": {
+     "city": "Pittsburgh",
+     "state": "PA",
+     "arena": "PPG Paints Arena",
+     "seats": 18387,
+     "latitude": 40.4396,
+     "longitude": -79.9893,
+     "kind": "arena",
+     "court": {
+      "floorImageURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/neutral/a10-2026.jpg",
+      "floorLines": "picture"
+     }
+    }
+   },
    "tourneySite": {
     "city": "Brooklyn",
     "state": "NY",
