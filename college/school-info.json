@@ -22915,6 +22915,21 @@
    "abbrev": "OVC",
    "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/ovc.png",
    "tourney": "OVC Tournament",
+   "tourneySites": {
+    "2026": {
+     "city": "Evansville",
+     "state": "IN",
+     "arena": "Ford Center",
+     "seats": 11000,
+     "latitude": 37.9704,
+     "longitude": -87.5717,
+     "kind": "arena",
+     "court": {
+      "floorImageURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/neutral/ovc-2026.jpg",
+      "floorLines": "picture"
+     }
+    }
+   },
    "tourneySite": {
     "city": "Evansville",
     "state": "IN",
@@ -22922,7 +22937,11 @@
     "seats": 11000,
     "latitude": 37.9704,
     "longitude": -87.5717,
-    "kind": "arena"
+    "kind": "arena",
+    "court": {
+     "floorImageURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/neutral/ovc-2026.jpg",
+     "floorLines": "picture"
+    }
    }
   },
   "SOCON": {
