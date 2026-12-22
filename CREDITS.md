@@ -2361,3 +2361,9 @@ name its building ended it with; a season split between buildings has the main o
 `leagues/nba.png` and `leagues/ncaa.png`: the NBA and NCAA logos, drawn from the vector
 files on Wikipedia/Wikimedia Commons ("National Basketball Association logo.svg",
 "NCAA logo.svg"). Listed in team-info.json as "leagueLogos" for the game's Pro/College switch.
+
+# Arena signs
+
+`looks/signs/`: TD Garden's and Rocket Arena's from the arenas' own sites (tdgarden.com, rocketarena.com),
+Spectrum Center's from Wikimedia Commons (Spectrum_Center_logo.svg), each in the colors and layout of the
+sign in the building as game photos show it.
