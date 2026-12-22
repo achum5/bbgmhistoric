@@ -2355,6 +2355,7 @@ name its building ended it with; a season split between buildings has the main o
 - ESPN team ids and abbreviations: ncaahoopR (lbenz730/ncaahoopR, `data/ids.rda`).
 - Logos: ESPN's team and conference logos (a.espncdn.com), copied for personal use.
 - 2026 NCAA Tournament site floors (`college/courts/neutral/ncaa-2026-*.jpg`, drawn by `college/tools/neutral-courts/ncaa26.py`): the NCAA's 2026 floor templates (first/second-round and regional), each site's colors from the 2026 broadcasts; host marks from the files above, the MAAC roundel from ESPN (a.espncdn.com) and the St. Joe's script from SportsLogos.net.
+- Event and conference tournament floors (`college/courts/neutral/`, drawn by `college/tools/neutral-courts/events27/`): redrawn from broadcast stills of each real floor; the events', leagues' and sponsors' logos from their own sites, ESPN and the files above, the rest by hand; lettering in Google Fonts. The marks belong to their owners.
 
 # League logos
 
