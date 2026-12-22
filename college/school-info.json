@@ -22458,6 +22458,21 @@
    "abbrev": "MW",
    "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/mw.png",
    "tourney": "Mountain West Tournament",
+   "tourneySites": {
+    "2026": {
+     "city": "Las Vegas",
+     "state": "NV",
+     "arena": "Thomas & Mack Center",
+     "seats": 17923,
+     "latitude": 36.1056,
+     "longitude": -115.1428,
+     "kind": "arena",
+     "court": {
+      "floorImageURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/neutral/mwc-2026.jpg",
+      "floorLines": "picture"
+     }
+    }
+   },
    "tourneySite": {
     "city": "Las Vegas",
     "state": "NV",
@@ -22467,7 +22482,7 @@
     "longitude": -115.1428,
     "kind": "arena",
     "court": {
-     "floorImageURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/LV.jpg",
+     "floorImageURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/neutral/mwc-2026.jpg",
      "floorLines": "picture"
     }
    }
