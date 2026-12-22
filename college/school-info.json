@@ -18865,9 +18865,41 @@
    "stadiumCapacity": 5400,
    "conf": "OVC",
    "venue": {
-    "name": "Lantz Arena",
+    "name": "Groniger Arena",
     "city": "Charleston",
     "state": "IL"
+   },
+   "court": {
+    "floorImageURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/CCO-clean.jpg",
+    "floorLines": "picture",
+    "confSlots": [
+     {
+      "conf": "OVC",
+      "x": 14.7,
+      "y": 25.05,
+      "w": 8.51,
+      "h": 5.8,
+      "rot": -90,
+      "mark": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/conf-marks/CCO-1.png",
+      "ink": "#f6f6f6",
+      "markW": 7.9,
+      "markH": 5.2,
+      "logo": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/ovc.png"
+     },
+     {
+      "conf": "OVC",
+      "x": 79.3,
+      "y": 24.95,
+      "w": 8.51,
+      "h": 5.8,
+      "rot": 90,
+      "mark": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/conf-marks/CCO-2.png",
+      "ink": "#f6f6f6",
+      "markW": 7.9,
+      "markH": 5.2,
+      "logo": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/ovc.png"
+     }
+    ]
    },
    "jerseySkins": {
     "home": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/CCO-home.png",
@@ -18897,6 +18929,38 @@
     "name": "Robert F. Hyland Performance Arena",
     "city": "St. Charles",
     "state": "MO"
+   },
+   "court": {
+    "floorImageURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/STL-clean.jpg",
+    "floorLines": "picture",
+    "confSlots": [
+     {
+      "conf": "OVC",
+      "x": 14.3,
+      "y": 25.25,
+      "w": 10.4,
+      "h": 7.0,
+      "rot": -90,
+      "mark": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/conf-marks/STL-1.png",
+      "ink": "#f6f6f6",
+      "markW": 9.825,
+      "markH": 6.4,
+      "logo": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/ovc.png"
+     },
+     {
+      "conf": "OVC",
+      "x": 79.7,
+      "y": 24.75,
+      "w": 10.4,
+      "h": 7.0,
+      "rot": 90,
+      "mark": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/conf-marks/STL-2.png",
+      "ink": "#f6f6f6",
+      "markW": 9.825,
+      "markH": 6.4,
+      "logo": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/ovc.png"
+     }
+    ]
    },
    "jerseySkins": {
     "home": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/STL-home.png",
@@ -18988,6 +19052,38 @@
     "city": "Morehead",
     "state": "KY"
    },
+   "court": {
+    "floorImageURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/MHD-clean.jpg",
+    "floorLines": "picture",
+    "confSlots": [
+     {
+      "conf": "OVC",
+      "x": 14.5,
+      "y": 25.0,
+      "w": 10.4,
+      "h": 8.2,
+      "rot": -90,
+      "mark": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/conf-marks/MHD-1.png",
+      "ink": "#f6f6f6",
+      "markW": 10.275,
+      "markH": 7.6,
+      "logo": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/ovc.png"
+     },
+     {
+      "conf": "OVC",
+      "x": 79.5,
+      "y": 25.0,
+      "w": 10.4,
+      "h": 8.2,
+      "rot": 90,
+      "mark": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/conf-marks/MHD-2.png",
+      "ink": "#f6f6f6",
+      "markW": 10.275,
+      "markH": 7.6,
+      "logo": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/ovc.png"
+     }
+    ]
+   },
    "jerseySkins": {
     "home": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/MHD-home.png",
     "away": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/MHD-away.png"
@@ -19017,6 +19113,38 @@
     "city": "Cape Girardeau",
     "state": "MO"
    },
+   "court": {
+    "floorImageURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/CGI-clean.jpg",
+    "floorLines": "picture",
+    "confSlots": [
+     {
+      "conf": "OVC",
+      "x": 15.925,
+      "y": 25.25,
+      "w": 7.63,
+      "h": 5.25,
+      "rot": -90,
+      "mark": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/conf-marks/CGI-1.png",
+      "ink": "#1c1c24",
+      "markW": 7.025,
+      "markH": 4.65,
+      "logo": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/ovc.png"
+     },
+     {
+      "conf": "OVC",
+      "x": 78.075,
+      "y": 24.75,
+      "w": 7.63,
+      "h": 5.25,
+      "rot": 90,
+      "mark": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/conf-marks/CGI-2.png",
+      "ink": "#1c1c24",
+      "markW": 7.025,
+      "markH": 4.65,
+      "logo": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/ovc.png"
+     }
+    ]
+   },
    "jerseySkins": {
     "home": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/CGI-home.png",
     "away": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/CGI-away.png"
@@ -19042,9 +19170,41 @@
    "stadiumCapacity": 4000,
    "conf": "OVC",
    "venue": {
-    "name": "Vadalabene Center",
+    "name": "First Community Arena",
     "city": "Edwardsville",
     "state": "IL"
+   },
+   "court": {
+    "floorImageURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/EDW-clean.jpg",
+    "floorLines": "picture",
+    "confSlots": [
+     {
+      "conf": "OVC",
+      "x": 14.45,
+      "y": 24.9,
+      "w": 8.35,
+      "h": 5.7,
+      "rot": -90,
+      "mark": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/conf-marks/EDW-1.png",
+      "ink": "#f6f6f6",
+      "markW": 7.75,
+      "markH": 5.1,
+      "logo": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/ovc.png"
+     },
+     {
+      "conf": "OVC",
+      "x": 79.55,
+      "y": 25.1,
+      "w": 8.35,
+      "h": 5.7,
+      "rot": 90,
+      "mark": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/conf-marks/EDW-2.png",
+      "ink": "#f6f6f6",
+      "markW": 7.75,
+      "markH": 5.1,
+      "logo": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/ovc.png"
+     }
+    ]
    },
    "jerseySkins": {
     "home": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/EDW-home.png",
@@ -19075,6 +19235,38 @@
     "city": "Evansville",
     "state": "IN"
    },
+   "court": {
+    "floorImageURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/VAN-clean.jpg",
+    "floorLines": "picture",
+    "confSlots": [
+     {
+      "conf": "OVC",
+      "x": 14.9,
+      "y": 25.2,
+      "w": 10.4,
+      "h": 7.4,
+      "rot": -90,
+      "mark": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/conf-marks/VAN-1.png",
+      "ink": "#c8ccce",
+      "markW": 10.45,
+      "markH": 6.8,
+      "logo": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/ovc.png"
+     },
+     {
+      "conf": "OVC",
+      "x": 79.1,
+      "y": 24.8,
+      "w": 10.4,
+      "h": 7.4,
+      "rot": 90,
+      "mark": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/conf-marks/VAN-2.png",
+      "ink": "#c8ccce",
+      "markW": 10.45,
+      "markH": 6.8,
+      "logo": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/ovc.png"
+     }
+    ]
+   },
    "jerseySkins": {
     "home": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/VAN-home.png",
     "away": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/VAN-away.png"
@@ -19103,6 +19295,38 @@
     "name": "Gentry Complex",
     "city": "Nashville",
     "state": "TN"
+   },
+   "court": {
+    "floorImageURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/NNA-clean.jpg",
+    "floorLines": "picture",
+    "confSlots": [
+     {
+      "conf": "OVC",
+      "x": 14.6,
+      "y": 25.2,
+      "w": 7.55,
+      "h": 5.2,
+      "rot": -90,
+      "mark": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/conf-marks/NNA-1.png",
+      "ink": "#f6f6f6",
+      "markW": 6.95,
+      "markH": 4.6,
+      "logo": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/ovc.png"
+     },
+     {
+      "conf": "OVC",
+      "x": 79.4,
+      "y": 24.8,
+      "w": 7.55,
+      "h": 5.2,
+      "rot": 90,
+      "mark": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/conf-marks/NNA-2.png",
+      "ink": "#f6f6f6",
+      "markW": 6.95,
+      "markH": 4.6,
+      "logo": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/ovc.png"
+     }
+    ]
    },
    "jerseySkins": {
     "home": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/NNA-home.png",
@@ -19194,6 +19418,38 @@
     "city": "Martin",
     "state": "TN"
    },
+   "court": {
+    "floorImageURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/MRT-clean.jpg",
+    "floorLines": "picture",
+    "confSlots": [
+     {
+      "conf": "OVC",
+      "x": 14.0,
+      "y": 25.0,
+      "w": 8.51,
+      "h": 5.8,
+      "rot": 90,
+      "mark": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/conf-marks/MRT-1.png",
+      "ink": "#f6f6f6",
+      "markW": 7.9,
+      "markH": 5.2,
+      "logo": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/ovc.png"
+     },
+     {
+      "conf": "OVC",
+      "x": 80.0,
+      "y": 25.0,
+      "w": 8.51,
+      "h": 5.8,
+      "rot": -90,
+      "mark": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/conf-marks/MRT-2.png",
+      "ink": "#f6f6f6",
+      "markW": 7.9,
+      "markH": 5.2,
+      "logo": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/ovc.png"
+     }
+    ]
+   },
    "jerseySkins": {
     "home": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/MRT-home.png",
     "away": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/MRT-away.png"
@@ -19222,6 +19478,38 @@
     "name": "Western Hall",
     "city": "Macomb",
     "state": "IL"
+   },
+   "court": {
+    "floorImageURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/MAC-clean.jpg",
+    "floorLines": "picture",
+    "confSlots": [
+     {
+      "conf": "OVC",
+      "x": 14.35,
+      "y": 25.0,
+      "w": 10.4,
+      "h": 7.1,
+      "rot": -90,
+      "mark": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/conf-marks/MAC-1.png",
+      "ink": "#f6f6f6",
+      "markW": 9.975,
+      "markH": 6.5,
+      "logo": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/ovc.png"
+     },
+     {
+      "conf": "OVC",
+      "x": 79.65,
+      "y": 25.0,
+      "w": 10.4,
+      "h": 7.1,
+      "rot": 90,
+      "mark": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/conf-marks/MAC-2.png",
+      "ink": "#f6f6f6",
+      "markW": 9.975,
+      "markH": 6.5,
+      "logo": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/ovc.png"
+     }
+    ]
    },
    "jerseySkins": {
     "home": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/MAC-home.png",
