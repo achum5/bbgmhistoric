@@ -110,6 +110,7 @@ def _rgba(g, color=WHITE):
 R12 = ('FIRST ROUND', 'SECOND ROUND'); ROAD = 'THE ROAD TO THE FINAL FOUR'
 SITES = {
     'ud': dict(city='DAYTON', ends=('FIRST FOUR', 'FIRST FOUR'), bottom='THE ROAD STARTS HERE'),
+    'intrust': dict(city='WICHITA', ends=('OPENING ROUND', 'OPENING ROUND'), bottom='THE ROAD STARTS HERE'),
     'keybank': dict(city='BUFFALO', ends=R12, bottom=ROAD),
     'bonsecours': dict(city='GREENVILLE', ends=R12, bottom=ROAD),
     'paycom': dict(city='OKLAHOMA CITY', ends=R12, bottom=ROAD),

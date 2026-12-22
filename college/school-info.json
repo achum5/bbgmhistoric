@@ -22416,7 +22416,11 @@
     "seats": 10411,
     "latitude": 28.0592,
     "longitude": -82.4069,
-    "kind": "arena"
+    "kind": "arena",
+    "court": {
+     "floorImageURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/TPA.jpg",
+     "floorLines": "picture"
+    }
    }
   },
   "A10": {
@@ -22446,7 +22450,11 @@
     "seats": 17923,
     "latitude": 36.1056,
     "longitude": -115.1428,
-    "kind": "arena"
+    "kind": "arena",
+    "court": {
+     "floorImageURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/LV.jpg",
+     "floorLines": "picture"
+    }
    }
   },
   "WCC": {
@@ -22626,7 +22634,11 @@
     "seats": 4242,
     "latitude": 30.1786,
     "longitude": -93.2147,
-    "kind": "arena"
+    "kind": "arena",
+    "court": {
+     "floorImageURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/LCH.jpg",
+     "floorLines": "picture"
+    }
    }
   },
   "SWAC": {
@@ -22692,7 +22704,11 @@
     "seats": 8722,
     "latitude": 39.9502,
     "longitude": -75.1897,
-    "kind": "gym"
+    "kind": "gym",
+    "court": {
+     "floorImageURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/UCY.jpg",
+     "floorLines": "picture"
+    }
    }
   },
   "MAAC": {
@@ -23881,7 +23897,11 @@
       "seats": 9100,
       "latitude": 39.8446,
       "longitude": -86.1689,
-      "kind": "gym"
+      "kind": "gym",
+      "court": {
+       "floorImageURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/IND.jpg",
+       "floorLines": "picture"
+      }
      }
     },
     "2027": {
@@ -23893,7 +23913,11 @@
        "seats": 13409,
        "latitude": 39.7404,
        "longitude": -84.1792,
-       "kind": "arena"
+       "kind": "arena",
+       "court": {
+        "floorImageURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/neutral/ncaa-2026-ud.jpg",
+        "floorLines": "picture"
+       }
       },
       {
        "city": "Wichita",
@@ -23902,7 +23926,11 @@
        "seats": 15004,
        "latitude": 37.6831,
        "longitude": -97.3314,
-       "kind": "arena"
+       "kind": "arena",
+       "court": {
+        "floorImageURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/neutral/ncaa-2027-intrust.jpg",
+        "floorLines": "picture"
+       }
       }
      ],
      "first": [
@@ -23913,7 +23941,12 @@
        "seats": 18387,
        "latitude": 40.4396,
        "longitude": -79.9893,
-       "kind": "arena"
+       "kind": "arena",
+       "court": {
+        "floorImageURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/neutral/ncaa-2027-ppgpaints.jpg",
+        "floorLines": "picture",
+        "secondDayFloorImageURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/neutral/ncaa-2027-ppgpaints-2.jpg"
+       }
       },
       {
        "city": "Omaha",
@@ -23922,7 +23955,12 @@
        "seats": 17560,
        "latitude": 41.2627,
        "longitude": -95.9282,
-       "kind": "arena"
+       "kind": "arena",
+       "court": {
+        "floorImageURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/neutral/ncaa-2027-chihealth.jpg",
+        "floorLines": "picture",
+        "secondDayFloorImageURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/neutral/ncaa-2027-chihealth-2.jpg"
+       }
       },
       {
        "city": "Fort Worth",
@@ -23931,7 +23969,12 @@
        "seats": 14000,
        "latitude": 32.741,
        "longitude": -97.3685,
-       "kind": "arena"
+       "kind": "arena",
+       "court": {
+        "floorImageURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/neutral/ncaa-2027-ariat.jpg",
+        "floorLines": "picture",
+        "secondDayFloorImageURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/neutral/ncaa-2027-ariat-2.jpg"
+       }
       },
       {
        "city": "Spokane",
@@ -23940,7 +23983,12 @@
        "seats": 12210,
        "latitude": 47.6663,
        "longitude": -117.4228,
-       "kind": "arena"
+       "kind": "arena",
+       "court": {
+        "floorImageURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/neutral/ncaa-2027-numerica.jpg",
+        "floorLines": "picture",
+        "secondDayFloorImageURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/neutral/ncaa-2027-numerica-2.jpg"
+       }
       },
       {
        "city": "Charlotte",
@@ -23949,7 +23997,12 @@
        "seats": 19077,
        "latitude": 35.2251,
        "longitude": -80.8392,
-       "kind": "arena"
+       "kind": "arena",
+       "court": {
+        "floorImageURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/neutral/ncaa-2027-spectrum.jpg",
+        "floorLines": "picture",
+        "secondDayFloorImageURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/neutral/ncaa-2027-spectrum-2.jpg"
+       }
       },
       {
        "city": "Minneapolis",
@@ -23958,7 +24011,12 @@
        "seats": 18978,
        "latitude": 44.9795,
        "longitude": -93.2762,
-       "kind": "arena"
+       "kind": "arena",
+       "court": {
+        "floorImageURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/neutral/ncaa-2027-targetcenter.jpg",
+        "floorLines": "picture",
+        "secondDayFloorImageURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/neutral/ncaa-2027-targetcenter-2.jpg"
+       }
       },
       {
        "city": "Louisville",
@@ -23967,7 +24025,12 @@
        "seats": 22090,
        "latitude": 38.2579,
        "longitude": -85.754,
-       "kind": "arena"
+       "kind": "arena",
+       "court": {
+        "floorImageURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/neutral/ncaa-2027-kfcyum.jpg",
+        "floorLines": "picture",
+        "secondDayFloorImageURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/neutral/ncaa-2027-kfcyum-2.jpg"
+       }
       },
       {
        "city": "Sacramento",
@@ -23976,7 +24039,12 @@
        "seats": 17583,
        "latitude": 38.5802,
        "longitude": -121.4997,
-       "kind": "arena"
+       "kind": "arena",
+       "court": {
+        "floorImageURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/neutral/ncaa-2027-golden1.jpg",
+        "floorLines": "picture",
+        "secondDayFloorImageURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/neutral/ncaa-2027-golden1-2.jpg"
+       }
       }
      ],
      "regional": [
@@ -23987,7 +24055,12 @@
        "seats": 19812,
        "latitude": 40.7505,
        "longitude": -73.9934,
-       "kind": "arena"
+       "kind": "arena",
+       "court": {
+        "floorImageURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/neutral/ncaa-2027-msg.jpg",
+        "floorLines": "picture",
+        "secondDayFloorImageURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/neutral/ncaa-2027-msg-2.jpg"
+       }
       },
       {
        "city": "Los Angeles",
@@ -23996,7 +24069,12 @@
        "seats": 19079,
        "latitude": 34.043,
        "longitude": -118.2673,
-       "kind": "arena"
+       "kind": "arena",
+       "court": {
+        "floorImageURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/neutral/ncaa-2027-cryptocom.jpg",
+        "floorLines": "picture",
+        "secondDayFloorImageURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/neutral/ncaa-2027-cryptocom-2.jpg"
+       }
       },
       {
        "city": "San Antonio",
@@ -24005,7 +24083,12 @@
        "seats": 18418,
        "latitude": 29.427,
        "longitude": -98.4375,
-       "kind": "arena"
+       "kind": "arena",
+       "court": {
+        "floorImageURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/neutral/ncaa-2027-frostbank.jpg",
+        "floorLines": "picture",
+        "secondDayFloorImageURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/neutral/ncaa-2027-frostbank-2.jpg"
+       }
       },
       {
        "city": "Kansas City",
@@ -24014,7 +24097,12 @@
        "seats": 18972,
        "latitude": 39.0974,
        "longitude": -94.58,
-       "kind": "arena"
+       "kind": "arena",
+       "court": {
+        "floorImageURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/neutral/ncaa-2027-tmobilekc.jpg",
+        "floorLines": "picture",
+        "secondDayFloorImageURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/neutral/ncaa-2027-tmobilekc-2.jpg"
+       }
       }
      ],
      "final": {
@@ -24024,7 +24112,11 @@
       "seats": 70000,
       "latitude": 42.34,
       "longitude": -83.0456,
-      "kind": "dome"
+      "kind": "dome",
+      "court": {
+       "floorImageURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/neutral/ncaa-2027-final.jpg",
+       "floorLines": "picture"
+      }
      },
      "second": {
       "city": "Detroit",
@@ -24033,7 +24125,11 @@
       "seats": 8295,
       "latitude": 42.4141,
       "longitude": -83.1395,
-      "kind": "gym"
+      "kind": "gym",
+      "court": {
+       "floorImageURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/DET.jpg",
+       "floorLines": "picture"
+      }
      }
     },
     "2028": {
@@ -24045,7 +24141,11 @@
        "seats": 13409,
        "latitude": 39.7404,
        "longitude": -84.1792,
-       "kind": "arena"
+       "kind": "arena",
+       "court": {
+        "floorImageURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/neutral/ncaa-2026-ud.jpg",
+        "floorLines": "picture"
+       }
       },
       {
        "city": "Wichita",
@@ -24054,7 +24154,11 @@
        "seats": 15004,
        "latitude": 37.6831,
        "longitude": -97.3314,
-       "kind": "arena"
+       "kind": "arena",
+       "court": {
+        "floorImageURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/neutral/ncaa-2027-intrust.jpg",
+        "floorLines": "picture"
+       }
       }
      ],
      "first": [
@@ -24065,7 +24169,12 @@
        "seats": 17839,
        "latitude": 36.1525,
        "longitude": -95.9963,
-       "kind": "arena"
+       "kind": "arena",
+       "court": {
+        "floorImageURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/neutral/ncaa-2028-bok.jpg",
+        "floorLines": "picture",
+        "secondDayFloorImageURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/neutral/ncaa-2028-bok-2.jpg"
+       }
       },
       {
        "city": "Orlando",
@@ -24074,7 +24183,12 @@
        "seats": 18846,
        "latitude": 28.5392,
        "longitude": -81.3839,
-       "kind": "arena"
+       "kind": "arena",
+       "court": {
+        "floorImageURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/neutral/ncaa-2028-kia.jpg",
+        "floorLines": "picture",
+        "secondDayFloorImageURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/neutral/ncaa-2028-kia-2.jpg"
+       }
       },
       {
        "city": "Columbus",
@@ -24083,7 +24197,12 @@
        "seats": 19500,
        "latitude": 39.9693,
        "longitude": -83.0061,
-       "kind": "arena"
+       "kind": "arena",
+       "court": {
+        "floorImageURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/neutral/ncaa-2028-nationwide.jpg",
+        "floorLines": "picture",
+        "secondDayFloorImageURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/neutral/ncaa-2028-nationwide-2.jpg"
+       }
       },
       {
        "city": "Salt Lake City",
@@ -24092,7 +24211,12 @@
        "seats": 18306,
        "latitude": 40.7683,
        "longitude": -111.9011,
-       "kind": "arena"
+       "kind": "arena",
+       "court": {
+        "floorImageURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/neutral/ncaa-2028-delta.jpg",
+        "floorLines": "picture",
+        "secondDayFloorImageURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/neutral/ncaa-2028-delta-2.jpg"
+       }
       },
       {
        "city": "Brooklyn",
@@ -24101,7 +24225,12 @@
        "seats": 17732,
        "latitude": 40.6826,
        "longitude": -73.9754,
-       "kind": "arena"
+       "kind": "arena",
+       "court": {
+        "floorImageURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/neutral/ncaa-2028-barclays.jpg",
+        "floorLines": "picture",
+        "secondDayFloorImageURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/neutral/ncaa-2028-barclays-2.jpg"
+       }
       },
       {
        "city": "Des Moines",
@@ -24110,7 +24239,12 @@
        "seats": 16110,
        "latitude": 41.5925,
        "longitude": -93.6213,
-       "kind": "arena"
+       "kind": "arena",
+       "court": {
+        "floorImageURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/neutral/ncaa-2028-caseys.jpg",
+        "floorLines": "picture",
+        "secondDayFloorImageURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/neutral/ncaa-2028-caseys-2.jpg"
+       }
       },
       {
        "city": "Birmingham",
@@ -24119,7 +24253,12 @@
        "seats": 17000,
        "latitude": 33.5225,
        "longitude": -86.809,
-       "kind": "arena"
+       "kind": "arena",
+       "court": {
+        "floorImageURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/neutral/ncaa-2028-legacy.jpg",
+        "floorLines": "picture",
+        "secondDayFloorImageURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/neutral/ncaa-2028-legacy-2.jpg"
+       }
       },
       {
        "city": "Seattle",
@@ -24128,7 +24267,12 @@
        "seats": 18100,
        "latitude": 47.6221,
        "longitude": -122.354,
-       "kind": "arena"
+       "kind": "arena",
+       "court": {
+        "floorImageURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/neutral/ncaa-2028-climatepledge.jpg",
+        "floorLines": "picture",
+        "secondDayFloorImageURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/neutral/ncaa-2028-climatepledge-2.jpg"
+       }
       }
      ],
      "regional": [
@@ -24139,7 +24283,12 @@
        "seats": 19700,
        "latitude": 35.8033,
        "longitude": -78.7219,
-       "kind": "arena"
+       "kind": "arena",
+       "court": {
+        "floorImageURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/neutral/ncaa-2028-lenovo.jpg",
+        "floorLines": "picture",
+        "secondDayFloorImageURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/neutral/ncaa-2028-lenovo-2.jpg"
+       }
       },
       {
        "city": "San Francisco",
@@ -24148,7 +24297,12 @@
        "seats": 18064,
        "latitude": 37.768,
        "longitude": -122.3877,
-       "kind": "arena"
+       "kind": "arena",
+       "court": {
+        "floorImageURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/neutral/ncaa-2028-chase.jpg",
+        "floorLines": "picture",
+        "secondDayFloorImageURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/neutral/ncaa-2028-chase-2.jpg"
+       }
       },
       {
        "city": "Dallas",
@@ -24157,7 +24311,12 @@
        "seats": 19200,
        "latitude": 32.7905,
        "longitude": -96.8103,
-       "kind": "arena"
+       "kind": "arena",
+       "court": {
+        "floorImageURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/neutral/ncaa-2028-aac.jpg",
+        "floorLines": "picture",
+        "secondDayFloorImageURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/neutral/ncaa-2028-aac-2.jpg"
+       }
       },
       {
        "city": "Detroit",
@@ -24166,7 +24325,12 @@
        "seats": 20332,
        "latitude": 42.3411,
        "longitude": -83.0553,
-       "kind": "arena"
+       "kind": "arena",
+       "court": {
+        "floorImageURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/neutral/ncaa-2028-lca.jpg",
+        "floorLines": "picture",
+        "secondDayFloorImageURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/neutral/ncaa-2028-lca-2.jpg"
+       }
       }
      ],
      "final": {
@@ -24176,7 +24340,11 @@
       "seats": 70000,
       "latitude": 36.0909,
       "longitude": -115.1833,
-      "kind": "dome"
+      "kind": "dome",
+      "court": {
+       "floorImageURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/neutral/ncaa-final-allegiant.jpg",
+       "floorLines": "picture"
+      }
      }
     },
     "2029": {
@@ -24187,7 +24355,11 @@
       "seats": 70000,
       "latitude": 39.7601,
       "longitude": -86.1639,
-      "kind": "dome"
+      "kind": "dome",
+      "court": {
+       "floorImageURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/neutral/ncaa-final-lucasoil.jpg",
+       "floorLines": "picture"
+      }
      }
     },
     "2030": {
@@ -24198,7 +24370,11 @@
       "seats": 75000,
       "latitude": 32.7473,
       "longitude": -97.0945,
-      "kind": "dome"
+      "kind": "dome",
+      "court": {
+       "floorImageURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/neutral/ncaa-final-att.jpg",
+       "floorLines": "picture"
+      }
      }
     },
     "2031": {
@@ -24209,9 +24385,683 @@
       "seats": 72000,
       "latitude": 33.7554,
       "longitude": -84.4008,
-      "kind": "dome"
+      "kind": "dome",
+      "court": {
+       "floorImageURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/neutral/ncaa-final-mercedesbenz.jpg",
+       "floorLines": "picture"
+      }
      }
     }
+   },
+   "pool": {
+    "opening": [
+     {
+      "city": "Dayton",
+      "state": "OH",
+      "arena": "UD Arena",
+      "seats": 13409,
+      "latitude": 39.7404,
+      "longitude": -84.1792,
+      "kind": "arena",
+      "court": {
+       "floorImageURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/neutral/ncaa-2026-ud.jpg",
+       "floorLines": "picture"
+      }
+     },
+     {
+      "city": "Wichita",
+      "state": "KS",
+      "arena": "INTRUST Bank Arena",
+      "seats": 15004,
+      "latitude": 37.6831,
+      "longitude": -97.3314,
+      "kind": "arena",
+      "court": {
+       "floorImageURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/neutral/ncaa-2027-intrust.jpg",
+       "floorLines": "picture"
+      }
+     }
+    ],
+    "first": [
+     {
+      "city": "Buffalo",
+      "state": "NY",
+      "arena": "KeyBank Center",
+      "seats": 19070,
+      "latitude": 42.875,
+      "longitude": -78.8764,
+      "kind": "arena",
+      "court": {
+       "floorImageURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/neutral/ncaa-2026-keybank.jpg",
+       "floorLines": "picture",
+       "secondDayFloorImageURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/neutral/ncaa-2026-keybank-2.jpg"
+      }
+     },
+     {
+      "city": "Greenville",
+      "state": "SC",
+      "arena": "Bon Secours Wellness Arena",
+      "seats": 15951,
+      "latitude": 34.8526,
+      "longitude": -82.394,
+      "kind": "arena",
+      "court": {
+       "floorImageURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/neutral/ncaa-2026-bonsecours.jpg",
+       "floorLines": "picture",
+       "secondDayFloorImageURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/neutral/ncaa-2026-bonsecours-2.jpg"
+      }
+     },
+     {
+      "city": "Oklahoma City",
+      "state": "OK",
+      "arena": "Paycom Center",
+      "seats": 18203,
+      "latitude": 35.4634,
+      "longitude": -97.5151,
+      "kind": "arena",
+      "court": {
+       "floorImageURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/neutral/ncaa-2026-paycom.jpg",
+       "floorLines": "picture",
+       "secondDayFloorImageURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/neutral/ncaa-2026-paycom-2.jpg"
+      }
+     },
+     {
+      "city": "Portland",
+      "state": "OR",
+      "arena": "Moda Center",
+      "seats": 19393,
+      "latitude": 45.5316,
+      "longitude": -122.6668,
+      "kind": "arena",
+      "court": {
+       "floorImageURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/neutral/ncaa-2026-moda.jpg",
+       "floorLines": "picture",
+       "secondDayFloorImageURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/neutral/ncaa-2026-moda-2.jpg"
+      }
+     },
+     {
+      "city": "Tampa",
+      "state": "FL",
+      "arena": "Benchmark International Arena",
+      "seats": 19092,
+      "latitude": 27.9427,
+      "longitude": -82.4518,
+      "kind": "arena",
+      "court": {
+       "floorImageURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/neutral/ncaa-2026-benchmark.jpg",
+       "floorLines": "picture",
+       "secondDayFloorImageURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/neutral/ncaa-2026-benchmark-2.jpg"
+      }
+     },
+     {
+      "city": "Philadelphia",
+      "state": "PA",
+      "arena": "Xfinity Mobile Arena",
+      "seats": 20478,
+      "latitude": 39.9012,
+      "longitude": -75.172,
+      "kind": "arena",
+      "court": {
+       "floorImageURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/neutral/ncaa-2026-xfinitymobile.jpg",
+       "floorLines": "picture",
+       "secondDayFloorImageURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/neutral/ncaa-2026-xfinitymobile-2.jpg"
+      }
+     },
+     {
+      "city": "San Diego",
+      "state": "CA",
+      "arena": "Viejas Arena",
+      "seats": 12414,
+      "latitude": 32.7731,
+      "longitude": -117.0726,
+      "kind": "arena",
+      "court": {
+       "floorImageURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/neutral/ncaa-2026-viejas.jpg",
+       "floorLines": "picture",
+       "secondDayFloorImageURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/neutral/ncaa-2026-viejas-2.jpg"
+      }
+     },
+     {
+      "city": "St. Louis",
+      "state": "MO",
+      "arena": "Enterprise Center",
+      "seats": 19000,
+      "latitude": 38.6268,
+      "longitude": -90.2026,
+      "kind": "arena",
+      "court": {
+       "floorImageURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/neutral/ncaa-2026-enterprise.jpg",
+       "floorLines": "picture",
+       "secondDayFloorImageURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/neutral/ncaa-2026-enterprise-2.jpg"
+      }
+     },
+     {
+      "city": "Pittsburgh",
+      "state": "PA",
+      "arena": "PPG Paints Arena",
+      "seats": 18387,
+      "latitude": 40.4396,
+      "longitude": -79.9893,
+      "kind": "arena",
+      "court": {
+       "floorImageURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/neutral/ncaa-2027-ppgpaints.jpg",
+       "floorLines": "picture",
+       "secondDayFloorImageURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/neutral/ncaa-2027-ppgpaints-2.jpg"
+      }
+     },
+     {
+      "city": "Omaha",
+      "state": "NE",
+      "arena": "CHI Health Center",
+      "seats": 17560,
+      "latitude": 41.2627,
+      "longitude": -95.9282,
+      "kind": "arena",
+      "court": {
+       "floorImageURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/neutral/ncaa-2027-chihealth.jpg",
+       "floorLines": "picture",
+       "secondDayFloorImageURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/neutral/ncaa-2027-chihealth-2.jpg"
+      }
+     },
+     {
+      "city": "Fort Worth",
+      "state": "TX",
+      "arena": "Ariat Arena",
+      "seats": 14000,
+      "latitude": 32.741,
+      "longitude": -97.3685,
+      "kind": "arena",
+      "court": {
+       "floorImageURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/neutral/ncaa-2027-ariat.jpg",
+       "floorLines": "picture",
+       "secondDayFloorImageURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/neutral/ncaa-2027-ariat-2.jpg"
+      }
+     },
+     {
+      "city": "Spokane",
+      "state": "WA",
+      "arena": "Numerica Veterans Arena",
+      "seats": 12210,
+      "latitude": 47.6663,
+      "longitude": -117.4228,
+      "kind": "arena",
+      "court": {
+       "floorImageURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/neutral/ncaa-2027-numerica.jpg",
+       "floorLines": "picture",
+       "secondDayFloorImageURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/neutral/ncaa-2027-numerica-2.jpg"
+      }
+     },
+     {
+      "city": "Charlotte",
+      "state": "NC",
+      "arena": "Spectrum Center",
+      "seats": 19077,
+      "latitude": 35.2251,
+      "longitude": -80.8392,
+      "kind": "arena",
+      "court": {
+       "floorImageURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/neutral/ncaa-2027-spectrum.jpg",
+       "floorLines": "picture",
+       "secondDayFloorImageURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/neutral/ncaa-2027-spectrum-2.jpg"
+      }
+     },
+     {
+      "city": "Minneapolis",
+      "state": "MN",
+      "arena": "Target Center",
+      "seats": 18978,
+      "latitude": 44.9795,
+      "longitude": -93.2762,
+      "kind": "arena",
+      "court": {
+       "floorImageURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/neutral/ncaa-2027-targetcenter.jpg",
+       "floorLines": "picture",
+       "secondDayFloorImageURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/neutral/ncaa-2027-targetcenter-2.jpg"
+      }
+     },
+     {
+      "city": "Louisville",
+      "state": "KY",
+      "arena": "KFC Yum! Center",
+      "seats": 22090,
+      "latitude": 38.2579,
+      "longitude": -85.754,
+      "kind": "arena",
+      "court": {
+       "floorImageURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/neutral/ncaa-2027-kfcyum.jpg",
+       "floorLines": "picture",
+       "secondDayFloorImageURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/neutral/ncaa-2027-kfcyum-2.jpg"
+      }
+     },
+     {
+      "city": "Sacramento",
+      "state": "CA",
+      "arena": "Golden 1 Center",
+      "seats": 17583,
+      "latitude": 38.5802,
+      "longitude": -121.4997,
+      "kind": "arena",
+      "court": {
+       "floorImageURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/neutral/ncaa-2027-golden1.jpg",
+       "floorLines": "picture",
+       "secondDayFloorImageURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/neutral/ncaa-2027-golden1-2.jpg"
+      }
+     },
+     {
+      "city": "Tulsa",
+      "state": "OK",
+      "arena": "BOK Center",
+      "seats": 17839,
+      "latitude": 36.1525,
+      "longitude": -95.9963,
+      "kind": "arena",
+      "court": {
+       "floorImageURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/neutral/ncaa-2028-bok.jpg",
+       "floorLines": "picture",
+       "secondDayFloorImageURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/neutral/ncaa-2028-bok-2.jpg"
+      }
+     },
+     {
+      "city": "Orlando",
+      "state": "FL",
+      "arena": "Kia Center",
+      "seats": 18846,
+      "latitude": 28.5392,
+      "longitude": -81.3839,
+      "kind": "arena",
+      "court": {
+       "floorImageURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/neutral/ncaa-2028-kia.jpg",
+       "floorLines": "picture",
+       "secondDayFloorImageURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/neutral/ncaa-2028-kia-2.jpg"
+      }
+     },
+     {
+      "city": "Columbus",
+      "state": "OH",
+      "arena": "Nationwide Arena",
+      "seats": 19500,
+      "latitude": 39.9693,
+      "longitude": -83.0061,
+      "kind": "arena",
+      "court": {
+       "floorImageURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/neutral/ncaa-2028-nationwide.jpg",
+       "floorLines": "picture",
+       "secondDayFloorImageURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/neutral/ncaa-2028-nationwide-2.jpg"
+      }
+     },
+     {
+      "city": "Salt Lake City",
+      "state": "UT",
+      "arena": "Delta Center",
+      "seats": 18306,
+      "latitude": 40.7683,
+      "longitude": -111.9011,
+      "kind": "arena",
+      "court": {
+       "floorImageURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/neutral/ncaa-2028-delta.jpg",
+       "floorLines": "picture",
+       "secondDayFloorImageURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/neutral/ncaa-2028-delta-2.jpg"
+      }
+     },
+     {
+      "city": "Brooklyn",
+      "state": "NY",
+      "arena": "Barclays Center",
+      "seats": 17732,
+      "latitude": 40.6826,
+      "longitude": -73.9754,
+      "kind": "arena",
+      "court": {
+       "floorImageURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/neutral/ncaa-2028-barclays.jpg",
+       "floorLines": "picture",
+       "secondDayFloorImageURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/neutral/ncaa-2028-barclays-2.jpg"
+      }
+     },
+     {
+      "city": "Des Moines",
+      "state": "IA",
+      "arena": "Casey's Center",
+      "seats": 16110,
+      "latitude": 41.5925,
+      "longitude": -93.6213,
+      "kind": "arena",
+      "court": {
+       "floorImageURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/neutral/ncaa-2028-caseys.jpg",
+       "floorLines": "picture",
+       "secondDayFloorImageURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/neutral/ncaa-2028-caseys-2.jpg"
+      }
+     },
+     {
+      "city": "Birmingham",
+      "state": "AL",
+      "arena": "Legacy Arena at the BJCC",
+      "seats": 17000,
+      "latitude": 33.5225,
+      "longitude": -86.809,
+      "kind": "arena",
+      "court": {
+       "floorImageURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/neutral/ncaa-2028-legacy.jpg",
+       "floorLines": "picture",
+       "secondDayFloorImageURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/neutral/ncaa-2028-legacy-2.jpg"
+      }
+     },
+     {
+      "city": "Seattle",
+      "state": "WA",
+      "arena": "Climate Pledge Arena",
+      "seats": 18100,
+      "latitude": 47.6221,
+      "longitude": -122.354,
+      "kind": "arena",
+      "court": {
+       "floorImageURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/neutral/ncaa-2028-climatepledge.jpg",
+       "floorLines": "picture",
+       "secondDayFloorImageURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/neutral/ncaa-2028-climatepledge-2.jpg"
+      }
+     }
+    ],
+    "regional": [
+     {
+      "city": "Washington",
+      "state": "DC",
+      "arena": "Capital One Arena",
+      "seats": 20356,
+      "latitude": 38.8981,
+      "longitude": -77.0209,
+      "kind": "arena",
+      "court": {
+       "floorImageURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/neutral/ncaa-2026-capitalone.jpg",
+       "floorLines": "picture",
+       "secondDayFloorImageURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/neutral/ncaa-2026-capitalone-2.jpg"
+      }
+     },
+     {
+      "city": "San Jose",
+      "state": "CA",
+      "arena": "SAP Center",
+      "seats": 17562,
+      "latitude": 37.3328,
+      "longitude": -121.9012,
+      "kind": "arena",
+      "court": {
+       "floorImageURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/neutral/ncaa-2026-sap.jpg",
+       "floorLines": "picture",
+       "secondDayFloorImageURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/neutral/ncaa-2026-sap-2.jpg"
+      }
+     },
+     {
+      "city": "Houston",
+      "state": "TX",
+      "arena": "Toyota Center",
+      "seats": 18055,
+      "latitude": 29.7508,
+      "longitude": -95.3621,
+      "kind": "arena",
+      "court": {
+       "floorImageURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/neutral/ncaa-2026-toyota.jpg",
+       "floorLines": "picture",
+       "secondDayFloorImageURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/neutral/ncaa-2026-toyota-2.jpg"
+      }
+     },
+     {
+      "city": "Chicago",
+      "state": "IL",
+      "arena": "United Center",
+      "seats": 20917,
+      "latitude": 41.8807,
+      "longitude": -87.6742,
+      "kind": "arena",
+      "court": {
+       "floorImageURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/neutral/ncaa-2026-unitedcenter.jpg",
+       "floorLines": "picture",
+       "secondDayFloorImageURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/neutral/ncaa-2026-unitedcenter-2.jpg"
+      }
+     },
+     {
+      "city": "New York",
+      "state": "NY",
+      "arena": "Madison Square Garden",
+      "seats": 19812,
+      "latitude": 40.7505,
+      "longitude": -73.9934,
+      "kind": "arena",
+      "court": {
+       "floorImageURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/neutral/ncaa-2027-msg.jpg",
+       "floorLines": "picture",
+       "secondDayFloorImageURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/neutral/ncaa-2027-msg-2.jpg"
+      }
+     },
+     {
+      "city": "Los Angeles",
+      "state": "CA",
+      "arena": "Crypto.com Arena",
+      "seats": 19079,
+      "latitude": 34.043,
+      "longitude": -118.2673,
+      "kind": "arena",
+      "court": {
+       "floorImageURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/neutral/ncaa-2027-cryptocom.jpg",
+       "floorLines": "picture",
+       "secondDayFloorImageURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/neutral/ncaa-2027-cryptocom-2.jpg"
+      }
+     },
+     {
+      "city": "San Antonio",
+      "state": "TX",
+      "arena": "Frost Bank Center",
+      "seats": 18418,
+      "latitude": 29.427,
+      "longitude": -98.4375,
+      "kind": "arena",
+      "court": {
+       "floorImageURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/neutral/ncaa-2027-frostbank.jpg",
+       "floorLines": "picture",
+       "secondDayFloorImageURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/neutral/ncaa-2027-frostbank-2.jpg"
+      }
+     },
+     {
+      "city": "Kansas City",
+      "state": "MO",
+      "arena": "T-Mobile Center",
+      "seats": 18972,
+      "latitude": 39.0974,
+      "longitude": -94.58,
+      "kind": "arena",
+      "court": {
+       "floorImageURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/neutral/ncaa-2027-tmobilekc.jpg",
+       "floorLines": "picture",
+       "secondDayFloorImageURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/neutral/ncaa-2027-tmobilekc-2.jpg"
+      }
+     },
+     {
+      "city": "Raleigh",
+      "state": "NC",
+      "arena": "Lenovo Center",
+      "seats": 19700,
+      "latitude": 35.8033,
+      "longitude": -78.7219,
+      "kind": "arena",
+      "court": {
+       "floorImageURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/neutral/ncaa-2028-lenovo.jpg",
+       "floorLines": "picture",
+       "secondDayFloorImageURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/neutral/ncaa-2028-lenovo-2.jpg"
+      }
+     },
+     {
+      "city": "San Francisco",
+      "state": "CA",
+      "arena": "Chase Center",
+      "seats": 18064,
+      "latitude": 37.768,
+      "longitude": -122.3877,
+      "kind": "arena",
+      "court": {
+       "floorImageURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/neutral/ncaa-2028-chase.jpg",
+       "floorLines": "picture",
+       "secondDayFloorImageURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/neutral/ncaa-2028-chase-2.jpg"
+      }
+     },
+     {
+      "city": "Dallas",
+      "state": "TX",
+      "arena": "American Airlines Center",
+      "seats": 19200,
+      "latitude": 32.7905,
+      "longitude": -96.8103,
+      "kind": "arena",
+      "court": {
+       "floorImageURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/neutral/ncaa-2028-aac.jpg",
+       "floorLines": "picture",
+       "secondDayFloorImageURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/neutral/ncaa-2028-aac-2.jpg"
+      }
+     },
+     {
+      "city": "Detroit",
+      "state": "MI",
+      "arena": "Little Caesars Arena",
+      "seats": 20332,
+      "latitude": 42.3411,
+      "longitude": -83.0553,
+      "kind": "arena",
+      "court": {
+       "floorImageURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/neutral/ncaa-2028-lca.jpg",
+       "floorLines": "picture",
+       "secondDayFloorImageURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/neutral/ncaa-2028-lca-2.jpg"
+      }
+     }
+    ],
+    "finals": [
+     {
+      "city": "Houston",
+      "state": "TX",
+      "arena": "NRG Stadium",
+      "seats": 72000,
+      "latitude": 29.6847,
+      "longitude": -95.4107,
+      "kind": "dome",
+      "court": {
+       "floorImageURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/neutral/ncaa-final-nrg.jpg",
+       "floorLines": "picture"
+      }
+     },
+     {
+      "city": "San Antonio",
+      "state": "TX",
+      "arena": "Alamodome",
+      "seats": 68000,
+      "latitude": 29.417,
+      "longitude": -98.4788,
+      "kind": "dome",
+      "court": {
+       "floorImageURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/neutral/ncaa-final-alamodome.jpg",
+       "floorLines": "picture"
+      }
+     },
+     {
+      "city": "Glendale",
+      "state": "AZ",
+      "arena": "State Farm Stadium",
+      "seats": 72000,
+      "latitude": 33.5276,
+      "longitude": -112.2626,
+      "kind": "dome",
+      "court": {
+       "floorImageURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/neutral/ncaa-final-statefarmstadium.jpg",
+       "floorLines": "picture"
+      }
+     },
+     {
+      "city": "New Orleans",
+      "state": "LA",
+      "arena": "Caesars Superdome",
+      "seats": 72000,
+      "latitude": 29.9511,
+      "longitude": -90.0812,
+      "kind": "dome",
+      "court": {
+       "floorImageURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/neutral/ncaa-final-superdome.jpg",
+       "floorLines": "picture"
+      }
+     },
+     {
+      "city": "Minneapolis",
+      "state": "MN",
+      "arena": "U.S. Bank Stadium",
+      "seats": 72000,
+      "latitude": 44.9737,
+      "longitude": -93.2575,
+      "kind": "dome",
+      "court": {
+       "floorImageURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/neutral/ncaa-final-usbank.jpg",
+       "floorLines": "picture"
+      }
+     },
+     {
+      "city": "Detroit",
+      "state": "MI",
+      "arena": "Ford Field",
+      "seats": 70000,
+      "latitude": 42.34,
+      "longitude": -83.0456,
+      "kind": "dome",
+      "court": {
+       "floorImageURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/neutral/ncaa-final-fordfield.jpg",
+       "floorLines": "picture"
+      }
+     },
+     {
+      "city": "Las Vegas",
+      "state": "NV",
+      "arena": "Allegiant Stadium",
+      "seats": 70000,
+      "latitude": 36.0909,
+      "longitude": -115.1833,
+      "kind": "dome",
+      "court": {
+       "floorImageURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/neutral/ncaa-final-allegiant.jpg",
+       "floorLines": "picture"
+      }
+     },
+     {
+      "city": "Indianapolis",
+      "state": "IN",
+      "arena": "Lucas Oil Stadium",
+      "seats": 70000,
+      "latitude": 39.7601,
+      "longitude": -86.1639,
+      "kind": "dome",
+      "court": {
+       "floorImageURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/neutral/ncaa-final-lucasoil.jpg",
+       "floorLines": "picture"
+      }
+     },
+     {
+      "city": "Arlington",
+      "state": "TX",
+      "arena": "AT&T Stadium",
+      "seats": 75000,
+      "latitude": 32.7473,
+      "longitude": -97.0945,
+      "kind": "dome",
+      "court": {
+       "floorImageURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/neutral/ncaa-final-att.jpg",
+       "floorLines": "picture"
+      }
+     },
+     {
+      "city": "Atlanta",
+      "state": "GA",
+      "arena": "Mercedes-Benz Stadium",
+      "seats": 72000,
+      "latitude": 33.7554,
+      "longitude": -84.4008,
+      "kind": "dome",
+      "court": {
+       "floorImageURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/neutral/ncaa-final-mercedesbenz.jpg",
+       "floorLines": "picture"
+      }
+     }
+    ]
    }
   },
   "events": [
@@ -24296,7 +25146,11 @@
      "seats": 5100,
      "latitude": 32.7716,
      "longitude": -117.1876,
-     "kind": "gym"
+     "kind": "gym",
+     "court": {
+      "floorImageURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/LVT.jpg",
+      "floorLines": "picture"
+     }
     }
    },
    {
@@ -24324,7 +25178,11 @@
      "seats": 4633,
      "latitude": 26.4636,
      "longitude": -81.7727,
-     "kind": "gym"
+     "kind": "gym",
+     "court": {
+      "floorImageURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/FMY.jpg",
+      "floorLines": "picture"
+     }
     }
    },
    {
@@ -24352,7 +25210,11 @@
      "seats": 5100,
      "latitude": 32.7848,
      "longitude": -79.9396,
-     "kind": "gym"
+     "kind": "gym",
+     "court": {
+      "floorImageURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/CHS.jpg",
+      "floorLines": "picture"
+     }
     }
    },
    {
@@ -24476,7 +25338,11 @@
      "seats": 12222,
      "latitude": 31.7713,
      "longitude": -106.5053,
-     "kind": "arena"
+     "kind": "arena",
+     "court": {
+      "floorImageURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/ELP.jpg",
+      "floorLines": "picture"
+     }
     }
    },
    {
@@ -24530,7 +25396,11 @@
      "seats": 8722,
      "latitude": 39.9502,
      "longitude": -75.1897,
-     "kind": "gym"
+     "kind": "gym",
+     "court": {
+      "floorImageURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/UCY.jpg",
+      "floorLines": "picture"
+     }
     }
    },
    {
@@ -24583,7 +25453,11 @@
      "seats": 5200,
      "latitude": 39.391,
      "longitude": -76.611,
-     "kind": "gym"
+     "kind": "gym",
+     "court": {
+      "floorImageURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/TOW.jpg",
+      "floorLines": "picture"
+     }
     }
    },
    {
@@ -24610,7 +25484,11 @@
      "seats": 10300,
      "latitude": 21.2969,
      "longitude": -157.8183,
-     "kind": "arena"
+     "kind": "arena",
+     "court": {
+      "floorImageURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/HON.jpg",
+      "floorLines": "picture"
+     }
     }
    },
    {

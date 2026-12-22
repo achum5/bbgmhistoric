@@ -17,13 +17,19 @@ def slug(s):
 # ballroom; no arena where the event's building isn't known): an event's
 # venue, a conference's tourney_site, the national tournament's sites by
 # season and the showcases' (tourneys.json, ids).
+# school: the school whose home it is (its key) - its own floor (courts/) is
+# down there, unless the event or tournament has one of its own.
 SITES = {}
+HOME_FLOOR = {}
 for v in csv.DictReader(open('college/sites.csv')):
     assert v['id'] not in SITES and v['kind'] in ('arena', 'dome', 'gym', 'ballroom'), v
     e = {'city': v['city'], 'state': v['state']}
     if v['arena']: e['arena'] = v['arena']
     e.update({'seats': int(v['seats']), 'latitude': float(v['latitude']), 'longitude': float(v['longitude']), 'kind': v['kind']})
     SITES[v['id']] = e
+    if v.get('school'):
+        assert v['school'] in {r['key'] for r in rows}, v
+        HOME_FLOOR[v['id']] = BASE + 'courts/' + v['school'] + '.jpg'
 def site_of(i):
     # an id, or {"id": ..., "court": "<file in courts/neutral/>"}: the real
     # floor there that season (+ "court2": the floor for its second game day,
@@ -47,6 +53,8 @@ def site_of(i):
             for t in slots:
                 assert t['bench'] in ('left', 'right') and t['w'] > 0 and t['h'] > 0, t
             e['court']['teamSlots'] = slots
+    elif i in HOME_FLOOR:
+        e['court'] = {'floorImageURL': HOME_FLOOR[i], 'floorLines': 'picture'}
     return e
 def png_size(f):
     with open(f, 'rb') as fh:
@@ -65,6 +73,14 @@ for season, ns in names.get('sites', {}).get('seasons', {}).items():
         assert k in ('opening', 'first', 'regional', 'final', 'second'), (season, k)
         ns[k] = [site_of(i) for i in val] if isinstance(val, list) else site_of(val)
     assert len(ns.get('first', [0] * 8)) == 8 and len(ns.get('regional', [0] * 4)) == 4, season
+# (The seasons not listed take theirs in turn from sites.pool: eight of
+# "first" a season, four of "regional" - East, West, South, Midwest -, one of
+# "finals".)
+pool = names.get('sites', {}).get('pool', {})
+for k, val in list(pool.items()):
+    assert k in ('opening', 'first', 'regional', 'finals', 'second'), k
+    pool[k] = [site_of(i) for i in val] if isinstance(val, list) else site_of(val)
+assert len(pool.get('first', [])) % 8 == 0 and len(pool.get('regional', [])) % 4 == 0
 for sc in names.get('showcases', []):
     if 'sites' in sc: sc['sites'] = [site_of(i) for i in sc['sites']]
 assert len({e['name'] for e in names['events']}) == len(names['events'])

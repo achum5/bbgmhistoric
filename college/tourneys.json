@@ -292,60 +292,421 @@
    },
    "2027": {
     "opening": [
-     "ud",
-     "intrust"
+     {
+      "id": "ud",
+      "court": "ncaa-2026-ud.jpg"
+     },
+     {
+      "id": "intrust",
+      "court": "ncaa-2027-intrust.jpg"
+     }
     ],
     "first": [
-     "ppgpaints",
-     "chihealth",
-     "ariat",
-     "numerica",
-     "spectrum",
-     "targetcenter",
-     "kfcyum",
-     "golden1"
+     {
+      "id": "ppgpaints",
+      "court": "ncaa-2027-ppgpaints.jpg",
+      "court2": "ncaa-2027-ppgpaints-2.jpg"
+     },
+     {
+      "id": "chihealth",
+      "court": "ncaa-2027-chihealth.jpg",
+      "court2": "ncaa-2027-chihealth-2.jpg"
+     },
+     {
+      "id": "ariat",
+      "court": "ncaa-2027-ariat.jpg",
+      "court2": "ncaa-2027-ariat-2.jpg"
+     },
+     {
+      "id": "numerica",
+      "court": "ncaa-2027-numerica.jpg",
+      "court2": "ncaa-2027-numerica-2.jpg"
+     },
+     {
+      "id": "spectrum",
+      "court": "ncaa-2027-spectrum.jpg",
+      "court2": "ncaa-2027-spectrum-2.jpg"
+     },
+     {
+      "id": "targetcenter",
+      "court": "ncaa-2027-targetcenter.jpg",
+      "court2": "ncaa-2027-targetcenter-2.jpg"
+     },
+     {
+      "id": "kfcyum",
+      "court": "ncaa-2027-kfcyum.jpg",
+      "court2": "ncaa-2027-kfcyum-2.jpg"
+     },
+     {
+      "id": "golden1",
+      "court": "ncaa-2027-golden1.jpg",
+      "court2": "ncaa-2027-golden1-2.jpg"
+     }
     ],
     "regional": [
-     "msg",
-     "cryptocom",
-     "frostbank",
-     "tmobilekc"
+     {
+      "id": "msg",
+      "court": "ncaa-2027-msg.jpg",
+      "court2": "ncaa-2027-msg-2.jpg"
+     },
+     {
+      "id": "cryptocom",
+      "court": "ncaa-2027-cryptocom.jpg",
+      "court2": "ncaa-2027-cryptocom-2.jpg"
+     },
+     {
+      "id": "frostbank",
+      "court": "ncaa-2027-frostbank.jpg",
+      "court2": "ncaa-2027-frostbank-2.jpg"
+     },
+     {
+      "id": "tmobilekc",
+      "court": "ncaa-2027-tmobilekc.jpg",
+      "court2": "ncaa-2027-tmobilekc-2.jpg"
+     }
     ],
-    "final": "fordfield",
+    "final": {
+     "id": "fordfield",
+     "court": "ncaa-2027-final.jpg"
+    },
     "second": "calihan"
    },
    "2028": {
     "opening": [
-     "ud",
-     "intrust"
+     {
+      "id": "ud",
+      "court": "ncaa-2026-ud.jpg"
+     },
+     {
+      "id": "intrust",
+      "court": "ncaa-2027-intrust.jpg"
+     }
     ],
     "first": [
-     "bok",
-     "kia",
-     "nationwide",
-     "delta",
-     "barclays",
-     "caseys",
-     "legacy",
-     "climatepledge"
+     {
+      "id": "bok",
+      "court": "ncaa-2028-bok.jpg",
+      "court2": "ncaa-2028-bok-2.jpg"
+     },
+     {
+      "id": "kia",
+      "court": "ncaa-2028-kia.jpg",
+      "court2": "ncaa-2028-kia-2.jpg"
+     },
+     {
+      "id": "nationwide",
+      "court": "ncaa-2028-nationwide.jpg",
+      "court2": "ncaa-2028-nationwide-2.jpg"
+     },
+     {
+      "id": "delta",
+      "court": "ncaa-2028-delta.jpg",
+      "court2": "ncaa-2028-delta-2.jpg"
+     },
+     {
+      "id": "barclays",
+      "court": "ncaa-2028-barclays.jpg",
+      "court2": "ncaa-2028-barclays-2.jpg"
+     },
+     {
+      "id": "caseys",
+      "court": "ncaa-2028-caseys.jpg",
+      "court2": "ncaa-2028-caseys-2.jpg"
+     },
+     {
+      "id": "legacy",
+      "court": "ncaa-2028-legacy.jpg",
+      "court2": "ncaa-2028-legacy-2.jpg"
+     },
+     {
+      "id": "climatepledge",
+      "court": "ncaa-2028-climatepledge.jpg",
+      "court2": "ncaa-2028-climatepledge-2.jpg"
+     }
     ],
     "regional": [
-     "lenovo",
-     "chase",
-     "aac",
-     "lca"
+     {
+      "id": "lenovo",
+      "court": "ncaa-2028-lenovo.jpg",
+      "court2": "ncaa-2028-lenovo-2.jpg"
+     },
+     {
+      "id": "chase",
+      "court": "ncaa-2028-chase.jpg",
+      "court2": "ncaa-2028-chase-2.jpg"
+     },
+     {
+      "id": "aac",
+      "court": "ncaa-2028-aac.jpg",
+      "court2": "ncaa-2028-aac-2.jpg"
+     },
+     {
+      "id": "lca",
+      "court": "ncaa-2028-lca.jpg",
+      "court2": "ncaa-2028-lca-2.jpg"
+     }
     ],
-    "final": "allegiant"
+    "final": {
+     "id": "allegiant",
+     "court": "ncaa-final-allegiant.jpg"
+    }
    },
    "2029": {
-    "final": "lucasoil"
+    "final": {
+     "id": "lucasoil",
+     "court": "ncaa-final-lucasoil.jpg"
+    }
    },
    "2030": {
-    "final": "att"
+    "final": {
+     "id": "att",
+     "court": "ncaa-final-att.jpg"
+    }
    },
    "2031": {
-    "final": "mercedesbenz"
+    "final": {
+     "id": "mercedesbenz",
+     "court": "ncaa-final-mercedesbenz.jpg"
+    }
    }
+  },
+  "pool": {
+   "opening": [
+    {
+     "id": "ud",
+     "court": "ncaa-2026-ud.jpg"
+    },
+    {
+     "id": "intrust",
+     "court": "ncaa-2027-intrust.jpg"
+    }
+   ],
+   "first": [
+    {
+     "id": "keybank",
+     "court": "ncaa-2026-keybank.jpg",
+     "court2": "ncaa-2026-keybank-2.jpg"
+    },
+    {
+     "id": "bonsecours",
+     "court": "ncaa-2026-bonsecours.jpg",
+     "court2": "ncaa-2026-bonsecours-2.jpg"
+    },
+    {
+     "id": "paycom",
+     "court": "ncaa-2026-paycom.jpg",
+     "court2": "ncaa-2026-paycom-2.jpg"
+    },
+    {
+     "id": "moda",
+     "court": "ncaa-2026-moda.jpg",
+     "court2": "ncaa-2026-moda-2.jpg"
+    },
+    {
+     "id": "benchmark",
+     "court": "ncaa-2026-benchmark.jpg",
+     "court2": "ncaa-2026-benchmark-2.jpg"
+    },
+    {
+     "id": "xfinitymobile",
+     "court": "ncaa-2026-xfinitymobile.jpg",
+     "court2": "ncaa-2026-xfinitymobile-2.jpg"
+    },
+    {
+     "id": "viejas",
+     "court": "ncaa-2026-viejas.jpg",
+     "court2": "ncaa-2026-viejas-2.jpg"
+    },
+    {
+     "id": "enterprise",
+     "court": "ncaa-2026-enterprise.jpg",
+     "court2": "ncaa-2026-enterprise-2.jpg"
+    },
+    {
+     "id": "ppgpaints",
+     "court": "ncaa-2027-ppgpaints.jpg",
+     "court2": "ncaa-2027-ppgpaints-2.jpg"
+    },
+    {
+     "id": "chihealth",
+     "court": "ncaa-2027-chihealth.jpg",
+     "court2": "ncaa-2027-chihealth-2.jpg"
+    },
+    {
+     "id": "ariat",
+     "court": "ncaa-2027-ariat.jpg",
+     "court2": "ncaa-2027-ariat-2.jpg"
+    },
+    {
+     "id": "numerica",
+     "court": "ncaa-2027-numerica.jpg",
+     "court2": "ncaa-2027-numerica-2.jpg"
+    },
+    {
+     "id": "spectrum",
+     "court": "ncaa-2027-spectrum.jpg",
+     "court2": "ncaa-2027-spectrum-2.jpg"
+    },
+    {
+     "id": "targetcenter",
+     "court": "ncaa-2027-targetcenter.jpg",
+     "court2": "ncaa-2027-targetcenter-2.jpg"
+    },
+    {
+     "id": "kfcyum",
+     "court": "ncaa-2027-kfcyum.jpg",
+     "court2": "ncaa-2027-kfcyum-2.jpg"
+    },
+    {
+     "id": "golden1",
+     "court": "ncaa-2027-golden1.jpg",
+     "court2": "ncaa-2027-golden1-2.jpg"
+    },
+    {
+     "id": "bok",
+     "court": "ncaa-2028-bok.jpg",
+     "court2": "ncaa-2028-bok-2.jpg"
+    },
+    {
+     "id": "kia",
+     "court": "ncaa-2028-kia.jpg",
+     "court2": "ncaa-2028-kia-2.jpg"
+    },
+    {
+     "id": "nationwide",
+     "court": "ncaa-2028-nationwide.jpg",
+     "court2": "ncaa-2028-nationwide-2.jpg"
+    },
+    {
+     "id": "delta",
+     "court": "ncaa-2028-delta.jpg",
+     "court2": "ncaa-2028-delta-2.jpg"
+    },
+    {
+     "id": "barclays",
+     "court": "ncaa-2028-barclays.jpg",
+     "court2": "ncaa-2028-barclays-2.jpg"
+    },
+    {
+     "id": "caseys",
+     "court": "ncaa-2028-caseys.jpg",
+     "court2": "ncaa-2028-caseys-2.jpg"
+    },
+    {
+     "id": "legacy",
+     "court": "ncaa-2028-legacy.jpg",
+     "court2": "ncaa-2028-legacy-2.jpg"
+    },
+    {
+     "id": "climatepledge",
+     "court": "ncaa-2028-climatepledge.jpg",
+     "court2": "ncaa-2028-climatepledge-2.jpg"
+    }
+   ],
+   "regional": [
+    {
+     "id": "capitalone",
+     "court": "ncaa-2026-capitalone.jpg",
+     "court2": "ncaa-2026-capitalone-2.jpg"
+    },
+    {
+     "id": "sap",
+     "court": "ncaa-2026-sap.jpg",
+     "court2": "ncaa-2026-sap-2.jpg"
+    },
+    {
+     "id": "toyota",
+     "court": "ncaa-2026-toyota.jpg",
+     "court2": "ncaa-2026-toyota-2.jpg"
+    },
+    {
+     "id": "unitedcenter",
+     "court": "ncaa-2026-unitedcenter.jpg",
+     "court2": "ncaa-2026-unitedcenter-2.jpg"
+    },
+    {
+     "id": "msg",
+     "court": "ncaa-2027-msg.jpg",
+     "court2": "ncaa-2027-msg-2.jpg"
+    },
+    {
+     "id": "cryptocom",
+     "court": "ncaa-2027-cryptocom.jpg",
+     "court2": "ncaa-2027-cryptocom-2.jpg"
+    },
+    {
+     "id": "frostbank",
+     "court": "ncaa-2027-frostbank.jpg",
+     "court2": "ncaa-2027-frostbank-2.jpg"
+    },
+    {
+     "id": "tmobilekc",
+     "court": "ncaa-2027-tmobilekc.jpg",
+     "court2": "ncaa-2027-tmobilekc-2.jpg"
+    },
+    {
+     "id": "lenovo",
+     "court": "ncaa-2028-lenovo.jpg",
+     "court2": "ncaa-2028-lenovo-2.jpg"
+    },
+    {
+     "id": "chase",
+     "court": "ncaa-2028-chase.jpg",
+     "court2": "ncaa-2028-chase-2.jpg"
+    },
+    {
+     "id": "aac",
+     "court": "ncaa-2028-aac.jpg",
+     "court2": "ncaa-2028-aac-2.jpg"
+    },
+    {
+     "id": "lca",
+     "court": "ncaa-2028-lca.jpg",
+     "court2": "ncaa-2028-lca-2.jpg"
+    }
+   ],
+   "finals": [
+    {
+     "id": "nrg",
+     "court": "ncaa-final-nrg.jpg"
+    },
+    {
+     "id": "alamodome",
+     "court": "ncaa-final-alamodome.jpg"
+    },
+    {
+     "id": "statefarmstadium",
+     "court": "ncaa-final-statefarmstadium.jpg"
+    },
+    {
+     "id": "superdome",
+     "court": "ncaa-final-superdome.jpg"
+    },
+    {
+     "id": "usbank",
+     "court": "ncaa-final-usbank.jpg"
+    },
+    {
+     "id": "fordfield",
+     "court": "ncaa-final-fordfield.jpg"
+    },
+    {
+     "id": "allegiant",
+     "court": "ncaa-final-allegiant.jpg"
+    },
+    {
+     "id": "lucasoil",
+     "court": "ncaa-final-lucasoil.jpg"
+    },
+    {
+     "id": "att",
+     "court": "ncaa-final-att.jpg"
+    },
+    {
+     "id": "mercedesbenz",
+     "court": "ncaa-final-mercedesbenz.jpg"
+    }
+   ]
   }
  }
 }
