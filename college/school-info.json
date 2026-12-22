@@ -20695,9 +20695,39 @@
    "stadiumCapacity": 4538,
    "conf": "AE",
    "venue": {
-    "name": "SEFCU Arena",
+    "name": "Broadview Center",
     "city": "Albany",
     "state": "NY"
+   },
+   "court": {
+    "floorImageURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/ALB-clean.jpg",
+    "floorLines": "picture",
+    "confSlots": [
+     {
+      "conf": "AE",
+      "x": 11.4,
+      "y": 36.6,
+      "w": 6.8,
+      "h": 5.3,
+      "rot": 0,
+      "mark": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/conf-marks/ALB-1.png",
+      "markW": 6.2,
+      "markH": 4.7,
+      "logo": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/america-east.png"
+     },
+     {
+      "conf": "AE",
+      "x": 82.6,
+      "y": 13.4,
+      "w": 6.8,
+      "h": 5.3,
+      "rot": 0,
+      "mark": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/conf-marks/ALB-2.png",
+      "markW": 6.2,
+      "markH": 4.7,
+      "logo": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/america-east.png"
+     }
+    ]
    },
    "jerseySkins": {
     "home": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/ALB-home.png",
@@ -20728,6 +20758,36 @@
     "city": "Vestal",
     "state": "NY"
    },
+   "court": {
+    "floorImageURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/VES-clean.jpg",
+    "floorLines": "picture",
+    "confSlots": [
+     {
+      "conf": "AE",
+      "x": 11.1,
+      "y": 36.6,
+      "w": 6.8,
+      "h": 5.3,
+      "rot": 0,
+      "mark": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/conf-marks/VES-1.png",
+      "markW": 6.2,
+      "markH": 4.7,
+      "logo": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/america-east.png"
+     },
+     {
+      "conf": "AE",
+      "x": 82.9,
+      "y": 13.4,
+      "w": 6.8,
+      "h": 5.3,
+      "rot": 0,
+      "mark": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/conf-marks/VES-2.png",
+      "markW": 6.2,
+      "markH": 4.7,
+      "logo": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/america-east.png"
+     }
+    ]
+   },
    "jerseySkins": {
     "home": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/VES-home.png",
     "away": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/VES-away.png"
@@ -20756,6 +20816,36 @@
     "name": "Chace Athletic Center",
     "city": "Smithfield",
     "state": "RI"
+   },
+   "court": {
+    "floorImageURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/SMI-clean.jpg",
+    "floorLines": "picture",
+    "confSlots": [
+     {
+      "conf": "AE",
+      "x": 11.1,
+      "y": 36.4,
+      "w": 6.8,
+      "h": 5.3,
+      "rot": 0,
+      "mark": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/conf-marks/SMI-1.png",
+      "markW": 6.2,
+      "markH": 4.7,
+      "logo": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/america-east.png"
+     },
+     {
+      "conf": "AE",
+      "x": 82.9,
+      "y": 13.6,
+      "w": 6.8,
+      "h": 5.3,
+      "rot": 0,
+      "mark": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/conf-marks/SMI-2.png",
+      "markW": 6.2,
+      "markH": 4.7,
+      "logo": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/america-east.png"
+     }
+    ]
    },
    "jerseySkins": {
     "home": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/SMI-home.png",
@@ -20786,6 +20876,36 @@
     "city": "Bangor",
     "state": "ME"
    },
+   "court": {
+    "floorImageURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/ORO-clean.jpg",
+    "floorLines": "picture",
+    "confSlots": [
+     {
+      "conf": "AE",
+      "x": 11.1,
+      "y": 36.8,
+      "w": 6.8,
+      "h": 5.3,
+      "rot": 0,
+      "mark": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/conf-marks/ORO-1.png",
+      "markW": 6.2,
+      "markH": 4.7,
+      "logo": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/america-east.png"
+     },
+     {
+      "conf": "AE",
+      "x": 82.9,
+      "y": 13.2,
+      "w": 6.8,
+      "h": 5.3,
+      "rot": 0,
+      "mark": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/conf-marks/ORO-2.png",
+      "markW": 6.2,
+      "markH": 4.7,
+      "logo": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/america-east.png"
+     }
+    ]
+   },
    "jerseySkins": {
     "home": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/ORO-home.png",
     "away": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/ORO-away.png"
@@ -20814,6 +20934,36 @@
     "name": "Lundholm Gym",
     "city": "Durham",
     "state": "NH"
+   },
+   "court": {
+    "floorImageURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/SCT-clean.jpg",
+    "floorLines": "picture",
+    "confSlots": [
+     {
+      "conf": "AE",
+      "x": 11.3,
+      "y": 36.4,
+      "w": 6.8,
+      "h": 5.3,
+      "rot": 0,
+      "mark": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/conf-marks/SCT-1.png",
+      "markW": 6.2,
+      "markH": 4.7,
+      "logo": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/america-east.png"
+     },
+     {
+      "conf": "AE",
+      "x": 82.7,
+      "y": 13.6,
+      "w": 6.8,
+      "h": 5.3,
+      "rot": 0,
+      "mark": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/conf-marks/SCT-2.png",
+      "markW": 6.2,
+      "markH": 4.7,
+      "logo": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/america-east.png"
+     }
+    ]
    },
    "jerseySkins": {
     "home": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/SCT-home.png",
@@ -20844,6 +20994,36 @@
     "city": "Newark",
     "state": "NJ"
    },
+   "court": {
+    "floorImageURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/BRC-clean.jpg",
+    "floorLines": "picture",
+    "confSlots": [
+     {
+      "conf": "AE",
+      "x": 10.9,
+      "y": 13.6,
+      "w": 6.8,
+      "h": 5.3,
+      "rot": 0,
+      "mark": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/conf-marks/BRC-1.png",
+      "markW": 6.2,
+      "markH": 4.7,
+      "logo": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/america-east.png"
+     },
+     {
+      "conf": "AE",
+      "x": 83.1,
+      "y": 36.6,
+      "w": 6.8,
+      "h": 5.3,
+      "rot": 0,
+      "mark": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/conf-marks/BRC-2.png",
+      "markW": 6.2,
+      "markH": 4.7,
+      "logo": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/america-east.png"
+     }
+    ]
+   },
    "jerseySkins": {
     "home": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/BRC-home.png",
     "away": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/BRC-away.png"
@@ -20873,6 +21053,36 @@
     "city": "Catonsville",
     "state": "MD"
    },
+   "court": {
+    "floorImageURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/CTV-clean.jpg",
+    "floorLines": "picture",
+    "confSlots": [
+     {
+      "conf": "AE",
+      "x": 11.1,
+      "y": 36.5,
+      "w": 6.8,
+      "h": 5.3,
+      "rot": 0,
+      "mark": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/conf-marks/CTV-1.png",
+      "markW": 6.2,
+      "markH": 4.7,
+      "logo": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/america-east.png"
+     },
+     {
+      "conf": "AE",
+      "x": 82.9,
+      "y": 13.5,
+      "w": 6.8,
+      "h": 5.3,
+      "rot": 0,
+      "mark": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/conf-marks/CTV-2.png",
+      "markW": 6.2,
+      "markH": 4.7,
+      "logo": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/america-east.png"
+     }
+    ]
+   },
    "jerseySkins": {
     "home": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/CTV-home.png",
     "away": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/CTV-away.png"
@@ -20898,9 +21108,39 @@
    "stadiumCapacity": 2100,
    "conf": "AE",
    "venue": {
-    "name": "Tsongas Center",
+    "name": "Costello Athletic Center",
     "city": "Lowell",
     "state": "MA"
+   },
+   "court": {
+    "floorImageURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/LWL-clean.jpg",
+    "floorLines": "picture",
+    "confSlots": [
+     {
+      "conf": "AE",
+      "x": 11.1,
+      "y": 36.5,
+      "w": 6.8,
+      "h": 5.3,
+      "rot": 0,
+      "mark": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/conf-marks/LWL-1.png",
+      "markW": 6.2,
+      "markH": 4.7,
+      "logo": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/america-east.png"
+     },
+     {
+      "conf": "AE",
+      "x": 82.9,
+      "y": 13.5,
+      "w": 6.8,
+      "h": 5.3,
+      "rot": 0,
+      "mark": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/conf-marks/LWL-2.png",
+      "markW": 6.2,
+      "markH": 4.7,
+      "logo": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/america-east.png"
+     }
+    ]
    },
    "jerseySkins": {
     "home": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/LWL-home.png",
@@ -20930,6 +21170,36 @@
     "name": "Patrick Gym",
     "city": "Burlington",
     "state": "VT"
+   },
+   "court": {
+    "floorImageURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/BUR-clean.jpg",
+    "floorLines": "picture",
+    "confSlots": [
+     {
+      "conf": "AE",
+      "x": 11.1,
+      "y": 36.4,
+      "w": 6.8,
+      "h": 5.3,
+      "rot": 0,
+      "mark": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/conf-marks/BUR-1.png",
+      "markW": 6.2,
+      "markH": 4.7,
+      "logo": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/america-east.png"
+     },
+     {
+      "conf": "AE",
+      "x": 82.9,
+      "y": 13.6,
+      "w": 6.8,
+      "h": 5.3,
+      "rot": 0,
+      "mark": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/conf-marks/BUR-2.png",
+      "markW": 6.2,
+      "markH": 4.7,
+      "logo": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/america-east.png"
+     }
+    ]
    },
    "jerseySkins": {
     "home": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/BUR-home.png",
