@@ -22707,6 +22707,21 @@
    "abbrev": "Summit",
    "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/summit.png",
    "tourney": "Summit League Tournament",
+   "tourneySites": {
+    "2026": {
+     "city": "Sioux Falls",
+     "state": "SD",
+     "arena": "Denny Sanford PREMIER Center",
+     "seats": 12000,
+     "latitude": 43.5612,
+     "longitude": -96.7323,
+     "kind": "arena",
+     "court": {
+      "floorImageURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/neutral/sum-2026.jpg",
+      "floorLines": "picture"
+     }
+    }
+   },
    "tourneySite": {
     "city": "Sioux Falls",
     "state": "SD",
@@ -22714,7 +22729,11 @@
     "seats": 12000,
     "latitude": 43.5612,
     "longitude": -96.7323,
-    "kind": "arena"
+    "kind": "arena",
+    "court": {
+     "floorImageURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/neutral/sum-2026.jpg",
+     "floorLines": "picture"
+    }
    }
   },
   "HOR": {
