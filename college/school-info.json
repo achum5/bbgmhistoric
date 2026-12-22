@@ -22347,19 +22347,46 @@
    "name": "ASUN",
    "abbrev": "ASUN",
    "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/asun.png",
-   "tourney": "ASUN Tournament"
+   "tourney": "ASUN Tournament",
+   "tourneySite": {
+    "city": "Jacksonville",
+    "state": "FL",
+    "arena": "VyStar Veterans Memorial Arena",
+    "seats": 14091,
+    "latitude": 30.3258,
+    "longitude": -81.6451,
+    "kind": "arena"
+   }
   },
   "SLC": {
    "name": "Southland",
    "abbrev": "Southland",
    "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/southland.png",
-   "tourney": "Southland Tournament"
+   "tourney": "Southland Tournament",
+   "tourneySite": {
+    "city": "Lake Charles",
+    "state": "LA",
+    "arena": "Townsley Law Arena",
+    "seats": 4242,
+    "latitude": 30.1786,
+    "longitude": -93.2147,
+    "kind": "arena"
+   }
   },
   "SWAC": {
    "name": "SWAC",
    "abbrev": "SWAC",
    "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/swac.png",
-   "tourney": "SWAC Tournament"
+   "tourney": "SWAC Tournament",
+   "tourneySite": {
+    "city": "College Park",
+    "state": "GA",
+    "arena": "Gateway Center Arena",
+    "seats": 3500,
+    "latitude": 33.644,
+    "longitude": -84.4525,
+    "kind": "arena"
+   }
   },
   "MEAC": {
    "name": "MEAC",
@@ -22452,7 +22479,16 @@
    "name": "SoCon",
    "abbrev": "SoCon",
    "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/socon.png",
-   "tourney": "SoCon Tournament"
+   "tourney": "SoCon Tournament",
+   "tourneySite": {
+    "city": "Asheville",
+    "state": "NC",
+    "arena": "Harrah's Cherokee Center",
+    "seats": 6300,
+    "latitude": 35.5967,
+    "longitude": -82.5542,
+    "kind": "arena"
+   }
   },
   "BSO": {
    "name": "Big South",

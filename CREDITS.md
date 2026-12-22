@@ -2300,6 +2300,55 @@ Floors from 2021-22 (NBA LockerVision, main floor CT_1):
 | 2024-25 | 2024/Courts/Washington Wizards/WAS_CT_1.jpg (also 2025-26) |
 | 2026-27 | 2026/Courts/Washington Wizards/WAS_CT_1.jpg |
 
+# Teams that are gone (1946-47 to 1954-55)
+
+Jerseys (bballjerseys.com/defunct): every drawing the page has for these teams. A side
+the artist marks "No reference" or "No clear reference" is left out, so the game's own
+uniform in the team's colors shows for it. The teams' colors are their uniforms'.
+
+| From | Team | Sides |
+|---|---|---|
+| 1949-50 | AND | Anderson Packers, road and home |
+| 1947-48 | BLB | Baltimore Bullets, road and home |
+| 1948-49 | BLB | Baltimore Bullets, road and home |
+| 1949-50 | BLB | Baltimore Bullets, home |
+| 1950-51 | BLB | Baltimore Bullets, home |
+| 1951-52 | BLB | Baltimore Bullets, home |
+| 1953-54 | BLB | Baltimore Bullets, road and home |
+| 1954-55 | BLB | Baltimore Bullets, road |
+| 1946-47 | CHS | Chicago Stags, road and home |
+| 1946-47 | CLR | Cleveland Rebels, road and home |
+| 1949-50 | DNN | Denver Nuggets, road and home |
+| 1946-47 | DTF | Detroit Falcons, road and home |
+| 1948-49 | INJ | Indianapolis Jets, road |
+| 1949-50 | INO | Indianapolis Olympians, road and home |
+| 1952-53 | INO | Indianapolis Olympians, home |
+| 1946-47 | PIT | Pittsburgh Ironmen, home |
+| 1946-47 | PRO | Providence Steamrollers, road and home |
+| 1947-48 | PRO | Providence Steamrollers, road and home |
+| 1948-49 | PRO | Providence Steamrollers, home |
+| 1949-50 | SHE | Sheboygan Red Skins, road and home |
+| 1946-47 | STB | St. Louis Bombers, road and home |
+| 1946-47 | TRH | Toronto Huskies, road and home |
+| 1949-50 | WAT | Waterloo Hawks, home |
+| 1946-47 | WSC | Washington Capitols, road and home |
+| 1947-48 | WSC | Washington Capitols, home |
+| 1948-49 | WSC | Washington Capitols, road and home |
+| 1949-50 | WSC | Washington Capitols, road and home |
+| 1950-51 | WSC | Washington Capitols, home |
+
+# New looks (2025-26 and 2026-27)
+
+- Magic from 2025-26, Jazz from 2025-26, Rockets and Timberwolves from 2026-27: uniforms checked
+  against the NBA's LockerVision (lockervision.nba.com); logos in `logos/nba/` from the NBA's
+  own vector files (cdn.nba.com).
+- Which season each came in: SportsLogos.net and KSL.
+
+# Arena names, season by season
+
+Wikipedia, "List of NBA arenas" and each arena's own article (CC BY-SA 4.0), December 2026. A season has the
+name its building ended it with; a season split between buildings has the main one.
+
 ## College School Info (`college/`)
 
 - Schools, nicknames, 2026-27 conferences, arenas, NCAA history: Wikipedia, "List of NCAA Division I men's basketball programs" and "List of NCAA Division I basketball arenas" (CC BY-SA 4.0), December 2026.
