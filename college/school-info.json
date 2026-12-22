@@ -16945,6 +16945,38 @@
     "city": "Buffalo",
     "state": "NY"
    },
+   "court": {
+    "floorImageURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/MST-clean.jpg",
+    "floorLines": "picture",
+    "confSlots": [
+     {
+      "conf": "MAAC",
+      "x": 16.0,
+      "y": 25.0,
+      "w": 10.0,
+      "h": 4.4,
+      "rot": -90,
+      "mark": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/conf-marks/MST-1.png",
+      "ink": "#b88634",
+      "markW": 9.4,
+      "markH": 2.425,
+      "logo": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/metro.png"
+     },
+     {
+      "conf": "MAAC",
+      "x": 78.0,
+      "y": 25.0,
+      "w": 10.0,
+      "h": 4.4,
+      "rot": 90,
+      "mark": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/conf-marks/MST-2.png",
+      "ink": "#b88634",
+      "markW": 9.4,
+      "markH": 2.425,
+      "logo": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/metro.png"
+     }
+    ]
+   },
    "jerseySkins": {
     "home": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/MST-home.png",
     "away": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/MST-away.png"
@@ -16970,9 +17002,41 @@
    "stadiumCapacity": 3500,
    "conf": "MAAC",
    "venue": {
-    "name": "Webster Bank Arena",
+    "name": "Leo D. Mahoney Arena",
     "city": "Fairfield",
     "state": "CT"
+   },
+   "court": {
+    "floorImageURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/GLD-clean.jpg",
+    "floorLines": "picture",
+    "confSlots": [
+     {
+      "conf": "MAAC",
+      "x": 16.0,
+      "y": 25.0,
+      "w": 10.4,
+      "h": 4.4,
+      "rot": -90,
+      "mark": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/conf-marks/GLD-1.png",
+      "ink": "#cd182e",
+      "markW": 9.8,
+      "markH": 2.5,
+      "logo": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/metro.png"
+     },
+     {
+      "conf": "MAAC",
+      "x": 78.0,
+      "y": 25.0,
+      "w": 10.4,
+      "h": 4.4,
+      "rot": 90,
+      "mark": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/conf-marks/GLD-2.png",
+      "ink": "#cd182e",
+      "markW": 9.8,
+      "markH": 2.5,
+      "logo": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/metro.png"
+     }
+    ]
    },
    "jerseySkins": {
     "home": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/GLD-home.png",
@@ -17003,6 +17067,38 @@
     "city": "New Rochelle",
     "state": "NY"
    },
+   "court": {
+    "floorImageURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/NRO-clean.jpg",
+    "floorLines": "picture",
+    "confSlots": [
+     {
+      "conf": "MAAC",
+      "x": 16.1,
+      "y": 25.0,
+      "w": 9.8,
+      "h": 4.4,
+      "rot": -90,
+      "mark": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/conf-marks/NRO-1.png",
+      "ink": "#622234",
+      "markW": 9.2,
+      "markH": 2.375,
+      "logo": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/metro.png"
+     },
+     {
+      "conf": "MAAC",
+      "x": 77.9,
+      "y": 25.0,
+      "w": 9.8,
+      "h": 4.4,
+      "rot": 90,
+      "mark": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/conf-marks/NRO-2.png",
+      "ink": "#622234",
+      "markW": 9.2,
+      "markH": 2.375,
+      "logo": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/metro.png"
+     }
+    ]
+   },
    "jerseySkins": {
     "home": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/NRO-home.png",
     "away": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/NRO-away.png"
@@ -17032,6 +17128,38 @@
     "city": "Riverdale",
     "state": "NY"
    },
+   "court": {
+    "floorImageURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/RDL-clean.jpg",
+    "floorLines": "picture",
+    "confSlots": [
+     {
+      "conf": "MAAC",
+      "x": 16.0,
+      "y": 25.0,
+      "w": 10.0,
+      "h": 4.4,
+      "rot": -90,
+      "mark": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/conf-marks/RDL-1.png",
+      "ink": "#f6f6f6",
+      "markW": 9.4,
+      "markH": 2.425,
+      "logo": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/metro.png"
+     },
+     {
+      "conf": "MAAC",
+      "x": 78.0,
+      "y": 25.0,
+      "w": 10.0,
+      "h": 4.4,
+      "rot": 90,
+      "mark": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/conf-marks/RDL-2.png",
+      "ink": "#f6f6f6",
+      "markW": 9.4,
+      "markH": 2.425,
+      "logo": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/metro.png"
+     }
+    ]
+   },
    "jerseySkins": {
     "home": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/RDL-home.png",
     "away": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/RDL-away.png"
@@ -17057,9 +17185,14 @@
    "stadiumCapacity": 3200,
    "conf": "MAAC",
    "venue": {
-    "name": "McCann Field House",
+    "name": "McCann Arena",
     "city": "Poughkeepsie",
     "state": "NY"
+   },
+   "court": {
+    "floorImageURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/POU-clean.jpg",
+    "floorLines": "picture",
+    "confSlots": []
    },
    "jerseySkins": {
     "home": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/POU-home.png",
@@ -17083,12 +17216,44 @@
     "latitude": 42.699,
     "longitude": -71.135
    },
-   "stadiumCapacity": 1200,
+   "stadiumCapacity": 2549,
    "conf": "MAAC",
    "venue": {
-    "name": "Hammel Court",
+    "name": "Lawler Arena",
     "city": "North Andover",
     "state": "MA"
+   },
+   "court": {
+    "floorImageURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/NAN-clean.jpg",
+    "floorLines": "picture",
+    "confSlots": [
+     {
+      "conf": "MAAC",
+      "x": 14.4,
+      "y": 25.0,
+      "w": 9.6,
+      "h": 4.4,
+      "rot": -90,
+      "mark": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/conf-marks/NAN-1.png",
+      "ink": "#183e82",
+      "markW": 9.0,
+      "markH": 2.35,
+      "logo": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/metro.png"
+     },
+     {
+      "conf": "MAAC",
+      "x": 79.6,
+      "y": 25.0,
+      "w": 9.6,
+      "h": 4.4,
+      "rot": 90,
+      "mark": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/conf-marks/NAN-2.png",
+      "ink": "#183e82",
+      "markW": 9.0,
+      "markH": 2.35,
+      "logo": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/metro.png"
+     }
+    ]
    },
    "jerseySkins": {
     "home": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/NAN-home.png",
@@ -17119,6 +17284,38 @@
     "city": "Emmitsburg",
     "state": "MD"
    },
+   "court": {
+    "floorImageURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/EMM-clean.jpg",
+    "floorLines": "picture",
+    "confSlots": [
+     {
+      "conf": "MAAC",
+      "x": 14.3,
+      "y": 25.0,
+      "w": 9.6,
+      "h": 4.4,
+      "rot": -90,
+      "mark": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/conf-marks/EMM-1.png",
+      "ink": "#0e3e8c",
+      "markW": 9.0,
+      "markH": 2.35,
+      "logo": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/metro.png"
+     },
+     {
+      "conf": "MAAC",
+      "x": 79.7,
+      "y": 25.0,
+      "w": 9.6,
+      "h": 4.4,
+      "rot": 90,
+      "mark": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/conf-marks/EMM-2.png",
+      "ink": "#0e3e8c",
+      "markW": 9.0,
+      "markH": 2.35,
+      "logo": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/metro.png"
+     }
+    ]
+   },
    "jerseySkins": {
     "home": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/EMM-home.png",
     "away": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/EMM-away.png"
@@ -17148,6 +17345,38 @@
     "city": "Lewiston",
     "state": "NY"
    },
+   "court": {
+    "floorImageURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/LWS-clean.jpg",
+    "floorLines": "picture",
+    "confSlots": [
+     {
+      "conf": "MAAC",
+      "x": 16.8,
+      "y": 25.0,
+      "w": 10.4,
+      "h": 4.4,
+      "rot": -90,
+      "mark": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/conf-marks/LWS-1.png",
+      "ink": "#3e267a",
+      "markW": 10.0,
+      "markH": 2.55,
+      "logo": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/metro.png"
+     },
+     {
+      "conf": "MAAC",
+      "x": 77.2,
+      "y": 25.0,
+      "w": 10.4,
+      "h": 4.4,
+      "rot": 90,
+      "mark": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/conf-marks/LWS-2.png",
+      "ink": "#3e267a",
+      "markW": 10.0,
+      "markH": 2.55,
+      "logo": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/metro.png"
+     }
+    ]
+   },
    "jerseySkins": {
     "home": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/LWS-home.png",
     "away": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/LWS-away.png"
@@ -17173,9 +17402,41 @@
    "stadiumCapacity": 3570,
    "conf": "MAAC",
    "venue": {
-    "name": "TD Bank Sports Center",
+    "name": "M&T Bank Arena",
     "city": "Hamden",
     "state": "CT"
+   },
+   "court": {
+    "floorImageURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/HMD-clean.jpg",
+    "floorLines": "picture",
+    "confSlots": [
+     {
+      "conf": "MAAC",
+      "x": 16.2,
+      "y": 25.0,
+      "w": 10.0,
+      "h": 4.4,
+      "rot": -90,
+      "mark": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/conf-marks/HMD-1.png",
+      "ink": "#f6f6f6",
+      "markW": 9.4,
+      "markH": 2.425,
+      "logo": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/metro.png"
+     },
+     {
+      "conf": "MAAC",
+      "x": 77.8,
+      "y": 25.0,
+      "w": 10.0,
+      "h": 4.4,
+      "rot": 90,
+      "mark": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/conf-marks/HMD-2.png",
+      "ink": "#f6f6f6",
+      "markW": 9.4,
+      "markH": 2.425,
+      "logo": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/metro.png"
+     }
+    ]
    },
    "jerseySkins": {
     "home": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/HMD-home.png",
@@ -17206,6 +17467,38 @@
     "city": "Lawrenceville",
     "state": "NJ"
    },
+   "court": {
+    "floorImageURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/LVL-clean.jpg",
+    "floorLines": "picture",
+    "confSlots": [
+     {
+      "conf": "MAAC",
+      "x": 13.8,
+      "y": 25.0,
+      "w": 10.0,
+      "h": 4.4,
+      "rot": -90,
+      "mark": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/conf-marks/LVL-1.png",
+      "ink": "#801830",
+      "markW": 9.4,
+      "markH": 2.425,
+      "logo": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/metro.png"
+     },
+     {
+      "conf": "MAAC",
+      "x": 80.2,
+      "y": 25.0,
+      "w": 10.0,
+      "h": 4.4,
+      "rot": 90,
+      "mark": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/conf-marks/LVL-2.png",
+      "ink": "#801830",
+      "markW": 9.4,
+      "markH": 2.425,
+      "logo": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/metro.png"
+     }
+    ]
+   },
    "jerseySkins": {
     "home": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/LVL-home.png",
     "away": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/LVL-away.png"
@@ -17234,6 +17527,38 @@
     "name": "William H. Pitt Center",
     "city": "Fairfield",
     "state": "CT"
+   },
+   "court": {
+    "floorImageURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/BRI-clean.jpg",
+    "floorLines": "picture",
+    "confSlots": [
+     {
+      "conf": "MAAC",
+      "x": 14.5,
+      "y": 25.0,
+      "w": 10.4,
+      "h": 4.4,
+      "rot": -90,
+      "mark": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/conf-marks/BRI-1.png",
+      "ink": "#c8122c",
+      "markW": 10.2,
+      "markH": 2.6,
+      "logo": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/metro.png"
+     },
+     {
+      "conf": "MAAC",
+      "x": 79.5,
+      "y": 25.0,
+      "w": 10.4,
+      "h": 4.4,
+      "rot": 90,
+      "mark": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/conf-marks/BRI-2.png",
+      "ink": "#c8122c",
+      "markW": 10.2,
+      "markH": 2.6,
+      "logo": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/metro.png"
+     }
+    ]
    },
    "jerseySkins": {
     "home": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/BRI-home.png",
@@ -17264,6 +17589,38 @@
     "city": "Jersey City",
     "state": "NJ"
    },
+   "court": {
+    "floorImageURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/JCY-clean.jpg",
+    "floorLines": "picture",
+    "confSlots": [
+     {
+      "conf": "MAAC",
+      "x": 16.0,
+      "y": 25.0,
+      "w": 10.4,
+      "h": 4.4,
+      "rot": -90,
+      "mark": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/conf-marks/JCY-1.png",
+      "ink": "#f6f6f6",
+      "markW": 9.8,
+      "markH": 2.5,
+      "logo": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/metro.png"
+     },
+     {
+      "conf": "MAAC",
+      "x": 78.0,
+      "y": 25.0,
+      "w": 10.4,
+      "h": 4.4,
+      "rot": 90,
+      "mark": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/conf-marks/JCY-2.png",
+      "ink": "#f6f6f6",
+      "markW": 9.8,
+      "markH": 2.5,
+      "logo": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/metro.png"
+     }
+    ]
+   },
    "jerseySkins": {
     "home": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/JCY-home.png",
     "away": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/JCY-away.png"
@@ -17292,6 +17649,38 @@
     "name": "MVP Arena",
     "city": "Albany",
     "state": "NY"
+   },
+   "court": {
+    "floorImageURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/LDV-clean.jpg",
+    "floorLines": "picture",
+    "confSlots": [
+     {
+      "conf": "MAAC",
+      "x": 16.0,
+      "y": 25.0,
+      "w": 10.2,
+      "h": 4.4,
+      "rot": -90,
+      "mark": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/conf-marks/LDV-1.png",
+      "ink": "#026848",
+      "markW": 9.6,
+      "markH": 2.475,
+      "logo": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/metro.png"
+     },
+     {
+      "conf": "MAAC",
+      "x": 78.0,
+      "y": 25.0,
+      "w": 10.2,
+      "h": 4.4,
+      "rot": 90,
+      "mark": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/conf-marks/LDV-2.png",
+      "ink": "#026848",
+      "markW": 9.6,
+      "markH": 2.475,
+      "logo": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/metro.png"
+     }
+    ]
    },
    "jerseySkins": {
     "home": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/LDV-home.png",
