@@ -22492,6 +22492,21 @@
    "abbrev": "WCC",
    "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/wcc.png",
    "tourney": "WCC Tournament",
+   "tourneySites": {
+    "2026": {
+     "city": "Las Vegas",
+     "state": "NV",
+     "arena": "Orleans Arena",
+     "seats": 7471,
+     "latitude": 36.1029,
+     "longitude": -115.202,
+     "kind": "arena",
+     "court": {
+      "floorImageURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/neutral/wcc-2026.jpg",
+      "floorLines": "picture"
+     }
+    }
+   },
    "tourneySite": {
     "city": "Las Vegas",
     "state": "NV",
@@ -22499,7 +22514,11 @@
     "seats": 7471,
     "latitude": 36.1029,
     "longitude": -115.202,
-    "kind": "arena"
+    "kind": "arena",
+    "court": {
+     "floorImageURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/neutral/wcc-2026.jpg",
+     "floorLines": "picture"
+    }
    }
   },
   "MVC": {
