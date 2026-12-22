@@ -22718,6 +22718,21 @@
    "abbrev": "ASUN",
    "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/asun.png",
    "tourney": "ASUN Tournament",
+   "tourneySites": {
+    "2026": {
+     "city": "Jacksonville",
+     "state": "FL",
+     "arena": "VyStar Veterans Memorial Arena",
+     "seats": 14091,
+     "latitude": 30.3258,
+     "longitude": -81.6451,
+     "kind": "arena",
+     "court": {
+      "floorImageURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/neutral/asun-2026.jpg",
+      "floorLines": "picture"
+     }
+    }
+   },
    "tourneySite": {
     "city": "Jacksonville",
     "state": "FL",
@@ -22725,7 +22740,11 @@
     "seats": 14091,
     "latitude": 30.3258,
     "longitude": -81.6451,
-    "kind": "arena"
+    "kind": "arena",
+    "court": {
+     "floorImageURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/neutral/asun-2026.jpg",
+     "floorLines": "picture"
+    }
    }
   },
   "SLC": {
@@ -22782,6 +22801,21 @@
    "abbrev": "MEAC",
    "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/meac.png",
    "tourney": "MEAC Tournament",
+   "tourneySites": {
+    "2026": {
+     "city": "Norfolk",
+     "state": "VA",
+     "arena": "Norfolk Scope",
+     "seats": 8600,
+     "latitude": 36.8508,
+     "longitude": -76.2876,
+     "kind": "arena",
+     "court": {
+      "floorImageURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/neutral/meac-2026.jpg",
+      "floorLines": "picture"
+     }
+    }
+   },
    "tourneySite": {
     "city": "Norfolk",
     "state": "VA",
@@ -22789,7 +22823,11 @@
     "seats": 8600,
     "latitude": 36.8508,
     "longitude": -76.2876,
-    "kind": "arena"
+    "kind": "arena",
+    "court": {
+     "floorImageURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/neutral/meac-2026.jpg",
+     "floorLines": "picture"
+    }
    }
   },
   "CAA": {
