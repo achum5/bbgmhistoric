@@ -12320,12 +12320,44 @@
     "latitude": 39.1,
     "longitude": -94.579
    },
-   "stadiumCapacity": 1500,
+   "stadiumCapacity": 7300,
    "conf": "SUM",
    "venue": {
-    "name": "Swinney Recreation Center",
+    "name": "Municipal Auditorium",
     "city": "Kansas City",
     "state": "MO"
+   },
+   "court": {
+    "floorImageURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/KC-clean.jpg",
+    "floorLines": "picture",
+    "confSlots": [
+     {
+      "conf": "SUM",
+      "x": 15.6,
+      "y": 25.0,
+      "w": 9.2,
+      "h": 5.4,
+      "rot": -90,
+      "mark": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/conf-marks/KC-1.png",
+      "ink": "#f5f6f6",
+      "markW": 8.6,
+      "markH": 4.8,
+      "logo": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/summit.png"
+     },
+     {
+      "conf": "SUM",
+      "x": 78.4,
+      "y": 25.0,
+      "w": 9.2,
+      "h": 5.4,
+      "rot": 90,
+      "mark": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/conf-marks/KC-2.png",
+      "ink": "#f5f6f6",
+      "markW": 8.6,
+      "markH": 4.8,
+      "logo": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/summit.png"
+     }
+    ]
    },
    "jerseySkins": {
     "home": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/KC-home.png",
@@ -12356,6 +12388,38 @@
     "city": "Grand Forks",
     "state": "ND"
    },
+   "court": {
+    "floorImageURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/GFK-clean.jpg",
+    "floorLines": "picture",
+    "confSlots": [
+     {
+      "conf": "SUM",
+      "x": 15.75,
+      "y": 25.0,
+      "w": 9.01,
+      "h": 5.3,
+      "rot": -90,
+      "mark": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/conf-marks/GFK-1.png",
+      "ink": "#1c9844",
+      "markW": 8.4,
+      "markH": 4.7,
+      "logo": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/summit.png"
+     },
+     {
+      "conf": "SUM",
+      "x": 78.25,
+      "y": 25.0,
+      "w": 9.01,
+      "h": 5.3,
+      "rot": 90,
+      "mark": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/conf-marks/GFK-2.png",
+      "ink": "#1c9844",
+      "markW": 8.4,
+      "markH": 4.7,
+      "logo": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/summit.png"
+     }
+    ]
+   },
    "jerseySkins": {
     "home": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/GFK-home.png",
     "away": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/GFK-away.png"
@@ -12381,9 +12445,41 @@
    "stadiumCapacity": 5460,
    "conf": "SUM",
    "venue": {
-    "name": "Bison Sports Arena",
+    "name": "Scheels Center",
     "city": "Fargo",
     "state": "ND"
+   },
+   "court": {
+    "floorImageURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/FAR-clean.jpg",
+    "floorLines": "picture",
+    "confSlots": [
+     {
+      "conf": "SUM",
+      "x": 15.6,
+      "y": 25.0,
+      "w": 9.2,
+      "h": 5.4,
+      "rot": -90,
+      "mark": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/conf-marks/FAR-1.png",
+      "ink": "#104836",
+      "markW": 8.6,
+      "markH": 4.8,
+      "logo": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/summit.png"
+     },
+     {
+      "conf": "SUM",
+      "x": 78.4,
+      "y": 25.0,
+      "w": 9.2,
+      "h": 5.4,
+      "rot": 90,
+      "mark": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/conf-marks/FAR-2.png",
+      "ink": "#104836",
+      "markW": 8.6,
+      "markH": 4.8,
+      "logo": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/summit.png"
+     }
+    ]
    },
    "jerseySkins": {
     "home": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/FAR-home.png",
@@ -12414,6 +12510,38 @@
     "city": "Omaha",
     "state": "NE"
    },
+   "court": {
+    "floorImageURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/ELK-clean.jpg",
+    "floorLines": "picture",
+    "confSlots": [
+     {
+      "conf": "SUM",
+      "x": 15.65,
+      "y": 25.0,
+      "w": 9.39,
+      "h": 5.5,
+      "rot": -90,
+      "mark": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/conf-marks/ELK-1.png",
+      "ink": "#14181e",
+      "markW": 8.8,
+      "markH": 4.9,
+      "logo": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/summit.png"
+     },
+     {
+      "conf": "SUM",
+      "x": 78.35,
+      "y": 25.0,
+      "w": 9.39,
+      "h": 5.5,
+      "rot": 90,
+      "mark": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/conf-marks/ELK-2.png",
+      "ink": "#14181e",
+      "markW": 8.8,
+      "markH": 4.9,
+      "logo": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/summit.png"
+     }
+    ]
+   },
    "jerseySkins": {
     "home": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/ELK-home.png",
     "away": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/ELK-away.png"
@@ -12442,6 +12570,38 @@
     "name": "Mabee Center",
     "city": "Tulsa",
     "state": "OK"
+   },
+   "court": {
+    "floorImageURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/STU-clean.jpg",
+    "floorLines": "picture",
+    "confSlots": [
+     {
+      "conf": "SUM",
+      "x": 15.75,
+      "y": 25.0,
+      "w": 9.39,
+      "h": 5.5,
+      "rot": -90,
+      "mark": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/conf-marks/STU-1.png",
+      "ink": "#f5f6f6",
+      "markW": 8.8,
+      "markH": 4.9,
+      "logo": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/summit.png"
+     },
+     {
+      "conf": "SUM",
+      "x": 78.25,
+      "y": 25.0,
+      "w": 9.39,
+      "h": 5.5,
+      "rot": 90,
+      "mark": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/conf-marks/STU-2.png",
+      "ink": "#f5f6f6",
+      "markW": 8.8,
+      "markH": 4.9,
+      "logo": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/summit.png"
+     }
+    ]
    },
    "jerseySkins": {
     "home": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/STU-home.png",
@@ -12472,6 +12632,38 @@
     "city": "Vermillion",
     "state": "SD"
    },
+   "court": {
+    "floorImageURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/VER-clean.jpg",
+    "floorLines": "picture",
+    "confSlots": [
+     {
+      "conf": "SUM",
+      "x": 14.55,
+      "y": 25.0,
+      "w": 9.01,
+      "h": 5.3,
+      "rot": -90,
+      "mark": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/conf-marks/VER-1.png",
+      "ink": "#f7f7f7",
+      "markW": 8.4,
+      "markH": 4.7,
+      "logo": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/summit.png"
+     },
+     {
+      "conf": "SUM",
+      "x": 79.45,
+      "y": 25.0,
+      "w": 9.01,
+      "h": 5.3,
+      "rot": 90,
+      "mark": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/conf-marks/VER-2.png",
+      "ink": "#f7f7f7",
+      "markW": 8.4,
+      "markH": 4.7,
+      "logo": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/summit.png"
+     }
+    ]
+   },
    "jerseySkins": {
     "home": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/VER-home.png",
     "away": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/VER-away.png"
@@ -12494,12 +12686,44 @@
     "latitude": 44.311,
     "longitude": -96.798
    },
-   "stadiumCapacity": 6500,
+   "stadiumCapacity": 5000,
    "conf": "SUM",
    "venue": {
-    "name": "Frost Arena",
+    "name": "First Bank & Trust Arena",
     "city": "Brookings",
     "state": "SD"
+   },
+   "court": {
+    "floorImageURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/BRO-clean.jpg",
+    "floorLines": "picture",
+    "confSlots": [
+     {
+      "conf": "SUM",
+      "x": 15.425,
+      "y": 25.0,
+      "w": 7.2,
+      "h": 4.4,
+      "rot": -90,
+      "mark": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/conf-marks/BRO-1.png",
+      "ink": "#144294",
+      "markW": 6.6,
+      "markH": 3.75,
+      "logo": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/summit.png"
+     },
+     {
+      "conf": "SUM",
+      "x": 78.575,
+      "y": 25.0,
+      "w": 7.2,
+      "h": 4.4,
+      "rot": 90,
+      "mark": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/conf-marks/BRO-2.png",
+      "ink": "#144294",
+      "markW": 6.6,
+      "markH": 3.75,
+      "logo": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/summit.png"
+     }
+    ]
    },
    "jerseySkins": {
     "home": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/BRO-home.png",
@@ -12529,6 +12753,38 @@
     "name": "Lee & Penny Anderson Arena",
     "city": "St. Paul",
     "state": "MN"
+   },
+   "court": {
+    "floorImageURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/STP-clean.jpg",
+    "floorLines": "picture",
+    "confSlots": [
+     {
+      "conf": "SUM",
+      "x": 15.25,
+      "y": 25.0,
+      "w": 9.01,
+      "h": 5.3,
+      "rot": -90,
+      "mark": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/conf-marks/STP-1.png",
+      "ink": "#f7f7f7",
+      "markW": 8.4,
+      "markH": 4.7,
+      "logo": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/summit.png"
+     },
+     {
+      "conf": "SUM",
+      "x": 78.75,
+      "y": 25.0,
+      "w": 9.01,
+      "h": 5.3,
+      "rot": 90,
+      "mark": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/conf-marks/STP-2.png",
+      "ink": "#f7f7f7",
+      "markW": 8.4,
+      "markH": 4.7,
+      "logo": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/summit.png"
+     }
+    ]
    },
    "jerseySkins": {
     "home": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/STP-home.png",
