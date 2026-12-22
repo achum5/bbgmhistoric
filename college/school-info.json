@@ -22507,6 +22507,21 @@
    "abbrev": "MVC",
    "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/mvc.png",
    "tourney": "MVC Tournament",
+   "tourneySites": {
+    "2026": {
+     "city": "St. Louis",
+     "state": "MO",
+     "arena": "Enterprise Center",
+     "seats": 19000,
+     "latitude": 38.6268,
+     "longitude": -90.2026,
+     "kind": "arena",
+     "court": {
+      "floorImageURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/neutral/mvc-2026.jpg",
+      "floorLines": "picture"
+     }
+    }
+   },
    "tourneySite": {
     "city": "St. Louis",
     "state": "MO",
@@ -22514,7 +22529,11 @@
     "seats": 19000,
     "latitude": 38.6268,
     "longitude": -90.2026,
-    "kind": "arena"
+    "kind": "arena",
+    "court": {
+     "floorImageURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/neutral/mvc-2026.jpg",
+     "floorLines": "picture"
+    }
    }
   },
   "CUSA": {
