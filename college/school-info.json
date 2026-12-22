@@ -13591,6 +13591,10 @@
     "name": "Lantz Arena",
     "city": "Charleston",
     "state": "IL"
+   },
+   "jerseySkins": {
+    "home": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/CCO-home.png",
+    "away": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/CCO-away.png"
    }
   },
   "STL": {
@@ -13616,6 +13620,10 @@
     "name": "Robert F. Hyland Performance Arena",
     "city": "St. Charles",
     "state": "MO"
+   },
+   "jerseySkins": {
+    "home": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/STL-home.png",
+    "away": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/STL-away.png"
    }
   },
   "LR": {
@@ -13670,6 +13678,10 @@
     "name": "Ellis Johnson Arena",
     "city": "Morehead",
     "state": "KY"
+   },
+   "jerseySkins": {
+    "home": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/MHD-home.png",
+    "away": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/MHD-away.png"
    }
   },
   "CGI": {
@@ -13695,6 +13707,10 @@
     "name": "Show Me Center",
     "city": "Cape Girardeau",
     "state": "MO"
+   },
+   "jerseySkins": {
+    "home": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/CGI-home.png",
+    "away": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/CGI-away.png"
    }
   },
   "EDW": {
@@ -13720,6 +13736,10 @@
     "name": "Vadalabene Center",
     "city": "Edwardsville",
     "state": "IL"
+   },
+   "jerseySkins": {
+    "home": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/EDW-home.png",
+    "away": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/EDW-away.png"
    }
   },
   "VAN": {
@@ -13745,6 +13765,10 @@
     "name": "Liberty Arena",
     "city": "Evansville",
     "state": "IN"
+   },
+   "jerseySkins": {
+    "home": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/VAN-home.png",
+    "away": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/VAN-away.png"
    }
   },
   "NNA": {
@@ -13770,6 +13794,10 @@
     "name": "Gentry Complex",
     "city": "Nashville",
     "state": "TN"
+   },
+   "jerseySkins": {
+    "home": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/NNA-home.png",
+    "away": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/NNA-away.png"
    }
   },
   "COO": {
@@ -13824,6 +13852,10 @@
     "name": "Tom & Kathleen Elam Center",
     "city": "Martin",
     "state": "TN"
+   },
+   "jerseySkins": {
+    "home": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/MRT-home.png",
+    "away": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/MRT-away.png"
    }
   },
   "MAC": {
@@ -13849,6 +13881,10 @@
     "name": "Western Hall",
     "city": "Macomb",
     "state": "IL"
+   },
+   "jerseySkins": {
+    "home": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/MAC-home.png",
+    "away": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/MAC-away.png"
    }
   },
   "CHT": {
