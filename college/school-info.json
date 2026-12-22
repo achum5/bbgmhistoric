@@ -22522,6 +22522,21 @@
    "abbrev": "CUSA",
    "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/cusa.png",
    "tourney": "Conference USA Tournament",
+   "tourneySites": {
+    "2026": {
+     "city": "Huntsville",
+     "state": "AL",
+     "arena": "Propst Arena at the Von Braun Center",
+     "seats": 9000,
+     "latitude": 34.7244,
+     "longitude": -86.5869,
+     "kind": "arena",
+     "court": {
+      "floorImageURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/neutral/cusa-2026.jpg",
+      "floorLines": "picture"
+     }
+    }
+   },
    "tourneySite": {
     "city": "Huntsville",
     "state": "AL",
@@ -22529,7 +22544,11 @@
     "seats": 9000,
     "latitude": 34.7244,
     "longitude": -86.5869,
-    "kind": "arena"
+    "kind": "arena",
+    "court": {
+     "floorImageURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/neutral/cusa-2026.jpg",
+     "floorLines": "picture"
+    }
    }
   },
   "SBC": {
