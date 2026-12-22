@@ -61,7 +61,7 @@ from SportsLogos.net, the fnbo, Mediacom, State Farm and xfinity marks from Wiki
 
 ## College courts: fan concepts by Rygi13 (SportsLogos.net forum)
 
-Until a school's real floor is drawn, 7 schools play on fan-made floor designs by forum
+Until a school's real floor is drawn, 6 schools play on fan-made floor designs by forum
 member Rygi13, from the SportsLogos.net thread "NCAA Basketball Court Redesigns"
 (2021-22): https://boards.sportslogos.net/topic/124780-ncaa-basketball-court-redesigns-colorado-added/
 The court template they are drawn on is credited in that thread to forum member Darth Brooks.
