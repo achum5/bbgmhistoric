@@ -7134,28 +7134,28 @@
     "confSlots": [
      {
       "conf": "WCC",
-      "x": 16.45,
-      "y": 25.075,
-      "w": 10.4,
+      "x": 15.8,
+      "y": 24.65,
+      "w": 9.3,
       "h": 4.4,
       "rot": -90,
       "mark": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/conf-marks/MRG-1.png",
-      "ink": "#ebebeb",
-      "markW": 9.85,
-      "markH": 4.0,
+      "ink": "#f6f6f6",
+      "markW": 8.7,
+      "markH": 3.4,
       "logo": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/wcc.png"
      },
      {
       "conf": "WCC",
-      "x": 77.6,
-      "y": 25.075,
-      "w": 10.4,
+      "x": 78.35,
+      "y": 25.45,
+      "w": 9.3,
       "h": 4.4,
       "rot": 90,
       "mark": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/conf-marks/MRG-2.png",
-      "ink": "#ebebeb",
-      "markW": 9.85,
-      "markH": 4.0,
+      "ink": "#f6f6f6",
+      "markW": 8.7,
+      "markH": 3.5,
       "logo": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/wcc.png"
      }
     ]
@@ -7189,6 +7189,38 @@
     "city": "San Francisco",
     "state": "CA"
    },
+   "court": {
+    "floorImageURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/GGT-clean.jpg",
+    "floorLines": "picture",
+    "confSlots": [
+     {
+      "conf": "WCC",
+      "x": 15.7,
+      "y": 25.25,
+      "w": 9.5,
+      "h": 4.4,
+      "rot": -90,
+      "mark": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/conf-marks/GGT-1.png",
+      "ink": "#f6f6f6",
+      "markW": 8.9,
+      "markH": 3.2,
+      "logo": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/wcc.png"
+     },
+     {
+      "conf": "WCC",
+      "x": 78.3,
+      "y": 25.05,
+      "w": 9.5,
+      "h": 4.4,
+      "rot": 90,
+      "mark": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/conf-marks/GGT-2.png",
+      "ink": "#f6f6f6",
+      "markW": 8.9,
+      "markH": 3.2,
+      "logo": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/wcc.png"
+     }
+    ]
+   },
    "jerseySkins": {
     "home": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/GGT-home.png",
     "away": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/GGT-away.png"
@@ -7217,6 +7249,38 @@
     "name": "Leavey Center",
     "city": "Santa Clara",
     "state": "CA"
+   },
+   "court": {
+    "floorImageURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/MIS-clean.jpg",
+    "floorLines": "picture",
+    "confSlots": [
+     {
+      "conf": "WCC",
+      "x": 15.8,
+      "y": 25.05,
+      "w": 9.1,
+      "h": 4.4,
+      "rot": -90,
+      "mark": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/conf-marks/MIS-1.png",
+      "ink": "#f6f6f6",
+      "markW": 8.5,
+      "markH": 3.4,
+      "logo": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/wcc.png"
+     },
+     {
+      "conf": "WCC",
+      "x": 78.2,
+      "y": 25.05,
+      "w": 9.1,
+      "h": 4.4,
+      "rot": 90,
+      "mark": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/conf-marks/MIS-2.png",
+      "ink": "#f6f6f6",
+      "markW": 8.5,
+      "markH": 3.4,
+      "logo": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/wcc.png"
+     }
+    ]
    },
    "jerseySkins": {
     "home": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/MIS-home.png",
@@ -7247,6 +7311,38 @@
     "city": "Los Angeles",
     "state": "CA"
    },
+   "court": {
+    "floorImageURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/WCH-clean.jpg",
+    "floorLines": "picture",
+    "confSlots": [
+     {
+      "conf": "WCC",
+      "x": 15.8,
+      "y": 24.7,
+      "w": 9.4,
+      "h": 4.4,
+      "rot": -90,
+      "mark": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/conf-marks/WCH-1.png",
+      "ink": "#7a163a",
+      "markW": 8.8,
+      "markH": 3.4,
+      "logo": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/wcc.png"
+     },
+     {
+      "conf": "WCC",
+      "x": 78.4,
+      "y": 24.7,
+      "w": 9.4,
+      "h": 4.4,
+      "rot": 90,
+      "mark": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/conf-marks/WCH-2.png",
+      "ink": "#2270a6",
+      "markW": 8.8,
+      "markH": 3.4,
+      "logo": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/wcc.png"
+     }
+    ]
+   },
    "jerseySkins": {
     "home": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/WCH-home.png",
     "away": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/WCH-away.png"
@@ -7275,6 +7371,38 @@
     "name": "Firestone Fieldhouse",
     "city": "Malibu",
     "state": "CA"
+   },
+   "court": {
+    "floorImageURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/MAL-clean.jpg",
+    "floorLines": "picture",
+    "confSlots": [
+     {
+      "conf": "WCC",
+      "x": 14.65,
+      "y": 25.0,
+      "w": 10.4,
+      "h": 5.1,
+      "rot": -90,
+      "mark": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/conf-marks/MAL-1.png",
+      "ink": "#08225c",
+      "markW": 11.4,
+      "markH": 4.5,
+      "logo": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/wcc.png"
+     },
+     {
+      "conf": "WCC",
+      "x": 79.35,
+      "y": 25.0,
+      "w": 10.4,
+      "h": 5.1,
+      "rot": 90,
+      "mark": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/conf-marks/MAL-2.png",
+      "ink": "#08225c",
+      "markW": 11.4,
+      "markH": 4.5,
+      "logo": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/wcc.png"
+     }
+    ]
    },
    "jerseySkins": {
     "home": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/MAL-home.png",
@@ -7305,6 +7433,38 @@
     "city": "Portland",
     "state": "OR"
    },
+   "court": {
+    "floorImageURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/NPO-clean.jpg",
+    "floorLines": "picture",
+    "confSlots": [
+     {
+      "conf": "WCC",
+      "x": 16.95,
+      "y": 25.0,
+      "w": 8.8,
+      "h": 4.4,
+      "rot": -90,
+      "mark": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/conf-marks/NPO-1.png",
+      "ink": "#f6f6f6",
+      "markW": 8.2,
+      "markH": 3.3,
+      "logo": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/wcc.png"
+     },
+     {
+      "conf": "WCC",
+      "x": 77.05,
+      "y": 25.0,
+      "w": 8.8,
+      "h": 4.4,
+      "rot": 90,
+      "mark": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/conf-marks/NPO-2.png",
+      "ink": "#f6f6f6",
+      "markW": 8.2,
+      "markH": 3.3,
+      "logo": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/wcc.png"
+     }
+    ]
+   },
    "jerseySkins": {
     "home": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/NPO-home.png",
     "away": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/NPO-away.png"
@@ -7334,6 +7494,38 @@
     "city": "Stockton",
     "state": "CA"
    },
+   "court": {
+    "floorImageURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/STN-clean.jpg",
+    "floorLines": "picture",
+    "confSlots": [
+     {
+      "conf": "WCC",
+      "x": 15.6,
+      "y": 25.0,
+      "w": 8.6,
+      "h": 4.4,
+      "rot": -90,
+      "mark": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/conf-marks/STN-1.png",
+      "ink": "#1a1c22",
+      "markW": 8.0,
+      "markH": 3.4,
+      "logo": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/wcc.png"
+     },
+     {
+      "conf": "WCC",
+      "x": 78.1,
+      "y": 25.0,
+      "w": 8.6,
+      "h": 4.4,
+      "rot": 90,
+      "mark": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/conf-marks/STN-2.png",
+      "ink": "#1a1c22",
+      "markW": 8.0,
+      "markH": 3.2,
+      "logo": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/wcc.png"
+     }
+    ]
+   },
    "jerseySkins": {
     "home": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/STN-home.png",
     "away": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/STN-away.png"
@@ -7362,6 +7554,38 @@
     "name": "Jenny Craig Pavilion",
     "city": "San Diego",
     "state": "CA"
+   },
+   "court": {
+    "floorImageURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/LVT-clean.jpg",
+    "floorLines": "picture",
+    "confSlots": [
+     {
+      "conf": "WCC",
+      "x": 15.25,
+      "y": 25.1,
+      "w": 10.4,
+      "h": 4.5,
+      "rot": -90,
+      "mark": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/conf-marks/LVT-1.png",
+      "ink": "#f6f6f6",
+      "markW": 10.2,
+      "markH": 3.9,
+      "logo": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/wcc.png"
+     },
+     {
+      "conf": "WCC",
+      "x": 78.75,
+      "y": 25.1,
+      "w": 10.4,
+      "h": 4.5,
+      "rot": 90,
+      "mark": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/conf-marks/LVT-2.png",
+      "ink": "#f6f6f6",
+      "markW": 10.2,
+      "markH": 3.9,
+      "logo": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/wcc.png"
+     }
+    ]
    },
    "jerseySkins": {
     "home": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/LVT-home.png",
@@ -7449,6 +7673,38 @@
     "name": "Climate Pledge Arena",
     "city": "Seattle",
     "state": "WA"
+   },
+   "court": {
+    "floorImageURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/CAP-clean.jpg",
+    "floorLines": "picture",
+    "confSlots": [
+     {
+      "conf": "WCC",
+      "x": 15.65,
+      "y": 25.0,
+      "w": 9.2,
+      "h": 4.4,
+      "rot": -90,
+      "mark": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/conf-marks/CAP-1.png",
+      "ink": "#b00e28",
+      "markW": 8.6,
+      "markH": 3.3,
+      "logo": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/wcc.png"
+     },
+     {
+      "conf": "WCC",
+      "x": 78.35,
+      "y": 25.0,
+      "w": 9.2,
+      "h": 4.4,
+      "rot": 90,
+      "mark": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/conf-marks/CAP-2.png",
+      "ink": "#b00e28",
+      "markW": 8.6,
+      "markH": 3.3,
+      "logo": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/wcc.png"
+     }
+    ]
    },
    "jerseySkins": {
     "home": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/CAP-home.png",
@@ -9913,6 +10169,38 @@
     "name": "Magness Arena",
     "city": "Denver",
     "state": "CO"
+   },
+   "court": {
+    "floorImageURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/DNV-clean.jpg",
+    "floorLines": "picture",
+    "confSlots": [
+     {
+      "conf": "WCC",
+      "x": 15.6,
+      "y": 25.0,
+      "w": 9.6,
+      "h": 4.4,
+      "rot": -90,
+      "mark": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/conf-marks/DNV-1.png",
+      "ink": "#f6f6f6",
+      "markW": 9.0,
+      "markH": 3.4,
+      "logo": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/wcc.png"
+     },
+     {
+      "conf": "WCC",
+      "x": 78.4,
+      "y": 25.0,
+      "w": 9.6,
+      "h": 4.4,
+      "rot": 90,
+      "mark": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/conf-marks/DNV-2.png",
+      "ink": "#f6f6f6",
+      "markW": 9.0,
+      "markH": 3.4,
+      "logo": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/wcc.png"
+     }
+    ]
    },
    "jerseySkins": {
     "home": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/DNV-home.png",
