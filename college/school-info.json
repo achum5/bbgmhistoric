@@ -22556,6 +22556,21 @@
    "abbrev": "Sun Belt",
    "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/sun-belt.png",
    "tourney": "Sun Belt Tournament",
+   "tourneySites": {
+    "2026": {
+     "city": "Pensacola",
+     "state": "FL",
+     "arena": "Pensacola Bay Center",
+     "seats": 8000,
+     "latitude": 30.4155,
+     "longitude": -87.2109,
+     "kind": "arena",
+     "court": {
+      "floorImageURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/neutral/sbc-2026.jpg",
+      "floorLines": "picture"
+     }
+    }
+   },
    "tourneySite": {
     "city": "Pensacola",
     "state": "FL",
@@ -22563,7 +22578,11 @@
     "seats": 8000,
     "latitude": 30.4155,
     "longitude": -87.2109,
-    "kind": "arena"
+    "kind": "arena",
+    "court": {
+     "floorImageURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/neutral/sbc-2026.jpg",
+     "floorLines": "picture"
+    }
    }
   },
   "MAC": {
