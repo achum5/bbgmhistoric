@@ -10518,6 +10518,10 @@
     "name": "Swinney Recreation Center",
     "city": "Kansas City",
     "state": "MO"
+   },
+   "jerseySkins": {
+    "home": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/KC-home.png",
+    "away": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/KC-away.png"
    }
   },
   "GFK": {
@@ -10543,6 +10547,10 @@
     "name": "Betty Engelstad Sioux Center",
     "city": "Grand Forks",
     "state": "ND"
+   },
+   "jerseySkins": {
+    "home": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/GFK-home.png",
+    "away": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/GFK-away.png"
    }
   },
   "FAR": {
@@ -10568,6 +10576,10 @@
     "name": "Bison Sports Arena",
     "city": "Fargo",
     "state": "ND"
+   },
+   "jerseySkins": {
+    "home": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/FAR-home.png",
+    "away": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/FAR-away.png"
    }
   },
   "ELK": {
@@ -10593,6 +10605,10 @@
     "name": "Baxter Arena",
     "city": "Omaha",
     "state": "NE"
+   },
+   "jerseySkins": {
+    "home": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/ELK-home.png",
+    "away": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/ELK-away.png"
    }
   },
   "STU": {
@@ -10618,6 +10634,10 @@
     "name": "Mabee Center",
     "city": "Tulsa",
     "state": "OK"
+   },
+   "jerseySkins": {
+    "home": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/STU-home.png",
+    "away": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/STU-away.png"
    }
   },
   "VER": {
@@ -10643,6 +10663,10 @@
     "name": "Sanford Coyote Sports Center",
     "city": "Vermillion",
     "state": "SD"
+   },
+   "jerseySkins": {
+    "home": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/VER-home.png",
+    "away": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/VER-away.png"
    }
   },
   "BRO": {
@@ -10668,6 +10692,10 @@
     "name": "Frost Arena",
     "city": "Brookings",
     "state": "SD"
+   },
+   "jerseySkins": {
+    "home": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/BRO-home.png",
+    "away": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/BRO-away.png"
    }
   },
   "STP": {
@@ -10693,6 +10721,10 @@
     "name": "Lee & Penny Anderson Arena",
     "city": "St. Paul",
     "state": "MN"
+   },
+   "jerseySkins": {
+    "home": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/STP-home.png",
+    "away": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/STP-away.png"
    }
   },
   "CLE": {
