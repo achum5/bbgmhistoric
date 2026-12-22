@@ -181,10 +181,10 @@ KAL,Kalamazoo Broncos,Western Michigan,Broncos,WMU,MAC,MI,Kalamazoo,42.292,-85.5
 AMH,Amherst Minutemen,UMass,Minutemen,MASS,MAC,MA,Amherst,42.367,-72.519,Mullins Center,9493,#881c1c,#000000,#ffffff,113,9,1,0,,University of Massachusetts Amherst
 SLO,San Luis Obispo Mustangs,Cal Poly,Mustangs,CP,BW,CA,San Luis Obispo,35.283,-120.66,Mott Gym,3032,#154734,#c69214,#ffffff,13,1,0,0,,California Polytechnic State University
 BAK,Bakersfield Roadrunners,Cal State Bakersfield,Roadrunners,CSUB,BW,CA,Bakersfield,35.373,-119.019,Icardo Center,3497,#003594,#ffc72c,#ffffff,2934,1,0,0,,"California State University, Bakersfield"
-NRD,Northridge Matadors,Cal State Northridge,Matadors,CSUN,BW,CA,Northridge,34.228,-118.537,Matadome,2500,#d22030,#000000,#ffffff,2463,2,0,0,,"California State University, Northridge"
+NRD,Northridge Matadors,Cal State Northridge,Matadors,CSUN,BW,CA,Northridge,34.228,-118.537,Premier America Credit Union Arena,2500,#d22030,#000000,#ffffff,2463,2,0,0,,"California State University, Northridge"
 FUL,Fullerton Titans,Cal State Fullerton,Titans,CSUF,BW,CA,Fullerton,33.87,-117.925,Titan Gym,4000,#00274c,#ff7900,#ffffff,2239,4,0,0,,"California State University, Fullerton"
 HON,Honolulu Rainbow Warriors,Hawaii,Rainbow Warriors,HAW,MWC,HI,Honolulu,21.307,-157.858,Stan Sheriff Center,10300,#024731,#ffffff,#000000,62,6,0,0,,University of Hawaii at Mānoa
-LBC,Long Beach Sharks,Long Beach State,Beach,LBSU,BW,CA,Long Beach,33.767,-118.189,Walter Pyramid,4000,#000000,#f0b323,#ffffff,299,10,0,0,,"California State University, Long Beach"
+LBC,Long Beach Sharks,Long Beach State,Beach,LBSU,BW,CA,Long Beach,33.767,-118.189,LBS Financial Credit Union Pyramid,4000,#000000,#f0b323,#ffffff,299,10,0,0,,"California State University, Long Beach"
 DAV,Davis Aggies,UC Davis,Aggies,UCD,MWC,CA,Davis,38.545,-121.74,University Credit Union Center,7600,#022851,#ffbf00,#ffffff,302,1,0,0,,"University of California, Davis"
 IRV,Irvine Anteaters,UC Irvine,Anteaters,UCI,BW,CA,Irvine,33.669,-117.823,Bren Events Center,4984,#0064a4,#ffd200,#ffffff,300,2,0,0,,"University of California, Irvine"
 RIV,Riverside Highlanders,UC Riverside,Highlanders,UCR,BW,CA,Riverside,33.953,-117.396,UC Riverside Student Recreation Center,3168,#003da5,#ffb81c,#ffffff,27,0,0,0,,"University of California, Riverside"
@@ -205,7 +205,7 @@ BOZ,Bozeman Bobcats,Montana State,Bobcats,MTST,BSKY,MT,Bozeman,45.68,-111.039,Wo
 FLG,Flagstaff Lumberjacks,Northern Arizona,Lumberjacks,NAU,BSKY,AZ,Flagstaff,35.198,-111.651,Walkup Skydome,11230,#003466,#ffd200,#ffffff,2464,2,0,0,,Northern Arizona University
 GRE,Greeley Bears,Northern Colorado,Bears,UNCO,BSKY,CO,Greeley,40.423,-104.709,Butler–Hancock Sports Pavilion,2992,#013c65,#f6b000,#ffffff,2458,1,0,0,,University of Northern Colorado
 PDX,Portland Vikings,Portland State,Vikings,PRST,BSKY,OR,Portland,45.523,-122.676,Viking Pavilion,3094,#154734,#ffffff,#000000,2502,2,0,0,,Portland State University
-SAC,Sacramento Hornets,Sacramento State,Hornets,SAC,BW,CA,Sacramento,38.582,-121.494,Colberg Court,3000,#043927,#c4b581,#ffffff,16,0,0,0,,"California State University, Sacramento"
+SAC,Sacramento Hornets,Sacramento State,Hornets,SAC,BW,CA,Sacramento,38.582,-121.494,Hornet Pavilion,3000,#043927,#c4b581,#ffffff,16,0,0,0,,"California State University, Sacramento"
 OGD,Ogden Wildcats,Weber State,Wildcats,WEB,BSKY,UT,Ogden,41.223,-111.974,Dee Events Center,11592,#492365,#ffffff,#000000,2692,15,0,0,,Weber State University
 DNV,Denver Pioneers,Denver,Pioneers,DEN,WCC,CO,Denver,39.739,-104.985,Magness Arena,2500,#8b2332,#8b6f4e,#ffffff,2172,0,0,0,,University of Denver
 KC,Kansas City Roos,Kansas City,Roos,UMKC,SUM,MO,Kansas City,39.1,-94.579,Swinney Recreation Center,1500,#0062a8,#ffc82e,#ffffff,140,0,0,0,,University of Missouri–Kansas City

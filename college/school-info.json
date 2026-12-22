@@ -10976,6 +10976,36 @@
     "city": "San Luis Obispo",
     "state": "CA"
    },
+   "court": {
+    "floorImageURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/SLO-clean.jpg",
+    "floorLines": "picture",
+    "confSlots": [
+     {
+      "conf": "BW",
+      "x": 24.9,
+      "y": 44.95,
+      "w": 10.4,
+      "h": 5.3,
+      "rot": 0,
+      "mark": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/conf-marks/SLO-1.png",
+      "markW": 11.6,
+      "markH": 4.7,
+      "logo": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/big-west.png"
+     },
+     {
+      "conf": "BW",
+      "x": 69.65,
+      "y": 5.25,
+      "w": 10.4,
+      "h": 5.3,
+      "rot": 0,
+      "mark": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/conf-marks/SLO-2.png",
+      "markW": 11.3,
+      "markH": 4.7,
+      "logo": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/big-west.png"
+     }
+    ]
+   },
    "jerseySkins": {
     "home": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/SLO-home.png",
     "away": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/SLO-away.png"
@@ -11005,6 +11035,38 @@
     "city": "Bakersfield",
     "state": "CA"
    },
+   "court": {
+    "floorImageURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/BAK-clean.jpg",
+    "floorLines": "picture",
+    "confSlots": [
+     {
+      "conf": "BW",
+      "x": 38.05,
+      "y": 5.5,
+      "w": 10.4,
+      "h": 5.8,
+      "rot": 0,
+      "mark": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/conf-marks/BAK-1.png",
+      "ink": "#10349e",
+      "markW": 12.3,
+      "markH": 5.2,
+      "logo": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/big-west.png"
+     },
+     {
+      "conf": "BW",
+      "x": 55.95,
+      "y": 44.5,
+      "w": 10.4,
+      "h": 5.8,
+      "rot": 0,
+      "mark": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/conf-marks/BAK-2.png",
+      "ink": "#10349e",
+      "markW": 12.3,
+      "markH": 5.2,
+      "logo": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/big-west.png"
+     }
+    ]
+   },
    "jerseySkins": {
     "home": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/BAK-home.png",
     "away": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/BAK-away.png"
@@ -11030,9 +11092,41 @@
    "stadiumCapacity": 2500,
    "conf": "BW",
    "venue": {
-    "name": "Matadome",
+    "name": "Premier America Credit Union Arena",
     "city": "Northridge",
     "state": "CA"
+   },
+   "court": {
+    "floorImageURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/NRD-clean.jpg",
+    "floorLines": "picture",
+    "confSlots": [
+     {
+      "conf": "BW",
+      "x": 14.35,
+      "y": 25.1,
+      "w": 9.5,
+      "h": 5.0,
+      "rot": 0,
+      "mark": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/conf-marks/NRD-1.png",
+      "ink": "#f6f6f6",
+      "markW": 8.9,
+      "markH": 4.4,
+      "logo": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/big-west.png"
+     },
+     {
+      "conf": "BW",
+      "x": 79.75,
+      "y": 24.9,
+      "w": 9.7,
+      "h": 5.2,
+      "rot": 0,
+      "mark": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/conf-marks/NRD-2.png",
+      "ink": "#f6f6f6",
+      "markW": 9.1,
+      "markH": 4.6,
+      "logo": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/big-west.png"
+     }
+    ]
    },
    "jerseySkins": {
     "home": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/NRD-home.png",
@@ -11062,6 +11156,38 @@
     "name": "Titan Gym",
     "city": "Fullerton",
     "state": "CA"
+   },
+   "court": {
+    "floorImageURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/FUL-clean.jpg",
+    "floorLines": "picture",
+    "confSlots": [
+     {
+      "conf": "BW",
+      "x": 14.35,
+      "y": 25.1,
+      "w": 9.9,
+      "h": 5.0,
+      "rot": 0,
+      "mark": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/conf-marks/FUL-1.png",
+      "ink": "#14284c",
+      "markW": 9.3,
+      "markH": 4.4,
+      "logo": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/big-west.png"
+     },
+     {
+      "conf": "BW",
+      "x": 79.65,
+      "y": 25.1,
+      "w": 9.9,
+      "h": 5.0,
+      "rot": 0,
+      "mark": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/conf-marks/FUL-2.png",
+      "ink": "#14284c",
+      "markW": 9.3,
+      "markH": 4.4,
+      "logo": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/big-west.png"
+     }
+    ]
    },
    "jerseySkins": {
     "home": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/FUL-home.png",
@@ -11149,9 +11275,41 @@
    "stadiumCapacity": 4000,
    "conf": "BW",
    "venue": {
-    "name": "Walter Pyramid",
+    "name": "LBS Financial Credit Union Pyramid",
     "city": "Long Beach",
     "state": "CA"
+   },
+   "court": {
+    "floorImageURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/LBC-clean.jpg",
+    "floorLines": "picture",
+    "confSlots": [
+     {
+      "conf": "BW",
+      "x": 14.4,
+      "y": 25.1,
+      "w": 9.4,
+      "h": 4.8,
+      "rot": 0,
+      "mark": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/conf-marks/LBC-1.png",
+      "ink": "#f6f6f6",
+      "markW": 8.8,
+      "markH": 4.2,
+      "logo": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/big-west.png"
+     },
+     {
+      "conf": "BW",
+      "x": 79.5,
+      "y": 25.1,
+      "w": 9.4,
+      "h": 4.8,
+      "rot": 0,
+      "mark": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/conf-marks/LBC-2.png",
+      "ink": "#f6f6f6",
+      "markW": 8.8,
+      "markH": 4.2,
+      "logo": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/big-west.png"
+     }
+    ]
    },
    "jerseySkins": {
     "home": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/LBC-home.png",
@@ -11243,6 +11401,38 @@
     "city": "Irvine",
     "state": "CA"
    },
+   "court": {
+    "floorImageURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/IRV-clean.jpg",
+    "floorLines": "picture",
+    "confSlots": [
+     {
+      "conf": "BW",
+      "x": 14.25,
+      "y": 25.65,
+      "w": 8.5,
+      "h": 4.4,
+      "rot": 0,
+      "mark": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/conf-marks/IRV-1.png",
+      "ink": "#202834",
+      "markW": 7.9,
+      "markH": 3.5,
+      "logo": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/big-west.png"
+     },
+     {
+      "conf": "BW",
+      "x": 80.05,
+      "y": 25.35,
+      "w": 8.5,
+      "h": 4.4,
+      "rot": 0,
+      "mark": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/conf-marks/IRV-2.png",
+      "ink": "#202834",
+      "markW": 7.9,
+      "markH": 3.5,
+      "logo": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/big-west.png"
+     }
+    ]
+   },
    "jerseySkins": {
     "home": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/IRV-home.png",
     "away": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/IRV-away.png"
@@ -11271,6 +11461,38 @@
     "name": "UC Riverside Student Recreation Center",
     "city": "Riverside",
     "state": "CA"
+   },
+   "court": {
+    "floorImageURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/RIV-clean.jpg",
+    "floorLines": "picture",
+    "confSlots": [
+     {
+      "conf": "BW",
+      "x": 65.8,
+      "y": 4.75,
+      "w": 9.6,
+      "h": 4.9,
+      "rot": 0,
+      "mark": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/conf-marks/RIV-1.png",
+      "ink": "#0e389e",
+      "markW": 9.0,
+      "markH": 4.3,
+      "logo": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/big-west.png"
+     },
+     {
+      "conf": "BW",
+      "x": 28.2,
+      "y": 45.25,
+      "w": 9.6,
+      "h": 4.9,
+      "rot": 0,
+      "mark": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/conf-marks/RIV-2.png",
+      "ink": "#0e389e",
+      "markW": 9.0,
+      "markH": 4.3,
+      "logo": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/big-west.png"
+     }
+    ]
    },
    "jerseySkins": {
     "home": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/RIV-home.png",
@@ -11301,6 +11523,38 @@
     "city": "La Jolla",
     "state": "CA"
    },
+   "court": {
+    "floorImageURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/LAJ-clean.jpg",
+    "floorLines": "picture",
+    "confSlots": [
+     {
+      "conf": "BW",
+      "x": 14.05,
+      "y": 25.2,
+      "w": 9.1,
+      "h": 4.8,
+      "rot": 0,
+      "mark": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/conf-marks/LAJ-1.png",
+      "ink": "#162846",
+      "markW": 8.5,
+      "markH": 4.2,
+      "logo": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/big-west.png"
+     },
+     {
+      "conf": "BW",
+      "x": 80.35,
+      "y": 25.2,
+      "w": 9.1,
+      "h": 4.8,
+      "rot": 0,
+      "mark": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/conf-marks/LAJ-2.png",
+      "ink": "#162846",
+      "markW": 8.5,
+      "markH": 4.2,
+      "logo": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/big-west.png"
+     }
+    ]
+   },
    "jerseySkins": {
     "home": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/LAJ-home.png",
     "away": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/LAJ-away.png"
@@ -11329,6 +11583,38 @@
     "name": "UC Santa Barbara Events Center",
     "city": "Santa Barbara",
     "state": "CA"
+   },
+   "court": {
+    "floorImageURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/SBA-clean.jpg",
+    "floorLines": "picture",
+    "confSlots": [
+     {
+      "conf": "BW",
+      "x": 14.65,
+      "y": 25.05,
+      "w": 8.9,
+      "h": 4.7,
+      "rot": 0,
+      "mark": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/conf-marks/SBA-1.png",
+      "ink": "#0e2c52",
+      "markW": 8.3,
+      "markH": 4.1,
+      "logo": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/big-west.png"
+     },
+     {
+      "conf": "BW",
+      "x": 79.95,
+      "y": 25.05,
+      "w": 8.9,
+      "h": 4.7,
+      "rot": 0,
+      "mark": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/conf-marks/SBA-2.png",
+      "ink": "#0e2c52",
+      "markW": 8.3,
+      "markH": 4.1,
+      "logo": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/big-west.png"
+     }
+    ]
    },
    "jerseySkins": {
     "home": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/SBA-home.png",
@@ -11387,6 +11673,38 @@
     "name": "Fowler Events Center",
     "city": "Riverside",
     "state": "CA"
+   },
+   "court": {
+    "floorImageURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/IEM-clean.jpg",
+    "floorLines": "picture",
+    "confSlots": [
+     {
+      "conf": "BW",
+      "x": 14.25,
+      "y": 25.0,
+      "w": 8.9,
+      "h": 4.8,
+      "rot": 0,
+      "mark": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/conf-marks/IEM-1.png",
+      "ink": "#16284c",
+      "markW": 8.3,
+      "markH": 4.2,
+      "logo": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/big-west.png"
+     },
+     {
+      "conf": "BW",
+      "x": 79.75,
+      "y": 25.0,
+      "w": 8.9,
+      "h": 4.8,
+      "rot": 0,
+      "mark": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/conf-marks/IEM-2.png",
+      "ink": "#16284c",
+      "markW": 8.3,
+      "markH": 4.2,
+      "logo": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/big-west.png"
+     }
+    ]
    },
    "jerseySkins": {
     "home": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/IEM-home.png",
@@ -11532,6 +11850,38 @@
     "name": "UCCU Center",
     "city": "Orem",
     "state": "UT"
+   },
+   "court": {
+    "floorImageURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/ORE-clean.jpg",
+    "floorLines": "picture",
+    "confSlots": [
+     {
+      "conf": "BW",
+      "x": 14.65,
+      "y": 25.1,
+      "w": 8.5,
+      "h": 4.8,
+      "rot": 0,
+      "mark": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/conf-marks/ORE-1.png",
+      "ink": "#f6f6f6",
+      "markW": 7.9,
+      "markH": 4.2,
+      "logo": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/big-west.png"
+     },
+     {
+      "conf": "BW",
+      "x": 79.55,
+      "y": 25.1,
+      "w": 8.5,
+      "h": 4.8,
+      "rot": 0,
+      "mark": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/conf-marks/ORE-2.png",
+      "ink": "#f6f6f6",
+      "markW": 7.9,
+      "markH": 4.2,
+      "logo": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/big-west.png"
+     }
+    ]
    },
    "jerseySkins": {
     "home": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/ORE-home.png",
@@ -11790,9 +12140,41 @@
    "stadiumCapacity": 3000,
    "conf": "BW",
    "venue": {
-    "name": "Colberg Court",
+    "name": "Hornet Pavilion",
     "city": "Sacramento",
     "state": "CA"
+   },
+   "court": {
+    "floorImageURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/SAC-clean.jpg",
+    "floorLines": "picture",
+    "confSlots": [
+     {
+      "conf": "BW",
+      "x": 14.3,
+      "y": 25.0,
+      "w": 9.4,
+      "h": 5.0,
+      "rot": 0,
+      "mark": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/conf-marks/SAC-1.png",
+      "ink": "#08583e",
+      "markW": 8.8,
+      "markH": 4.4,
+      "logo": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/big-west.png"
+     },
+     {
+      "conf": "BW",
+      "x": 79.7,
+      "y": 25.0,
+      "w": 9.4,
+      "h": 5.0,
+      "rot": 0,
+      "mark": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/conf-marks/SAC-2.png",
+      "ink": "#08583e",
+      "markW": 8.8,
+      "markH": 4.4,
+      "logo": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/big-west.png"
+     }
+    ]
    },
    "jerseySkins": {
     "home": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/SAC-home.png",
