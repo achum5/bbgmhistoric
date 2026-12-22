@@ -13839,6 +13839,38 @@
     "city": "Louisville",
     "state": "KY"
    },
+   "court": {
+    "floorImageURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/HGL-clean.jpg",
+    "floorLines": "picture",
+    "confSlots": [
+     {
+      "conf": "ASUN",
+      "x": 12.05,
+      "y": 24.1,
+      "w": 10.21,
+      "h": 4.4,
+      "rot": -90,
+      "mark": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/conf-marks/HGL-1.png",
+      "ink": "#f6f6f6",
+      "markW": 9.6,
+      "markH": 3.1,
+      "logo": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/asun.png"
+     },
+     {
+      "conf": "ASUN",
+      "x": 81.95,
+      "y": 25.9,
+      "w": 10.21,
+      "h": 4.4,
+      "rot": 90,
+      "mark": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/conf-marks/HGL-2.png",
+      "ink": "#f6f6f6",
+      "markW": 9.6,
+      "markH": 3.1,
+      "logo": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/asun.png"
+     }
+    ]
+   },
    "jerseySkins": {
     "home": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/HGL-home.png",
     "away": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/HGL-away.png"
@@ -13926,6 +13958,38 @@
     "city": "Fort Myers",
     "state": "FL"
    },
+   "court": {
+    "floorImageURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/FMY-clean.jpg",
+    "floorLines": "picture",
+    "confSlots": [
+     {
+      "conf": "ASUN",
+      "x": 12.05,
+      "y": 25.1,
+      "w": 10.4,
+      "h": 4.4,
+      "rot": -90,
+      "mark": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/conf-marks/FMY-1.png",
+      "ink": "#f6f6f6",
+      "markW": 10.425,
+      "markH": 2.9,
+      "logo": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/asun.png"
+     },
+     {
+      "conf": "ASUN",
+      "x": 81.95,
+      "y": 24.9,
+      "w": 10.4,
+      "h": 4.4,
+      "rot": 90,
+      "mark": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/conf-marks/FMY-2.png",
+      "ink": "#f6f6f6",
+      "markW": 10.425,
+      "markH": 2.9,
+      "logo": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/asun.png"
+     }
+    ]
+   },
    "jerseySkins": {
     "home": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/FMY-home.png",
     "away": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/FMY-away.png"
@@ -13955,6 +14019,38 @@
     "city": "Jacksonville",
     "state": "FL"
    },
+   "court": {
+    "floorImageURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/JAX-clean.jpg",
+    "floorLines": "picture",
+    "confSlots": [
+     {
+      "conf": "ASUN",
+      "x": 17.1,
+      "y": 24.85,
+      "w": 10.4,
+      "h": 4.4,
+      "rot": -90,
+      "mark": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/conf-marks/JAX-1.png",
+      "ink": "#f6f6f6",
+      "markW": 11.325,
+      "markH": 3.2,
+      "logo": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/asun.png"
+     },
+     {
+      "conf": "ASUN",
+      "x": 76.9,
+      "y": 25.15,
+      "w": 10.4,
+      "h": 4.4,
+      "rot": 90,
+      "mark": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/conf-marks/JAX-2.png",
+      "ink": "#f6f6f6",
+      "markW": 11.325,
+      "markH": 3.2,
+      "logo": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/asun.png"
+     }
+    ]
+   },
    "jerseySkins": {
     "home": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/JAX-home.png",
     "away": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/JAX-away.png"
@@ -13983,6 +14079,38 @@
     "name": "Allen Arena",
     "city": "Nashville",
     "state": "TN"
+   },
+   "court": {
+    "floorImageURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/GRH-clean.jpg",
+    "floorLines": "picture",
+    "confSlots": [
+     {
+      "conf": "ASUN",
+      "x": 12.45,
+      "y": 25.1,
+      "w": 10.4,
+      "h": 4.4,
+      "rot": -90,
+      "mark": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/conf-marks/GRH-1.png",
+      "ink": "#fab81e",
+      "markW": 11.025,
+      "markH": 3.7,
+      "logo": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/asun.png"
+     },
+     {
+      "conf": "ASUN",
+      "x": 81.55,
+      "y": 24.9,
+      "w": 10.4,
+      "h": 4.4,
+      "rot": 90,
+      "mark": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/conf-marks/GRH-2.png",
+      "ink": "#fab81e",
+      "markW": 11.025,
+      "markH": 3.7,
+      "logo": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/asun.png"
+     }
+    ]
    },
    "jerseySkins": {
     "home": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/GRH-home.png",
@@ -14042,6 +14170,38 @@
     "city": "Jacksonville",
     "state": "FL"
    },
+   "court": {
+    "floorImageURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/FCO-clean.jpg",
+    "floorLines": "picture",
+    "confSlots": [
+     {
+      "conf": "ASUN",
+      "x": 9.35,
+      "y": 38.5,
+      "w": 10.4,
+      "h": 4.4,
+      "rot": 0,
+      "mark": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/conf-marks/FCO-1.png",
+      "ink": "#001b49",
+      "markW": 10.3,
+      "markH": 2.8,
+      "logo": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/asun.png"
+     },
+     {
+      "conf": "ASUN",
+      "x": 84.35,
+      "y": 11.2,
+      "w": 10.4,
+      "h": 4.4,
+      "rot": 0,
+      "mark": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/conf-marks/FCO-2.png",
+      "ink": "#001b49",
+      "markW": 10.5,
+      "markH": 2.8,
+      "logo": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/asun.png"
+     }
+    ]
+   },
    "jerseySkins": {
     "home": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/FCO-home.png",
     "away": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/FCO-away.png"
@@ -14071,6 +14231,38 @@
     "city": "Charlotte",
     "state": "NC"
    },
+   "court": {
+    "floorImageURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/MYP-clean.jpg",
+    "floorLines": "picture",
+    "confSlots": [
+     {
+      "conf": "ASUN",
+      "x": 15.85,
+      "y": 25.35,
+      "w": 10.4,
+      "h": 4.4,
+      "rot": -90,
+      "mark": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/conf-marks/MYP-1.png",
+      "ink": "#f6f6f6",
+      "markW": 9.9,
+      "markH": 3.5,
+      "logo": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/asun.png"
+     },
+     {
+      "conf": "ASUN",
+      "x": 78.15,
+      "y": 24.65,
+      "w": 10.4,
+      "h": 4.4,
+      "rot": 90,
+      "mark": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/conf-marks/MYP-2.png",
+      "ink": "#f6f6f6",
+      "markW": 9.9,
+      "markH": 3.5,
+      "logo": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/asun.png"
+     }
+    ]
+   },
    "jerseySkins": {
     "home": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/MYP-home.png",
     "away": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/MYP-away.png"
@@ -14096,9 +14288,41 @@
    "stadiumCapacity": 5000,
    "conf": "ASUN",
    "venue": {
-    "name": "Edmunds Center",
+    "name": "Insight Credit Union Arena",
     "city": "DeLand",
     "state": "FL"
+   },
+   "court": {
+    "floorImageURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/DEL-clean.jpg",
+    "floorLines": "picture",
+    "confSlots": [
+     {
+      "conf": "ASUN",
+      "x": 82.75,
+      "y": 13.1,
+      "w": 10.4,
+      "h": 4.4,
+      "rot": 0,
+      "mark": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/conf-marks/DEL-1.png",
+      "ink": "#083c2c",
+      "markW": 11.1,
+      "markH": 2.8,
+      "logo": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/asun.png"
+     },
+     {
+      "conf": "ASUN",
+      "x": 11.25,
+      "y": 36.9,
+      "w": 10.4,
+      "h": 4.4,
+      "rot": 0,
+      "mark": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/conf-marks/DEL-2.png",
+      "ink": "#083c2c",
+      "markW": 11.1,
+      "markH": 2.8,
+      "logo": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/asun.png"
+     }
+    ]
    },
    "jerseySkins": {
     "home": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/DEL-home.png",
@@ -17913,6 +18137,10 @@
     "name": "UWF Field House",
     "city": "Pensacola",
     "state": "FL"
+   },
+   "court": {
+    "floorImageURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/LRT.jpg",
+    "floorLines": "picture"
    },
    "jerseySkins": {
     "home": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/LRT-home.png",
