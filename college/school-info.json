@@ -5672,28 +5672,28 @@
     "confSlots": [
      {
       "conf": "A10",
-      "x": 16.775,
-      "y": 24.975,
+      "x": 16.4,
+      "y": 25.0,
       "w": 10.4,
       "h": 4.4,
       "rot": -90,
       "mark": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/conf-marks/LKN-1.png",
-      "ink": "#ebebeb",
-      "markW": 10.95,
-      "markH": 3.25,
+      "ink": "#18181a",
+      "markW": 11.2,
+      "markH": 3.6,
       "logo": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/a-10.png"
      },
      {
       "conf": "A10",
-      "x": 77.575,
-      "y": 25.025,
+      "x": 77.6,
+      "y": 25.0,
       "w": 10.4,
       "h": 4.4,
       "rot": 90,
       "mark": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/conf-marks/LKN-2.png",
-      "ink": "#ebebeb",
-      "markW": 10.95,
-      "markH": 3.25,
+      "ink": "#18181a",
+      "markW": 11.2,
+      "markH": 3.6,
       "logo": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/a-10.png"
      }
     ]
@@ -5727,6 +5727,38 @@
     "city": "Dayton",
     "state": "OH"
    },
+   "court": {
+    "floorImageURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/DAY-clean.jpg",
+    "floorLines": "picture",
+    "confSlots": [
+     {
+      "conf": "A10",
+      "x": 16.6,
+      "y": 25.0,
+      "w": 9.5,
+      "h": 4.4,
+      "rot": -90,
+      "mark": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/conf-marks/DAY-1.png",
+      "ink": "#18181c",
+      "markW": 8.9,
+      "markH": 3.1,
+      "logo": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/a-10.png"
+     },
+     {
+      "conf": "A10",
+      "x": 77.4,
+      "y": 25.0,
+      "w": 9.5,
+      "h": 4.4,
+      "rot": 90,
+      "mark": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/conf-marks/DAY-2.png",
+      "ink": "#18181c",
+      "markW": 8.9,
+      "markH": 3.1,
+      "logo": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/a-10.png"
+     }
+    ]
+   },
    "jerseySkins": {
     "home": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/DAY-home.png",
     "away": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/DAY-away.png"
@@ -5755,6 +5787,38 @@
     "name": "UPMC Cooper Fieldhouse",
     "city": "Pittsburgh",
     "state": "PA"
+   },
+   "court": {
+    "floorImageURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/UPT-clean.jpg",
+    "floorLines": "picture",
+    "confSlots": [
+     {
+      "conf": "A10",
+      "x": 16.7,
+      "y": 25.0,
+      "w": 9.9,
+      "h": 4.4,
+      "rot": -90,
+      "mark": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/conf-marks/UPT-1.png",
+      "ink": "#be2232",
+      "markW": 9.3,
+      "markH": 3.1,
+      "logo": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/a-10.png"
+     },
+     {
+      "conf": "A10",
+      "x": 77.3,
+      "y": 25.0,
+      "w": 9.9,
+      "h": 4.4,
+      "rot": 90,
+      "mark": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/conf-marks/UPT-2.png",
+      "ink": "#be2232",
+      "markW": 9.3,
+      "markH": 3.1,
+      "logo": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/a-10.png"
+     }
+    ]
    },
    "jerseySkins": {
     "home": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/UPT-home.png",
@@ -5785,6 +5849,38 @@
     "city": "Bronx",
     "state": "NY"
    },
+   "court": {
+    "floorImageURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/BRX-clean.jpg",
+    "floorLines": "picture",
+    "confSlots": [
+     {
+      "conf": "A10",
+      "x": 16.4,
+      "y": 25.0,
+      "w": 10.4,
+      "h": 4.4,
+      "rot": -90,
+      "mark": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/conf-marks/BRX-1.png",
+      "ink": "#f6f6f6",
+      "markW": 11.2,
+      "markH": 3.6,
+      "logo": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/a-10.png"
+     },
+     {
+      "conf": "A10",
+      "x": 77.6,
+      "y": 25.0,
+      "w": 10.4,
+      "h": 4.4,
+      "rot": 90,
+      "mark": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/conf-marks/BRX-2.png",
+      "ink": "#f6f6f6",
+      "markW": 11.2,
+      "markH": 3.6,
+      "logo": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/a-10.png"
+     }
+    ]
+   },
    "jerseySkins": {
     "home": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/BRX-home.png",
     "away": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/BRX-away.png"
@@ -5813,6 +5909,38 @@
     "name": "EagleBank Arena",
     "city": "Fairfax",
     "state": "VA"
+   },
+   "court": {
+    "floorImageURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/FFX-clean.jpg",
+    "floorLines": "picture",
+    "confSlots": [
+     {
+      "conf": "A10",
+      "x": 16.3,
+      "y": 25.0,
+      "w": 10.4,
+      "h": 4.4,
+      "rot": -90,
+      "mark": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/conf-marks/FFX-1.png",
+      "ink": "#1e5434",
+      "markW": 11.2,
+      "markH": 3.6,
+      "logo": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/a-10.png"
+     },
+     {
+      "conf": "A10",
+      "x": 77.7,
+      "y": 25.0,
+      "w": 10.4,
+      "h": 4.4,
+      "rot": 90,
+      "mark": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/conf-marks/FFX-2.png",
+      "ink": "#1e5434",
+      "markW": 11.2,
+      "markH": 3.6,
+      "logo": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/a-10.png"
+     }
+    ]
    },
    "jerseySkins": {
     "home": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/FFX-home.png",
@@ -5849,28 +5977,28 @@
     "confSlots": [
      {
       "conf": "A10",
-      "x": 17.05,
-      "y": 25.2,
+      "x": 16.4,
+      "y": 25.0,
       "w": 10.4,
       "h": 4.4,
       "rot": -90,
       "mark": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/conf-marks/FOG-1.png",
-      "ink": "#06123a",
-      "markW": 11.3,
-      "markH": 3.7,
+      "ink": "#ece6de",
+      "markW": 10.2,
+      "markH": 3.1,
       "logo": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/a-10.png"
      },
      {
       "conf": "A10",
-      "x": 77.75,
-      "y": 24.95,
+      "x": 77.6,
+      "y": 25.0,
       "w": 10.4,
-      "h": 4.9,
+      "h": 4.4,
       "rot": 90,
       "mark": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/conf-marks/FOG-2.png",
-      "ink": "#06123a",
-      "markW": 11.6,
-      "markH": 5.3,
+      "ink": "#ece6de",
+      "markW": 10.2,
+      "markH": 3.1,
       "logo": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/a-10.png"
      }
     ]
@@ -5904,6 +6032,38 @@
     "city": "Philadelphia",
     "state": "PA"
    },
+   "court": {
+    "floorImageURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/OLN-clean.jpg",
+    "floorLines": "picture",
+    "confSlots": [
+     {
+      "conf": "A10",
+      "x": 16.4,
+      "y": 25.0,
+      "w": 10.4,
+      "h": 4.4,
+      "rot": -90,
+      "mark": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/conf-marks/OLN-1.png",
+      "ink": "#1a2e5c",
+      "markW": 11.2,
+      "markH": 3.6,
+      "logo": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/a-10.png"
+     },
+     {
+      "conf": "A10",
+      "x": 77.6,
+      "y": 25.0,
+      "w": 10.4,
+      "h": 4.4,
+      "rot": 90,
+      "mark": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/conf-marks/OLN-2.png",
+      "ink": "#1a2e5c",
+      "markW": 11.2,
+      "markH": 3.6,
+      "logo": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/a-10.png"
+     }
+    ]
+   },
    "jerseySkins": {
     "home": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/OLN-home.png",
     "away": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/OLN-away.png"
@@ -5933,6 +6093,38 @@
     "city": "Chicago",
     "state": "IL"
    },
+   "court": {
+    "floorImageURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/RGP-clean.jpg",
+    "floorLines": "picture",
+    "confSlots": [
+     {
+      "conf": "A10",
+      "x": 16.4,
+      "y": 25.0,
+      "w": 10.4,
+      "h": 4.4,
+      "rot": -90,
+      "mark": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/conf-marks/RGP-1.png",
+      "ink": "#5c2032",
+      "markW": 11.2,
+      "markH": 3.6,
+      "logo": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/a-10.png"
+     },
+     {
+      "conf": "A10",
+      "x": 77.6,
+      "y": 25.0,
+      "w": 10.4,
+      "h": 4.4,
+      "rot": 90,
+      "mark": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/conf-marks/RGP-2.png",
+      "ink": "#5c2032",
+      "markW": 11.2,
+      "markH": 3.6,
+      "logo": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/a-10.png"
+     }
+    ]
+   },
    "jerseySkins": {
     "home": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/RGP-home.png",
     "away": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/RGP-away.png"
@@ -5961,6 +6153,38 @@
     "name": "Ryan Center",
     "city": "Kingston",
     "state": "RI"
+   },
+   "court": {
+    "floorImageURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/KIN-clean.jpg",
+    "floorLines": "picture",
+    "confSlots": [
+     {
+      "conf": "A10",
+      "x": 16.3,
+      "y": 25.0,
+      "w": 10.4,
+      "h": 4.4,
+      "rot": -90,
+      "mark": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/conf-marks/KIN-1.png",
+      "ink": "#f0ecd6",
+      "markW": 11.0,
+      "markH": 3.6,
+      "logo": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/a-10.png"
+     },
+     {
+      "conf": "A10",
+      "x": 77.7,
+      "y": 25.0,
+      "w": 10.4,
+      "h": 4.4,
+      "rot": 90,
+      "mark": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/conf-marks/KIN-2.png",
+      "ink": "#f0ecd6",
+      "markW": 11.0,
+      "markH": 3.6,
+      "logo": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/a-10.png"
+     }
+    ]
    },
    "jerseySkins": {
     "home": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/KIN-home.png",
@@ -5997,28 +6221,28 @@
     "confSlots": [
      {
       "conf": "A10",
-      "x": 14.05,
+      "x": 16.3,
       "y": 25.0,
       "w": 10.4,
-      "h": 7.0,
+      "h": 4.4,
       "rot": -90,
       "mark": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/conf-marks/RVC-1.png",
-      "ink": "#f9f2e0",
-      "markW": 11.7,
-      "markH": 9.7,
+      "ink": "#f0ece2",
+      "markW": 11.0,
+      "markH": 3.6,
       "logo": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/a-10.png"
      },
      {
       "conf": "A10",
-      "x": 79.95,
+      "x": 77.7,
       "y": 25.0,
       "w": 10.4,
-      "h": 7.0,
+      "h": 4.4,
       "rot": 90,
       "mark": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/conf-marks/RVC-2.png",
-      "ink": "#0b2241",
-      "markW": 11.7,
-      "markH": 9.7,
+      "ink": "#f0ece2",
+      "markW": 11.0,
+      "markH": 3.6,
       "logo": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/a-10.png"
      }
     ]
@@ -6052,6 +6276,38 @@
     "city": "St. Bonaventure",
     "state": "NY"
    },
+   "court": {
+    "floorImageURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/OLE-clean.jpg",
+    "floorLines": "picture",
+    "confSlots": [
+     {
+      "conf": "A10",
+      "x": 16.4,
+      "y": 25.0,
+      "w": 10.4,
+      "h": 4.4,
+      "rot": -90,
+      "mark": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/conf-marks/OLE-1.png",
+      "ink": "#262020",
+      "markW": 11.0,
+      "markH": 3.6,
+      "logo": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/a-10.png"
+     },
+     {
+      "conf": "A10",
+      "x": 77.6,
+      "y": 25.0,
+      "w": 10.4,
+      "h": 4.4,
+      "rot": 90,
+      "mark": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/conf-marks/OLE-2.png",
+      "ink": "#262020",
+      "markW": 11.0,
+      "markH": 3.6,
+      "logo": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/a-10.png"
+     }
+    ]
+   },
    "jerseySkins": {
     "home": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/OLE-home.png",
     "away": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/OLE-away.png"
@@ -6080,6 +6336,38 @@
     "name": "Hagan Arena",
     "city": "Philadelphia",
     "state": "PA"
+   },
+   "court": {
+    "floorImageURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/CLH-clean.jpg",
+    "floorLines": "picture",
+    "confSlots": [
+     {
+      "conf": "A10",
+      "x": 16.4,
+      "y": 25.0,
+      "w": 10.4,
+      "h": 4.4,
+      "rot": -90,
+      "mark": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/conf-marks/CLH-1.png",
+      "ink": "#f6f6f6",
+      "markW": 11.0,
+      "markH": 3.6,
+      "logo": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/a-10.png"
+     },
+     {
+      "conf": "A10",
+      "x": 77.6,
+      "y": 25.0,
+      "w": 10.4,
+      "h": 4.4,
+      "rot": 90,
+      "mark": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/conf-marks/CLH-2.png",
+      "ink": "#f6f6f6",
+      "markW": 11.0,
+      "markH": 3.6,
+      "logo": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/a-10.png"
+     }
+    ]
    },
    "jerseySkins": {
     "home": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/CLH-home.png",
@@ -6117,6 +6405,38 @@
     "seat": "#1d4fb8",
     "seatDark": "#141518"
    },
+   "court": {
+    "floorImageURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/GWY-clean.jpg",
+    "floorLines": "picture",
+    "confSlots": [
+     {
+      "conf": "A10",
+      "x": 16.3,
+      "y": 25.0,
+      "w": 10.4,
+      "h": 4.4,
+      "rot": -90,
+      "mark": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/conf-marks/GWY-1.png",
+      "ink": "#f6f6f6",
+      "markW": 11.0,
+      "markH": 3.6,
+      "logo": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/a-10.png"
+     },
+     {
+      "conf": "A10",
+      "x": 77.7,
+      "y": 25.0,
+      "w": 10.4,
+      "h": 4.4,
+      "rot": 90,
+      "mark": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/conf-marks/GWY-2.png",
+      "ink": "#f6f6f6",
+      "markW": 11.0,
+      "markH": 3.6,
+      "logo": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/a-10.png"
+     }
+    ]
+   },
    "jerseySkins": {
     "home": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/GWY-home.png",
     "away": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/GWY-away.png"
@@ -6145,6 +6465,38 @@
     "name": "Stuart C. Siegel Center",
     "city": "Richmond",
     "state": "VA"
+   },
+   "court": {
+    "floorImageURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/RIC-clean.jpg",
+    "floorLines": "picture",
+    "confSlots": [
+     {
+      "conf": "A10",
+      "x": 16.4,
+      "y": 25.0,
+      "w": 10.0,
+      "h": 4.4,
+      "rot": -90,
+      "mark": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/conf-marks/RIC-1.png",
+      "ink": "#18181a",
+      "markW": 9.4,
+      "markH": 3.2,
+      "logo": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/a-10.png"
+     },
+     {
+      "conf": "A10",
+      "x": 77.6,
+      "y": 25.0,
+      "w": 10.0,
+      "h": 4.4,
+      "rot": 90,
+      "mark": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/conf-marks/RIC-2.png",
+      "ink": "#18181a",
+      "markW": 9.4,
+      "markH": 3.2,
+      "logo": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/a-10.png"
+     }
+    ]
    },
    "jerseySkins": {
     "home": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/RIC-home.png",
