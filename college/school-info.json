@@ -22552,6 +22552,21 @@
    "abbrev": "MAC",
    "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/mac.png",
    "tourney": "MAC Tournament",
+   "tourneySites": {
+    "2026": {
+     "city": "Cleveland",
+     "state": "OH",
+     "arena": "Rocket Arena",
+     "seats": 19432,
+     "latitude": 41.4965,
+     "longitude": -81.6882,
+     "kind": "arena",
+     "court": {
+      "floorImageURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/neutral/mac-2026.jpg",
+      "floorLines": "picture"
+     }
+    }
+   },
    "tourneySite": {
     "city": "Cleveland",
     "state": "OH",
@@ -22559,7 +22574,11 @@
     "seats": 19432,
     "latitude": 41.4965,
     "longitude": -81.6882,
-    "kind": "arena"
+    "kind": "arena",
+    "court": {
+     "floorImageURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/neutral/mac-2026.jpg",
+     "floorLines": "picture"
+    }
    }
   },
   "BW": {
@@ -22567,6 +22586,21 @@
    "abbrev": "Big West",
    "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/big-west.png",
    "tourney": "Big West Tournament",
+   "tourneySites": {
+    "2026": {
+     "city": "Henderson",
+     "state": "NV",
+     "arena": "Lee's Family Forum",
+     "seats": 6019,
+     "latitude": 36.0122,
+     "longitude": -115.0377,
+     "kind": "arena",
+     "court": {
+      "floorImageURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/neutral/bw-2026.jpg",
+      "floorLines": "picture"
+     }
+    }
+   },
    "tourneySite": {
     "city": "Henderson",
     "state": "NV",
@@ -22574,7 +22608,11 @@
     "seats": 6019,
     "latitude": 36.0122,
     "longitude": -115.0377,
-    "kind": "arena"
+    "kind": "arena",
+    "court": {
+     "floorImageURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/neutral/bw-2026.jpg",
+     "floorLines": "picture"
+    }
    }
   },
   "WAC": {
