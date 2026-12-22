@@ -22786,6 +22786,21 @@
    "abbrev": "SWAC",
    "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/swac.png",
    "tourney": "SWAC Tournament",
+   "tourneySites": {
+    "2026": {
+     "city": "College Park",
+     "state": "GA",
+     "arena": "Gateway Center Arena",
+     "seats": 3500,
+     "latitude": 33.644,
+     "longitude": -84.4525,
+     "kind": "arena",
+     "court": {
+      "floorImageURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/neutral/swac-2026.jpg",
+      "floorLines": "picture"
+     }
+    }
+   },
    "tourneySite": {
     "city": "College Park",
     "state": "GA",
@@ -22793,7 +22808,11 @@
     "seats": 3500,
     "latitude": 33.644,
     "longitude": -84.4525,
-    "kind": "arena"
+    "kind": "arena",
+    "court": {
+     "floorImageURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/neutral/swac-2026.jpg",
+     "floorLines": "picture"
+    }
    }
   },
   "MEAC": {
