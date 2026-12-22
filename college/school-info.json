@@ -25256,7 +25256,7 @@
     "site": {
      "city": "Frisco",
      "state": "TX",
-     "arena": "Comerica Center",
+     "arena": "Fifth Third Arena",
      "seats": 4500,
      "latitude": 33.152,
      "longitude": -96.8278,
@@ -25274,7 +25274,11 @@
      "seats": 2000,
      "latitude": 37.7864,
      "longitude": -80.307,
-     "kind": "ballroom"
+     "kind": "ballroom",
+     "court": {
+      "floorImageURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/neutral/greenbrier-tip-off-2026.jpg",
+      "floorLines": "picture"
+     }
     }
    },
    {
@@ -25316,6 +25320,7 @@
     "site": {
      "city": "Jacksonville",
      "state": "FL",
+     "arena": "The Reef",
      "seats": 5000,
      "latitude": 30.3322,
      "longitude": -81.6557,
@@ -25361,6 +25366,7 @@
     "site": {
      "city": "San Juan Capistrano",
      "state": "CA",
+     "arena": "The Pavilion",
      "seats": 1500,
      "latitude": 33.5017,
      "longitude": -117.6625,
@@ -25392,10 +25398,15 @@
     "site": {
      "city": "Wilmington",
      "state": "NC",
-     "seats": 5000,
+     "arena": "Trask Coliseum",
+     "seats": 5200,
      "latitude": 34.2257,
      "longitude": -77.9447,
-     "kind": "gym"
+     "kind": "gym",
+     "court": {
+      "floorImageURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/WIL.jpg",
+      "floorLines": "picture"
+     }
     }
    },
    {
@@ -25405,7 +25416,8 @@
     "site": {
      "city": "Idaho Falls",
      "state": "ID",
-     "seats": 5000,
+     "arena": "Mountain America Center",
+     "seats": 6000,
      "latitude": 43.4917,
      "longitude": -112.0339,
      "kind": "gym"
@@ -25454,10 +25466,15 @@
     "site": {
      "city": "Washington",
      "state": "DC",
-     "seats": 4000,
+     "arena": "Bender Arena",
+     "seats": 4500,
      "latitude": 38.9072,
      "longitude": -77.0369,
-     "kind": "gym"
+     "kind": "gym",
+     "court": {
+      "floorImageURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/TEN.jpg",
+      "floorLines": "picture"
+     }
     }
    },
    {
@@ -25467,10 +25484,15 @@
     "site": {
      "city": "Easton",
      "state": "PA",
-     "seats": 2300,
+     "arena": "Kirby Sports Center",
+     "seats": 3500,
      "latitude": 40.6984,
      "longitude": -75.2094,
-     "kind": "gym"
+     "kind": "gym",
+     "court": {
+      "floorImageURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/EAS.jpg",
+      "floorLines": "picture"
+     }
     }
    },
    {
@@ -25480,10 +25502,15 @@
     "site": {
      "city": "Buffalo",
      "state": "NY",
-     "seats": 4000,
+     "arena": "Koessler Athletic Center",
+     "seats": 2196,
      "latitude": 42.8864,
      "longitude": -78.8784,
-     "kind": "gym"
+     "kind": "gym",
+     "court": {
+      "floorImageURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/MST.jpg",
+      "floorLines": "picture"
+     }
     }
    },
    {
@@ -25511,6 +25538,7 @@
     "site": {
      "city": "St. Petersburg",
      "state": "FL",
+     "arena": "McArthur Center",
      "seats": 3000,
      "latitude": 27.7676,
      "longitude": -82.6403,
@@ -25542,10 +25570,15 @@
     "site": {
      "city": "San Antonio",
      "state": "TX",
-     "seats": 4000,
+     "arena": "UTSA Convocation Center",
+     "seats": 4080,
      "latitude": 29.4241,
      "longitude": -98.4936,
-     "kind": "gym"
+     "kind": "gym",
+     "court": {
+      "floorImageURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/SA.jpg",
+      "floorLines": "picture"
+     }
     }
    },
    {
@@ -25555,7 +25588,8 @@
     "site": {
      "city": "New Orleans",
      "state": "LA",
-     "seats": 4000,
+     "arena": "Xavier Convocation Center",
+     "seats": 4500,
      "latitude": 29.9511,
      "longitude": -90.0715,
      "kind": "gym"
@@ -25568,6 +25602,7 @@
     "site": {
      "city": "Thousand Oaks",
      "state": "CA",
+     "arena": "Gilbert Arena",
      "seats": 2000,
      "latitude": 34.1706,
      "longitude": -118.8376,
