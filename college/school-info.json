@@ -10173,6 +10173,10 @@
     "name": "Sharp Gymnasium",
     "city": "Houston",
     "state": "TX"
+   },
+   "jerseySkins": {
+    "home": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/SHP-home.png",
+    "away": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/SHP-away.png"
    }
   },
   "ALH": {
@@ -10198,6 +10202,10 @@
     "name": "McDermott Convocation Center",
     "city": "San Antonio",
     "state": "TX"
+   },
+   "jerseySkins": {
+    "home": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/ALH-home.png",
+    "away": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/ALH-away.png"
    }
   },
   "BMT": {
@@ -10223,6 +10231,10 @@
     "name": "Montagne Center",
     "city": "Beaumont",
     "state": "TX"
+   },
+   "jerseySkins": {
+    "home": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/BMT-home.png",
+    "away": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/BMT-away.png"
    }
   },
   "LCH": {
@@ -10248,6 +10260,10 @@
     "name": "Legacy Center",
     "city": "Lake Charles",
     "state": "LA"
+   },
+   "jerseySkins": {
+    "home": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/LCH-home.png",
+    "away": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/LCH-away.png"
    }
   },
   "LKF": {
@@ -10273,6 +10289,10 @@
     "name": "Lakefront Arena",
     "city": "New Orleans",
     "state": "LA"
+   },
+   "jerseySkins": {
+    "home": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/LKF-home.png",
+    "away": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/LKF-away.png"
    }
   },
   "THI": {
@@ -10298,6 +10318,10 @@
     "name": "Stopher Gymnasium",
     "city": "Thibodaux",
     "state": "LA"
+   },
+   "jerseySkins": {
+    "home": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/THI-home.png",
+    "away": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/THI-away.png"
    }
   },
   "NAT": {
@@ -10323,6 +10347,10 @@
     "name": "Prather Coliseum",
     "city": "Natchitoches",
     "state": "LA"
+   },
+   "jerseySkins": {
+    "home": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/NAT-home.png",
+    "away": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/NAT-away.png"
    }
   },
   "HAM": {
@@ -10348,6 +10376,10 @@
     "name": "University Center",
     "city": "Hammond",
     "state": "LA"
+   },
+   "jerseySkins": {
+    "home": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/HAM-home.png",
+    "away": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/HAM-away.png"
    }
   },
   "NAC": {
@@ -10373,6 +10405,10 @@
     "name": "William R. Johnson Coliseum",
     "city": "Nacogdoches",
     "state": "TX"
+   },
+   "jerseySkins": {
+    "home": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/NAC-home.png",
+    "away": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/NAC-away.png"
    }
   },
   "CC": {
@@ -10398,6 +10434,10 @@
     "name": "American Bank Center",
     "city": "Corpus Christi",
     "state": "TX"
+   },
+   "jerseySkins": {
+    "home": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/CC-home.png",
+    "away": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/CC-away.png"
    }
   },
   "EDI": {
@@ -10423,6 +10463,10 @@
     "name": "UTRGV Fieldhouse",
     "city": "Edinburg",
     "state": "TX"
+   },
+   "jerseySkins": {
+    "home": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/EDI-home.png",
+    "away": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/EDI-away.png"
    }
   },
   "COM": {
@@ -10448,6 +10492,10 @@
     "name": "The Field House",
     "city": "Commerce",
     "state": "TX"
+   },
+   "jerseySkins": {
+    "home": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/COM-home.png",
+    "away": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/COM-away.png"
    }
   },
   "MDC": {
