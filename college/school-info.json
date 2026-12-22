@@ -22711,6 +22711,21 @@
    "abbrev": "UAC",
    "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/uac.png",
    "tourney": "UAC Tournament",
+   "tourneySites": {
+    "2026": {
+     "city": "Las Vegas",
+     "state": "NV",
+     "arena": "Orleans Arena",
+     "seats": 7471,
+     "latitude": 36.1029,
+     "longitude": -115.202,
+     "kind": "arena",
+     "court": {
+      "floorImageURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/neutral/wac-2026.jpg",
+      "floorLines": "picture"
+     }
+    }
+   },
    "tourneySite": {
     "city": "Allen",
     "state": "TX",
