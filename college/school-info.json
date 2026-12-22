@@ -22763,6 +22763,21 @@
    "abbrev": "CAA",
    "imgURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/caa.png",
    "tourney": "CAA Tournament",
+   "tourneySites": {
+    "2026": {
+     "city": "Washington",
+     "state": "DC",
+     "arena": "CareFirst Arena",
+     "seats": 4200,
+     "latitude": 38.8452,
+     "longitude": -76.9898,
+     "kind": "gym",
+     "court": {
+      "floorImageURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/neutral/caa-2026.jpg",
+      "floorLines": "picture"
+     }
+    }
+   },
    "tourneySite": {
     "city": "Washington",
     "state": "DC",
@@ -22770,7 +22785,11 @@
     "seats": 4200,
     "latitude": 38.8452,
     "longitude": -76.9898,
-    "kind": "gym"
+    "kind": "gym",
+    "court": {
+     "floorImageURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/neutral/caa-2026.jpg",
+     "floorLines": "picture"
+    }
    }
   },
   "PAT": {
