@@ -14488,6 +14488,10 @@
     "name": "CSU Field House",
     "city": "North Charleston",
     "state": "SC"
+   },
+   "jerseySkins": {
+    "home": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/NCH-home.png",
+    "away": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/NCH-away.png"
    }
   },
   "BSP": {
@@ -14513,6 +14517,10 @@
     "name": "Paul Porter Arena",
     "city": "Boiling Springs",
     "state": "NC"
+   },
+   "jerseySkins": {
+    "home": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/BSP-home.png",
+    "away": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/BSP-away.png"
    }
   },
   "HPU": {
@@ -14538,6 +14546,10 @@
     "name": "Qubein Center",
     "city": "High Point",
     "state": "NC"
+   },
+   "jerseySkins": {
+    "home": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/HPU-home.png",
+    "away": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/HPU-away.png"
    }
   },
   "FRM": {
@@ -14563,6 +14575,10 @@
     "name": "Joan Perry Brock Center",
     "city": "Farmville",
     "state": "VA"
+   },
+   "jerseySkins": {
+    "home": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/FRM-home.png",
+    "away": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/FRM-away.png"
    }
   },
   "CLI": {
@@ -14588,6 +14604,10 @@
     "name": "Templeton Physical Education Center",
     "city": "Clinton",
     "state": "SC"
+   },
+   "jerseySkins": {
+    "home": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/CLI-home.png",
+    "away": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/CLI-away.png"
    }
   },
   "NRV": {
@@ -14613,6 +14633,10 @@
     "name": "Dedmon Center",
     "city": "Radford",
     "state": "VA"
+   },
+   "jerseySkins": {
+    "home": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/NRV-home.png",
+    "away": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/NRV-away.png"
    }
   },
   "ASH": {
@@ -14638,6 +14662,10 @@
     "name": "Kimmel Arena",
     "city": "Asheville",
     "state": "NC"
+   },
+   "jerseySkins": {
+    "home": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/ASH-home.png",
+    "away": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/ASH-away.png"
    }
   },
   "VLF": {
@@ -14663,6 +14691,10 @@
     "name": "G. B. Hodge Center",
     "city": "Spartanburg",
     "state": "SC"
+   },
+   "jerseySkins": {
+    "home": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/VLF-home.png",
+    "away": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/VLF-away.png"
    }
   },
   "RHL": {
@@ -14688,6 +14720,10 @@
     "name": "Winthrop Coliseum",
     "city": "Rock Hill",
     "state": "SC"
+   },
+   "jerseySkins": {
+    "home": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/RHL-home.png",
+    "away": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/RHL-away.png"
    }
   },
   "ALB": {
