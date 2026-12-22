@@ -23682,7 +23682,11 @@
       "seats": 19812,
       "latitude": 40.7505,
       "longitude": -73.9934,
-      "kind": "arena"
+      "kind": "arena",
+      "court": {
+       "floorImageURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/neutral/cbs-sports-classic-2026-27.jpg",
+       "floorLines": "picture"
+      }
      }
     ]
    }
@@ -25072,11 +25076,15 @@
     "site": {
      "city": "Las Vegas",
      "state": "NV",
-     "arena": "MGM Grand Garden Arena",
-     "seats": 16800,
-     "latitude": 36.1029,
-     "longitude": -115.1662,
-     "kind": "arena"
+     "arena": "Michelob Ultra Arena",
+     "seats": 12000,
+     "latitude": 36.0909,
+     "longitude": -115.1755,
+     "kind": "arena",
+     "court": {
+      "floorImageURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/neutral/players-era-2026.jpg",
+      "floorLines": "picture"
+     }
     }
    },
    {
@@ -25090,7 +25098,11 @@
      "seats": 12000,
      "latitude": 36.0909,
      "longitude": -115.1755,
-     "kind": "arena"
+     "kind": "arena",
+     "court": {
+      "floorImageURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/neutral/players-era-2026.jpg",
+      "floorLines": "picture"
+     }
     }
    },
    {
@@ -25104,7 +25116,11 @@
      "seats": 2400,
      "latitude": 20.9156,
      "longitude": -156.6905,
-     "kind": "gym"
+     "kind": "gym",
+     "court": {
+      "floorImageURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/neutral/maui-2026.jpg",
+      "floorLines": "picture"
+     }
     }
    },
    {
@@ -25118,7 +25134,11 @@
      "seats": 3500,
      "latitude": 25.087,
      "longitude": -77.323,
-     "kind": "ballroom"
+     "kind": "ballroom",
+     "court": {
+      "floorImageURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/neutral/battle-4-atlantis-2026.jpg",
+      "floorLines": "picture"
+     }
     }
    },
    {

@@ -66,7 +66,7 @@ names['events'] = []
 for v in csv.DictReader(open('college/events.csv')):
     assert v['size'] in ('4', '8') and v['when'] in ('early', 'feast', 'xmas'), v
     e = {'name': v['name'], 'size': int(v['size']), 'when': v['when']}
-    if v.get('venue'): e['site'] = site_of(v['venue'])
+    if v.get('venue'): e['site'] = site_of({'id': v['venue'], 'court': v.get('court') or None})
     names['events'].append(e)
 for season, ns in names.get('sites', {}).get('seasons', {}).items():
     for k, val in list(ns.items()):
