@@ -13017,6 +13017,10 @@
     "name": "William H. Detrick Gymnasium",
     "city": "New Britain",
     "state": "CT"
+   },
+   "jerseySkins": {
+    "home": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/NBT-home.png",
+    "away": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/NBT-away.png"
    }
   },
   "SSD": {
@@ -13042,6 +13046,10 @@
     "name": "Emil & Patricia Jones Convocation Center",
     "city": "Chicago",
     "state": "IL"
+   },
+   "jerseySkins": {
+    "home": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/SSD-home.png",
+    "away": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/SSD-away.png"
    }
   },
   "TEA": {
@@ -13067,6 +13075,10 @@
     "name": "Rothman Center",
     "city": "Hackensack",
     "state": "NJ"
+   },
+   "jerseySkins": {
+    "home": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/TEA-home.png",
+    "away": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/TEA-away.png"
    }
   },
   "DEW": {
@@ -13092,6 +13104,10 @@
     "name": "Ted Grant Court",
     "city": "DeWitt",
     "state": "NY"
+   },
+   "jerseySkins": {
+    "home": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/DEW-home.png",
+    "away": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/DEW-away.png"
    }
   },
   "BKN": {
@@ -13117,6 +13133,10 @@
     "name": "Steinberg Wellness Center",
     "city": "Brooklyn",
     "state": "NY"
+   },
+   "jerseySkins": {
+    "home": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/BKN-home.png",
+    "away": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/BKN-away.png"
    }
   },
   "ERI": {
@@ -13142,6 +13162,10 @@
     "name": "Mercyhurst Athletic Center",
     "city": "Erie",
     "state": "PA"
+   },
+   "jerseySkins": {
+    "home": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/ERI-home.png",
+    "away": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/ERI-away.png"
    }
   },
   "WHV": {
@@ -13167,6 +13191,10 @@
     "name": "Jeffrey P. Hazell Athletics Center",
     "city": "West Haven",
     "state": "CT"
+   },
+   "jerseySkins": {
+    "home": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/WHV-home.png",
+    "away": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/WHV-away.png"
    }
   },
   "LRT": {
@@ -13217,6 +13245,10 @@
     "name": "Merkert Gymnasium",
     "city": "Easton",
     "state": "MA"
+   },
+   "jerseySkins": {
+    "home": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/BKT-home.png",
+    "away": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/BKT-away.png"
    }
   },
   "SIS": {
@@ -13242,6 +13274,10 @@
     "name": "Spiro Sports Center",
     "city": "Staten Island",
     "state": "NY"
+   },
+   "jerseySkins": {
+    "home": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/SIS-home.png",
+    "away": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/SIS-away.png"
    }
   },
   "CCO": {
