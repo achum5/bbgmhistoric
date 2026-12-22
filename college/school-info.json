@@ -8668,6 +8668,38 @@
     "city": "Miami",
     "state": "FL"
    },
+   "court": {
+    "floorImageURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/SWT-clean.jpg",
+    "floorLines": "picture",
+    "confSlots": [
+     {
+      "conf": "CUSA",
+      "x": 16.55,
+      "y": 25,
+      "w": 10.4,
+      "h": 4.4,
+      "rot": -90,
+      "mark": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/conf-marks/SWT-1.png",
+      "ink": "#122242",
+      "markW": 10.3,
+      "markH": 2.7,
+      "logo": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/cusa.png"
+     },
+     {
+      "conf": "CUSA",
+      "x": 77.45,
+      "y": 25,
+      "w": 10.4,
+      "h": 4.4,
+      "rot": 90,
+      "mark": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/conf-marks/SWT-2.png",
+      "ink": "#122242",
+      "markW": 10.3,
+      "markH": 2.7,
+      "logo": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/cusa.png"
+     }
+    ]
+   },
    "jerseySkins": {
     "home": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/SWT-home.png",
     "away": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/SWT-away.png"
@@ -8696,6 +8728,38 @@
     "name": "Pete Mathews Coliseum",
     "city": "Jacksonville",
     "state": "AL"
+   },
+   "court": {
+    "floorImageURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/ANS-clean.jpg",
+    "floorLines": "picture",
+    "confSlots": [
+     {
+      "conf": "CUSA",
+      "x": 16.35,
+      "y": 25,
+      "w": 10.4,
+      "h": 4.4,
+      "rot": -90,
+      "mark": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/conf-marks/ANS-1.png",
+      "ink": "#c41c2c",
+      "markW": 10.3,
+      "markH": 2.7,
+      "logo": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/cusa.png"
+     },
+     {
+      "conf": "CUSA",
+      "x": 77.65,
+      "y": 25,
+      "w": 10.4,
+      "h": 4.4,
+      "rot": 90,
+      "mark": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/conf-marks/ANS-2.png",
+      "ink": "#c41c2c",
+      "markW": 10.3,
+      "markH": 2.7,
+      "logo": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/cusa.png"
+     }
+    ]
    },
    "jerseySkins": {
     "home": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/ANS-home.png",
@@ -8726,6 +8790,38 @@
     "city": "Kennesaw",
     "state": "GA"
    },
+   "court": {
+    "floorImageURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/KEN-clean.jpg",
+    "floorLines": "picture",
+    "confSlots": [
+     {
+      "conf": "CUSA",
+      "x": 17.45,
+      "y": 25,
+      "w": 10.4,
+      "h": 4.4,
+      "rot": -90,
+      "mark": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/conf-marks/KEN-1.png",
+      "ink": "#f6f6f6",
+      "markW": 11.225,
+      "markH": 2.9,
+      "logo": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/cusa.png"
+     },
+     {
+      "conf": "CUSA",
+      "x": 76.55,
+      "y": 25,
+      "w": 10.4,
+      "h": 4.4,
+      "rot": 90,
+      "mark": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/conf-marks/KEN-2.png",
+      "ink": "#f6f6f6",
+      "markW": 11.225,
+      "markH": 2.9,
+      "logo": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/cusa.png"
+     }
+    ]
+   },
    "jerseySkins": {
     "home": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/KEN-home.png",
     "away": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/KEN-away.png"
@@ -8754,6 +8850,36 @@
     "name": "Liberty Arena",
     "city": "Lynchburg",
     "state": "VA"
+   },
+   "court": {
+    "floorImageURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/LYN-clean.jpg",
+    "floorLines": "picture",
+    "confSlots": [
+     {
+      "conf": "CUSA",
+      "x": 16.35,
+      "y": 25,
+      "w": 10.4,
+      "h": 4.4,
+      "rot": -90,
+      "mark": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/conf-marks/LYN-1.png",
+      "markW": 10.3,
+      "markH": 2.7,
+      "logo": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/cusa.png"
+     },
+     {
+      "conf": "CUSA",
+      "x": 77.65,
+      "y": 25,
+      "w": 10.4,
+      "h": 4.4,
+      "rot": 90,
+      "mark": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/conf-marks/LYN-2.png",
+      "markW": 10.3,
+      "markH": 2.7,
+      "logo": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/cusa.png"
+     }
+    ]
    },
    "jerseySkins": {
     "home": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/LYN-home.png",
@@ -8813,6 +8939,38 @@
     "city": "Murfreesboro",
     "state": "TN"
    },
+   "court": {
+    "floorImageURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/MBO-clean.jpg",
+    "floorLines": "picture",
+    "confSlots": [
+     {
+      "conf": "CUSA",
+      "x": 16.7,
+      "y": 25,
+      "w": 10.4,
+      "h": 4.4,
+      "rot": -90,
+      "mark": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/conf-marks/MBO-1.png",
+      "ink": "#f6f6f6",
+      "markW": 9.825,
+      "markH": 2.6,
+      "logo": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/cusa.png"
+     },
+     {
+      "conf": "CUSA",
+      "x": 77.3,
+      "y": 25,
+      "w": 10.4,
+      "h": 4.4,
+      "rot": 90,
+      "mark": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/conf-marks/MBO-2.png",
+      "ink": "#f6f6f6",
+      "markW": 9.825,
+      "markH": 2.6,
+      "logo": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/cusa.png"
+     }
+    ]
+   },
    "jerseySkins": {
     "home": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/MBO-home.png",
     "away": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/MBO-away.png"
@@ -8849,6 +9007,38 @@
     "seat": "#6f2030",
     "trim": "#7a2433"
    },
+   "court": {
+    "floorImageURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/LCR-clean.jpg",
+    "floorLines": "picture",
+    "confSlots": [
+     {
+      "conf": "CUSA",
+      "x": 15.8,
+      "y": 25,
+      "w": 10.4,
+      "h": 4.4,
+      "rot": -90,
+      "mark": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/conf-marks/LCR-1.png",
+      "ink": "#6e1830",
+      "markW": 9.825,
+      "markH": 2.6,
+      "logo": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/cusa.png"
+     },
+     {
+      "conf": "CUSA",
+      "x": 78.2,
+      "y": 25,
+      "w": 10.4,
+      "h": 4.4,
+      "rot": 90,
+      "mark": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/conf-marks/LCR-2.png",
+      "ink": "#6e1830",
+      "markW": 9.825,
+      "markH": 2.6,
+      "logo": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/cusa.png"
+     }
+    ]
+   },
    "jerseySkins": {
     "home": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/LCR-home.png",
     "away": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/LCR-away.png"
@@ -8877,6 +9067,38 @@
     "name": "Bernard Johnson Coliseum",
     "city": "Huntsville",
     "state": "TX"
+   },
+   "court": {
+    "floorImageURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/HVL-clean.jpg",
+    "floorLines": "picture",
+    "confSlots": [
+     {
+      "conf": "CUSA",
+      "x": 16.0,
+      "y": 25,
+      "w": 10.4,
+      "h": 4.4,
+      "rot": -90,
+      "mark": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/conf-marks/HVL-1.png",
+      "ink": "#f6f6f6",
+      "markW": 9.825,
+      "markH": 2.6,
+      "logo": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/cusa.png"
+     },
+     {
+      "conf": "CUSA",
+      "x": 78.0,
+      "y": 25,
+      "w": 10.4,
+      "h": 4.4,
+      "rot": 90,
+      "mark": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/conf-marks/HVL-2.png",
+      "ink": "#f6f6f6",
+      "markW": 9.825,
+      "markH": 2.6,
+      "logo": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/cusa.png"
+     }
+    ]
    },
    "jerseySkins": {
     "home": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/HVL-home.png",
@@ -8968,6 +9190,38 @@
     "city": "Bowling Green",
     "state": "KY"
    },
+   "court": {
+    "floorImageURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/BGR-clean.jpg",
+    "floorLines": "picture",
+    "confSlots": [
+     {
+      "conf": "CUSA",
+      "x": 16.1,
+      "y": 25,
+      "w": 10.4,
+      "h": 4.4,
+      "rot": -90,
+      "mark": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/conf-marks/BGR-1.png",
+      "ink": "#f6f6f6",
+      "markW": 10.75,
+      "markH": 2.8,
+      "logo": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/cusa.png"
+     },
+     {
+      "conf": "CUSA",
+      "x": 77.9,
+      "y": 25,
+      "w": 10.4,
+      "h": 4.4,
+      "rot": 90,
+      "mark": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/conf-marks/BGR-2.png",
+      "ink": "#f6f6f6",
+      "markW": 10.75,
+      "markH": 2.8,
+      "logo": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/cusa.png"
+     }
+    ]
+   },
    "jerseySkins": {
     "home": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/BGR-home.png",
     "away": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/BGR-away.png"
@@ -8997,6 +9251,38 @@
     "city": "Newark",
     "state": "DE"
    },
+   "court": {
+    "floorImageURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/NWK-clean.jpg",
+    "floorLines": "picture",
+    "confSlots": [
+     {
+      "conf": "CUSA",
+      "x": 15.9,
+      "y": 25,
+      "w": 10.4,
+      "h": 4.4,
+      "rot": -90,
+      "mark": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/conf-marks/NWK-1.png",
+      "ink": "#fada3c",
+      "markW": 10.75,
+      "markH": 2.8,
+      "logo": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/cusa.png"
+     },
+     {
+      "conf": "CUSA",
+      "x": 78.1,
+      "y": 25,
+      "w": 10.4,
+      "h": 4.4,
+      "rot": 90,
+      "mark": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/conf-marks/NWK-2.png",
+      "ink": "#fada3c",
+      "markW": 10.75,
+      "markH": 2.8,
+      "logo": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/cusa.png"
+     }
+    ]
+   },
    "jerseySkins": {
     "home": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/NWK-home.png",
     "away": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/NWK-away.png"
@@ -9025,6 +9311,38 @@
     "name": "Great Southern Bank Arena",
     "city": "Springfield",
     "state": "MO"
+   },
+   "court": {
+    "floorImageURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/SPR-clean.jpg",
+    "floorLines": "picture",
+    "confSlots": [
+     {
+      "conf": "CUSA",
+      "x": 17.45,
+      "y": 25,
+      "w": 10.4,
+      "h": 4.4,
+      "rot": -90,
+      "mark": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/conf-marks/SPR-1.png",
+      "ink": "#541634",
+      "markW": 10.3,
+      "markH": 2.7,
+      "logo": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/cusa.png"
+     },
+     {
+      "conf": "CUSA",
+      "x": 76.55,
+      "y": 25,
+      "w": 10.4,
+      "h": 4.4,
+      "rot": 90,
+      "mark": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/conf-marks/SPR-2.png",
+      "ink": "#541634",
+      "markW": 10.3,
+      "markH": 2.7,
+      "logo": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/cusa.png"
+     }
+    ]
    },
    "jerseySkins": {
     "home": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/jerseys/SPR-home.png",
