@@ -12127,6 +12127,15 @@
     "city": "Cheney",
     "state": "WA"
    },
+   "arena": {
+    "building": "reese",
+    "bin": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/arenas/bowl-school-CHN.bin",
+    "light": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/arenas/bowl-school-CHN-light.webp",
+    "seat": "#7a1008",
+    "seatDark": "#1d1f23",
+    "bench": "#c98f42",
+    "trim": "#8c1420"
+   },
    "court": {
     "floorImageURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/CHN-clean.jpg",
     "floorLines": "picture",
