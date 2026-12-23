@@ -5980,6 +5980,15 @@
     "city": "Washington",
     "state": "DC"
    },
+   "arena": {
+    "building": "smith",
+    "bin": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/arenas/bowl-school-FOG.bin",
+    "light": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/arenas/bowl-school-FOG-light.webp",
+    "seat": "#182442",
+    "seatDark": "#17181a",
+    "bench": "#14284b",
+    "trim": "#0e1f42"
+   },
    "court": {
     "floorImageURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/FOG-clean.jpg",
     "floorLines": "picture",
