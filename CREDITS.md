@@ -2375,6 +2375,7 @@ Scotiabank Arena's lettering from its logo on Wikipedia (Scotiabank_Arena_Logo.p
 ball), built with tools/court3d-arena/scoreboard.py in the game's repository.
 Toyota Center's from its logo on Wikipedia (Toyota_center_logo.svg), in the red and the layout of the sign on the scoreboard.
 State Farm Arena's from its logo on Wikimedia Commons (State farm arena logo.svg), laid out in one line as the letters on top of the scoreboard are.
+Kia Center's from its own site (kiacenter.com), the two words a little closer, as the letters on the scoreboard are.
 
 # Arena ads
 
