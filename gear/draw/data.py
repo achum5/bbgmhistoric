@@ -30,13 +30,20 @@ M={'Nike':'kobe-3-low=Kobe 3 Low;kobe-3=Kobe 3;kobe-ad=Kobe A.D.;kobe-ad-mid=Kob
 for b,v in M.items():
     N.setdefault(b,{}).update(dict(x.split('=') for x in v.split(';')))
 slug=lambda b:b.lower().replace(' ','-')
+# NAME BRANDS ONLY (Alex, 2026-12-23): brands hardly anybody has heard of are drawn (their pictures stay, for leagues that
+# already have them on somebody) but not listed, and whoever wears one is given what he wore before it.
+SMALL={'361','peak','serious-player-only','xero','741','stria','qiaodan','unitus','volanti','andiem','egozaru','rigorer'}
+# And these only on those they really pay: so few of everybody else that it is nobody.
+OWN_ONLY={'anta','li-ning'}
 cuts=json.load(open('/tmp/art/cuts.json'))
 L={}
 for b,m in N.items():
     for k,n in m.items():
         i=f'{slug(b)}/{k}'; L[i]={'brand':b,'name':n,'picture':f'{R}shoes/{i}.png','cut':cuts[i],'paint':True}
 assert set(L)==set(cuts),set(L)^set(cuts)
-short={i.split('/')[1]:i for i in L}
+L={i:v for i,v in L.items() if i.split('/')[0] not in SMALL}
+listed=lambda i:i.split('/')[0] not in SMALL
+short={i.split('/')[1]:i for i in cuts}
 C={1947:'chuck-taylor 1',1970:'chuck-taylor 8,superstar 2',1973:'chuck-taylor 5,superstar 4,clyde 1',1976:'pro-leather 5,superstar 3,blazer 1,clyde 1,chuck-taylor 1',
 1980:'pro-leather 5,blazer 2,superstar 2,top-ten 1',1983:'pro-leather 4,air-force-1 3,top-ten 2,blazer 1',1987:'weapon 4,air-force-1 3,top-ten 1,pro-leather 1',1990:'air-flight-89 4,air-force-1 1,weapon 1,run-n-slam 1,pump-omni 1',
 1992:'air-flight-89 3,air-flight-huarache 4,pump-omni 3,run-n-slam 3,air-jordan-7 1,33-hi 1',1993:'air-flight-huarache 5,air-force-max 2,pump-omni 3,run-n-slam 3,aero-jam 1,mutombo 1,air-jordan-8 1,33-hi 1',
@@ -58,7 +65,7 @@ C={1947:'chuck-taylor 1',1970:'chuck-taylor 8,superstar 2',1973:'chuck-taylor 5,
 2025:'kobe-6 63,kobe-5 26,kobe-4 19,kobe-8 15,kobe-9 5,gt-cut-3 29,sabrina-2 17,book-1 21,kd-17 18,ja-2 8,lebron-22 6,lebron-nxxt-gen 5,gt-hustle-2 4,air-jordan-39 9,tatum-3 5,luka-2 4,one-take 2,zion-3 2,ae-1 9,harden-9 6,harden-8 4,don-6 5,dame-10 4,all-pro-nitro 6,mb-04 3,scoot-zeros 2,two-wxy 5,fresh-foam-bb 3,hesi-low-2 2,curry-12 4,kai-2 5,way-of-wade 5,jb 3,skx-float 3,nexus 2,ar3 1,engine-a 1,joker-2 1',
 2026:'kobe-6 71,kobe-5 27,kobe-4 24,kobe-8 12,sabrina-3 26,sabrina-2 5,gt-cut-3 20,gt-cut-3-turbo 6,ja-3 19,book-1 15,kd-18 10,lebron-nxxt-gen 6,lebron-23 3,air-jordan-40 14,tatum-4 5,luka-4 3,heir 3,ae-2 9,harden-10 6,crazy-energy 6,don-6 4,dame-10 3,hali-1 6,all-pro-nitro-2 6,mb-05 2,p400-low 4,hesi-low-2 3,two-wxy 3,curry-12 3,kai-3 8,way-of-wade 5,jb-3 3,nexus 4,engine-a 3,shai-001 2,joker-2 1'}
 C[2022]=C[2022].replace(',lebron-10 0.1','')
-common={str(y):{short[a.split()[0]]:int(a.split()[1]) for a in v.split(',') if a} for y,v in C.items()}
+common={str(y):{short[a.split()[0]]:int(a.split()[1]) for a in v.split(',') if a and listed(short[a.split()[0]])} for y,v in C.items()}
 P='''Michael Jordan|1985 air-jordan-1,1987 air-jordan-2,1988 air-jordan-3,1989 air-jordan-4,1990 air-jordan-5,1991 air-jordan-6,1992 air-jordan-7,1993 air-jordan-8,1995 air-jordan-10,1996 air-jordan-11,1997 air-jordan-12,1998 air-jordan-13
 Scottie Pippen|1992 air-flight-huarache,1996 air-more-uptempo
 Penny Hardaway|1996 air-penny,1998 air-foamposite-one
@@ -113,7 +120,6 @@ Stephen Curry|2015 curry-1,2018 curry-4,2019 curry-6,2023 curry-10,2024 curry-11
 Dwyane Wade|2013 way-of-wade
 Jimmy Butler|2023 jb,2026 jb-3
 CJ McCollum|2024 jb
-Andrew Wiggins|2025 aw4,2026 aw5
 Fred VanVleet|2023 attack-4
 James Harden|2017 harden-1,2019 harden-3,2020 harden-4,2021 harden-5,2023 harden-7,2024 harden-8,2025 harden-9,2026 harden-10
 Damian Lillard|2018 dame-4,2020 dame-6,2021 dame-7,2023 dame-8,2025 dame-10
@@ -187,7 +193,12 @@ Deandre Ayton|2019 puma
 Marvin Bagley III|2019 puma
 Kyle Kuzma|2020 puma
 Marcus Smart|2021 puma
-RJ Barrett|2020 puma'''
+RJ Barrett|2020 puma
+Andrew Wiggins|2015 adidas
+Nikola Jokic|2016 nike
+Aaron Gordon|2015 nike
+Jaylen Brown|2017 nike
+Malik Monk|2018 nike'''
 bios=json.load(open('/home/user/zengmcloud/data/real-player-data.basketball.json')); seasons={}
 for x in bios['ratings']: seasons.setdefault(x['slug'],set()).add(x['season'])
 norm=lambda s:re.sub('[^a-z]','',unicodedata.normalize('NFD',s).encode('ascii','ignore').decode().lower())
@@ -196,7 +207,8 @@ for k,b in bios['bios'].items(): by.setdefault(norm(b['name']),[]).append(k)
 players={}
 alias={'pennyhardaway':'anferneehardaway'}
 for l in P.split('\n'):
-    n,v=l.split('|'); e={a.split()[0]:short[a.split()[1]] for a in v.split(',')}
+    n,v=l.split('|'); e={a.split()[0]:short[a.split()[1]] for a in v.split(',') if listed(short[a.split()[1]])}
+    if not e: continue
     c=by.get(norm(n)) or by.get(alias.get(norm(n),'')) or []
     first=int(min(e)); c=[k for k in c if any(abs(s-first)<=3 for s in seasons.get(k,[]))]
     if len(c)!=1: print('??',n,c); continue
@@ -211,9 +223,10 @@ names={flat(v['brand']+v['name']):i for i,v in L.items()}
 for i,v in L.items(): names.setdefault(flat(v['name']),i)
 ALL=json.load(open('/tmp/bs/all.json')); wears={}; brand={}
 B={slug(b) for b in N}
+KNOWN={'Nike','Adidas','Jordan','Puma','New Balance','Under Armour','Converse','Reebok','Skechers','Anta','Li-Ning','AND1'}
 for p in ALL['players']:
-    x=next((ALL['shoes'][str(q)] for q in p['s'] if str(q) in ALL['shoes']),None)
-    if not x: continue
+    x=next((y for y in (ALL['shoes'][str(q)] for q in p['s'] if str(q) in ALL['shoes']) if y['b'] in KNOWN),None)
+    if not x: print('small brands only:',p['n']); continue
     n=html.unescape(x['n']); i=short[fold[n]] if n in fold else names.get(flat(n))
     if i: wears[p['n']]=i
     b=slug(x['b'].replace('°','')); brand[p['n']]=(i.split('/')[0] if i else b if b in B else 'nike'); 
@@ -221,6 +234,7 @@ for p in ALL['players']:
 from collections import Counter
 cnt=Counter(wears.values()); order={i:k for k,i in enumerate(L)}
 common['2027']={i:cnt[i] for i in sorted(cnt,key=lambda i:order[i])}
+common={y:{i:(round(n*.001,3) if i.split('/')[0] in OWN_ONLY else n) for i,n in v.items()} for y,v in common.items()}
 deals={}; miss=[]
 def who(n,near):
     c=by.get(norm(n)) or by.get(alias.get(norm(n),'')) or []
@@ -246,7 +260,7 @@ print(len(L),len(players))
 shoes={'list':L,'players':players,'deals':deals,'common':common}
 out={}
 d['gear'].pop('marks',None); d['gear'].pop('brands',None)
-BN={'nba':'NBA','nike':'Nike','jordan':'Jordan','adidas':'adidas','under-armour':'Under Armour','puma':'Puma','reebok':'Reebok','new-balance':'New Balance','converse':'Converse','fila':'Fila','and1':'AND1','anta':'Anta','li-ning':'Li-Ning','way-of-wade':'Way of Wade','peak':'Peak','361':'361°','rigorer':'Rigorer','skechers':'Skechers','stance':'Stance','mcdavid':'McDavid','shock-doctor':'Shock Doctor','bauerfeind':'Bauerfeind','zamst':'Zamst','mueller':'Mueller','spalding':'Spalding'}
+BN={'nba':'NBA','nike':'Nike','jordan':'Jordan','adidas':'adidas','under-armour':'Under Armour','puma':'Puma','reebok':'Reebok','new-balance':'New Balance','converse':'Converse','fila':'Fila','and1':'AND1','anta':'Anta','li-ning':'Li-Ning','skechers':'Skechers','stance':'Stance','mcdavid':'McDavid'}
 g={**d['gear'],'marks':{y:f'{R}gear/marks/{y}.png' for y in ('1998','2016','2018')},'brands':{b:{'name':n,'mark':f'{R}gear/marks/brands/{b}.png'} for b,n in BN.items()}}
 for k,v in d.items():
     if k=='shoes': continue

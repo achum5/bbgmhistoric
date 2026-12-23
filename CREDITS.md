@@ -2400,6 +2400,8 @@ signature shoes also from Sole Retriever; the league's most worn shoes in 2024-2
 signature shoes from HoopsHype and the brands' own histories. The rest is a best guess: how common each shoe was in every season before 2017,
 most older players' in-between years, and that a current player had the same brand back to 2024. A player whose own model isn't drawn has
 only his brand listed (`deals`), and the game picks one of its shoes from that season.
+Only name brands are listed (258 of the shoes). 20 players of 2026-27 wear a brand hardly anybody knows (361, Peak, 741, Xero and others): they are
+given another shoe the tracker lists for them, their maker before it as a best guess, or what the rest of the league wears. Anta and Li-Ning are on the players they pay and practically nobody else.
 
 `gear/marks/`: the NBA's logo and the makers' marks, drawn from the simple-icons package. That the NBA's logo is on the gear from
 1997-98 is a guess; the socks' maker from 2015-16 and Nike from 2017-18 are not. `gear/marks/brands/`: from simple-icons
