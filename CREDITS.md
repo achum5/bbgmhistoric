@@ -2380,6 +2380,7 @@ Smoothie King Center's from its own site (smoothiekingcenter.com), in the red an
 Golden 1 Center's traced from the letters on the scoreboard itself, in a photo on Wikimedia Commons (G1C_Interior.jpg).
 Delta Center's redrawn over the letters on the scoreboard itself, in a September 2026 press photo of the arena.
 Moda Center's redrawn over the letters on the scoreboard itself, in the board maker's 2025 photo of it.
+Intuit Dome's from the arena's own site (intuitdome.com), its one-line lettering, as under the scoreboard in game photos.
 
 # Arena ads
 
