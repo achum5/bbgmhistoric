@@ -23,7 +23,7 @@ const scales = (d, s = 20, k = 0.42) => { seed = 7; let o = ""; for (let y = -10
 const spots = (d, n = 90, r = 7, c = "A") => { seed = 11; let o = ""; for (let i = 0; i < n; i++) o += `<ellipse cx="${rnd() * 640}" cy="${rnd() * 320}" rx="${r * (0.5 + rnd() * 0.8)}" ry="${r * (0.4 + rnd() * 0.5)}" transform="rotate(${rnd() * 60} 300 150)" fill="${col(c)}"/>`; return inside(d, o); };
 // Marks: the toe to the right.
 const mark = (path, x, y, w, rot, sx, c, out = "") => `<path d="${path}" transform="translate(${x} ${y}) rotate(${rot}) scale(${(sx * w) / 24} ${-w / 24}) translate(-12 -12)" fill="${col(c)}" ${out ? `stroke="${col(out)}" stroke-width="${(24 / w) * 7}" paint-order="stroke" stroke-linejoin="round"` : ""}/>`;
-const NIKE = icon("nike"), JORDAN = icon("jordan"), PUMA = icon("puma"), UA = icon("underarmour"), ADIDAS = icon("adidas"), REEBOK = icon("reebok"), ANTA = icon("anta"), LINING = icon("lining");
+const NIKE = icon("nike"), JORDAN = icon("jordan"), PUMA = icon("puma"), UA = icon("underarmour"), ADIDAS = icon("adidas"), REEBOK = icon("reebok"), ANTA = icon("anta").split(/(?<=z)/i)[0], LINING = icon("lining");
 const swoosh = (x, y, w, rot = 0, c = "A", out = "") => mark(NIKE, x, y, w, rot, -1, c, out);
 const jump = (x, y, w, c = "A") => mark(JORDAN, x, y, w, 0, 1, c);
 const logo = (p, x, y, w, c = "A", flip = 1) => mark(p, x, y, w, 0, flip, c);

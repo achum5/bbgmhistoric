@@ -2393,11 +2393,14 @@ marks belong to their owners.
 
 # Shoes and gear
 
-`shoes/`: 88 shoes drawn by hand (`gear/draw/shoes.cjs`) looking at product photos, no photo in them; a few old ones from memory (Kobe 4 and 5, Hyperdunk 2008 and 2012, Shox BB4, Huarache 2K4, Flight 89, Top Ten, Pro Model 2G, Air Jordan 13, TWO WXY, SKX, SHAI 001, Superstar, Chuck Taylor).
-Who wears what: 2026-27 signature shoes from Sole Retriever, the league's most worn shoes in 2024-25 and 2025-26 from published
-totals (SI, Kix Stats), older signature shoes from HoopsHype and the brands' own histories. The rest is a best guess: how common each
-shoe was in every other season, and most older players' in-between years. A player whose own model isn't drawn wears the nearest one of his
-line or brand. Nothing is listed for 1993-94 to 1995-96.
+`shoes/`: 275 shoes from 30 brands, drawn by hand (`gear/draw/shoes.cjs`, `more1.cjs`, `more2.cjs`), no photo in them. The best known were
+drawn looking at product photos; many of the older and rarer ones are from memory, so their panels are close, not exact.
+Who wears what: every 2026-27 player's shoes, and how many players wore each shoe in 2017-2024, are facts read off ballershoesdb.com; 2026-27
+signature shoes also from Sole Retriever; the league's most worn shoes in 2024-25 and 2025-26 from published totals (SI, Kix Stats); older
+signature shoes from HoopsHype and the brands' own histories. The rest is a best guess: how common each shoe was in every season before 2017,
+most older players' in-between years, and that a current player had the same brand back to 2024. A player whose own model isn't drawn has
+only his brand listed (`deals`), and the game picks one of its shoes from that season.
 
 `gear/marks/`: the NBA's logo and the makers' marks, drawn from the simple-icons package. That the NBA's logo is on the gear from
-1997-98 is a guess; the socks' maker from 2015-16 and Nike from 2017-18 are not. The marks belong to their owners.
+1997-98 is a guess; the socks' maker from 2015-16 and Nike from 2017-18 are not. `gear/marks/brands/`: from simple-icons
+where it has the brand, the others lettered by hand (`brands.cjs`). The marks belong to their owners.
