@@ -6303,6 +6303,16 @@
     "city": "St. Bonaventure",
     "state": "NY"
    },
+   "arena": {
+    "building": "reilly",
+    "bin": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/arenas/bowl-school-OLE.bin",
+    "light": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/arenas/bowl-school-OLE-light.webp",
+    "seat": "#6a140a",
+    "seatDark": "#17264a",
+    "bench": "#14233f",
+    "trim": "#3a2116",
+    "band": "ST. BONAVENTURE"
+   },
    "court": {
     "floorImageURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/OLE-clean.jpg",
     "floorLines": "picture",
