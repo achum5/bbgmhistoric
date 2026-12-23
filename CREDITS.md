@@ -2368,6 +2368,10 @@ files on Wikipedia/Wikimedia Commons ("National Basketball Association logo.svg"
 `looks/signs/`: TD Garden's and Rocket Arena's from the arenas' own sites (tdgarden.com, rocketarena.com),
 Spectrum Center's from Wikimedia Commons (Spectrum_Center_logo.svg), each in the colors and layout of the
 sign in the building as game photos show it.
+Kaseya Center's from its own site (kaseyacenter.com), American Airlines Arena's from its old logo.
+
+`looks/boards/`: a building's scoreboard where the real one is a shape of its own (Kaseya Center's flaming
+ball), built with tools/court3d-arena/scoreboard.py in the game's repository.
 
 # Arena ads
 
