@@ -2378,6 +2378,7 @@ State Farm Arena's from its logo on Wikimedia Commons (State farm arena logo.svg
 Kia Center's from its own site (kiacenter.com), the two words a little closer, as the letters on the scoreboard are.
 Smoothie King Center's from its own site (smoothiekingcenter.com), in the red and white of the letters on the scoreboard.
 Golden 1 Center's traced from the letters on the scoreboard itself, in a photo on Wikimedia Commons (G1C_Interior.jpg).
+Delta Center's redrawn over the letters on the scoreboard itself, in a September 2026 press photo of the arena.
 
 # Arena ads
 
