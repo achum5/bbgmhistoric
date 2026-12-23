@@ -1,0 +1,40 @@
+const fs = require("fs");
+const icon = (n) => fs.readFileSync(`/tmp/ref/si/package/icons/${n}.svg`, "utf8").match(/ d="([^"]+)"/)[1];
+const PROFILE = { low: [0.0577, [0.919, 0.953, 0.886, 0.841, 0.911, 1, 0.907, 0.79, 0.667, 0.578, 0.461]], mid: [0.07, [0.924, 0.958, 0.91, 0.883, 0.928, 1, 0.835, 0.668, 0.55, 0.477, 0.381]], high: [0.088, [0.977, 1, 0.966, 0.956, 0.97, 1, 0.762, 0.551, 0.437, 0.379, 0.303]], canvas: [0.0862, [0.911, 0.986, 0.972, 0.965, 0.978, 1, 0.749, 0.528, 0.416, 0.365, 0.294]] };
+const heightOf = (cut) => Math.round((PROFILE[cut][0] / 0.168) * 640);
+const topAt = (cut, x) => { const p = PROFILE[cut][1]; const u = Math.min(1, Math.max(0, x / 640)) * 10; const i = Math.min(9, Math.floor(u)); return (p[i] + (p[i + 1] - p[i]) * (u - i)) * heightOf(cut); };
+// Whose color: U his shoe's, A its stripe's, S its sole's; so much of it (1 all).
+const col = (c) => { const [w, k = "1"] = [c[0], c.slice(1) || "1"]; const v = Math.round(255 * +k); return w === "U" ? `rgb(${v},0,0)` : w === "A" ? `rgb(0,${v},0)` : w === "S" ? `rgb(0,0,${v})` : "#000"; };
+let id = 0;
+const fill = (d, c = "U", more = "") => `<path d="${d}" fill="${col(c)}" ${more}/>`;
+// A piece over it: its shade round it, its edge, a row of stitches in it.
+const piece = (d, c = "U", { edge = 0.42, w = 2.5, stitch = 0, shade = 0.28 } = {}) => { const k = `p${id++}`; return `<path d="${d}" fill="none" stroke="#000" stroke-opacity="${shade}" stroke-width="${w + 6}" stroke-linejoin="round"/><clipPath id="${k}"><path d="${d}"/></clipPath><path d="${d}" fill="${col(c)}" stroke="#000" stroke-opacity="${edge}" stroke-width="${w}" stroke-linejoin="round"/>${stitch ? `<g clip-path="url(#${k})"><path d="${d}" fill="none" stroke="#000" stroke-opacity="${stitch}" stroke-width="16"/><path d="${d}" fill="none" stroke="${col(c)}" stroke-width="12"/><path d="${d}" fill="none" stroke="#000" stroke-opacity="${stitch}" stroke-width="13" stroke-dasharray="5 4"/><path d="${d}" fill="none" stroke="${col(c)}" stroke-width="9"/></g>` : ""}`; };
+const line = (d, w = 3, k = 0.35, more = "") => `<path d="${d}" fill="none" stroke="#000" stroke-opacity="${k}" stroke-width="${w}" stroke-linecap="round" stroke-linejoin="round" ${more}/>`;
+const stroke = (d, c, w = 5, more = "") => `<path d="${d}" fill="none" stroke="${col(c)}" stroke-width="${w}" stroke-linecap="round" stroke-linejoin="round" ${more}/>`;
+const inside = (d, body) => { const k = `c${id++}`; return `<clipPath id="${k}"><path d="${d}"/></clipPath><g clip-path="url(#${k})">${body}</g>`; };
+const ALL = "M-9 -9 H650 V400 H-9Z";
+// Rows of holes; of six-sided cells; of lines.
+const dots = (d, step = 11, r = 2.6, k = 0.3) => { const n = `t${id++}`; return `<pattern id="${n}" width="${step}" height="${step * 1.7}" patternUnits="userSpaceOnUse"><g fill="#000" fill-opacity="${k}"><circle cx="${step / 4}" cy="${step * 0.4}" r="${r}"/><circle cx="${step * 0.75}" cy="${step * 1.25}" r="${r}"/></g></pattern><path d="${d}" fill="url(#${n})"/>`; };
+const hex = (d, s = 14, k = 0.45, w = 3) => { const n = `h${id++}`; const h = s * 1.732; return `<pattern id="${n}" width="${3 * s}" height="${h}" patternUnits="userSpaceOnUse"><path d="M0 0 L${s / 2} ${h / 2} L0 ${h} M${s / 2} ${h / 2} H${1.5 * s} L${2 * s} 0 H${3 * s} M${1.5 * s} ${h / 2} L${2 * s} ${h} H${3 * s} M${3 * s} 0 h${s}" fill="none" stroke="#000" stroke-opacity="${k}" stroke-width="${w}"/></pattern><path d="${d}" fill="url(#${n})"/>`; };
+const rows = (d, step = 9, ang = 0, w = 3, k = 0.22) => { const n = `r${id++}`; return `<pattern id="${n}" width="${step}" height="${step}" patternUnits="userSpaceOnUse" patternTransform="rotate(${ang})"><rect width="${step}" height="${w}" fill="#000" fill-opacity="${k}"/></pattern><path d="${d}" fill="url(#${n})"/>`; };
+// The same, every time: scales, spots.
+let seed = 7; const rnd = () => ((seed = (seed * 16807) % 2147483647) / 2147483647);
+const scales = (d, s = 20, k = 0.42) => { seed = 7; let o = ""; for (let y = -10, j = 0; y < 340; y += s * 0.62, j++) for (let x = -10; x < 660; x += s * 1.25) { const a = x + (j % 2) * s * 0.62 + (rnd() - 0.5) * s * 0.3, b = y + (rnd() - 0.5) * s * 0.2, r = s * (0.52 + rnd() * 0.1); const p = [0, 1, 2, 3, 4, 5].map((i) => { const t = (i * Math.PI) / 3 + 0.2 * rnd(); return `${(a + Math.cos(t) * r * 1.05).toFixed(1)} ${(b + Math.sin(t) * r * 0.56).toFixed(1)}`; }); o += `<path d="M${p.join("L")}Z" fill="#000" fill-opacity="${(rnd() * 0.16).toFixed(2)}" stroke="#000" stroke-opacity="${k}" stroke-width="2.4"/>`; } return inside(d, o); };
+const spots = (d, n = 90, r = 7, c = "A") => { seed = 11; let o = ""; for (let i = 0; i < n; i++) o += `<ellipse cx="${rnd() * 640}" cy="${rnd() * 320}" rx="${r * (0.5 + rnd() * 0.8)}" ry="${r * (0.4 + rnd() * 0.5)}" transform="rotate(${rnd() * 60} 300 150)" fill="${col(c)}"/>`; return inside(d, o); };
+// Marks: the toe to the right.
+const mark = (path, x, y, w, rot, sx, c, out = "") => `<path d="${path}" transform="translate(${x} ${y}) rotate(${rot}) scale(${(sx * w) / 24} ${-w / 24}) translate(-12 -12)" fill="${col(c)}" ${out ? `stroke="${col(out)}" stroke-width="${(24 / w) * 7}" paint-order="stroke" stroke-linejoin="round"` : ""}/>`;
+const NIKE = icon("nike"), JORDAN = icon("jordan"), PUMA = icon("puma"), UA = icon("underarmour"), ADIDAS = icon("adidas"), REEBOK = icon("reebok"), ANTA = icon("anta"), LINING = icon("lining");
+const swoosh = (x, y, w, rot = 0, c = "A", out = "") => mark(NIKE, x, y, w, rot, -1, c, out);
+const jump = (x, y, w, c = "A") => mark(JORDAN, x, y, w, 0, 1, c);
+const logo = (p, x, y, w, c = "A", flip = 1) => mark(p, x, y, w, 0, flip, c);
+// (Read backwards on one side of him: only so small that nobody reads it.)
+const word = (t, x, y, s, c = "A", rot = 0) => s > 12 ? "" : `<text transform="translate(${x} ${y}) rotate(${rot}) scale(1 -1)" font-family="DejaVu Sans" font-weight="bold" font-size="${s}" text-anchor="middle" fill="${col(c)}">${t}</text>`;
+const star = (x, y, r, c = "A") => `<path d="M${Array.from({ length: 10 }, (_, i) => { const t = Math.PI / 2 + (i * Math.PI) / 5, q = i % 2 ? r * 0.4 : r; return `${(x + Math.cos(t) * q).toFixed(1)} ${(y + Math.sin(t) * q).toFixed(1)}`; }).join("L")}Z" fill="${col(c)}"/>`;
+// Its sole, so high at his heel, his arch, his toes; its foot rubber; a line in it.
+const sole = (h = 62, m = 54, t = 60, c = "S", { rubber = 12, rc = "S0.72", cut = 0 } = {}) => { const d = `M-9 -9 L-9 ${h} C90 ${h - 2} 170 ${m} 300 ${m} S540 ${m - 2} 650 ${t} L650 -9Z`; return `<path d="${d}" fill="none" stroke="#000" stroke-opacity=".3" stroke-width="9"/>${fill(d, c)}${line(`M-9 ${h} C90 ${h - 2} 170 ${m} 300 ${m} S540 ${m - 2} 650 ${t}`, 2.5, 0.5)}${rubber ? `<rect x="-9" y="-9" width="660" height="${rubber + 9}" fill="${col(rc)}"/>` : ""}${cut ? line(`M-9 ${h * cut} C200 ${m * cut} 400 ${m * cut} 650 ${t * cut}`, 3, 0.25) : ""}`; };
+// The strip his laces go through; the rim round his ankle; the cup round his heel.
+const eyestay = (cut, w = 34, c = "U.9", from = 262) => { const T = (x) => topAt(cut, x); return piece(`M${from} ${T(from) + 9} L320 ${T(320) + 9} L384 ${T(384) + 9} L470 ${T(470) + 9} L462 ${T(470) - w * 0.7} C420 ${T(430) - w} 360 ${T(384) - w * 0.9} ${from + 30} ${T(from) - w * 1.1} Z`, c); };
+const collar = (cut, w = 20, c = "U.82", to = 270) => { const T = (x) => topAt(cut, x); return piece(`M-9 ${T(0) + 9} L64 ${T(64) + 9} L192 ${T(192) + 9} L${to} ${T(to) + 9} L${to} ${T(to) - w} C200 ${T(192) - w} 120 ${T(128) - w} -9 ${T(0) - w * 1.3}Z`, c); };
+const counter = (w = 120, h = 150, c = "U.88", o = {}) => piece(`M-9 40 L-9 ${h} C${w * 0.35} ${h - 4} ${w * 0.6} ${h * 0.8} ${w * 0.75} ${h * 0.62} S${w * 1.1} 70 ${w * 1.35} 40Z`, c, o);
+const toe = (x = 500, h = 118, c = "U.9", o = {}) => piece(`M650 40 L650 ${h + 20} C${x + 90} ${h + 22} ${x + 30} ${h} ${x} 78 C${x - 14} 62 ${x - 40} 50 ${x - 60} 40Z`, c, o);
+module.exports = { heightOf, topAt, PROFILE, col, fill, piece, line, stroke, inside, ALL, dots, hex, rows, scales, spots, swoosh, jump, logo, word, star, sole, eyestay, collar, counter, toe, PUMA, UA, ADIDAS, REEBOK, ANTA, LINING, JORDAN };
