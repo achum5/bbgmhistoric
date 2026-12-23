@@ -2373,6 +2373,7 @@ Scotiabank Arena's lettering from its logo on Wikipedia (Scotiabank_Arena_Logo.p
 
 `looks/boards/`: a building's scoreboard where the real one is a shape of its own (Kaseya Center's flaming
 ball), built with tools/court3d-arena/scoreboard.py in the game's repository.
+Toyota Center's from its logo on Wikipedia (Toyota_center_logo.svg), in the red and the layout of the sign on the scoreboard.
 
 # Arena ads
 
