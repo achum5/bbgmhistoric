@@ -2390,3 +2390,14 @@ the national networks). Which sponsor is on which board, and in what colors, was
 simple-icons and @thesvg/icons packages; a sponsor with no mark there is its name in plain
 letters. Brooklyn and Detroit have none listed: nothing on their boards could be read. The
 marks belong to their owners.
+
+# Shoes and gear
+
+`shoes/`: 88 shoes drawn by hand (`gear/draw/shoes.cjs`) looking at product photos, no photo in them; a few old ones from memory (Kobe 4 and 5, Hyperdunk 2008 and 2012, Shox BB4, Huarache 2K4, Flight 89, Top Ten, Pro Model 2G, Air Jordan 13, TWO WXY, SKX, SHAI 001, Superstar, Chuck Taylor).
+Who wears what: 2026-27 signature shoes from Sole Retriever, the league's most worn shoes in 2024-25 and 2025-26 from published
+totals (SI, Kix Stats), older signature shoes from HoopsHype and the brands' own histories. The rest is a best guess: how common each
+shoe was in every other season, and most older players' in-between years. A player whose own model isn't drawn wears the nearest one of his
+line or brand. Nothing is listed for 1993-94 to 1995-96.
+
+`gear/marks/`: the NBA's logo and the makers' marks, drawn from the simple-icons package. That the NBA's logo is on the gear from
+1997-98 is a guess; the socks' maker from 2015-16 and Nike from 2017-18 are not. The marks belong to their owners.
