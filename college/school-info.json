@@ -2364,6 +2364,15 @@
     "city": "Waco",
     "state": "TX"
    },
+   "arena": {
+    "building": "foster",
+    "bin": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/arenas/bowl-school-WAC.bin",
+    "light": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/arenas/bowl-school-WAC-light.webp",
+    "seat": "#1d3a2c",
+    "seatDark": "#1a1b1d",
+    "seatThird": "#e0a526",
+    "trim": "#1f4636"
+   },
    "court": {
     "floorImageURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/WAC-clean.jpg",
     "floorLines": "picture",

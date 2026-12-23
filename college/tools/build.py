@@ -153,7 +153,7 @@ for a in csv.DictReader(open('college/arenas.csv')):
     if a['files'] == 'yes':
         e['bin'] = BASE + 'arenas/bowl-school-' + a['key'] + '.bin'
         e['light'] = BASE + 'arenas/bowl-school-' + a['key'] + '-light.webp'
-    for k, col in (('seat', 'seat'), ('seatDark', 'seat_dark'), ('bench', 'bench'), ('trim', 'trim')):
+    for k, col in (('seat', 'seat'), ('seatDark', 'seat_dark'), ('seatThird', 'seat_third'), ('bench', 'bench'), ('trim', 'trim')):
         if a[col]: e[k] = a[col]
     out['schools'][a['key']]['arena'] = e
 # Each school's real home floor (courts/<key>.jpg: the floor from above, on
