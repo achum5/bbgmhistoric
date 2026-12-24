@@ -7554,7 +7554,11 @@
      "leather": "#842030",
      "slats": "#1c5fa4",
      "green": "#0f3b7c"
-    }
+    },
+    "pads": [
+     "#8a2038",
+     "#1b5c9e"
+    ]
    },
    "court": {
     "floorImageURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/WCH-clean.jpg",
@@ -18120,6 +18124,22 @@
     "name": "Levien Gymnasium",
     "city": "New York",
     "state": "NY"
+   },
+   "arena": {
+    "building": "levien",
+    "bin": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/arenas/bowl-school-MSD.bin",
+    "light": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/arenas/bowl-school-MSD-light.webp",
+    "seat": "#1c2a4c",
+    "seatDark": "#1c2a4c",
+    "bench": "#5f97d2",
+    "trim": "#2c4a80",
+    "paint": {
+     "boxFront": "#28437a",
+     "leather": "#5f97d2",
+     "gold": "#7fa6d6",
+     "green": "#2b5687",
+     "slats": "#5682ad"
+    }
    },
    "court": {
     "floorImageURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/MSD-clean.jpg",
