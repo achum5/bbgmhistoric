@@ -1190,6 +1190,13 @@
     "city": "Bloomington",
     "state": "IN"
    },
+   "arena": {
+    "building": "assembly",
+    "bin": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/arenas/bowl-school-BLO.bin",
+    "light": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/arenas/bowl-school-BLO-light.webp",
+    "seat": "#a5141f",
+    "trim": "#8f1420"
+   },
    "court": {
     "floorImageURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/BLO-clean.jpg",
     "floorLines": "picture",
