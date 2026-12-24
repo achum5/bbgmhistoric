@@ -2737,6 +2737,24 @@
     "city": "Lawrence",
     "state": "KS"
    },
+   "arena": {
+    "building": "allen",
+    "bin": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/arenas/bowl-school-LAW.bin",
+    "light": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/arenas/bowl-school-LAW-light.webp",
+    "seat": "#1c53b4",
+    "seatDark": "#17181a",
+    "seatThird": "#7d6145",
+    "bench": "#a5202f",
+    "trim": "#1a4a9e",
+    "paint": {
+     "boxFront": "#17305c",
+     "leather": "#a5262c",
+     "tread": "#15357a",
+     "pilaster": "#76202a",
+     "ceiling": "#1d3a66",
+     "steel": "#2c5288"
+    }
+   },
    "court": {
     "floorImageURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/LAW-clean.jpg",
     "floorLines": "picture",
