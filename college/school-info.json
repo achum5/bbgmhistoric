@@ -18864,6 +18864,22 @@
     "city": "North Andover",
     "state": "MA"
    },
+   "arena": {
+    "building": "hammel",
+    "bin": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/arenas/bowl-school-NAN.bin",
+    "light": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/arenas/bowl-school-NAN-light.webp",
+    "seat": "#1d2449",
+    "seatDark": "#1d2449",
+    "bench": "#1f264d",
+    "trim": "#1d2449",
+    "paint": {
+     "boxFront": "#23284f",
+     "leather": "#1f264d",
+     "slats": "#bc8c0a",
+     "gold": "#cfc408",
+     "pilaster": "#1f2246"
+    }
+   },
    "court": {
     "floorImageURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/NAN-clean.jpg",
     "floorLines": "picture",
