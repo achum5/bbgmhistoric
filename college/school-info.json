@@ -17820,6 +17820,26 @@
     "city": "Easton",
     "state": "PA"
    },
+   "arena": {
+    "building": "kirby",
+    "bin": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/arenas/bowl-school-EAS.bin",
+    "light": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/arenas/bowl-school-EAS-light.webp",
+    "seat": "#3a0c14",
+    "seatDark": "#3a0c14",
+    "bench": "#7a3438",
+    "trim": "#8a2a2a",
+    "paint": {
+     "boxFront": "#742424",
+     "leather": "#7a3438",
+     "gold": "#a88f64",
+     "plaster": "#aea789",
+     "slab": "#535a55"
+    },
+    "pads": [
+     "#17181a",
+     "#17181a"
+    ]
+   },
    "court": {
     "floorImageURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/EAS-clean.jpg",
     "floorLines": "picture",
