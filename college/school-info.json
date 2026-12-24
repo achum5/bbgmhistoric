@@ -17849,7 +17849,8 @@
     "paint": {
      "boxFront": "#742424",
      "leather": "#7a3438",
-     "gold": "#a88f64",
+     "gold": "#d6c8ac",
+     "panel": "#e4e5e3",
      "plaster": "#aea789",
      "slab": "#535a55"
     },
