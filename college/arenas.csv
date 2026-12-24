@@ -1,15 +1,16 @@
-key,building,files,seat,seat_dark,seat_third,trim,bench,band
-LEX,college1,no,#1f45a8,,,,,
-MAD,college2,yes,#b5121b,,,,,
-GWY,chaifetz,yes,#1d4fb8,#141518,,,,
-LCR,college4,yes,#6f2030,,,#7a2433,,
-NML,redbird,yes,#8e1a22,,,,,
-WLA,college3,yes,#2a2b2e,#141517,,#cfb991,#c99a2e,
-BTR,college3-dome,yes,#46207f,,,,,
-DUR,cameron,yes,#203a80,,,#1d47a8,,
-WAC,foster,yes,#1d3a2c,#1a1b1d,#e0a526,#1f4636,,
-STN,spanos,yes,#7a1008,#17181a,,#a8412a,#c08a3e,
-RVC,robins,yes,#151a30,,,#12162c,#c5c7ca,UNIVERSITY OF RICHMOND
-CHN,reese,yes,#7a1008,#1d1f23,,#8c1420,#c98f42,
-FOG,smith,yes,#182442,#17181a,,#0e1f42,#14284b,
-OLE,reilly,yes,#6a140a,#17264a,,#3a2116,#14233f,ST. BONAVENTURE
+key,building,files,seat,seat_dark,seat_third,trim,bench,band,paint
+LEX,college1,no,#1f45a8,,,,,,
+MAD,college2,yes,#b5121b,,,,,,
+GWY,chaifetz,yes,#1d4fb8,#141518,,,,,
+LCR,college4,yes,#6f2030,,,#7a2433,,,
+NML,redbird,yes,#8e1a22,,,,,,
+WLA,college3,yes,#2a2b2e,#141517,,#cfb991,#c99a2e,,
+BTR,college3-dome,yes,#46207f,,,,,,
+DUR,cameron,yes,#203a80,,,#1d47a8,,,
+WAC,foster,yes,#1d3a2c,#1a1b1d,#e0a526,#1f4636,,,
+STN,spanos,yes,#7a1008,#17181a,,#a8412a,#c08a3e,,
+RVC,robins,yes,#151a30,,,#12162c,#c5c7ca,UNIVERSITY OF RICHMOND,
+CHN,reese,yes,#7a1008,#1d1f23,,#8c1420,#c98f42,,
+FOG,smith,yes,#182442,#17181a,,#0e1f42,#14284b,,
+OLE,reilly,yes,#6a140a,#17264a,,#3a2116,#14233f,ST. BONAVENTURE,
+WCH,gersten,yes,#5e0614,#1d1e22,#06366f,#8a2038,#1b5c9e,,boxFront=#14549c leather=#842030 slats=#1c5fa4 green=#0f3b7c

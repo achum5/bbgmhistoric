@@ -7540,6 +7540,22 @@
     "city": "Los Angeles",
     "state": "CA"
    },
+   "arena": {
+    "building": "gersten",
+    "bin": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/arenas/bowl-school-WCH.bin",
+    "light": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/arenas/bowl-school-WCH-light.webp",
+    "seat": "#5e0614",
+    "seatDark": "#1d1e22",
+    "seatThird": "#06366f",
+    "bench": "#1b5c9e",
+    "trim": "#8a2038",
+    "paint": {
+     "boxFront": "#14549c",
+     "leather": "#842030",
+     "slats": "#1c5fa4",
+     "green": "#0f3b7c"
+    }
+   },
    "court": {
     "floorImageURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/WCH-clean.jpg",
     "floorLines": "picture",

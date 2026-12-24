@@ -155,6 +155,8 @@ for a in csv.DictReader(open('college/arenas.csv')):
         e['light'] = BASE + 'arenas/bowl-school-' + a['key'] + '-light.webp'
     for k, col in (('seat', 'seat'), ('seatDark', 'seat_dark'), ('seatThird', 'seat_third'), ('bench', 'bench'), ('trim', 'trim'), ('band', 'band')):
         if a[col]: e[k] = a[col]
+    # (paint: "material=#color ...", what else of the building is in its colors.)
+    if a['paint']: e['paint'] = dict(p.split('=') for p in a['paint'].split())
     out['schools'][a['key']]['arena'] = e
 # Each school's real home floor (courts/<key>.jpg: the floor from above, on
 # the game's wide floor frame, its own lines drawn in) and uniforms
