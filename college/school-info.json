@@ -902,12 +902,24 @@
     "latitude": 43.048,
     "longitude": -76.147
    },
-   "stadiumCapacity": 35446,
+   "stadiumCapacity": 30286,
    "conf": "ACC",
    "venue": {
-    "name": "Carrier Dome",
+    "name": "JMA Wireless Dome",
     "city": "Syracuse",
     "state": "NY"
+   },
+   "arena": {
+    "building": "wireless",
+    "bin": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/arenas/bowl-school-SYR.bin",
+    "light": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/arenas/bowl-school-SYR-light.webp",
+    "seat": "#16264f",
+    "seatDark": "#141a33",
+    "seatThird": "#c4470f",
+    "trim": "#d2470c",
+    "paint": {
+     "boxFront": "#0f1d52"
+    }
    },
    "court": {
     "floorImageURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/SYR-clean.jpg",
