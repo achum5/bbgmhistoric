@@ -1426,7 +1426,19 @@
    "venue": {
     "name": "Crisler Center",
     "city": "Ann Arbor",
-    "state": "MI"
+    "state": "MI",
+    "sign": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/signs/ANN.png"
+   },
+   "arena": {
+    "building": "crisler",
+    "bin": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/arenas/bowl-school-ANN.bin",
+    "light": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/arenas/bowl-school-ANN-light.webp",
+    "seat": "#151d33",
+    "seatDark": "#1a1c24",
+    "trim": "#ffcb05",
+    "paint": {
+     "boxFront": "#14245a"
+    }
    },
    "court": {
     "floorImageURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/ANN-clean.jpg",
