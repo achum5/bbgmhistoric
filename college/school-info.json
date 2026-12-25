@@ -4897,6 +4897,19 @@
     "city": "Villanova",
     "state": "PA"
    },
+   "arena": {
+    "building": "finneran",
+    "bin": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/arenas/bowl-school-MLN.bin",
+    "light": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/arenas/bowl-school-MLN-light.webp",
+    "seat": "#101c42",
+    "seatDark": "#17181a",
+    "bench": "#141f42",
+    "trim": "#161f4e",
+    "paint": {
+     "boxFront": "#161c4e",
+     "leather": "#5c8fbd"
+    }
+   },
    "court": {
     "floorImageURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/MLN-clean.jpg",
     "floorLines": "picture",
