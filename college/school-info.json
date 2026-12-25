@@ -2287,6 +2287,16 @@
     "city": "Tucson",
     "state": "AZ"
    },
+   "arena": {
+    "building": "mckale",
+    "seat": "#1b2a55",
+    "seatDark": "#17181a",
+    "seatThird": "#b01226",
+    "trim": "#9c1428",
+    "paint": {
+     "boxFront": "#1a2748"
+    }
+   },
    "court": {
     "floorImageURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/TUC-clean.jpg",
     "floorLines": "picture",
@@ -3348,6 +3358,19 @@
     "name": "Bud Walton Arena",
     "city": "Fayetteville",
     "state": "AR"
+   },
+   "arena": {
+    "building": "budWalton",
+    "bin": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/arenas/bowl-school-FAY.bin",
+    "light": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/arenas/bowl-school-FAY-light.webp",
+    "seat": "#861226",
+    "seatDark": "#16171b",
+    "bench": "#7a1024",
+    "trim": "#8c1d2c",
+    "paint": {
+     "boxFront": "#2a2023",
+     "column": "#85807b"
+    }
    },
    "court": {
     "floorImageURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/FAY-clean.jpg",
@@ -7372,6 +7395,18 @@
     "name": "McCarthey Athletic Center",
     "city": "Spokane",
     "state": "WA"
+   },
+   "arena": {
+    "building": "mccarthey",
+    "bin": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/arenas/bowl-school-SPO.bin",
+    "light": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/arenas/bowl-school-SPO-light.webp",
+    "seat": "#0d1830",
+    "seatDark": "#17181a",
+    "trim": "#12264b",
+    "paint": {
+     "boxFront": "#232b3d",
+     "brick": "#565b69"
+    }
    },
    "court": {
     "floorImageURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/SPO-clean.jpg",
