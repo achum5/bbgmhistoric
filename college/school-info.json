@@ -4328,12 +4328,26 @@
     "latitude": 41.808,
     "longitude": -72.249
    },
-   "stadiumCapacity": 10167,
+   "stadiumCapacity": 10244,
    "conf": "BE",
    "venue": {
-    "name": "Harry A. Gampel Pavilion",
+    "name": "M&T Bank Center",
     "city": "Storrs",
     "state": "CT"
+   },
+   "arena": {
+    "building": "gampel",
+    "bin": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/arenas/bowl-school-STO.bin",
+    "light": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/arenas/bowl-school-STO-light.webp",
+    "seat": "#141f45",
+    "seatDark": "#10172e",
+    "seatThird": "#8a151c",
+    "bench": "#121b3c",
+    "trim": "#101a36",
+    "paint": {
+     "boxFront": "#10172a",
+     "leather": "#8f1d24"
+    }
    },
    "court": {
     "floorImageURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/STO-clean.jpg",
