@@ -2705,6 +2705,17 @@
     "city": "Houston",
     "state": "TX"
    },
+   "arena": {
+    "building": "fertitta",
+    "bin": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/arenas/bowl-school-HOU.bin",
+    "light": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/arenas/bowl-school-HOU-light.webp",
+    "seat": "#96141f",
+    "seatDark": "#26282c",
+    "trim": "#a5111f",
+    "paint": {
+     "boxFront": "#33353a"
+    }
+   },
    "court": {
     "floorImageURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/HOU-clean.jpg",
     "floorLines": "picture",
