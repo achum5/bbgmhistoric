@@ -7359,6 +7359,18 @@
     "city": "Spokane",
     "state": "WA"
    },
+   "arena": {
+    "building": "mccarthey",
+    "bin": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/arenas/bowl-school-SPO.bin",
+    "light": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/arenas/bowl-school-SPO-light.webp",
+    "seat": "#0d1830",
+    "seatDark": "#17181a",
+    "trim": "#12264b",
+    "paint": {
+     "boxFront": "#232b3d",
+     "brick": "#565b69"
+    }
+   },
    "court": {
     "floorImageURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/SPO-clean.jpg",
     "floorLines": "picture",
