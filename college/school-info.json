@@ -580,6 +580,19 @@
     "city": "Chapel Hill",
     "state": "NC"
    },
+   "arena": {
+    "building": "deanDome",
+    "bin": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/arenas/bowl-school-CHH.bin",
+    "light": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/arenas/bowl-school-CHH-light.webp",
+    "seat": "#7bafd4",
+    "seatDark": "#1f3d5c",
+    "trim": "#5b93bd",
+    "paint": {
+     "boxFront": "#1d3557",
+     "column": "#8fb4d2",
+     "steel": "#7d9ab4"
+    }
+   },
    "court": {
     "floorImageURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/CHH-clean.jpg",
     "floorLines": "picture",
