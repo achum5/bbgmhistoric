@@ -1461,7 +1461,8 @@
     "bench": "#83868a",
     "trim": "#18453b",
     "paint": {
-     "boxFront": "#164235"
+     "boxFront": "#164235",
+     "apron": "#0b1714"
     }
    },
    "court": {
