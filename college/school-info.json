@@ -2012,6 +2012,20 @@
     "city": "Los Angeles",
     "state": "CA"
    },
+   "arena": {
+    "building": "pauley",
+    "bin": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/arenas/bowl-school-WWD.bin",
+    "light": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/arenas/bowl-school-WWD-light.webp",
+    "seat": "#003d86",
+    "seatDark": "#1a1b21",
+    "seatThird": "#17181a",
+    "bench": "#0f4f9e",
+    "trim": "#585e63",
+    "paint": {
+     "boxFront": "#1c3f9e",
+     "cream": "#927131"
+    }
+   },
    "court": {
     "floorImageURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/WWD-clean.jpg",
     "floorLines": "picture",
