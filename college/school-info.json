@@ -1165,6 +1165,18 @@
     "city": "Champaign",
     "state": "IL"
    },
+   "arena": {
+    "building": "prairie",
+    "bin": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/arenas/bowl-school-CHA.bin",
+    "light": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/arenas/bowl-school-CHA-light.webp",
+    "seat": "#1c2548",
+    "seatDark": "#1a1c24",
+    "seatThird": "#a82804",
+    "trim": "#cf4520",
+    "paint": {
+     "boxFront": "#161c3c"
+    }
+   },
    "court": {
     "floorImageURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/CHA-clean.jpg",
     "floorLines": "picture",
