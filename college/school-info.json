@@ -1454,6 +1454,16 @@
     "city": "East Lansing",
     "state": "MI"
    },
+   "arena": {
+    "building": "breslin",
+    "seat": "#103c2d",
+    "seatDark": "#17181a",
+    "bench": "#83868a",
+    "trim": "#18453b",
+    "paint": {
+     "boxFront": "#164235"
+    }
+   },
    "court": {
     "floorImageURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/ELA-clean.jpg",
     "floorLines": "picture",
