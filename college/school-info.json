@@ -397,6 +397,17 @@
     "city": "Louisville",
     "state": "KY"
    },
+   "arena": {
+    "building": "riverfront",
+    "seat": "#7a1a24",
+    "seatDark": "#17181b",
+    "trim": "#8e1b24",
+    "paint": {
+     "column": "#8e1b24",
+     "suiteWall": "#94683f",
+     "tanEdge": "#94806a"
+    }
+   },
    "court": {
     "floorImageURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/LOU-clean.jpg",
     "floorLines": "picture",
