@@ -4064,6 +4064,20 @@
     "city": "Knoxville",
     "state": "TN"
    },
+   "arena": {
+    "building": "boling",
+    "bin": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/arenas/bowl-school-KNX.bin",
+    "light": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/arenas/bowl-school-KNX-light.webp",
+    "seat": "#17181b",
+    "seatDark": "#141518",
+    "seatThird": "#d8d8d6",
+    "bench": "#a9adb2",
+    "trim": "#e8751a",
+    "pads": [
+     "#17181a",
+     "#17181a"
+    ]
+   },
    "court": {
     "floorImageURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/KNX-clean.jpg",
     "floorLines": "picture",
