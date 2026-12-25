@@ -144,6 +144,8 @@ def venue_name(a):
 for r in rows:
     if r['arena']:
         out['schools'][r['key']]['venue'] = {'name': venue_name(r['arena']), 'city': VENUE_CITY.get(r['key'], r['city']), 'state': r['state']}
+        # (signs/: its name as its own lit signs have it, light, on nothing.)
+        if os.path.exists('college/signs/' + r['key'] + '.png'): out['schools'][r['key']]['venue']['sign'] = BASE + 'signs/' + r['key'] + '.png'
 # Each school's own building (the game's SchoolArena): one of the game's
 # college buildings by key, and its branded copy's bake (arenas/), its seat
 # colors (and its benches', where it has them).

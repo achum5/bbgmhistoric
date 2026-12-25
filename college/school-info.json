@@ -4172,7 +4172,16 @@
    "venue": {
     "name": "Moody Center",
     "city": "Austin",
-    "state": "TX"
+    "state": "TX",
+    "sign": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/signs/AUS.png"
+   },
+   "arena": {
+    "building": "moody",
+    "bin": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/arenas/bowl-school-AUS.bin",
+    "light": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/arenas/bowl-school-AUS-light.webp",
+    "seat": "#1b1c20",
+    "seatDark": "#1b1c20",
+    "trim": "#e0692a"
    },
    "court": {
     "floorImageURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/AUS-clean.jpg",
