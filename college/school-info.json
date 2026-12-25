@@ -2287,6 +2287,16 @@
     "city": "Tucson",
     "state": "AZ"
    },
+   "arena": {
+    "building": "mckale",
+    "seat": "#1b2a55",
+    "seatDark": "#17181a",
+    "seatThird": "#b01226",
+    "trim": "#9c1428",
+    "paint": {
+     "boxFront": "#1a2748"
+    }
+   },
    "court": {
     "floorImageURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/TUC-clean.jpg",
     "floorLines": "picture",
