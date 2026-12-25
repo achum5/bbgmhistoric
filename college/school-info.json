@@ -3349,6 +3349,19 @@
     "city": "Fayetteville",
     "state": "AR"
    },
+   "arena": {
+    "building": "budWalton",
+    "bin": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/arenas/bowl-school-FAY.bin",
+    "light": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/arenas/bowl-school-FAY-light.webp",
+    "seat": "#861226",
+    "seatDark": "#16171b",
+    "bench": "#7a1024",
+    "trim": "#8c1d2c",
+    "paint": {
+     "boxFront": "#2a2023",
+     "column": "#85807b"
+    }
+   },
    "court": {
     "floorImageURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/FAY-clean.jpg",
     "floorLines": "picture",
