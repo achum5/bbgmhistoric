@@ -97,3 +97,33 @@ if what=='wall':
             bpy.ops.mesh.primitive_cube_add(size=1,location=(cx+k*.42*sg,-2.2,cz+k*.36),rotation=(0,R(38 if k%2 else -52),0));o=bpy.context.object;o.scale=(.22,.02,2.1);o.visible_camera=False;o.visible_glossy=False
     area((-2,-7,7),(0,0,0),1.1,1150);area((7,-5,1.5),(3,0,0),2,120);area((-8,-4,-3),(-3,0,0),2,90)
     cam((0,-20,0),(0,0,0),ortho=17.6);out(1600,900,'/tmp/a/r_wall.png',24,False)
+if what=='chrome':
+    ball((0,0,0),(R(10),R(-14),R(66)),1,(.75,.75,.76),(.6,.6,.6),.22,.3,bump=.35)
+    for m in bpy.data.materials:
+        if m.use_nodes: m.node_tree.nodes['Principled BSDF'].inputs['Metallic'].default_value=1
+    area((-2.5,-3,4),(0,0,0),2,260);area((4,-1.5,-1.4),(0,0,0),1.6,200,(1,.12,.16));area((-4,-1,-1.6),(0,0,0),1,90,(1,.1,.14));area((0,-6,1),(0,0,0),1,80)
+    cam((0,-9,0),(0,0,0),ortho=2.02);out(520,520,'/tmp/a/r_chrome.png',28,True)
+if what=='room':
+    # two walls and a floor, a color each (their light alone, see the shade in
+    # espn_nba_art.py), a black column between them
+    def wall(sx):
+        import bmesh
+        v=[(sx*9.5,-6.5,0),(sx*2.3,4.2,0),(sx*2.3,4.2,7.5),(sx*9.5,-6.5,7.5)]
+        me=bpy.data.meshes.new('w');me.from_pydata(v,[],[(0,1,2,3)]);uv=me.uv_layers.new();
+        for i,c in enumerate([(0,0),(13,0),(13,7.5),(0,7.5)]): uv.data[i].uv=c
+        o=bpy.data.objects.new('w',me);S.collection.objects.link(o)
+        m=mat((.6,.6,.6),.45,.4);n=m.node_tree.nodes;l=m.node_tree.links;p=n['Principled BSDF'];p.inputs['Emission Color'].default_value=(1,1,1,1);p.inputs['Emission Strength'].default_value=.05
+        b=n.new('ShaderNodeTexBrick');b.offset=0;b.inputs['Scale'].default_value=1;b.inputs['Mortar Size'].default_value=.013;b.inputs['Brick Width'].default_value=.115;b.inputs['Row Height'].default_value=.115;b.inputs['Color1'].default_value=(1,1,1,1);b.inputs['Color2'].default_value=(.9,.9,.9,1);b.inputs['Mortar'].default_value=(0,0,0,1)
+        t=n.new('ShaderNodeUVMap');l.new(t.outputs[0],b.inputs['Vector']);bu=n.new('ShaderNodeBump');bu.inputs['Strength'].default_value=.5;bu.inputs['Distance'].default_value=.03;l.new(b.outputs['Color'],bu.inputs['Height']);l.new(bu.outputs[0],p.inputs['Normal'])
+        mx=n.new('ShaderNodeMix');mx.data_type='RGBA';mx.inputs[6].default_value=(.42,.42,.42,1);mx.inputs[7].default_value=(.6,.6,.6,1);l.new(b.outputs['Color'],mx.inputs[0]);l.new(mx.outputs[2],p.inputs['Base Color']);me.materials.append(m)
+        # seams of light up it, and along its foot
+        em=bpy.data.materials.new('e');em.use_nodes=True;q=em.node_tree.nodes['Principled BSDF'];q.inputs['Emission Color'].default_value=(1,1,1,1);q.inputs['Emission Strength'].default_value=1.5
+        for f in (.2,.42,.64,.86):
+            x=sx*(9.5-7.2*f);y=-6.5+10.7*f;bpy.ops.mesh.primitive_cube_add(size=1,location=(x-sx*.03,y-.03,3.75));c=bpy.context.object;c.scale=(.018,.018,7.5);c.data.materials.append(em)
+        bpy.ops.mesh.primitive_plane_add(size=1,location=(sx*7.5,0,.001));f=bpy.context.object;f.scale=(15,22,1);f.data.materials.append(mat((.5,.5,.5),.16,.6))
+    wall(-1);wall(1)
+    bpy.ops.mesh.primitive_cylinder_add(radius=2.75,depth=9,vertices=128,location=(0,4.6,4.5));c=bpy.context.object;bpy.ops.object.shade_smooth();c.data.materials.append(mat((.008,.008,.008),.3,.5))
+    bpy.ops.mesh.primitive_torus_add(major_radius=1.9,minor_radius=.018,major_segments=120,location=(0,.6,.02));bpy.context.object.data.materials.append(mat((.9,.9,.9),.2,1))
+    for sx in (-1,1):
+        area((sx*2.2,-3.5,6.6),(sx*6.6,-.6,2.6),1.2,150);area((sx*1.2,-6,1.0),(sx*7,0,2),1.4,14)
+    cam((0,-9.6,1.75),(0,2,2.45),lens=25);out(1280,720,'/tmp/a/r_room.png',22,False)

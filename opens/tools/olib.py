@@ -42,13 +42,17 @@ def woff(name, css, cap="U+0020-007E,U+00A0-00FF,U+2013,U+2014,U+2019,U+2022"):
     return {"name": name, "src": u(out)}
 
 
+# (data-w: drawn this wide, however wide its letters are.)
+FIT = "<script>document.fonts.ready.then(()=>{for(const e of document.querySelectorAll('[data-w]')){e.style.display='inline-block';e.style.whiteSpace='nowrap';const w=e.offsetWidth,to=+e.dataset.w;e.style.transform=`scaleX(${to/w})`;e.style.margin=`0 ${(to-w)/2}px`}})</script>"
+
+
 def draw(pages):
     """pages: [(name, w, h, css, body, opts)] - each a picture: `clear` see
     through, `q` its quality, `k` how many of its px to one of the page's."""
     jobs = []
     for name, w, h, css, body, o in pages:
         html = f"{TMP}/pg_{name}.html"
-        open(html, "w").write(f"<!doctype html><meta charset=utf-8><style>html,body{{margin:0;padding:0;width:{w}px;height:{h}px;overflow:hidden;{'' if o.get('clear') else 'background:#000'}}}*{{box-sizing:border-box}}{css}</style>{body}")
+        open(html, "w").write(f"<!doctype html><meta charset=utf-8><style>html,body{{margin:0;padding:0;width:{w}px;height:{h}px;overflow:hidden;{'' if o.get('clear') else 'background:#000'}}}*{{box-sizing:border-box}}{css}</style>{body}{FIT}")
         jobs.append({"html": html, "w": w, "h": h, "k": o.get("k", 1), "clear": bool(o.get("clear")), "out": f"{TMP}/pg_{name}.png"})
     open(f"{TMP}/jobs.json", "w").write(json.dumps(jobs))
     subprocess.run(["node", f"{HERE}/draw.cjs", f"{TMP}/jobs.json"], check=True, cwd="/tmp")
