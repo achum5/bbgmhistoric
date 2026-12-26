@@ -1868,7 +1868,21 @@
    "venue": {
     "name": "Matthew Knight Arena",
     "city": "Eugene",
-    "state": "OR"
+    "state": "OR",
+    "sign": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/signs/EUG.png"
+   },
+   "arena": {
+    "building": "knight",
+    "seat": "#2b2c31",
+    "seatDark": "#1a1b1e",
+    "trim": "#fee123",
+    "paint": {
+     "boxFront": "#0b7a24"
+    },
+    "pads": [
+     "#101113",
+     "#101113"
+    ]
    },
    "court": {
     "floorImageURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/EUG-clean.jpg",
@@ -1876,28 +1890,28 @@
     "confSlots": [
      {
       "conf": "B1G",
-      "x": 14.8,
-      "y": 25,
-      "w": 10.4,
-      "h": 4.85,
+      "x": 16.08,
+      "y": 24.9,
+      "w": 11,
+      "h": 4.2,
       "rot": -90,
       "mark": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/conf-marks/EUG-1.png",
-      "ink": "#288a08",
-      "markW": 10.2,
-      "markH": 4.25,
+      "ink": "#0c8c26",
+      "markW": 11.0,
+      "markH": 4.15,
       "logo": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/big-ten.png"
      },
      {
       "conf": "B1G",
-      "x": 79.2,
-      "y": 25,
-      "w": 10.4,
-      "h": 4.85,
+      "x": 77.92,
+      "y": 24.9,
+      "w": 11,
+      "h": 4.2,
       "rot": 90,
       "mark": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/conf-marks/EUG-2.png",
-      "ink": "#288a08",
-      "markW": 10.2,
-      "markH": 4.25,
+      "ink": "#0c8c26",
+      "markW": 11.0,
+      "markH": 4.15,
       "logo": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/conferences/big-ten.png"
      }
     ]
