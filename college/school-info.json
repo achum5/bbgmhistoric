@@ -3371,6 +3371,18 @@
     "city": "Tuscaloosa",
     "state": "AL"
    },
+   "arena": {
+    "building": "coleman",
+    "bin": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/arenas/bowl-school-TUS.bin",
+    "light": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/arenas/bowl-school-TUS-light.webp",
+    "seat": "#6d0a1c",
+    "seatDark": "#17181b",
+    "seatThird": "#b9b6b0",
+    "trim": "#9e1b32",
+    "paint": {
+     "boxFront": "#480a14"
+    }
+   },
    "court": {
     "floorImageURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/TUS-clean.jpg",
     "floorLines": "picture",
