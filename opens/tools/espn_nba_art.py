@@ -113,5 +113,6 @@ if __name__ == "__main__":
         ("esn-emblem", 600, 600, css, emb(0), {"clear": 1, "q": 88, "k": .8}),
         ("esn-emblem-abc", 600, 600, css, emb(1), {"clear": 1, "q": 88, "k": .8}),
         ("esn-bar-xmas", 1266, 258, css, f'<div style="display:flex;align-items:center;justify-content:center;height:258px;gap:22px;font:400 250px/200px Tall"><span data-w=380 style="{SV}">NBA</span><span>{ring_man(190, "#e21830", "-red")}</span><span data-w=640 style="{SV}">CHRISTMAS</span></div>', {"clear": 1, "q": 90, "k": .7}),
+        ("esn-bar-nba", 1266, 258, css, f'<div style="display:flex;align-items:center;justify-content:center;height:258px;gap:26px;font:400 250px/200px Tall"><span data-w=380 style="{SV}">NBA</span><span>{ring_man(190)}</span>{wm(430, "filter:grayscale(1) brightness(2.6)")}</div>', {"clear": 1, "q": 90, "k": .7}),
         ("esn-bar-sat", 1266, 340, css, f'<div class=a style="left:250px;top:0;font:700 66px/76px Mn;color:#c3c6c6;letter-spacing:3px">SATURDAY</div><div style="position:absolute;top:74px;left:0;right:0;display:flex;align-items:center;justify-content:center;height:266px;gap:14px;font:400 290px/240px Tall"><span data-w=390 style="{SV}">PRIME</span><span>{ring_man(200)}</span><span data-w=290 style="{SV}">TIME</span></div>', {"clear": 1, "q": 90, "k": .7}),
     ])

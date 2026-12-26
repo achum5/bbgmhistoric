@@ -39,8 +39,8 @@ def hold(emblem):
         ps.append(P("logo", cx - 290 - way * 12, 208, 580, 560, side=s, ink="#0c0d0f", shadow="0 26px 26px rgba(0,0,0,.55)", bleeds=True, **big(0)))
         ps.append(P("logo", cx - 290 - way * 5, 203, 580, 560, side=s, ink="#d9dcdd", bleeds=True, **big(0)))
         ps.append(P("logo", cx - 290, 200, 580, 560, side=s, bleeds=True, loop=drift(5200, {"y": 0}, {"y": -5}), **big(0)))
-        ps.append(txt("{region}", cx - 320, 842, 640, 40, 30, "ES Mono", side=s, color=f"{s}Ink", spacing=3, upper=True, bleeds=True, in_=late(700, 980, {"y": 26, "opacity": 0}, {"y": 0, "opacity": .92}), out=gone(0, 160)))
-        ps.append(txt("{name}", cx - 320, 880, 640, 110, 118, "ES Tall", side=s, color=f"{s}Ink", upper=True, squeeze=.7, bleeds=True, in_=late(760, 1060, {"y": 40, "opacity": 0}), out=gone(0, 160)))
+        ps.append(txt("{region}", cx - 320, 794, 640, 40, 30, "ES Mono", side=s, color=f"{s}Ink", spacing=3, upper=True, bleeds=True, in_=late(700, 980, {"y": 26, "opacity": 0}, {"y": 0, "opacity": .92}), out=gone(0, 160)))
+        ps.append(txt("{name}", cx - 320, 830, 640, 110, 118, "ES Tall", side=s, color=f"{s}Ink", upper=True, squeeze=.7, bleeds=True, in_=late(760, 1060, {"y": 40, "opacity": 0}), out=gone(0, 160)))
     ps.append(img(emblem, 960 - 190, 300, 380, 380, in_=T((0, {"opacity": 0, "scale": .3, "swing": 180}), (260, {"opacity": 0, "scale": .3, "swing": 180, "ease": E}), (420, {"opacity": 1}), (1000, {"scale": 1, "swing": 0})), out=T((0, {"opacity": 1, "scale": 1, "ease": EIN}), (300, {"opacity": 0, "scale": 3}))))
     ps.append(txt("{arena} |- {city}, {state}", 560, 1008, 800, 44, 28, "ES Arch", color="#e9ecec", upper=True, shadow="0 2px 8px #000", in_=fade(980, 260), out=gone(0, 160)))
     return scene(ps, ms=3000, font="ES Tall", fonts=F)
@@ -82,5 +82,7 @@ name = {"width": 1040, "height": 96, "span": .54, "place": "left", "bottom": .05
     txt("{val0} |{stat0}, {label}", 536, 0, 484, 96, 34, "ES Arch", align="left", side="away", slot=0, color="#111214", sub=26, subFont="ES Arch", squeeze=.55, in_=fade(480, 200), out=gone(0, 160)),
 ]}
 
-for id, sign, emblem in (("nba-espn", "esn-court", "esn-emblem"), ("nba-abc", "esn-sat", "esn-emblem-abc"), ("nba-christmas", "esn-xmas", "esn-emblem")):
-    save(id, {"open": {"title": title(sign), "hold": hold(emblem)}, "wipe": wipe, "star": star, "name": name})
+# (In the playoffs neither COURTSIDE nor SATURDAY PRIMETIME: the round emblem
+# in the sign's place.)
+for id, sign, emblem in (("nba-espn", "esn-court", "esn-emblem"), ("nba-abc", "esn-sat", "esn-emblem-abc"), ("nba-christmas", "esn-xmas", "esn-emblem"), ("nba-espn-playoffs", "esn-emblem", "esn-emblem"), ("nba-abc-playoffs", "esn-emblem-abc", "esn-emblem-abc")):
+    save(id, {"open": {"title": title(sign, *((640, 640) if sign == emblem else ())), "hold": hold(emblem)}, "wipe": wipe, "star": star, "name": name})
