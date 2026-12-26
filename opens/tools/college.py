@@ -19,6 +19,8 @@ n = lambda f: f["name"]
 ARENA = u("col-arena.webp")
 SD = (("away", -1), ("home", 1))
 EDGE = "2px 0 0 #fff, -2px 0 0 #fff, 0 2px 0 #fff, 0 -2px 0 #fff"
+# (No hold of its own: its matchup bar over the city, as each puts it up.)
+BAR = {"over": "city", "image": ARENA}
 SOFT = "0 3px 10px rgba(0,0,0,.55)"
 
 
@@ -134,7 +136,7 @@ pk += [img("btn-plate", 960 - 205, 540, 410, 363, in_=T((0, {"opacity": 0, "scal
        P("box", 628, 926, 664, 72, clip="polygon(2.4% 0,97.6% 0,100% 100%,0 100%)", background="linear-gradient(180deg,#2c5478,#122a41)", in_=late(520, 860, {"y": 160, "opacity": 0}), out=gone(0, 200)),
        txt("{arena} - {city}, {state}", 650, 926, 620, 72, 46, n(CONDI), italic=True, upper=True, squeeze=.45, in_=fade(860, 220), out=gone(0, 140))]
 BF = [COND, CONDI]
-save("college-big-ten-network", {"open": {"hold": scene(pk, ms=3000, image=ARENA, background="#0a0c12", font=n(COND), fonts=BF), "over": "city"}, "matchup": low(pk, 500, font=n(COND), fonts=BF)})
+save("college-big-ten-network", {"open": BAR, "matchup": low(pk, 500, font=n(COND), fonts=BF)})
 
 # ---- NBC
 dr = []
@@ -177,7 +179,7 @@ for k in range(4):
     x = 822 + k * 179
     strap += [txt(f"{{stat{k}}}", x, 40, 176, 40, 28, n(WIDEM), side="away", slot=0, upper=True, squeeze=.45, in_=fade(600 + k * 60, 200), out=gone(0, 140)),
               txt(f"{{val{k}}}", x, 78, 176, 78, 64, n(WIDE), side="away", slot=0, squeeze=.5, in_=late(620 + k * 60, 880 + k * 60, {"y": 30, "opacity": 0}), out=gone(0, 140))]
-save("college-nbc", {"open": {"hold": scene(dr, ms=3000, image=ARENA, background="#05070a", font=n(WIDE), fonts=NF), "over": "city"}, "matchup": low(dr, 520, font=n(WIDE), fonts=NF),
+save("college-nbc", {"open": BAR, "matchup": low(dr, 520, font=n(WIDE), fonts=NF),
                      "name": {"width": 1560, "height": 200, "span": .8, "place": "center", "bottom": .05, "font": n(WIDE), "fonts": NF, "pieces": strap}})
 
 # ---- TNT Sports
@@ -231,4 +233,4 @@ star = scene([
     txt("{region} {name}", 940, 764, 750, 76, 66, n(CONDI), align="right", side="away", slot=0, italic=True, color="away0", upper=True, squeeze=.45, in_=late(680, 1000, {"x": 200, "opacity": 0})),
     *[x for k in range(4) for x in (txt(f"{{val{k}}}", 890 + k * 205, 870, 200, 84, 78, n(COND), side="away", slot=0, color="#1c1f24", squeeze=.5, in_=late(860 + k * 60, 1120 + k * 60, {"y": 30, "opacity": 0})), txt(f"{{stat{k}}}", 890 + k * 205, 948, 200, 40, 32, n(CONDL), side="away", slot=0, color="#3b4047", upper=True, squeeze=.5, in_=fade(940 + k * 60, 220)))],
 ], font=n(COND), fonts=MF + [CONDI], background="#e9e9e8")
-save("college-march-madness", {"open": {"hold": scene(mm, ms=3200, image=ARENA, background="#0a0c12", font=n(COND), fonts=MF), "over": "city"}, "matchup": low(mm, 560, font=n(COND), fonts=MF), "star": star})
+save("college-march-madness", {"open": BAR, "matchup": low(mm, 560, font=n(COND), fonts=MF), "star": star})
