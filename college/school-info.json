@@ -3628,9 +3628,19 @@
    "stadiumCapacity": 10500,
    "conf": "SEC",
    "venue": {
-    "name": "Exactech Arena",
+    "name": "Tower Hill Arena",
     "city": "Gainesville",
-    "state": "FL"
+    "state": "FL",
+    "sign": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/signs/GNV.png"
+   },
+   "arena": {
+    "building": "oconnell",
+    "seat": "#1f2f66",
+    "seatDark": "#17181b",
+    "trim": "#fa4616",
+    "paint": {
+     "boxFront": "#a92a2c"
+    }
    },
    "court": {
     "floorImageURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/GNV-clean.jpg",
