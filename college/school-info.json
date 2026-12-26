@@ -1316,7 +1316,22 @@
    "venue": {
     "name": "Carver–Hawkeye Arena",
     "city": "Iowa City",
-    "state": "IA"
+    "state": "IA",
+    "sign": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/signs/IAC.png",
+    "signEnd": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/signs/IAC-end.png"
+   },
+   "arena": {
+    "building": "carver",
+    "seat": "#5b4a43",
+    "seatDark": "#17181b",
+    "trim": "#e0a620",
+    "paint": {
+     "boxFront": "#d9a21b"
+    },
+    "pads": [
+     "#17181a",
+     "#17181a"
+    ]
    },
    "court": {
     "floorImageURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/IAC-clean.jpg",
