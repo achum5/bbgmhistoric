@@ -12,3 +12,6 @@ of their games, is in `../networks.csv` (`*` = every conference not listed).
 row in `networks.csv`), 2025 on (`from`), one bar on all four networks with
 only the network's mark changed (`tools/networks/marchmadness.py`). A
 tournament game goes to one of them at random, the same one every time.
+
+`leadIn` (how the network opens a game) comes from `../../opens/`: change it
+there and run `opens/tools/apply.py`.
