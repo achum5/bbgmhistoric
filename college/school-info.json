@@ -1377,7 +1377,22 @@
    "venue": {
     "name": "Xfinity Center",
     "city": "College Park",
-    "state": "MD"
+    "state": "MD",
+    "sign": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/signs/CPK.png"
+   },
+   "arena": {
+    "building": "xfinity",
+    "seat": "#8f1319",
+    "seatDark": "#17181b",
+    "seatThird": "#201f20",
+    "trim": "#e03a3e",
+    "paint": {
+     "boxFront": "#4a1f22"
+    },
+    "pads": [
+     "#74101a",
+     "#74101a"
+    ]
    },
    "court": {
     "floorImageURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/CPK-clean.jpg",
