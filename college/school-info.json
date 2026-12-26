@@ -982,6 +982,18 @@
     "city": "Charlottesville",
     "state": "VA"
    },
+   "arena": {
+    "building": "jpj",
+    "bin": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/arenas/bowl-school-CVL.bin",
+    "light": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/arenas/bowl-school-CVL-light.webp",
+    "seat": "#1d2740",
+    "seatDark": "#17181b",
+    "bench": "#1d2740",
+    "trim": "#232d4b",
+    "paint": {
+     "boxFront": "#181f33"
+    }
+   },
    "court": {
     "floorImageURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/CVL-clean.jpg",
     "floorLines": "picture",
