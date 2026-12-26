@@ -2532,7 +2532,20 @@
    "venue": {
     "name": "Marriott Center",
     "city": "Provo",
-    "state": "UT"
+    "state": "UT",
+    "sign": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/signs/PRO.png",
+    "signEnd": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/signs/PRO-end.png"
+   },
+   "arena": {
+    "building": "marriott",
+    "bin": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/arenas/bowl-school-PRO.bin",
+    "light": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/arenas/bowl-school-PRO-light.webp",
+    "seat": "#16233f",
+    "seatDark": "#17181b",
+    "trim": "#002e5d",
+    "paint": {
+     "boxFront": "#14264d"
+    }
    },
    "court": {
     "floorImageURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/PRO-clean.jpg",
