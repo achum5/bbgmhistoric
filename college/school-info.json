@@ -3491,6 +3491,18 @@
     "city": "Auburn",
     "state": "AL"
    },
+   "arena": {
+    "building": "neville",
+    "bin": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/arenas/bowl-school-AUB.bin",
+    "light": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/arenas/bowl-school-AUB-light.webp",
+    "seat": "#541500",
+    "seatDark": "#1c2747",
+    "bench": "#1f2b50",
+    "trim": "#c23a0a",
+    "paint": {
+     "boxFront": "#14213f"
+    }
+   },
    "court": {
     "floorImageURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/AUB-clean.jpg",
     "floorLines": "picture",
