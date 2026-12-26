@@ -2787,7 +2787,22 @@
    "venue": {
     "name": "Hilton Coliseum",
     "city": "Ames",
-    "state": "IA"
+    "state": "IA",
+    "sign": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/signs/AME.png",
+    "signEnd": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/signs/AME-end.png"
+   },
+   "arena": {
+    "building": "hilton",
+    "bin": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/arenas/bowl-school-AME.bin",
+    "light": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/arenas/bowl-school-AME-light.webp",
+    "seat": "#7d1220",
+    "seatDark": "#5c0c18",
+    "bench": "#8c1525",
+    "trim": "#c8102e",
+    "paint": {
+     "boxFront": "#7c1826",
+     "gold": "#f1be48"
+    }
    },
    "court": {
     "floorImageURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/AME-clean.jpg",
