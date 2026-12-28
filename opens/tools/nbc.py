@@ -60,5 +60,18 @@ def hold(kind):
     return scene(ps, ms=4300 if show else 3000, image=u("nbc-night.webp"), background="#05060c", font="LG", fonts=[woff("LG", "League Gothic:wdth@88"), woff("Mont", "Montserrat:wght@700")], out=gone(180, 420))
 
 
+# A man warming up: a slab of dark glass, its corners round, his team's color
+# lit at one end - what their bar over the building is made of.
+ME = {"side": "away", "slot": 0}
+LGF, MOF = woff("LG", "League Gothic:wdth@88"), woff("Mont", "Montserrat:wght@700")
+name = {"width": 1120, "height": 206, "span": .56, "place": "left", "bottom": .06, "font": "LG", "fonts": [LGF, MOF], "pieces": [
+    P("box", 0, 0, 1120, 206, background="linear-gradient(180deg, rgba(52,56,74,.94), rgba(14,16,28,.96) 48%, rgba(6,7,14,.97) 50%, rgba(24,26,42,.96))", radius=22, border="2px solid rgba(255,255,255,.38)", in_=late(0, 420, {"scaleX": 0, "opacity": 0}) | {"origin": "0% 50%"}, out=gone(0, 260)),
+    P("box", 8, 8, 204, 190, background="linear-gradient(180deg, color-mix(in srgb, away0 78%, #fff), away0 46%, color-mix(in srgb, away0 62%, #000) 50%, away0)", radius=16, in_=fade(180, 240), out=gone(0, 240)),
+    P("logo", 26, 20, 168, 166, side="away", shadow="0 0 14px rgba(255,255,255,.35)", in_=late(260, 640, {"scale": .4, "swing": -70, "opacity": 0}), out=gone(0, 220)),
+    txt("{first} {last}", 238, 8, 856, 84, 84, "LG", align="left", upper=True, squeeze=.6, in_=late(320, 620, {"x": -40, "opacity": 0}), out=gone(0, 180), **ME),
+    P("box", 238, 92, 856, 3, background="linear-gradient(90deg, #ffffff, rgba(255,255,255,0))", in_=late(420, 760, {"scaleX": 0}) | {"origin": "0% 50%"}, out=gone(0, 180)),
+    txt("{lately} |{figs}", 238, 98, 856, 56, 29, "Mont", align="left", upper=True, color="#c3cadf", sub=50, subFont="LG", subColor="#ffffff", squeeze=.5, in_=late(460, 760, {"x": -40, "opacity": 0}), out=gone(0, 160), **ME),
+    txt("{more}", 238, 152, 856, 42, 28, "Mont", align="left", upper=True, color="#f3d98a", squeeze=.5, in_=late(560, 860, {"x": -40, "opacity": 0}), out=gone(0, 160), **ME),
+]}
 for id, kind in (("nba-nbc-tue", "tuesday"), ("nba-nbc-sun", "sunday"), ("nba-nbc-opening", "tip"), ("nba-peacock", "monday")):
-    save(id, {"open": {"title": title(kind), "hold": hold(kind), "over": "city"}})
+    save(id, {"open": {"title": title(kind), "hold": hold(kind), "over": "city"}, "name": name})

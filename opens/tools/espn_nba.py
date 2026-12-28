@@ -71,15 +71,22 @@ star = scene([
 ], font="ES Tall", fonts=F, background="#060708")
 
 # His name, low on the left as he warms up.
-name = {"width": 1040, "height": 96, "span": .54, "place": "left", "bottom": .05, "font": "ES Arch", "fonts": F, "pieces": [
-    P("box", 0, 0, 420, 96, background="away0", in_=T((0, {"scaleX": 0, "ease": E}), (260, {"scaleX": 1}), origin="0% 50%"), out=gone(0, 220)),
-    txt("{first}", 26, 10, 300, 28, 25, "ES Arch", align="left", side="away", slot=0, color="awayInk", upper=True, squeeze=.7, in_=fade(200, 160), out=gone(0, 160)),
-    txt("{last}", 26, 38, 300, 50, 46, "ES Arch", align="left", side="away", slot=0, color="awayInk", upper=True, squeeze=.55, in_=fade(240, 160), out=gone(0, 160)),
-    txt("{number}", 318, 0, 84, 96, 34, "ES Mono", align="center", side="away", slot=0, color="awayInk", in_=fade(280, 160), out=gone(0, 160)),
-    P("box", 420, 0, 96, 96, background="away0", in_=fade(240, 120), out=gone(0, 220)),
-    P("logo", 424, 4, 88, 88, side="away", ink="away3", inkAs="lines", inkLine=.022, in_=fade(280, 160), out=gone(0, 160)),
-    P("box", 516, 0, 524, 96, background="#f4f5f5", in_=T((0, {"scaleX": 0}), (260, {"scaleX": 0, "ease": E}), (540, {"scaleX": 1}), origin="0% 50%"), out=gone(0, 220)),
-    txt("{val0} |{stat0}, {label}", 536, 0, 484, 96, 34, "ES Arch", align="left", side="away", slot=0, color="#111214", sub=26, subFont="ES Arch", squeeze=.55, in_=fade(480, 200), out=gone(0, 160)),
+# (A white tab over what he has done lately, a red line under for the one
+# thing more: as on Christmas Day 2026.)
+ME = {"side": "away", "slot": 0}
+name = {"width": 1100, "height": 178, "span": .56, "place": "left", "bottom": .05, "font": "ES Arch", "fonts": F, "pieces": [
+    P("box", 516, 0, 440, 36, background="#ffffff", needs="{lately}", in_=late(420, 640, {"scaleY": 0}) | {"origin": "50% 100%"}, out=gone(0, 200), **ME),
+    txt("{lately}", 532, 0, 408, 36, 25, "ES Arch", align="left", color="#111214", upper=True, squeeze=.6, in_=fade(560, 180), out=gone(0, 160), **ME),
+    P("box", 0, 36, 420, 100, background="away0", in_=T((0, {"scaleX": 0, "ease": E}), (260, {"scaleX": 1}), origin="0% 50%"), out=gone(0, 220)),
+    txt("{first}", 26, 46, 300, 30, 27, "ES Arch", align="left", color="awayInk", upper=True, squeeze=.7, in_=fade(200, 160), out=gone(0, 160), **ME),
+    txt("{last}", 26, 76, 300, 52, 47, "ES Arch", align="left", color="awayInk", upper=True, squeeze=.55, in_=fade(240, 160), out=gone(0, 160), **ME),
+    txt("{number}", 322, 36, 88, 100, 36, "ES Mono", color="awayInk", in_=fade(280, 160), out=gone(0, 160), **ME),
+    P("box", 420, 36, 96, 100, background="away0", in_=fade(240, 120), out=gone(0, 220)),
+    P("logo", 424, 42, 88, 88, side="away", ink="away3", inkAs="lines", inkLine=.022, in_=fade(280, 160), out=gone(0, 160)),
+    P("box", 516, 36, 584, 100, background="#eceeef", in_=T((0, {"scaleX": 0}), (260, {"scaleX": 0, "ease": E}), (540, {"scaleX": 1}), origin="0% 50%"), out=gone(0, 220)),
+    *[p for i in range(4) for p in (txt("{fig%d}" % i, 522 + i * 143, 42, 143, 58, 48, "ES Arch", color="#111214", squeeze=.5, in_=fade(480 + i * 60, 200), out=gone(0, 160), **ME), txt("{of%d}" % i, 522 + i * 143, 98, 143, 30, 25, "ES Arch", color="#4c5056", upper=True, in_=fade(480 + i * 60, 200), out=gone(0, 160), **ME))],
+    P("box", 0, 136, 1100, 42, background="#d50a0a", needs="{more}", in_=late(600, 860, {"scaleX": 0}) | {"origin": "0% 50%"}, out=gone(0, 200), **ME),
+    txt("{more}", 26, 136, 1048, 42, 30, "ES Arch", align="left", color="#ffffff", upper=True, squeeze=.6, in_=fade(800, 200), out=gone(0, 160), **ME),
 ]}
 
 # (In the playoffs neither COURTSIDE nor SATURDAY PRIMETIME: the round emblem

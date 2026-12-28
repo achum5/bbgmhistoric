@@ -70,12 +70,14 @@ star = scene([
     *rows,
 ], font=XB, fonts=F, background="#241c12")
 
-name = {"width": 1120, "height": 200, "span": .583, "place": "left", "bottom": .066, "font": XB, "fonts": F, "pieces": [
-    P("box", 0, 20, 1120, 160, background="linear-gradient(90deg, away0, color-mix(in srgb, away0 86%, #000))", in_=T((0, {"scaleX": 0, "ease": E}), (420, {"scaleX": 1}), origin="0% 50%"), out=T((0, {"scaleX": 1, "ease": EIN}), (300, {"scaleX": 0}), origin="0% 50%")),
-    img("prm-quilt", 0, 20, 1120, 160, fit="cover", in_=fade(300, 240), out=gone(0, 160)),
-    *[P("box", 0, y, 1120, 4, background="linear-gradient(90deg,#c2a263,#7a6237)", in_=T((0, {"scaleX": 0, "ease": E}), (420, {"scaleX": 1}), origin="0% 50%"), out=gone(0, 200)) for y in (18, 178)],
-    P("logo", 40, -6, 226, 212, side="away", bleeds=True, shadow=GOLD.rsplit(", 0 22px", 1)[0] + ", 0 6px 10px rgba(0,0,0,.6)", in_=late(200, 560, {"scale": .5, "opacity": 0}), out=gone(0, 180)),
-    txt("{first}|{last}", 320, 36, 760, 74, 58, REG, align="left", side="away", slot=0, upper=True, sub=58, subFont=XB, squeeze=.5, shadow="0 2px 6px rgba(0,0,0,.5)", in_=late(420, 680, {"y": 30, "opacity": 0}), out=gone(0, 140)),
-    txt("{val0} {stat0}, {label}", 320, 104, 760, 60, 40, XB, align="left", side="away", slot=0, upper=True, squeeze=.5, shadow="0 2px 6px rgba(0,0,0,.5)", in_=late(500, 760, {"y": 30, "opacity": 0}), out=gone(0, 140)),
+# (No box: his team's mark in silver over his name, down on the right, as on
+# a Thursday in December 2026.)
+ME, SH = {"side": "away", "slot": 0}, "0 3px 10px rgba(0,0,0,.85), 0 0 3px rgba(0,0,0,.7)"
+name = {"width": 1120, "height": 400, "span": .56, "place": "right", "bottom": .075, "font": XB, "fonts": F, "pieces": [
+    P("logo", 880, 0, 220, 176, side="away", ink="#e4e9ee", inkAs="lines", inkLine=.02, shadow="0 4px 12px rgba(0,0,0,.7)", in_=late(0, 460, {"scale": 1.6, "opacity": 0}), out=gone(0, 200)),
+    txt("{first}|{last}", 20, 184, 1080, 92, 74, REG, align="right", upper=True, sub=74, subFont=XB, squeeze=.45, shadow=SH, in_=late(220, 620, {"x": 90, "opacity": 0}), out=gone(0, 180), **ME),
+    P("box", 620, 280, 480, 5, background="#19c3d6", in_=late(420, 760, {"scaleX": 0}) | {"origin": "100% 50%"}, out=gone(0, 180)),
+    txt("{lately} |{figs}", 20, 292, 1080, 56, 42, REG, align="right", upper=True, sub=46, subFont=XB, squeeze=.45, shadow=SH, in_=late(520, 860, {"x": 60, "opacity": 0}), out=gone(0, 160), **ME),
+    txt("{more}", 20, 348, 1080, 46, 37, REG, align="right", upper=True, squeeze=.5, color="#8fe3ee", shadow=SH, in_=late(640, 980, {"x": 60, "opacity": 0}), out=gone(0, 160), **ME),
 ]}
 save("nba-prime", {"open": {"title": title, "hold": hold}, "wipe": wipe, "star": star, "name": name})
