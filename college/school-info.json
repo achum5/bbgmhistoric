@@ -4523,6 +4523,21 @@
     "city": "Indianapolis",
     "state": "IN"
    },
+   "arena": {
+    "building": "hinkle",
+    "seat": "#1b2a4f",
+    "seatDark": "#1a1b1e",
+    "seatThird": "#d9d9d6",
+    "bench": "#1b2a4f",
+    "trim": "#13294b",
+    "paint": {
+     "boxFront": "#15223f"
+    },
+    "pads": [
+     "#13294b",
+     "#13294b"
+    ]
+   },
    "court": {
     "floorImageURL": "https://raw.githubusercontent.com/achum5/bbgmhistoric/main/college/courts/IND-clean.jpg",
     "floorLines": "picture",
